@@ -2131,3 +2131,21 @@ class SourceTreesNamed(unittest.TestCase):
         spec.loader.exec_module(sn)
         for tree in ("libxkbcommon", "nmap", "postgres-kw", "vim"):
             self.assertIn(tree, sn.TREES)
+
+    def test_unknown_clone_is_named_from_its_remote(self):
+        """2026-12-06: round 4 cited golang, golang-arch, cpython-docs and seclists, and five builds stopped. A clone
+        with a GitHub origin names itself; anything else still raises."""
+        import subprocess
+        spec = importlib.util.spec_from_file_location("source_names", ROOT / "scripts" / "bank" / "source-names.py")
+        sn = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sn)
+        with tempfile.TemporaryDirectory() as d:
+            src = pathlib.Path(d)
+            subprocess.run(["git", "init", "-q", str(src / "arch")], check=True)
+            subprocess.run(["git", "-C", str(src / "arch"), "remote", "add", "origin", "https://github.com/golang/arch.git"], check=True)
+            self.assertEqual(sn.tree_from_clone("arch", src), ("golang/arch", "https://github.com/golang/arch"))
+            (src / "plain").mkdir()
+            self.assertIsNone(sn.tree_from_clone("plain", src))  # not a clone: the caller raises SourceError
+            subprocess.run(["git", "init", "-q", str(src / "elsewhere")], check=True)
+            subprocess.run(["git", "-C", str(src / "elsewhere"), "remote", "add", "origin", "https://gitlab.com/x/y.git"], check=True)
+            self.assertIsNone(sn.tree_from_clone("elsewhere", src))

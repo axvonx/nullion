@@ -53,6 +53,24 @@ def _pipeline():
 
 # ---------------------------------------------------------------- display names
 
+SRC = pathlib.Path("~/nullion-corpora/src").expanduser()
+
+
+def tree_from_clone(tree: str, src: pathlib.Path = SRC) -> tuple[str, str] | None:
+    """A tree TREES does not name, named from its clone's GitHub remote ("golang/arch"). Plans cite new
+    trees every round (round 2: libxkbcommon, nmap, vim; round 4: golang, golang-arch, cpython-docs, seclists) and a
+    hand-kept table stopped each build. None when the tree is not a clone with a GitHub origin: the caller raises."""
+    import subprocess
+    d = src / tree
+    if not (d / ".git").exists():
+        return None
+    r = subprocess.run(["git", "-C", str(d), "remote", "get-url", "origin"], capture_output=True, text=True)
+    m = re.fullmatch(r"(?:https://github\.com/|git@github\.com:)([\w.-]+)/([\w.-]+?)(?:\.git)?/?", r.stdout.strip())
+    if r.returncode or not m:
+        return None
+    return S(f"{m.group(1)}/{m.group(2)}", f"https://github.com/{m.group(1)}/{m.group(2)}")  # as GitHub listings are named
+
+
 def S(name: str, url: str) -> tuple[str, str]:
     assert url.startswith("https://"), url
     return (name, url)
@@ -330,6 +348,8 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
             return [TREES[tree]]
         if tree and tree.startswith("awesome-"):  # every awesome-list clone is the same kind of source (map-software's
             return [GITHUB_AWESOME]               # awesome-geospatial crashed this stage, 2026-12-02)
+        if tree and (s := tree_from_clone(tree)):  # a plan may cite any clone; its remote names it (2026-12-06)
+            return [s]
         raise SourceError(f"unknown source tree {path!r} (heading {h!r}): add it to TREES in source-names.py")
     raise SourceError(f"unknown source heading {h!r}: add it to a table in source-names.py")
 
