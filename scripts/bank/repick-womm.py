@@ -106,7 +106,7 @@ def main() -> int:
     dry = "--dry-run" in argv
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 8
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--jobs", "--out"))]
-    files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name != "reports" and p.name != "index.md"]
+    files = list(BE.bank_files().values())
     propose_only = "--approved-over" in argv or "--no-edit" in argv  # --no-edit: proposals only, whatever the status
     out = pathlib.Path(argv[argv.index("--out") + 1]) if "--out" in argv else OUT
     if "--all" in argv:  # every live category: drafts edited, approved ones proposed (run() decides per status)

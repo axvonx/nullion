@@ -10,7 +10,7 @@ specialists ... 7 = nearly everyone).
     key in TYPESAFE_API_KEY); the probability-weighted mean is the score.
   - Haiku: the same rubric, 50 answers per call, an integer level each (llm.call, validated, retried once).
 Scores map to tiers by fixed level bands (LEVEL_TIERS), the same for every category, so "most programmers" means
-Off-by-one everywhere. Results are cached in scripts/bank/runs/<id>/familiarity-{jev,haiku}.json; the report is
+Off-by-one everywhere. Results are cached in scripts/bank/measure/<id>/familiarity-{jev,haiku}.json; the report is
 design/scoring/<id>.md: rank correlations, tier agreement, the distribution per tier, and the biggest disagreements.
 Nothing is written to bank/.
 """
@@ -136,7 +136,7 @@ def agree(t1: list[str], t2: list[str]) -> tuple[float, float]:
 def run(cid: str, use_haiku: bool) -> None:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     answers = [{**a, "bank": HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in HEADING_TIER for a in lst]
-    rdir = REPO / "scripts" / "bank" / "runs" / cid
+    rdir = REPO / "scripts" / "bank" / "measure" / cid
     rdir.mkdir(parents=True, exist_ok=True)
     jp, hp = rdir / "familiarity-jev.json", rdir / "familiarity-haiku.json"
     t0 = time.time()

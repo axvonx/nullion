@@ -14,6 +14,8 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 SHEET = REPO / "bank" / "picks.md"
 BOX = re.compile(r"^- \[( |x|X)\] (.+)$")
 
@@ -21,10 +23,7 @@ BOX = re.compile(r"^- \[( |x|X)\] (.+)$")
 def block(cid: str) -> list[str]:
     """The tick-list section for one category, from its scripts/bank/mined/<id>/picks.json proposals."""
     picks = json.loads((REPO / "scripts" / "bank" / "mined" / cid / "picks.json").read_text())
-    bank = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
-    if len(bank) != 1:
-        raise RuntimeError(f"{cid}: expected one bank file, found {len(bank)}")
-    prompt = bank[0].read_text().split("\n", 1)[0].removeprefix("# ")
+    prompt = BE.Bank(BE.bank_file(cid)).prompt
     out = [f"## {cid}", f"_{prompt}_", "", "Works on my machine:"]
     out += [f"- [ ] {n}" for n in picks.get("womm_candidates", [])] + ["- [ ] other: ", "", "Bit Flip:"]
     out += [f"- [ ] {n}" for n in picks.get("bitflip_candidates", [])] + ["- [ ] other: ", ""]

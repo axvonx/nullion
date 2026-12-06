@@ -1,0 +1,686 @@
+[
+ {
+  "name": "normal",
+  "aliases": [
+   "Gaussian",
+   "standard normal",
+   "normal distribution",
+   "gaussian distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "uniform",
+  "aliases": [
+   "continuous uniform",
+   "rectangular",
+   "uniform distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "exponential",
+  "aliases": [
+   "negative exponential",
+   "exponential distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "gamma",
+  "aliases": [
+   "gamma distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "beta",
+  "aliases": [
+   "beta distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "lognormal",
+  "aliases": [
+   "log-normal",
+   "log normal",
+   "Galton distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Weibull",
+  "aliases": [
+   "Weibull distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Cauchy",
+  "aliases": [
+   "Lorentz",
+   "Lorentzian",
+   "Breit-Wigner",
+   "Cauchy-Lorentz"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Pareto",
+  "aliases": [
+   "Pareto distribution",
+   "power law"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Laplace",
+  "aliases": [
+   "double exponential",
+   "Laplace distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "logistic",
+  "aliases": [
+   "logistic distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "triangular",
+  "aliases": [
+   "triangle distribution",
+   "triangular distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Rayleigh",
+  "aliases": [
+   "Rayleigh distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Erlang",
+  "aliases": [
+   "Erlang distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Gumbel",
+  "aliases": [
+   "type-I extreme value",
+   "Gumbel distribution",
+   "extreme value type I"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "half-normal",
+  "aliases": [
+   "half normal",
+   "half-Gaussian"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "inverse gamma",
+  "aliases": [
+   "inverse-gamma",
+   "inverted gamma"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "generalized extreme value",
+  "aliases": [
+   "GEV",
+   "generalised extreme value"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "Fréchet",
+  "aliases": [
+   "Frechet",
+   "type-II extreme value"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "log-logistic",
+  "aliases": [
+   "loglogistic",
+   "Fisk distribution",
+   "Fisk"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "Maxwell-Boltzmann",
+  "aliases": [
+   "Maxwell",
+   "Maxwell distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "Kumaraswamy",
+  "aliases": [
+   "Kumaraswamy distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Lévy",
+  "aliases": [
+   "Levy",
+   "Levy distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "inverse Gaussian",
+  "aliases": [
+   "Wald",
+   "Wald distribution",
+   "inverse normal"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Gompertz",
+  "aliases": [
+   "Gompertz distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Nakagami",
+  "aliases": [
+   "Nakagami-m",
+   "Nakagami distribution"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Burr",
+  "aliases": [
+   "Burr type XII",
+   "Singh-Maddala"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "skew normal",
+  "aliases": [
+   "skew-normal",
+   "skewed normal"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "generalized Pareto",
+  "aliases": [
+   "GPD",
+   "generalised Pareto"
+  ],
+  "sub_kind": "continuous univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "binomial",
+  "aliases": [
+   "binomial distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Poisson",
+  "aliases": [
+   "Poisson distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Bernoulli",
+  "aliases": [
+   "Bernoulli distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "geometric",
+  "aliases": [
+   "geometric distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "negative binomial",
+  "aliases": [
+   "Pascal",
+   "Pascal distribution",
+   "NB distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "hypergeometric",
+  "aliases": [
+   "hypergeometric distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "discrete uniform",
+  "aliases": [
+   "uniform discrete",
+   "discrete uniform distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "categorical",
+  "aliases": [
+   "generalized Bernoulli",
+   "categorical distribution",
+   "multinoulli"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "Zipf",
+  "aliases": [
+   "Zipfian",
+   "Zipf distribution",
+   "Zipf's law"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "common"
+ },
+ {
+  "name": "logarithmic",
+  "aliases": [
+   "log-series",
+   "logarithmic series",
+   "Fisher log-series"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "Rademacher",
+  "aliases": [
+   "Rademacher distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "mid"
+ },
+ {
+  "name": "Skellam",
+  "aliases": [
+   "Skellam distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "zeta",
+  "aliases": [
+   "Zipf-zeta",
+   "zeta distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Yule-Simon",
+  "aliases": [
+   "Yule–Simon",
+   "Yule Simon"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Conway-Maxwell-Poisson",
+  "aliases": [
+   "COM-Poisson",
+   "CMP distribution"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Poisson binomial",
+  "aliases": [
+   "Poisson-binomial"
+  ],
+  "sub_kind": "discrete univariate",
+  "depth": "deep"
+ },
+ {
+  "name": "Student's t",
+  "aliases": [
+   "Student t",
+   "t-distribution",
+   "t distribution",
+   "Student's t-distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "common"
+ },
+ {
+  "name": "chi-squared",
+  "aliases": [
+   "chi-square",
+   "chi squared",
+   "chi2",
+   "chi-squared distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "common"
+ },
+ {
+  "name": "F",
+  "aliases": [
+   "F-distribution",
+   "Fisher-Snedecor",
+   "Snedecor's F",
+   "F distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "common"
+ },
+ {
+  "name": "Wishart",
+  "aliases": [
+   "Wishart distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "mid"
+ },
+ {
+  "name": "chi",
+  "aliases": [
+   "chi distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "mid"
+ },
+ {
+  "name": "noncentral chi-squared",
+  "aliases": [
+   "non-central chi-squared",
+   "noncentral chi-square"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "mid"
+ },
+ {
+  "name": "Hotelling's T-squared",
+  "aliases": [
+   "Hotelling T-squared",
+   "Hotelling's T2"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "deep"
+ },
+ {
+  "name": "studentized range",
+  "aliases": [
+   "Studentized range distribution"
+  ],
+  "sub_kind": "sampling distributions",
+  "depth": "deep"
+ },
+ {
+  "name": "multivariate normal",
+  "aliases": [
+   "multivariate Gaussian",
+   "MVN",
+   "multinormal",
+   "bivariate normal"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "common"
+ },
+ {
+  "name": "multinomial",
+  "aliases": [
+   "multinomial distribution"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "common"
+ },
+ {
+  "name": "Dirichlet",
+  "aliases": [
+   "Dirichlet distribution"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "common"
+ },
+ {
+  "name": "multivariate t",
+  "aliases": [
+   "multivariate Student's t",
+   "multivariate Student t",
+   "multivariate t-distribution"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "mid"
+ },
+ {
+  "name": "inverse Wishart",
+  "aliases": [
+   "inverse-Wishart",
+   "inverted Wishart"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "mid"
+ },
+ {
+  "name": "matrix normal",
+  "aliases": [
+   "matrix Gaussian",
+   "matrix variate normal"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "mid"
+ },
+ {
+  "name": "LKJ",
+  "aliases": [
+   "LKJ distribution",
+   "Lewandowski-Kurowicka-Joe"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "deep"
+ },
+ {
+  "name": "normal-inverse-Wishart",
+  "aliases": [
+   "normal inverse Wishart",
+   "NIW"
+  ],
+  "sub_kind": "multivariate",
+  "depth": "deep"
+ },
+ {
+  "name": "von Mises",
+  "aliases": [
+   "circular normal",
+   "Tikhonov distribution",
+   "von Mises distribution"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "mid"
+ },
+ {
+  "name": "wrapped normal",
+  "aliases": [
+   "wrapped Gaussian",
+   "wrapped normal distribution"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "mid"
+ },
+ {
+  "name": "von Mises-Fisher",
+  "aliases": [
+   "von Mises Fisher",
+   "vMF",
+   "Fisher-von Mises",
+   "von Mises–Fisher"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "deep"
+ },
+ {
+  "name": "wrapped Cauchy",
+  "aliases": [
+   "wrapped Cauchy distribution"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "deep"
+ },
+ {
+  "name": "Bingham",
+  "aliases": [
+   "Bingham distribution"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "deep"
+ },
+ {
+  "name": "Kent",
+  "aliases": [
+   "Kent distribution",
+   "FB5",
+   "Fisher-Bingham 5"
+  ],
+  "sub_kind": "directional and circular",
+  "depth": "deep"
+ },
+ {
+  "name": "Gaussian mixture",
+  "aliases": [
+   "GMM",
+   "mixture of Gaussians",
+   "Gaussian mixture model",
+   "normal mixture"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "common"
+ },
+ {
+  "name": "beta-binomial",
+  "aliases": [
+   "beta binomial",
+   "betabinomial"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "mid"
+ },
+ {
+  "name": "Dirichlet-multinomial",
+  "aliases": [
+   "Dirichlet multinomial",
+   "DM distribution",
+   "multivariate Pólya",
+   "multivariate Polya"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "mid"
+ },
+ {
+  "name": "zero-inflated Poisson",
+  "aliases": [
+   "ZIP",
+   "zero inflated Poisson"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "mid"
+ },
+ {
+  "name": "zero-inflated negative binomial",
+  "aliases": [
+   "ZINB",
+   "zero inflated negative binomial"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "deep"
+ },
+ {
+  "name": "Tweedie",
+  "aliases": [
+   "Tweedie distribution",
+   "compound Poisson-gamma"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "deep"
+ },
+ {
+  "name": "variance-gamma",
+  "aliases": [
+   "variance gamma",
+   "VG distribution",
+   "Laplace-Gaussian mixture"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "deep"
+ },
+ {
+  "name": "normal-inverse Gaussian",
+  "aliases": [
+   "NIG",
+   "normal inverse Gaussian",
+   "NIG distribution"
+  ],
+  "sub_kind": "mixture and compound families",
+  "depth": "deep"
+ }
+]

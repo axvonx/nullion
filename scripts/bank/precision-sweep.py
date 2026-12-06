@@ -43,14 +43,9 @@ def stale(cid: str) -> None:
 
 def sweep(cid: str, dry: bool) -> dict:
     path = misses.bank_file(cid)
-    lines = path.read_text().split("\n")
-    items, sec = [], None
-    for i, line in enumerate(lines):
-        if line.startswith("## "):
-            sec = line[3:].strip()
-        elif line.startswith("- ") and sec in SWEPT and line.endswith(" (auto)"):
-            names = [n.strip() for n in line[2:].removesuffix(" (auto)").split(" | ")]
-            items.append({"line": i, "name": names[0], "aliases": names[1:], "tier": sec, "body": line[2:].removesuffix(" (auto)")})
+    text = path.read_text()
+    items = [{"line": e.at, "name": e.name, "aliases": e.names[1:], "tier": s, "body": " | ".join(e.names)}
+             for s, e in BE.Bank(path, text).tiered() if s in SWEPT and e.auto]
     # The obvious-answer audit's list (scripts/bank/obvious/<id>.json) must always be accepted: players type them
     # (tcpdump for tracing tools), so the sweep never judges them away (it did, 2026-11-29).
     ob = REPO / "scripts" / "bank" / "obvious" / f"{cid}.json"
@@ -67,7 +62,7 @@ def sweep(cid: str, dry: bool) -> dict:
                                                   for x in chunk], "sweep")
     out_items = [x for x in items if not verdicts[x["name"]]["member"]]
     if out_items and not dry:  # bankedit moves them (suggested: their tier) and drops their links/search keys
-        bank = BE.Bank(path, "\n".join(lines))
+        bank = BE.Bank(path, text)
         for x in out_items:
             bank.to_inbox(x["name"])
         BE.write(path, bank.text, bank.render(), index=False)

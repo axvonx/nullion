@@ -57,18 +57,9 @@ def words() -> set[str]:
 
 def entries(path: pathlib.Path) -> tuple[list[dict], set[str]]:
     """Tier entries as {line_no, name, aliases, auto}, and the normalized keys of the Inbox."""
-    out, inbox, sec = [], set(), None
-    for i, line in enumerate(path.read_text().split("\n")):
-        if line.startswith("## "):
-            sec = line[3:].strip()
-        elif line.startswith("- ") and sec == "Inbox":
-            body = re.sub(r"\s*\((?:auto|suggested: [a-z-]+)\)\s*$", "", line[2:])
-            inbox |= {misses.norm(p.strip()) for p in body.split("|") if p.strip()}
-        elif line.startswith("- ") and sec in pipeline.TIER_HEADINGS:
-            auto = line.endswith(" (auto)")
-            names = [n.strip() for n in re.sub(r"\s+\(auto\)$", "", line[2:].strip()).split(" | ")]
-            out.append({"line": i, "name": names[0], "aliases": names[1:], "auto": auto, "tier": sec})
-    return out, inbox
+    b = BE.Bank(path)
+    out = [{"line": e.at, "name": e.name, "aliases": e.names[1:], "auto": e.auto, "tier": s} for s, e in b.tiered()]
+    return out, {misses.norm(n) for e in b.inbox() for n in e.names}
 
 
 def ask(cid: str, b: dict, chunk: list[dict], queries: list[str] | None = None) -> dict:
@@ -233,7 +224,7 @@ def main() -> int:
     whole = "--all" in argv or "--drafts" in argv
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 6
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
-    files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name != "reports" and p.name != "index.md"]
+    files = list(BE.bank_files().values())
     if "--all" in argv or "--drafts" in argv:
         if ids:
             raise SystemExit(__doc__)
@@ -251,7 +242,7 @@ def main() -> int:
                 r = f.result()
                 results.append(r)
                 print(f"{c}: {r}", flush=True)
-            except (llm.LLMError, OSError, ValueError, SystemExit) as e:
+            except (llm.LLMError, OSError, ValueError, SystemExit, pipeline.PipelineError, BE.BankEditError) as e:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     rows = sorted((r for r in results if "skipped" not in r), key=lambda r: r["cid"])

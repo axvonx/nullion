@@ -16,7 +16,7 @@ title and its Wikipedia categories (local index), and says:
   parent    it is about something the answer belongs to or comes from (its maker, the product, standard, hardware or
             topic it is a part, variant, version or use of, or a list);
   namesake  it is about an unrelated thing with the same or a similar name.
-Verdicts are cached in scripts/bank/runs/<id>/link-judge.json and asked again only when the article changes.
+Verdicts are cached in scripts/bank/measure/<id>/link-judge.json and asked again only when the article changes.
 
 A parent's article that carries the answer's own name still counts (the compiler "Go" and Go (programming language),
 "Stata" the language and Stata the package, "Roblox" the engine and Roblox): its readers know the name, and the name
@@ -44,7 +44,7 @@ led to it.
 News (its MENTIONS). A phrase is matched as words, so it can mean something else: "asml" is the lithography company,
 not Abstract State Machine Language; "that-depends" is two words of plain speech; "my domain" is not the .my
 domain. For every answer whose tier would differ with those people counted, the phrase is judged the same way
-(own, parent, namesake), from the phrase alone. Verdicts are cached in runs/<id>/phrase-judge.json, and score.py
+(own, parent, namesake), from the phrase alone. Verdicts are cached in measure/<id>/phrase-judge.json, and score.py
 reads that file: a phrase made only of everyday words counts only once it is judged own there, with or without
 --apply. The same-name rule holds here too, more narrowly: a phrase that mostly means a parent still counts when
 it is the entry's name ("rdna" for RDNA, "load shedding" for load shedding), not when it is only one of its other
@@ -170,7 +170,7 @@ def judge(cid: str, prompt: str, items: list[dict], tags: bool = False, phrases:
     "context", or the phrase with its "people"). An article's or a phrase's key is the answer, a tag's the answer and
     the tag ("key"). Cached, and asked again only when the title under a key changes."""
     stem = "phrase-judge" if phrases else "tag-judge" if tags else "link-judge"
-    path = HERE / "runs" / cid / f"{stem}.json"
+    path = HERE / "measure" / cid / f"{stem}.json"
     have: dict = json.loads(path.read_text()) if path.exists() else {}
     key = lambda it: it.get("key", it["name"])  # noqa: E731
     todo = [it for it in items if have.get(key(it), {}).get("title") != it["title"]]

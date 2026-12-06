@@ -13,7 +13,7 @@ design/merge/jev-calibration.md): at >= 1.0 Jev catches 89-100% of real merges a
   - below MAYBE: separate answers.
 Jev costs $0.042 per million input tokens and nothing for output (about 60 tokens a pair): scoring every pair of a
 category is cheap, which is what catches synonyms that share no letters (301 / Moved Permanently, Starlark / Skylark).
-Scores are cached per category in scripts/bank/runs/<id>/samename-jev.json.
+Scores are cached per category in scripts/bank/measure/<id>/samename-jev.json.
 
 --audit scores (a) each alias with no lexical tie to its line's name (a low score is a suspect alias: "local file
 inclusion" on Remote file inclusion) and (b) look-alike pairs of lines (candidate_pairs) (a high score is a missed duplicate:
@@ -49,7 +49,6 @@ LEVELS = ["Different things that are not related",
           "Related but distinct things (siblings, versions, variants, a part of the other)",
           "The same thing: another name, spelling, abbreviation, code or nickname for it"]
 TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug", "Bit Flip"]
-AUTO = re.compile(r"\s+\(auto\)$")
 OUT = REPO / "design" / "merge"
 
 
@@ -216,16 +215,9 @@ def candidate_pairs(groups: list[list[str]]) -> list[tuple[list[str], list[str]]
     return out
 
 
-def tier_lines(text: str) -> list[dict]:
+def tier_lines(path: pathlib.Path, text: str | None = None) -> list[dict]:
     """Every tier line: {tier, names, auto, line} (the Inbox is not answers)."""
-    out, sec = [], None
-    for l in text.split("\n"):
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec in TIERS:
-            out.append({"tier": sec, "names": [n.strip() for n in AUTO.sub("", l[2:]).split(" | ") if n.strip()],
-                        "auto": bool(AUTO.search(l)), "line": l})
-    return out
+    return [{"tier": s, "names": e.names, "auto": e.auto, "line": e.line(s)} for s, e in BE.Bank(path, text).tiered()]
 
 
 def vet_prompt(prompt: str, pairs: list[tuple[list[str], list[str]]]) -> str:
@@ -273,13 +265,13 @@ def dedupe_candidates(cid: str, cands: list[dict], vet: Callable[[str, int], dic
     path = misses.bank_file(cid)
     text = path.read_text()
     prompt = text.split("\n", 1)[0].lstrip("# ").strip()
-    ls = tier_lines(text)
+    ls = tier_lines(path, text)
     old = [l["names"] for l in ls]
     new = [[c["name"], *c.get("aliases", [])] for c in cands]
     groups = old + new
     is_new = {id(g) for g in new}
     pairs = [(a, b) for a, b in candidate_pairs(groups) if id(a) in is_new or id(b) in is_new]
-    rows = decide(prompt, pairs, REPO / "scripts" / "bank" / "runs" / cid / "samename-jev.json", vet) if pairs else []
+    rows = decide(prompt, pairs, HERE / "measure" / cid / "samename-jev.json", vet) if pairs else []
     ladder = ["off-by-one", "npe", "leak", "race", "heisenbug"]
     by_name = {c["name"]: c for c in cands}
     line_of = {l["names"][0]: l for l in ls}
@@ -340,12 +332,12 @@ def audit(cid: str) -> dict:
     path = misses.bank_file(cid)
     text = path.read_text()
     prompt = text.split("\n", 1)[0].lstrip("# ").strip()
-    ls = tier_lines(text)
+    ls = tier_lines(path, text)
     # An alias lexically tied to its line's name (copying GC on copying collector) is settled; the rest are asked.
     within = [([l["names"][0]], [n]) for l in ls for n in l["names"][1:]
               if misses.norm(n) != misses.norm(l["names"][0]) and not lexical_tie(l["names"][0], n)]
     across = candidate_pairs([l["names"] for l in ls])
-    cache = REPO / "scripts" / "bank" / "runs" / cid / "samename-jev.json"
+    cache = HERE / "measure" / cid / "samename-jev.json"
     s = score_pairs(prompt, within + across, cache)
     line_of = {l["names"][0]: l for l in ls}
     suspects = sorted(((s[pair_key(a[0], b[0])], a[0], b[0]) for a, b in within if s[pair_key(a[0], b[0])] < SUSPECT_ALIAS))
@@ -393,7 +385,7 @@ def check_alias_vet(d, n: int) -> dict[int, bool]:
 def vet_audit(rec: dict) -> None:
     """Haiku vets every possible duplicate (score >= MAYBE) and every suspect alias."""
     import llm  # noqa: PLC0415  # pyright: ignore[reportMissingImports]
-    groups = {l["names"][0]: l["names"] for l in tier_lines(misses.bank_file(rec["cid"]).read_text())}
+    groups = {l["names"][0]: l["names"] for l in tier_lines(misses.bank_file(rec["cid"]))}
     log = REPO / "scripts" / "bank" / "runs" / rec["cid"] / "logs" / "samename.log"
     mid = [d for d in rec["dups"] if "vetted" not in d]
     for i in range(0, len(mid), 60):
@@ -417,14 +409,7 @@ def apply_audit(rec: dict) -> dict:
     Bit Flip and Works on my machine lines are the owner's and never merged. Keys of merged-away answers leave
     bank/search and bank/links. Returns what was done and what needs the owner (confirmed lines)."""
     path = misses.bank_file(rec["cid"])
-    lines = path.read_text().split("\n")
-    info, sec = {}, None
-    for i, l in enumerate(lines):
-        if l and l.startswith("## "):
-            sec = l[3:].strip()
-        elif l and l.startswith("- ") and sec in TIERS:
-            names = [n.strip() for n in AUTO.sub("", l[2:]).split(" | ") if n.strip()]
-            info[names[0]] = {"i": i, "tier": sec, "names": names, "auto": bool(AUTO.search(l))}
+    info = {e.name: {"i": e.at, "tier": s, "names": e.names, "auto": e.auto} for s, e in BE.Bank(path).tiered()}
     owner: list[str] = []
     parent = {k: k for k in info}
 
@@ -473,12 +458,7 @@ def apply_audit(rec: dict) -> dict:
 
 
 def approved_ids() -> list[str]:
-    out = []
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        m = re.search(r"^id: (\S+) · domain: \S+ · status: approved$", p.read_text(), re.M)
-        if m:
-            out.append(m.group(1))
-    return out
+    return [cid for cid, p in BE.bank_files().items() if BE.Bank(p).status == "approved"]
 
 
 def main() -> int:

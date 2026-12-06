@@ -43,16 +43,11 @@ class TriageError(Exception):
 
 
 def inbox(path: pathlib.Path) -> list[dict]:
-    out, sec = [], None
-    for i, l in enumerate(path.read_text().split("\n")):
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif sec == "Inbox" and l.startswith("- "):
-            m = PI.SUGGESTED.match(l)
-            if not m:
-                raise TriageError(f"{path}: Inbox line without a suggested tier: {l!r}")
-            names = [n.strip() for n in m.group(1).split(" | ") if n.strip()]
-            out.append({"i": i, "line": l, "names": names, "tier": m.group(2)})
+    out = []
+    for e in BE.Bank(path).inbox():
+        if e.suggested is None:
+            raise TriageError(f"{path}: Inbox line without a suggested tier: {e.line('Inbox')!r}")
+        out.append({"i": e.at, "line": e.line("Inbox"), "names": e.names, "tier": e.suggested})
     return out
 
 
@@ -267,9 +262,7 @@ def main() -> None:
     if "--jobs" in sys.argv:
         args.remove(str(jobs))
     if "--approved" in sys.argv:
-        args = [p.stem for p in sorted((REPO / "bank").glob("*/*.md"))
-                if p.parent.name not in ("reports", "links", "search", "sources") and p.name != "index.md"
-                and P.parse_bank(p)["status"] == "approved"]
+        args = [cid for cid, p in P.bank_files().items() if P.parse_bank(p)["status"] == "approved"]
     if not args:
         raise SystemExit(__doc__)
     fails = []

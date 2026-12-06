@@ -38,9 +38,7 @@ RESCORE = False
 
 def sample(n: int) -> list[str]:
     ids = []
-    for p in sorted((P.REPO / "bank").glob("*/*.md")):
-        if p.name == "index.md" or p.parent.name in ("reports", "links", "search", "drafts"):
-            continue
+    for p in P.bank_files().values():
         b = P.parse_bank(p)
         if b["status"] == "approved" and P.scope_text(p.stem):
             ids.append(p.stem)

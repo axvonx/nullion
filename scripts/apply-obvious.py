@@ -29,10 +29,7 @@ SUFFIX = re.compile(r"\s+\((?:auto|suggested: [a-z-]+)\)$")
 
 
 def apply(cid: str) -> None:
-    hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
-    if len(hits) != 1:
-        raise RuntimeError(f"{cid}: expected one bank file, found {len(hits)}")
-    path = hits[0]
+    path = BE.bank_file(cid)
     # Approved categories keep their list in obvious/ (a test requires it); a draft's list waits in obvious-draft/
     # until approval (the pipeline writes it there), because that test rejects lists for non-approved categories.
     listed = [d for d in ("obvious", "obvious-draft") if (REPO / "scripts" / "bank" / d / f"{cid}.json").exists()]
@@ -44,14 +41,11 @@ def apply(cid: str) -> None:
 
     owner: dict[str, int] = {}  # key -> line index of the answer that owns it (tiered sections only)
     inbox: dict[str, int] = {}  # key -> Inbox line index; an obvious answer found there is promoted
-    section = None
-    for i, l in enumerate(lines):
-        if l.startswith("## "):
-            section = l[3:].strip()
-        elif l.startswith("- "):
-            for n in SUFFIX.sub("", l[2:].strip()).split(" | "):
+    for section, es in BE.Bank(path, before).sections.items():
+        for e in es:
+            for n in e.names:
                 if key(n):
-                    (inbox if section == "Inbox" else owner)[key(n)] = i
+                    (inbox if section == "Inbox" else owner)[key(n)] = e.at
     promoted: set[int] = set()
 
     appended: dict[int, list[str]] = {}

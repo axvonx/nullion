@@ -347,9 +347,9 @@ def main() -> None:
     plan = json.loads(plan_path.read_text())
     if not any(plan.get(k) for k in ("heads", "listings", "extract", "wiki", "wikilist", "repology", "packages")):
         raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki, wikilist, repology or packages")
-    bank = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
-    if len(bank) != 1:
-        raise RuntimeError(f"{cid}: expected one bank file, found {len(bank)}")
+    sys.path.insert(0, str(REPO / "scripts" / "bank"))
+    import bankedit  # noqa: E402  # pyright: ignore[reportMissingImports]
+    bankedit.bank_file(cid)  # exactly one bank/<domain>/<id>.md, or it raises
 
     for spec in plan.get("sparse", []):
         ensure_sparse(spec)

@@ -1,0 +1,752 @@
+{
+ "subkinds": [
+  {
+   "name": "continuous univariate",
+   "answers": [
+    {
+     "name": "normal",
+     "aliases": [
+      "Gaussian",
+      "standard normal",
+      "normal distribution",
+      "gaussian distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "uniform",
+     "aliases": [
+      "continuous uniform",
+      "rectangular",
+      "uniform distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "exponential",
+     "aliases": [
+      "negative exponential",
+      "exponential distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "gamma",
+     "aliases": [
+      "gamma distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "beta",
+     "aliases": [
+      "beta distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "lognormal",
+     "aliases": [
+      "log-normal",
+      "log normal",
+      "Galton distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Weibull",
+     "aliases": [
+      "Weibull distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cauchy",
+     "aliases": [
+      "Lorentz",
+      "Lorentzian",
+      "Breit-Wigner",
+      "Cauchy-Lorentz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pareto",
+     "aliases": [
+      "Pareto distribution",
+      "power law"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Laplace",
+     "aliases": [
+      "double exponential",
+      "Laplace distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "logistic",
+     "aliases": [
+      "logistic distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "triangular",
+     "aliases": [
+      "triangle distribution",
+      "triangular distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rayleigh",
+     "aliases": [
+      "Rayleigh distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Erlang",
+     "aliases": [
+      "Erlang distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gumbel",
+     "aliases": [
+      "type-I extreme value",
+      "Gumbel distribution",
+      "extreme value type I"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "half-normal",
+     "aliases": [
+      "half normal",
+      "half-Gaussian"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inverse gamma",
+     "aliases": [
+      "inverse-gamma",
+      "inverted gamma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "generalized extreme value",
+     "aliases": [
+      "GEV",
+      "generalised extreme value"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fréchet",
+     "aliases": [
+      "Frechet",
+      "type-II extreme value"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "log-logistic",
+     "aliases": [
+      "loglogistic",
+      "Fisk distribution",
+      "Fisk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maxwell-Boltzmann",
+     "aliases": [
+      "Maxwell",
+      "Maxwell distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kumaraswamy",
+     "aliases": [
+      "Kumaraswamy distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lévy",
+     "aliases": [
+      "Levy",
+      "Levy distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "inverse Gaussian",
+     "aliases": [
+      "Wald",
+      "Wald distribution",
+      "inverse normal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gompertz",
+     "aliases": [
+      "Gompertz distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nakagami",
+     "aliases": [
+      "Nakagami-m",
+      "Nakagami distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Burr",
+     "aliases": [
+      "Burr type XII",
+      "Singh-Maddala"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "skew normal",
+     "aliases": [
+      "skew-normal",
+      "skewed normal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "generalized Pareto",
+     "aliases": [
+      "GPD",
+      "generalised Pareto"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Continuous distributions",
+     "path": "",
+     "why": "Wikipedia category of continuous families"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/univariate/continuous",
+     "why": "one file per continuous family"
+    },
+    {
+     "kind": "github",
+     "ref": "boostorg/math",
+     "path": "include/boost/math/distributions",
+     "why": "Boost.Math distribution headers"
+    }
+   ]
+  },
+  {
+   "name": "discrete univariate",
+   "answers": [
+    {
+     "name": "binomial",
+     "aliases": [
+      "binomial distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Poisson",
+     "aliases": [
+      "Poisson distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bernoulli",
+     "aliases": [
+      "Bernoulli distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "geometric",
+     "aliases": [
+      "geometric distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "negative binomial",
+     "aliases": [
+      "Pascal",
+      "Pascal distribution",
+      "NB distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hypergeometric",
+     "aliases": [
+      "hypergeometric distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "discrete uniform",
+     "aliases": [
+      "uniform discrete",
+      "discrete uniform distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "categorical",
+     "aliases": [
+      "generalized Bernoulli",
+      "categorical distribution",
+      "multinoulli"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zipf",
+     "aliases": [
+      "Zipfian",
+      "Zipf distribution",
+      "Zipf's law"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "logarithmic",
+     "aliases": [
+      "log-series",
+      "logarithmic series",
+      "Fisher log-series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rademacher",
+     "aliases": [
+      "Rademacher distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Skellam",
+     "aliases": [
+      "Skellam distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zeta",
+     "aliases": [
+      "Zipf-zeta",
+      "zeta distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yule-Simon",
+     "aliases": [
+      "Yule–Simon",
+      "Yule Simon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Conway-Maxwell-Poisson",
+     "aliases": [
+      "COM-Poisson",
+      "CMP distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Poisson binomial",
+     "aliases": [
+      "Poisson-binomial"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discrete distributions",
+     "path": "",
+     "why": "Wikipedia category of discrete families"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/univariate/discrete",
+     "why": "one file per discrete family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Compound probability distributions",
+     "path": "",
+     "why": "compound discrete families too"
+    }
+   ]
+  },
+  {
+   "name": "sampling distributions",
+   "answers": [
+    {
+     "name": "Student's t",
+     "aliases": [
+      "Student t",
+      "t-distribution",
+      "t distribution",
+      "Student's t-distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "chi-squared",
+     "aliases": [
+      "chi-square",
+      "chi squared",
+      "chi2",
+      "chi-squared distribution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "F",
+     "aliases": [
+      "F-distribution",
+      "Fisher-Snedecor",
+      "Snedecor's F",
+      "F distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wishart",
+     "aliases": [
+      "Wishart distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chi",
+     "aliases": [
+      "chi distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "noncentral chi-squared",
+     "aliases": [
+      "non-central chi-squared",
+      "noncentral chi-square"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hotelling's T-squared",
+     "aliases": [
+      "Hotelling T-squared",
+      "Hotelling's T2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "studentized range",
+     "aliases": [
+      "Studentized range distribution"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "boostorg/math",
+     "path": "include/boost/math/distributions",
+     "why": "has chi_squared, students_t, fisher_f headers"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/pytorch",
+     "path": "torch/distributions",
+     "why": "chi2, studentT, wishart modules"
+    }
+   ]
+  },
+  {
+   "name": "multivariate",
+   "answers": [
+    {
+     "name": "multivariate normal",
+     "aliases": [
+      "multivariate Gaussian",
+      "MVN",
+      "multinormal",
+      "bivariate normal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "multinomial",
+     "aliases": [
+      "multinomial distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dirichlet",
+     "aliases": [
+      "Dirichlet distribution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "multivariate t",
+     "aliases": [
+      "multivariate Student's t",
+      "multivariate Student t",
+      "multivariate t-distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inverse Wishart",
+     "aliases": [
+      "inverse-Wishart",
+      "inverted Wishart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "matrix normal",
+     "aliases": [
+      "matrix Gaussian",
+      "matrix variate normal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LKJ",
+     "aliases": [
+      "LKJ distribution",
+      "Lewandowski-Kurowicka-Joe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "normal-inverse-Wishart",
+     "aliases": [
+      "normal inverse Wishart",
+      "NIW"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Multivariate continuous distributions",
+     "path": "",
+     "why": "Wikipedia multivariate continuous families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Multivariate discrete distributions",
+     "path": "",
+     "why": "Wikipedia multivariate discrete families"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/multivariate",
+     "why": "multivariate family files"
+    }
+   ]
+  },
+  {
+   "name": "directional and circular",
+   "answers": [
+    {
+     "name": "von Mises",
+     "aliases": [
+      "circular normal",
+      "Tikhonov distribution",
+      "von Mises distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wrapped normal",
+     "aliases": [
+      "wrapped Gaussian",
+      "wrapped normal distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "von Mises-Fisher",
+     "aliases": [
+      "von Mises Fisher",
+      "vMF",
+      "Fisher-von Mises",
+      "von Mises–Fisher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wrapped Cauchy",
+     "aliases": [
+      "wrapped Cauchy distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bingham",
+     "aliases": [
+      "Bingham distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kent",
+     "aliases": [
+      "Kent distribution",
+      "FB5",
+      "Fisher-Bingham 5"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Directional statistics",
+     "path": "",
+     "why": "Wikipedia directional statistics category"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/multivariate",
+     "why": "includes von Mises-Fisher"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/univariate/continuous",
+     "why": "includes vonmises.jl"
+    }
+   ]
+  },
+  {
+   "name": "mixture and compound families",
+   "answers": [
+    {
+     "name": "Gaussian mixture",
+     "aliases": [
+      "GMM",
+      "mixture of Gaussians",
+      "Gaussian mixture model",
+      "normal mixture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "beta-binomial",
+     "aliases": [
+      "beta binomial",
+      "betabinomial"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dirichlet-multinomial",
+     "aliases": [
+      "Dirichlet multinomial",
+      "DM distribution",
+      "multivariate Pólya",
+      "multivariate Polya"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zero-inflated Poisson",
+     "aliases": [
+      "ZIP",
+      "zero inflated Poisson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zero-inflated negative binomial",
+     "aliases": [
+      "ZINB",
+      "zero inflated negative binomial"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tweedie",
+     "aliases": [
+      "Tweedie distribution",
+      "compound Poisson-gamma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "variance-gamma",
+     "aliases": [
+      "variance gamma",
+      "VG distribution",
+      "Laplace-Gaussian mixture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "normal-inverse Gaussian",
+     "aliases": [
+      "NIG",
+      "normal inverse Gaussian",
+      "NIG distribution"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compound probability distributions",
+     "path": "",
+     "why": "Wikipedia compound families"
+    },
+    {
+     "kind": "github",
+     "ref": "JuliaStats/Distributions.jl",
+     "path": "src/mixtures",
+     "why": "mixture model implementations"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -6,7 +6,7 @@
 Steps (resumable: runs/<id>/resource.json records each one; a rerun continues where a failure stopped):
   baseline   snapshot the bank file (runs/<id>/resource-before.md), its links and search files, and its tier answers; mark the call logs
   scope      draft scripts/bank/scopes/<id>.md only if missing (anchored to the Accepts line and confirmed answers)
-  memory     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players type and sources that list them.
+  memory     one Haiku call (measure/<id>/memory.json): per sub-kind, answers players type and sources that list them.
              It feeds the source check, the recall probe and the source-gap report (the full pipeline asks again)
   sources    verify the proposed sources by script (they exist, and share >= 3 answers and >= 5% of their names with
              the tiers: source-audit.check_source), add the verified ones to the plan and its covers (a sub-kind no source
@@ -167,16 +167,16 @@ class Resource:
         b = P.parse_bank(self.run.bank)
         n = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
         m = llm.call("haiku", P.memory_prompt(self.run, b, 15), lambda d: P.check_memory(d, n, False), log=self.run.log("recall"))
-        P.write_json(self.run.dir / "memory.json", m)
+        P.write_json(self.run.measure / "memory.json", m)
         owner = HERE / "probes" / f"{self.cid}.json"
         probe = json.loads(owner.read_text()) if owner.exists() else P.memory_probe(m)
-        P.write_json(self.run.dir / "probe.json", probe)
+        P.write_json(self.run.measure / "probe.json", probe)
         hit, miss = probe_recall(self.run, probe)  # the bank is still the snapshot: this is "before"
         self.st["recall_before"] = {"hit": hit, "of": len(probe), "misses": miss, "probe": "owner" if owner.exists() else "memory"}
 
     def sources(self) -> None:
         sa = P.load_module("source_audit", HERE / "source-audit.py")
-        mem = json.loads((self.run.dir / "memory.json").read_text())
+        mem = json.loads((self.run.measure / "memory.json").read_text())
         rec = sa.audit_from(self.cid, mem["subkinds"])
         plan_f = P.PLANS / f"{self.cid}.json"
         # A category built before plans existed (sorting-algorithm) has none: its verified sources become the plan.
@@ -324,7 +324,7 @@ class Resource:
         P.run_stages(self.run, NAME_STAGES, False, True)
 
     def recall(self) -> None:
-        probe = json.loads((self.run.dir / "probe.json").read_text())
+        probe = json.loads((self.run.measure / "probe.json").read_text())
         hit, miss = probe_recall(self.run, probe)
         b = self.st["recall_before"]
         self.st["recall_after"] = {"hit": hit, "of": len(probe), "misses": miss}

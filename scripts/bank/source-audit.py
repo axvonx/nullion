@@ -5,7 +5,7 @@ bpftrace and perf-tools script directories, so ftrace's own tracers, mmiotrace a
 Usage: python3 -I scripts/bank/source-audit.py <id>... | --approved | --drafts [--jobs J]
 
 No LLM call of its own (2026-11-29): the pipeline's recall stage asks Haiku once per category for the answers players
-would type per sub-kind and for sources that enumerate each sub-kind (scripts/bank/runs/<id>/memory.json). This
+would type per sub-kind and for sources that enumerate each sub-kind (scripts/bank/measure/<id>/memory.json). This
 script checks that list against the bank and the sources against the world; a category without memory.json is
 skipped (run the pipeline's recall stage). Nothing the model said is trusted:
   - a "missing" member counts only if no name or alias in the tiers normalizes to it (an Inbox-only answer is a gap);
@@ -208,7 +208,7 @@ def audit_from(cid: str, subkinds: list[dict]) -> dict:
 
 
 def audit(cid: str) -> dict:
-    mem = REPO / "scripts" / "bank" / "runs" / cid / "memory.json"
+    mem = REPO / "scripts" / "bank" / "measure" / cid / "memory.json"
     if not mem.exists():
         raise ValueError(f"{mem.relative_to(REPO)} missing: run the pipeline's recall stage first")
     return audit_from(cid, json.loads(mem.read_text())["subkinds"])
@@ -243,7 +243,7 @@ def main() -> int:
     argv = sys.argv[1:]
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 8
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
-    files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name not in ("reports", "links") and p.name != "index.md"]
+    files = list(pipeline.bank_files().values())
     for flag, st in (("--approved", "approved"), ("--drafts", "draft")):
         if flag in argv:
             ids += [p.stem for p in files if pipeline.parse_bank(p)["status"] == st and pipeline.parse_bank(p)["tiers"]]

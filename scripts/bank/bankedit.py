@@ -36,6 +36,9 @@ from dataclasses import dataclass, field
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 RUNS = HERE / "runs"  # the lock file pipeline.global_lock("bank") uses: one lock for every bank writer
+# What a run measured, per category (recency, Hacker News mentions, evidence queries, familiarity, the link, tag and
+# phrase judges, memory, the probe, same-name scores): tracked, unlike runs/ (machine-local logs and state, 2026-12-06).
+MEASURE = HERE / "measure"
 _held = threading.local()
 # What else is stored under an answer's exact name (2026-12-04: a rename used to orphan all of it, silently: a
 # namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
@@ -52,6 +55,7 @@ AUTO = re.compile(r"\s+\(auto\)$")
 COMMENT = re.compile(r"^\s*<!--.*-->\s*$")  # skipped by the loader (src/data/bank-format.ts)
 NOTE = re.compile(r"^\s+note: ")
 SUGGESTED = re.compile(r"^(.*?)\s+\(suggested: ([a-z-]+)\)$")
+HEADER = re.compile(r"^id: (\S+) · domain: (\S+) · status: (\S+)$")
 
 
 class BankEditError(Exception):
@@ -64,6 +68,7 @@ class Entry:
     auto: bool = False  # tier lines only
     suggested: str | None = None  # Inbox lines only
     notes: list[str] = field(default_factory=list)  # the indented lines under it, kept verbatim
+    at: int | None = None  # its line in the text as read (0-based); None for an entry an edit added
 
     @property
     def name(self) -> str:
@@ -101,7 +106,7 @@ class Bank:
         self.placeholders: set[str] = set()  # sections that were empty as read (a draft's ## Works on my machine): kept
         self.leads: dict[str, list[str]] = {}  # comment lines between a section heading and its first entry
         sec, prev = None, ""
-        for l in self.text.split("\n"):
+        for at, l in enumerate(self.text.split("\n")):
             if sec is not None and COMMENT.match(l):  # the loader skips them; they stay with what they follow
                 (self.sections[sec][-1].notes if self.sections[sec] else self.leads.setdefault(sec, [])).append(l)
                 prev = l
@@ -120,10 +125,10 @@ class Bank:
                 if sec == "Inbox":
                     m = SUGGESTED.match(l[2:])
                     names, sug = (m.group(1), m.group(2)) if m else (body, None)
-                    self.sections[sec].append(Entry(split(names), suggested=sug))
+                    self.sections[sec].append(Entry(split(names), suggested=sug, at=at))
                 else:
                     auto = bool(AUTO.search(body))
-                    self.sections[sec].append(Entry(split(AUTO.sub("", body)), auto=auto))
+                    self.sections[sec].append(Entry(split(AUTO.sub("", body)), auto=auto, at=at))
             elif NOTE.match(l):  # the loader's rule: one note, directly under a tiered answer
                 last = self.sections[sec][-1] if self.sections[sec] else None
                 if sec == "Inbox" or last is None or not prev.startswith("- ") or any(NOTE.match(x) for x in last.notes):
@@ -133,6 +138,15 @@ class Bank:
                 raise BankEditError(f"{path.name}: unexpected line in {sec!r}: {l!r}")
             prev = l
         self.placeholders = {s for s, lst in self.sections.items() if not lst}
+        # The header, by the loader's grammar (src/data/bank-format.ts): "# <prompt>", the id line, "> " accepts lines.
+        if not self.head or not self.head[0].startswith("# ") or not self.head[0][2:].strip():
+            raise BankEditError(f"{path.name}: expected \"# <prompt>\" as the first line")
+        m = HEADER.match(self.head[1]) if len(self.head) > 1 else None
+        if not m:
+            raise BankEditError(f"{path.name}: expected \"id: <id> · domain: <domain> · status: <status>\" as the second line")
+        self.prompt = self.head[0][2:].strip()
+        self.id, self.domain, self.status = m.groups()
+        self.accepts = " ".join(l[2:].strip() for l in self.head[2:] if l.startswith("> ")).removeprefix("Accepts:").strip()
 
     # ---------------------------------------------------------------- lookups
 
@@ -375,11 +389,26 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
                                         f"matcher (key {k!r}): it throws at load")
 
 
+NOT_DOMAINS = ("reports", "links", "search", "sources", "drafts")  # bank/<dir>/ folders that hold no categories
+
+
+def bank_files() -> dict[str, pathlib.Path]:
+    """Every category file, bank/<domain>/<id>.md, by id, sorted by path: the one lookup every script uses."""
+    out: dict[str, pathlib.Path] = {}
+    for p in sorted((REPO / "bank").glob("*/*.md")):
+        if p.parent.name in NOT_DOMAINS:
+            continue
+        if p.stem in out:
+            raise BankEditError(f"category id {p.stem} exists in two domains: {out[p.stem]} and {p}")
+        out[p.stem] = p
+    return out
+
+
 def bank_file(cid: str) -> pathlib.Path:
-    hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name not in ("reports", "links", "search", "sources")]
-    if len(hits) != 1:
-        raise BankEditError(f"{cid}: expected one bank file bank/<domain>/{cid}.md, found {len(hits)}")
-    return hits[0]
+    path = bank_files().get(cid)
+    if path is None:
+        raise BankEditError(f"{cid}: no bank file bank/<domain>/{cid}.md")
+    return path
 
 
 def atomic_write(path: pathlib.Path, text: str) -> None:
@@ -471,7 +500,7 @@ def carry_renames(cid: str, renames: dict[str, str]) -> dict[pathlib.Path, str]:
             if any(o in d.get(cid, {}) for o in renames):
                 d[cid] = moved(d[cid], lambda k: renames.get(k, k), merge=True)
                 put(f, raw, d, sort_keys=True)  # link-judge.py writes both sorted
-    run = RUNS / cid
+    run = MEASURE / cid
     for name in RUN_BY_NAME:
         f = run / name
         if f.exists():

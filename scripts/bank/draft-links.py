@@ -22,9 +22,7 @@ DRAFTS = REPO / "bank" / "drafts"
 
 def drafts() -> list[pathlib.Path]:
     out = []
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links", "drafts") or p.name == "index.md":
-            continue
+    for p in pipeline.bank_files().values():
         if pipeline.parse_bank(p)["status"] == "draft":
             out.append(p)
     return out

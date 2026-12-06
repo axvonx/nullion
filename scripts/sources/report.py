@@ -94,7 +94,7 @@ def write(cid: str, prompt: str, entries: list, cutoffs: list[float], matched: l
         es = sorted((e for e in entries if e.tier == t), key=lambda e: -e.score)
         lines.append(f"- **{t}** ({len(es)}): " + ", ".join(e.name for e in es[:15]))
     if pr is not None:
-        lines += ["", "## Probe (scripts/bank/runs/%s/probe.json)" % cid, "", *sec]
+        lines += ["", "## Probe (scripts/bank/measure/%s/probe.json)" % cid, "", *sec]
     out = C.REPO / "design" / "sources" / f"{cid}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(lines) + "\n")

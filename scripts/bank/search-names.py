@@ -51,31 +51,16 @@ Reply with ONE JSON object mapping every answer, spelled exactly as given, to it
 
 
 def parse(path: pathlib.Path) -> dict:
-    lines = path.read_text().split("\n")
-    status = re.search(r"status:\s*(\w+)", "\n".join(lines[:4]))
-    accepts = next((l[1:].strip().removeprefix("Accepts:").strip() for l in lines if l.startswith(">")), "")
-    names, sec = [], None
-    for l in lines:
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec in TIER_HEADINGS:
-            names.append(re.sub(r"\s+\(auto\)$", "", l[2:].strip()).split(" | ")[0].strip())
+    b = bankedit.Bank(path)
+    names = [e.name for _, e in b.tiered()]
     dupes = {n for n in names if names.count(n) > 1}
     if dupes:
         raise SystemExit(f"{path}: duplicate answers {sorted(dupes)[:5]}")
-    return {"prompt": lines[0].removeprefix("# ").strip(), "status": status.group(1) if status else "?",
-            "accepts": accepts, "names": names}
+    return {"prompt": b.prompt, "status": b.status, "accepts": b.accepts, "names": names}
 
 
 def categories() -> dict[str, pathlib.Path]:
-    out = {}
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links", "search"):
-            continue
-        if p.stem in out:
-            raise SystemExit(f"category id {p.stem} exists in two domains")
-        out[p.stem] = p
-    return out
+    return bankedit.bank_files()
 
 
 def check_query(name: str, q) -> str:

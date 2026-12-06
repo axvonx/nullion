@@ -106,10 +106,7 @@ def members(category: str) -> tuple[list[str], list[str]]:
 
 
 def bank_file(cid: str) -> pathlib.Path:
-    hits = [p for p in (REPO / "bank").glob(f"*/{cid}.md") if p.parent.name != "reports"]
-    if len(hits) != 1:
-        raise SystemExit(f"{cid}: expected one bank file, found {len(hits)}")
-    return hits[0]
+    return misses.bank_file(cid)
 
 
 def prompt_of(text: str) -> str:

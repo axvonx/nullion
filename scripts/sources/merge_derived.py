@@ -10,7 +10,7 @@ Usage: python3 -I scripts/sources/merge_derived.py <id> [--dry-run] [--jobs N]
 3. Members are appended as (auto) through scripts/wikidata-merge.py's plain-list mode (never moves or edits a line;
    skips anything whose name or alias exists; drops aliases two new entries claim).
 Writes design/sources/<id>-merge.md (every judged name, kept or dropped, with the reason). Verdicts are cached in
-scripts/bank/runs/<id>/derived-verdicts.json, so a rerun only judges new names.
+scripts/bank/measure/<id>/derived-verdicts.json, so a rerun only judges new names.
 """
 import argparse
 import concurrent.futures
@@ -44,7 +44,7 @@ def main() -> int:
     scope = scope_file.read_text().strip()
     playable = misses.playable_keys(text)
     fresh = [e for e in derived if not any(misses.norm(n) in playable for n in [e["name"], *e["aliases"]])]
-    cache_path = REPO / "scripts" / "bank" / "runs" / cid / "derived-verdicts.json"
+    cache_path = REPO / "scripts" / "bank" / "measure" / cid / "derived-verdicts.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     todo = [e["name"] for e in fresh if e["name"] not in cache]
     print(f"{cid}: {len(derived)} derived, {len(derived) - len(fresh)} already playable, {len(fresh)} new, {len(todo)} to judge")
@@ -66,7 +66,8 @@ def main() -> int:
     keep = [e for e in fresh if cache[e["name"]]["member"]]
     drop = [e for e in fresh if not cache[e["name"]]["member"]]
     plain = [{"name": e["name"], "aliases": e["aliases"], "tier": e["tier"]} for e in keep]
-    tmp = REPO / "scripts" / "bank" / "runs" / cid / "derived-keep.json"
+    tmp = REPO / "scripts" / "bank" / "runs" / cid / "derived-keep.json"  # a hand-off to wikidata-merge, not a measurement
+    tmp.parent.mkdir(parents=True, exist_ok=True)
     tmp.write_text(json.dumps(plain, indent=1, ensure_ascii=False) + "\n")
     out = subprocess.run([sys.executable, "-I", str(REPO / "scripts" / "wikidata-merge.py"), cid, str(tmp)],
                          cwd=REPO, check=True, capture_output=True, text=True).stdout
