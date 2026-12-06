@@ -30,6 +30,9 @@ import { text } from '../text';
 import { activeEvents } from './v4/events';
 import { SoundCues, type CueKind } from './sound-cues';
 import { setpieceEventSpot } from './v4/setpieces';
+import { takeHums } from './v4/kit';
+import { nearestHum } from './hum';
+import type { HumAt } from '../audio/sound';
 
 export { pixelScale } from './cursor-geom';
 
@@ -1330,6 +1333,8 @@ export class Scene {
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
     // 1. Layer bands (+ living biosphere critters).
+    takeHums(); // drop any left over from drawing outside this pass
+    let hum: HumAt | null = null;
     for (let i = 0; i < stack.length; i++) {
       const b = band(i);
       if (b.bottom < 0 || b.top > H) continue;
@@ -1339,6 +1344,7 @@ export class Scene {
       ctx.clip();
       const propsSince = this.collectibles.mark();
       art[stack[i]!.id](ctx, b);
+      hum = nearestHum(hum, takeHums(), stack[i]!.id, b, W, H);
       this.critters.drawBand(
         ctx,
         stack[i]!.id,
@@ -1352,6 +1358,7 @@ export class Scene {
       );
       ctx.restore();
     }
+    sound.setHum(hum);
 
     // 2. Boundaries: the upper layer frays down into the lower one, and hard boundaries get a structure.
     for (let i = 1; i < stack.length; i++) {

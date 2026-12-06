@@ -41,7 +41,7 @@ describe('tonal map', () => {
     expect(ENDLESS_LAYERS.at(-1)!.id).toBe('landauer');
   });
 
-  it('every layer but the frozen ones has a bed with at least one voice speakers can play', () => {
+  it('every layer but the frozen ones has bed voices (what its humming things play), one of them audible on speakers', () => {
     for (const id of ALL_LAYER_IDS) {
       const { root, drones } = LAYER_ART[id].sound;
       if (LAYER_ART[id].frozenTime) {

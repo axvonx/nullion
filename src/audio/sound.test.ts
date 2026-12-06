@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ALL_LAYER_IDS } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
-import { BED, SoundEngine, encodeWav, normalizeVolume } from './sound';
+import { SoundEngine, encodeWav, normalizeVolume } from './sound';
 
 function makeMockAudioContext() {
   let oscCount = 0;
@@ -109,21 +109,29 @@ describe('sound engine', () => {
     expect(LAYER_ART.landauer.sound.timbre.wave).toBe('sine');
   });
 
-  it('builds every bed as breathing voices (voice, twin, swell) that thin after a while on one layer', () => {
-    const { MockAudioContext, targets, counts } = makeMockAudioContext();
+  it('plays no bed by itself; a humming thing on screen plays its layer\'s voices (voice and twin) until it leaves', () => {
+    const { MockAudioContext, counts } = makeMockAudioContext();
     const prevWin = globalThis.window;
     (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
     try {
       const engine = new SoundEngine();
-      engine.unlock(); // starts on Application's bed
-      expect(counts().oscCount).toBe(3 * LAYER_ART.application.sound.drones.length);
-      expect(targets).toContainEqual([BED.thinLevel, BED.thinAfterSec, BED.thinTau]);
-      const before = counts().oscCount;
-      engine.setLayer('ring-3');
-      expect(counts().oscCount - before).toBe(3 * LAYER_ART['ring-3'].sound.drones.length);
-      const atRing3 = counts().oscCount;
-      engine.setLayer('ring-2'); // frozen: no bed at all
-      expect(counts().oscCount).toBe(atRing3);
+      engine.unlock();
+      engine.setLayer('kernel');
+      expect(counts().oscCount).toBe(0);
+      const at = { layer: 'kernel' as const, pan: -0.4, level: 0.8, distance: 0.2 };
+      engine.setHum(at);
+      const voices = 2 * LAYER_ART.kernel.sound.drones.length;
+      expect(counts().oscCount).toBe(voices);
+      engine.setHum({ ...at, level: 0.3, distance: 0.5 }); // the same thing moving: no new voices
+      expect(counts().oscCount).toBe(voices);
+      const stoppedBefore = counts().stopped;
+      engine.setHum(null);
+      expect(counts().stopped - stoppedBefore).toBe(voices);
+      engine.setHum({ ...at, layer: 'ring-2' }); // frozen and silent
+      expect(counts().oscCount).toBe(voices);
+      engine.setMode('sfx'); // SFX only: no hum
+      engine.setHum(at);
+      expect(counts().oscCount).toBe(voices);
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;
     }

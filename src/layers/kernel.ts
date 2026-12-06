@@ -386,6 +386,9 @@ const PROPS: EntityDef[] = [
   }),
 ];
 
+/** How bright the furnace's fire is at art time t (0.2..1): its glow, and the level of its hum. */
+const furnaceGlow = (t: number) => 0.6 + 0.4 * Math.sin(t * 4);
+
 const ANCHORS: EntityDef[] = [
   ent(
     'kr-furnace',
@@ -403,7 +406,7 @@ const ANCHORS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const f = 0.6 + 0.4 * Math.sin(t * 4);
+        const f = furnaceGlow(t);
         p.glow(30, 46, 20, `rgba(255,85,0,${(0.4 * f).toFixed(2)})`);
         for (let k = 0; k < 7; k++) {
           const fh = 4 + R((Math.sin(t * 6 + k * 1.7) * 0.5 + 0.5) * 8);
@@ -419,6 +422,8 @@ const ANCHORS: EntityDef[] = [
         p.r(31, 24, 1, 4, C.d);
       },
       noFlip: true,
+      // the scheduler's furnace hums, breathing with its fire (owner, 2026-12-06, SFX lab B2)
+      hum: furnaceGlow,
     },
   ),
   ent(

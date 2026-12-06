@@ -16,6 +16,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
   reduced motion it is a still blink instead. Critter calls are now tuned to C major pentatonic.
 - **Six layers' small machine sounds play again:** Application, Runtime, Libraries, Firmware, Ring −1 and Ring −3
   had them but never triggered them. Now a speck of their dust glints every few seconds and makes its sound.
+- **No more drone under every layer:** layers are quiet between their world sounds. Instead things can hum: the
+  Kernel's furnace hums while it is on screen, breathing with its fire, louder the nearer it is to the middle.
 
 ## 0.11.0-alpha — 2026-12-06
 

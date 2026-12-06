@@ -189,6 +189,11 @@ export interface EntityDef {
   draw(p: Pen, w: number, h: number, v: number): void;
   /** Live overlay drawn every frame on art time t (0 under reduced motion; frozen in Ring −2). */
   anim?(p: Pen, w: number, h: number, v: number, t: number): void;
+  /**
+   * This thing hums: while it is on screen its layer's bed voices come out of it (docs/sound.md, "Background
+   * noise"), at this level (0..1) on art time t: its own visible pulse, so the hum breathes with what you see.
+   */
+  hum?(t: number): number;
   /** Carries text: never mirrored, never on the far plane, and placed sparingly. */
   text?: boolean;
   /** Never mirrored (directional or symmetric-by-design). */
@@ -304,6 +309,14 @@ export function clearBakeCache() {
   bakeCache.clear();
 }
 
+/** The humming things drawn since the last `takeHums`: screen centre and level (`EntityDef.hum`). */
+const hums: { x: number; y: number; level: number }[] = [];
+
+/** The humming things drawn since the last call, and forget them. */
+export function takeHums(): { x: number; y: number; level: number }[] {
+  return hums.splice(0);
+}
+
 /** Draw a placed entity's body and overlay at screen (x, y). */
 export function drawEntity(ctx: Ctx, def: EntityDef, v: number, look: number, x: number, y: number, flip: boolean, t: number) {
   const img = baked(def, v, look);
@@ -319,6 +332,10 @@ export function drawEntity(ctx: Ctx, def: EntityDef, v: number, look: number, x:
   if (def.anim) {
     const [w, h] = def.sizes[v]!;
     def.anim(pen.at(ctx, x, y, w, flip, look), w, h, v, t);
+  }
+  if (def.hum) {
+    const [w, h] = def.sizes[v]!;
+    hums.push({ x: x + w / 2, y: y + h / 2, level: def.hum(t) });
   }
 }
 

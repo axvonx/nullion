@@ -66,18 +66,20 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
 
 ## Background noise: what is acceptable
 
-- **Every layer has a bed (room tone) except Ring −2,** which is frozen and silent. Each bed has at least one voice
-  at or above about G2 (`AUDIBLE_HZ`), because laptop and phone speakers play nothing lower. A root note can be
-  subsonic: the octave voice carries it.
-- **No steady tone.** Every bed voice breathes. The engine's `BED` constants in `src/audio/sound.ts` set how:
-  - each voice swells down to 60% and back on its own 19–29 s period;
-  - each voice has a twin 6 cents sharp, for a slow chorus.
-  - A layer can't opt out; to change how beds move, change the constants.
-- **It thins out.** After 75 s on one layer the bed falls to 30% (time constant 8 s), so it is room tone you notice
-  only when it stops. A new layer starts a fresh bed at full level.
-- **It ducks** to 45% under sound effects (`duckAmbience`), and it stops entirely in frozen states and while the
+- **No layer has a bed** (owner, 2026-12-06, SFX lab: "I don't want to make constant drones everywhere, even when it
+  doesn't sound like anything"). Between events a layer is quiet; its world sounds come from what you see.
+- **Things on screen can hum.** An entity with `hum` (`EntityDef.hum` in `src/render/v4/kit.ts`) plays its layer's
+  bed voices (`sound.drones`, moved to the nearest note of C major) while it is on screen. First and so far only: the
+  Kernel's furnace, breathing with its fire (`furnaceGlow`).
+  - One hum at a time: the humming thing nearest the screen's centre (`nearestHum`). It pans to the thing, and fades
+    and dulls as the thing nears the screen's edge (`HUM` in `src/audio/sound.ts`).
+  - Its level is the layer's `ambienceLevel` times the thing's own visible pulse, so it never sits on a steady tone
+    unless the thing is still (reduced motion).
+  - Each voice has a twin 6 cents sharp, for a slow chorus. Keep at least one voice at or above about G2
+    (`AUDIBLE_HZ`): laptop and phone speakers play nothing lower.
+- **It ducks** under sound effects (`duckAmbience`), and it stops in frozen states, in SFX-only mode and while the
   page is in the background.
-- **Level:** beds measure about −40 dBFS RMS at 75% volume (headless Chrome, 2026-12-02). Keep new beds near that.
+- **A new hum needs a reason** the same as any sound: something on screen that visibly pulses or works.
 
 ## Checked in code
 
@@ -87,9 +89,9 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
   - every root and bed voice is a note of its stack's key;
   - roots never rise going down any stack;
   - the C endpoints: Application C4, Ring −3 C1, Landauer C1;
-  - every bed except a frozen layer's exists and is audible.
-- `src/audio/sound.test.ts` checks that every bed is built as breathing voices (voice, twin, swell) and that the
-  thinning is scheduled.
+  - every layer except a frozen one has bed voices (what its humming things play), and they are audible.
+- `src/audio/sound.test.ts` checks that no bed plays by itself, and that a hum plays its layer's voices (voice and
+  twin) while something hums and stops when it leaves.
 
 ## Engine reference
 
