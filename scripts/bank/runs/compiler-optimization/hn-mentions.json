@@ -1,0 +1,243 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "CFG flattening": [
+   "cfg flattening",
+   1
+  ],
+  "CFG simplification": [
+   "simplifycfg",
+   3
+  ],
+  "aggressive dead code elimination": [
+   "aggressive dead code elimination",
+   3
+  ],
+  "automatic parallelization": [
+   "automatic parallelization",
+   11
+  ],
+  "bounds check elimination": [
+   "bounds check elimination",
+   2
+  ],
+  "code motion": [
+   "code motion",
+   20
+  ],
+  "code sinking": [
+   "code sinking",
+   1
+  ],
+  "common subexpression elimination": [
+   "common subexpression",
+   18
+  ],
+  "compile-time function execution": [
+   "ctfe",
+   13
+  ],
+  "constant folding": [
+   "constant folding",
+   61
+  ],
+  "constant hoisting": [
+   "constant hoisting",
+   2
+  ],
+  "constant merging": [
+   "constant merging",
+   1
+  ],
+  "constant propagation": [
+   "constant propagation",
+   25
+  ],
+  "copy elision": [
+   "copy elision",
+   19
+  ],
+  "copy propagation": [
+   "copy propagation",
+   6
+  ],
+  "dead code elimination": [
+   "dead code elimination",
+   113
+  ],
+  "dead store elimination": [
+   "dead store elimination",
+   3
+  ],
+  "epilogue vectorization": [
+   "epilogue vectorization",
+   1
+  ],
+  "escape analysis": [
+   "escape analysis",
+   107
+  ],
+  "global value numbering": [
+   "global value numbering",
+   3
+  ],
+  "if-conversion": [
+   "if-conversion",
+   3
+  ],
+  "induction variable simplification": [
+   "indvarsimplify",
+   2
+  ],
+  "inlining": [
+   "inlining",
+   478
+  ],
+  "instruction combining": [
+   "instcombine",
+   8
+  ],
+  "instruction scheduling": [
+   "instruction scheduling",
+   34
+  ],
+  "instruction simplification": [
+   "instruction simplification",
+   1
+  ],
+  "jump threading": [
+   "jump threading",
+   4
+  ],
+  "link-time optimization": [
+   "link-time optimization",
+   40
+  ],
+  "loop distribution": [
+   "loop fission",
+   2
+  ],
+  "loop fusion": [
+   "loop fusion",
+   15
+  ],
+  "loop idiom recognition": [
+   "loopidiomrecognize",
+   2
+  ],
+  "loop interchange": [
+   "loop interchange",
+   2
+  ],
+  "loop rotation": [
+   "loop inversion",
+   1
+  ],
+  "loop tiling": [
+   "loop blocking",
+   7
+  ],
+  "loop unrolling": [
+   "loop unrolling",
+   93
+  ],
+  "loop unswitching": [
+   "loop unswitching",
+   2
+  ],
+  "loop vectorization": [
+   "auto-vectorization",
+   90
+  ],
+  "loop versioning": [
+   "loop versioning",
+   1
+  ],
+  "loop-invariant code motion": [
+   "licm",
+   21
+  ],
+  "mem2reg": [
+   "mem2reg",
+   6
+  ],
+  "partial evaluation": [
+   "partial evaluation",
+   54
+  ],
+  "partial inlining": [
+   "partial inlining",
+   3
+  ],
+  "peephole optimization": [
+   "peephole optimizer",
+   9
+  ],
+  "profile-guided optimization": [
+   "profile-guided optimization",
+   49
+  ],
+  "register allocation": [
+   "register allocation",
+   170
+  ],
+  "rematerialization": [
+   "rematerialization",
+   2
+  ],
+  "scalar replacement of aggregates": [
+   "sroa",
+   4
+  ],
+  "shrink wrapping": [
+   "shrink-wrapping",
+   6
+  ],
+  "software pipelining": [
+   "software pipelining",
+   7
+  ],
+  "sparse conditional constant propagation": [
+   "sccp",
+   2
+  ],
+  "strength reduction": [
+   "strength reduction",
+   11
+  ],
+  "superoptimization": [
+   "superoptimization",
+   22
+  ],
+  "superword-level parallelism": [
+   "slp vectorizer",
+   5
+  ],
+  "tail call optimization": [
+   "tail call optimization",
+   102
+  ],
+  "tail duplication": [
+   "tail duplication",
+   4
+  ],
+  "trace scheduling": [
+   "trace scheduling",
+   1
+  ],
+  "tree shaking": [
+   "tree-shaking",
+   154
+  ],
+  "value numbering": [
+   "value numbering",
+   8
+  ],
+  "whole-program devirtualization": [
+   "devirtualization",
+   44
+  ]
+ },
+ "since": "2024-12-01"
+}

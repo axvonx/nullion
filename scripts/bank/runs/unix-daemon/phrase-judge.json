@@ -1,0 +1,62 @@
+{
+ "syncthing": {
+  "title": "syncthing",
+  "verdict": "own",
+  "about": "Syncthing file synchronization tool"
+ },
+ "systemd-homed": {
+  "title": "systemd-homed",
+  "verdict": "own",
+  "about": "systemd's home directory manager daemon"
+ },
+ "WindowServer": {
+  "title": "windowserver",
+  "verdict": "own",
+  "about": "macOS WindowServer display compositor process"
+ },
+ "ksmbd": {
+  "title": "ksmbd",
+  "verdict": "own",
+  "about": "Linux kernel in-kernel SMB server"
+ },
+ "ntfy": {
+  "title": "ntfy.sh",
+  "verdict": "own",
+  "about": "ntfy.sh push notification service"
+ },
+ "moused": {
+  "title": "moused",
+  "verdict": "own",
+  "about": "FreeBSD mouse daemon"
+ },
+ "systemd-oomd": {
+  "title": "systemd-oomd",
+  "verdict": "own",
+  "about": "systemd's out-of-memory killer daemon"
+ },
+ "munged": {
+  "title": "munged",
+  "verdict": "own",
+  "about": "MUNGE authentication daemon for HPC clusters"
+ },
+ "nats-server": {
+  "title": "nats-server",
+  "verdict": "own",
+  "about": "NATS messaging server"
+ },
+ "miniflux": {
+  "title": "miniflux",
+  "verdict": "own",
+  "about": "Miniflux minimalist RSS feed reader"
+ },
+ "v2ray": {
+  "title": "v2ray",
+  "verdict": "own",
+  "about": "V2Ray proxy tool for circumventing censorship"
+ },
+ "crowdsec": {
+  "title": "crowdsec",
+  "verdict": "own",
+  "about": "CrowdSec collaborative intrusion prevention tool"
+ }
+}

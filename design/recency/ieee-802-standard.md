@@ -13,7 +13,7 @@
 - **802.11be** (Null pointer exception today) — wiki Wi-Fi_7: 44,606 readers a month in 2024-11, 487,548 now (Hacker News does not agree)
 - **802.1AX** (Memory leak today) — hn "lacp": 11 in the two years to 2024-12, 23 since (13 of them in the last 12 months) (a new name for a known thing: "link aggregation" had 57 before and 38 since)
 - **802.3af** (Null pointer exception today) — hn "802.3af": 9 in the two years to 2024-12, 21 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **802.3an** (Heisenbug today) — hn "10gbase-t": 25 in the two years to 2024-12, 61 since (47 of them in the last 12 months), by 22 people before and 43 since in 31 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **802.3an** (Race condition today) — hn "10gbase-t": 25 in the two years to 2024-12, 61 since (47 of them in the last 12 months), by 22 people before and 43 since in 31 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

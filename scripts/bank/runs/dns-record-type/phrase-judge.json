@@ -1,0 +1,17 @@
+{
+ "SVCB": {
+  "title": "svcb",
+  "verdict": "own",
+  "about": "the DNS SVCB/HTTPS service binding record type"
+ },
+ "SSHFP": {
+  "title": "sshfp",
+  "verdict": "own",
+  "about": "the DNS SSHFP record for SSH host key fingerprints"
+ },
+ "DS": {
+  "title": "ds records",
+  "verdict": "own",
+  "about": "DNS DS records for DNSSEC delegation"
+ }
+}

@@ -15,7 +15,7 @@
 - **Luanti** (Memory leak today) — hn "luanti": 15 in the two years to 2024-12, 126 since (65 of them in the last 12 months) (a new name for a known thing: "minetest" had 138 before and 73 since)
 - **Messiah Engine** (Heisenbug today) — wiki Messiah_Engine: no recorded readers in 2024-11 under this or a former title, 799 a month now (Hacker News does not agree)
 - **SAGE** (Heisenbug today) — wiki EA_Pacific: 584 readers a month in 2024-11, 1,241 now (Hacker News does not agree)
-- **Z-machine** (Heisenbug today) — hn "zmachine": 27 in the two years to 2024-12, 66 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Z-machine** (Race condition today) — hn "zmachine": 27 in the two years to 2024-12, 66 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (5)
 

@@ -1,0 +1,151 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Adler-32": [
+   "adler-32",
+   2
+  ],
+  "BLAKE2": [
+   "blake2",
+   27
+  ],
+  "Buzhash": [
+   "buzhash",
+   4
+  ],
+  "CRC-16": [
+   "crc16",
+   6
+  ],
+  "CRC-8": [
+   "crc8",
+   3
+  ],
+  "CRC32": [
+   "crc32",
+   82
+  ],
+  "CRC64": [
+   "crc64",
+   1
+  ],
+  "Chaskey": [
+   "chaskey",
+   1
+  ],
+  "CityHash": [
+   "cityhash",
+   3
+  ],
+  "FNV-1a": [
+   "fnv-1a",
+   13
+  ],
+  "Fletcher's checksum": [
+   "fletcher-16",
+   1
+  ],
+  "Fletcher-4": [
+   "fletcher4",
+   2
+  ],
+  "FxHash": [
+   "fxhash",
+   3
+  ],
+  "GxHash": [
+   "gxhash",
+   8
+  ],
+  "HighwayHash": [
+   "highwayhash",
+   1
+  ],
+  "MUM": [
+   "mum-hash",
+   1
+  ],
+  "MurmurHash": [
+   "murmurhash",
+   8
+  ],
+  "RIPEMD": [
+   "ripemd",
+   8
+  ],
+  "Rabin fingerprint": [
+   "rabin fingerprinting",
+   2
+  ],
+  "Rabin-Karp rolling hash": [
+   "rolling hash",
+   18
+  ],
+  "SHA-1": [
+   "sha1",
+   230
+  ],
+  "SHA-256": [
+   "sha256",
+   670
+  ],
+  "SHA-3": [
+   "sha3",
+   71
+  ],
+  "SimHash": [
+   "simhash",
+   11
+  ],
+  "SipHash": [
+   "siphash",
+   19
+  ],
+  "Toeplitz Hash Algorithm": [
+   "toeplitz hash",
+   1
+  ],
+  "UMASH": [
+   "umash",
+   5
+  ],
+  "Zobrist hashing": [
+   "zobrist hashing",
+   4
+  ],
+  "a5hash": [
+   "a5hash",
+   1
+  ],
+  "cksum": [
+   "cksum",
+   11
+  ],
+  "djb2": [
+   "djb2",
+   6
+  ],
+  "lookup3": [
+   "one-at-a-time",
+   838
+  ],
+  "polymur-hash": [
+   "polymurhash",
+   1
+  ],
+  "rapidhash": [
+   "rapidhash",
+   14
+  ],
+  "wyhash": [
+   "wyhash",
+   7
+  ],
+  "xxHash": [
+   "xxhash",
+   25
+  ]
+ },
+ "since": "2024-12-01"
+}

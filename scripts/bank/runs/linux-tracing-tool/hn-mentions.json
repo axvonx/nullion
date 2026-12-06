@@ -1,0 +1,195 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "CTF": [
+   "common trace format",
+   1
+  ],
+  "CoreSight": [
+   "coresight",
+   4
+  ],
+  "DTrace": [
+   "dtrace",
+   166
+  ],
+  "Intel PT": [
+   "intel processor trace",
+   6
+  ],
+  "LTTng": [
+   "lttng",
+   4
+  ],
+  "Perfetto": [
+   "perfetto",
+   37
+  ],
+  "SystemTap": [
+   "systemtap",
+   7
+  ],
+  "Valgrind": [
+   "valgrind",
+   270
+  ],
+  "apitrace": [
+   "apitrace",
+   1
+  ],
+  "auditd": [
+   "auditd",
+   27
+  ],
+  "biolatency": [
+   "biolatency",
+   2
+  ],
+  "bitesize": [
+   "bitesize",
+   24
+  ],
+  "blktrace": [
+   "blktrace",
+   2
+  ],
+  "bpftrace": [
+   "bpftrace",
+   38
+  ],
+  "dirtop": [
+   "dirtop",
+   1
+  ],
+  "eBPF": [
+   "ebpf",
+   722
+  ],
+  "eprobes": [
+   "eprobe",
+   1
+  ],
+  "execsnoop": [
+   "execsnoop",
+   2
+  ],
+  "filetop": [
+   "filetop",
+   1
+  ],
+  "ftrace": [
+   "ftrace",
+   23
+  ],
+  "function": [
+   "function tracer",
+   1
+  ],
+  "gprof": [
+   "gprof",
+   8
+  ],
+  "hardirqs": [
+   "hardirqs",
+   1
+  ],
+  "javaflow": [
+   "javaflow",
+   1
+  ],
+  "kprobes": [
+   "kprobes",
+   11
+  ],
+  "ltrace": [
+   "ltrace",
+   3
+  ],
+  "naptime": [
+   "naptime",
+   16
+  ],
+  "opensnoop": [
+   "opensnoop",
+   2
+  ],
+  "perf": [
+   "perf_events",
+   4
+  ],
+  "perf-tools": [
+   "perf-tools",
+   5
+  ],
+  "pwru": [
+   "pwru",
+   3
+  ],
+  "rr": [
+   "rr debugger",
+   8
+  ],
+  "sslsniff": [
+   "sslsniff",
+   2
+  ],
+  "sslsnoop": [
+   "sslsnoop",
+   1
+  ],
+  "strace": [
+   "strace",
+   191
+  ],
+  "sysdig": [
+   "sysdig",
+   31
+  ],
+  "tcpconnect": [
+   "tcpconnect",
+   1
+  ],
+  "tcpdrop": [
+   "tcpdrop",
+   1
+  ],
+  "tcpdump": [
+   "tcpdump",
+   122
+  ],
+  "tcptop": [
+   "tcptop",
+   1
+  ],
+  "threadsnoop": [
+   "threadsnoop",
+   1
+  ],
+  "trace-cmd": [
+   "trace-cmd",
+   1
+  ],
+  "tracepoints": [
+   "kernel tracepoints",
+   2
+  ],
+  "uftrace": [
+   "uftrace",
+   2
+  ],
+  "uprobes": [
+   "uprobes",
+   17
+  ],
+  "user_events": [
+   "user_events",
+   1
+  ],
+  "vfsstat": [
+   "vfsstat",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

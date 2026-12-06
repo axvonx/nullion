@@ -12,9 +12,9 @@
 
 - **Fusion 360** (Null pointer exception today) — hn "autodesk fusion": 24 in the two years to 2024-12, 48 since (30 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **OpenCASCADE** (Memory leak today) — hn "open cascade": 16 in the two years to 2024-12, 43 since (22 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Parasolid** (Heisenbug today) — hn "parasolid": 34 in the two years to 2024-12, 77 since (48 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Parasolid** (Race condition today) — hn "parasolid": 34 in the two years to 2024-12, 77 since (48 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Revit** (Race condition today) — hn "revit": 37 in the two years to 2024-12, 96 since (56 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Shapr3D** (Heisenbug today) — wiki Shapr3D: no recorded readers in 2024-11 under this or a former title, 705 a month now (Hacker News does not agree)
+- **Shapr3D** (Race condition today) — wiki Shapr3D: no recorded readers in 2024-11 under this or a former title, 705 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 

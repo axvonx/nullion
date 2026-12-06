@@ -47,6 +47,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Universal Media Disc | UMD | Universal Media Disk (auto)
 - VideoNow (auto)
 - DIVX | DIVX disc (auto)
+- BD-XL (auto)
 
 ## Heisenbug
 - MD Data (auto)
@@ -91,7 +92,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - MovieCD (auto)
 - Hyper CD-ROM (auto)
 - BD-RE (auto)
-- BD-XL (auto)
 - CD-WO (auto)
 - MMCD (auto)
 - 8-inch floppy disk (auto)

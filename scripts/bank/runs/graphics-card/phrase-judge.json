@@ -1,0 +1,62 @@
+{
+ "RTX PRO Blackwell": {
+  "title": "rtx pro 6000",
+  "verdict": "own",
+  "about": "Nvidia RTX PRO 6000 Blackwell workstation GPU"
+ },
+ "Voodoo": {
+  "title": "3dfx voodoo",
+  "verdict": "own",
+  "about": "3dfx Voodoo graphics card"
+ },
+ "GeForce 3": {
+  "title": "geforce 3",
+  "verdict": "own",
+  "about": "Nvidia GeForce 3 graphics card"
+ },
+ "Radeon VII": {
+  "title": "radeon vii",
+  "verdict": "own",
+  "about": "AMD Radeon VII graphics card"
+ },
+ "B200": {
+  "title": "nvidia b200",
+  "verdict": "own",
+  "about": "Nvidia Blackwell B200 datacenter GPU"
+ },
+ "RDNA": {
+  "title": "rdna",
+  "verdict": "parent",
+  "about": "AMD's RDNA GPU architecture family"
+ },
+ "Arc A770": {
+  "title": "arc a770",
+  "verdict": "own",
+  "about": "Intel Arc A770 graphics card"
+ },
+ "Mali": {
+  "title": "arm mali",
+  "verdict": "parent",
+  "about": "Arm Mali GPU line"
+ },
+ "Multi-Color Graphics Array": {
+  "title": "mcga",
+  "verdict": "own",
+  "about": "IBM MCGA graphics adapter; sometimes other acronyms"
+ },
+ "RTX Ada Generation": {
+  "title": "rtx 6000 ada",
+  "verdict": "own",
+  "about": "Nvidia RTX 6000 Ada workstation GPU"
+ },
+ "Radeon 780M": {
+  "title": "radeon 780m",
+  "verdict": "own",
+  "about": "AMD Radeon 780M integrated GPU"
+ },
+ "MOS Technology VIC-II": {
+  "title": "vic-ii",
+  "verdict": "own",
+  "about": "Commodore 64 VIC-II video chip"
+ }
+}

@@ -22,10 +22,10 @@
 ## 4. Fallen (report only, by the owner's rule) (5)
 
 - **Symposium on Operating Systems Principles** (Null pointer exception today) — wiki Symposium_on_Operating_Systems_Principles: 513 -> 145 readers a month
+- **ACM Conference on Recommender Systems** (Race condition today) — wiki ACM_Conference_on_Recommender_Systems: 332 -> 83 readers a month
 - **Lisboa Games Week** (Heisenbug today) — wiki Lisboa_Games_Week: 323 -> 57 readers a month
 - **International Society for Music Information Retrieval** (Heisenbug today) — wiki International_Society_for_Music_Information_Retrieval: 425 -> 90 readers a month
 - **World Internet Conference** (Heisenbug today) — wiki World_Internet_Conference: 822 -> 217 readers a month
-- **ACM Conference on Recommender Systems** (Heisenbug today) — wiki ACM_Conference_on_Recommender_Systems: 332 -> 83 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
 

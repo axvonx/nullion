@@ -55,10 +55,13 @@ id: design-principle · domain: languages-tools · status: approved
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
+- Hyrum's law (auto)
+
+## Race condition
+- Gall's law (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
-- Gall's law (auto)
 - Complete mediation (auto)
 - Stable dependencies principle | SDP (auto)
 - Economy of mechanism (auto)
@@ -82,7 +85,6 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of separation (auto)
 - Rule of composition (auto)
 - Natural mapping | Natural mapping (interface design) (auto)
-- Hyrum's law (auto)
 - Uniform access principle (auto)
 
 ## Bit Flip

@@ -29,9 +29,9 @@ id: programming-contest · domain: languages-tools · status: approved
 
 ## Race condition
 - IOI | International Olympiad in Informatics (auto)
+- Underhanded C Contest | UCC (auto)
 
 ## Heisenbug
-- Underhanded C Contest | UCC (auto)
 - Obfuscated Perl Contest | OPC (auto)
 - IEEEmadC | IEEE Madness Programming Contest (auto)
 - Multi-Agent Programming Contest | MAPC (auto)

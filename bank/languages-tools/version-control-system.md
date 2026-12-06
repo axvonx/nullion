@@ -24,6 +24,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - SourceGear Vault (auto)
 - AccuRev | AccuRev SCM (auto)
 - Sapling | Sapling SCM (auto)
+- Pijul (auto)
 
 ## Race condition
 - Surround SCM (auto)
@@ -31,6 +32,8 @@ id: version-control-system · domain: languages-tools · status: approved
 - Perforce | Helix Core | Perforce Helix (auto)
 - Fossil | Fossil (software) | Fossil SCM (auto)
 - BitKeeper | BitKeeper SCM (auto)
+- Source Depot (auto)
+- SCCS | Source Code Control System (auto)
 
 ## Heisenbug
 - GNU arch (auto)
@@ -55,7 +58,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - PRCS (auto)
 - IBM CMVC | Configuration Management Version Control (auto)
 - Apollo DSEE | Domain Software Engineering Environment (auto)
-- Source Depot (auto)
 - DEC CMS | Code Management System (auto)
 - CA Librarian (auto)
 - CA Endevor | Endevor | Endevor SCM (auto)
@@ -66,9 +68,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - Dimensions CM | Serena Dimensions CM | Serena Dimensions (auto)
 - MKS Source Integrity | Source Integrity (auto)
 - Monotone | Monotone (software) (auto)
-- Pijul (auto)
 - OpenCVS (auto)
-- SCCS | Source Code Control System (auto)
 - Distributed Concurrent Versions System | DCVS (auto)
 
 ## Bit Flip

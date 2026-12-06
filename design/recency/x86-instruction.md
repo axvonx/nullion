@@ -13,9 +13,9 @@
 - **CLI** (Null pointer exception today) — hn "cli + interrupt": 30 in the two years to 2024-12, 67 since (48 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MOVSX** (Heisenbug today) — hn "movsx": 9 in the two years to 2024-12, 23 since (23 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **RDRAND** (Memory leak today) — hn "rdrand": 27 in the two years to 2024-12, 87 since (35 of them in the last 12 months), by 25 people before and 67 since in 33 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
-- **RDSEED** (Heisenbug today) — hn "rdseed": 9 in the two years to 2024-12, 25 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **RDSEED** (Race condition today) — hn "rdseed": 9 in the two years to 2024-12, 25 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SARX** (Heisenbug today) — hn "shlx": 2 in the two years to 2024-12, 24 since (3 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **VMFUNC** (Heisenbug today) — hn "vmfunc": 1 in the two years to 2024-12, 32 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **VMFUNC** (Race condition today) — hn "vmfunc": 1 in the two years to 2024-12, 32 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **XOR** (Off-by-one today) — hn "xor + assembly": 21 in the two years to 2024-12, 42 since (23 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (3)

@@ -1,0 +1,203 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "AMD uProf": [
+   "uprof",
+   6
+  ],
+  "AddressSanitizer": [
+   "addresssanitizer",
+   37
+  ],
+  "Bootchart": [
+   "bootchart",
+   1
+  ],
+  "Cachegrind": [
+   "cachegrind",
+   9
+  ],
+  "Callgrind": [
+   "callgrind",
+   14
+  ],
+  "Chrome DevTools profiler": [
+   "devtools profiler",
+   4
+  ],
+  "DTrace": [
+   "dtrace",
+   166
+  ],
+  "DynamoRIO": [
+   "dynamorio",
+   3
+  ],
+  "Electric Fence": [
+   "electric fence",
+   51
+  ],
+  "Extrae": [
+   "extrae",
+   1
+  ],
+  "Firefox Profiler": [
+   "firefox profiler",
+   20
+  ],
+  "HPCToolkit": [
+   "hpctoolkit",
+   1
+  ],
+  "Instruments": [
+   "xcode instruments",
+   5
+  ],
+  "Insure++": [
+   "insure++",
+   1
+  ],
+  "Intel PCM": [
+   "intel pcm",
+   4
+  ],
+  "JProfiler": [
+   "jprofiler",
+   3
+  ],
+  "Java Flight Recorder": [
+   "java flight recorder",
+   8
+  ],
+  "KCachegrind": [
+   "kcachegrind",
+   10
+  ],
+  "LeakSanitizer": [
+   "leaksanitizer",
+   2
+  ],
+  "Memcheck": [
+   "memcheck",
+   12
+  ],
+  "Mudflap": [
+   "mudflap",
+   2
+  ],
+  "Pin": [
+   "intel pin",
+   3
+  ],
+  "Purify": [
+   "rational purify",
+   1
+  ],
+  "Score-P": [
+   "score-p",
+   3
+  ],
+  "Sysprof": [
+   "sysprof",
+   2
+  ],
+  "SystemTap": [
+   "systemtap",
+   7
+  ],
+  "Time Profiler": [
+   "time profiler",
+   7
+  ],
+  "VTune": [
+   "vtune",
+   27
+  ],
+  "Valgrind": [
+   "valgrind",
+   270
+  ],
+  "VisualVM": [
+   "visualvm",
+   9
+  ],
+  "async-profiler": [
+   "async-profiler",
+   12
+  ],
+  "bpftrace": [
+   "bpftrace",
+   38
+  ],
+  "cProfile": [
+   "cprofile",
+   6
+  ],
+  "cargo-flamegraph": [
+   "cargo-flamegraph",
+   1
+  ],
+  "dotMemory": [
+   "dotmemory",
+   3
+  ],
+  "dotTrace": [
+   "dottrace",
+   2
+  ],
+  "flame graph": [
+   "flamegraph",
+   69
+  ],
+  "ftrace": [
+   "ftrace",
+   23
+  ],
+  "gperftools": [
+   "gperftools",
+   9
+  ],
+  "gprof": [
+   "gprof",
+   8
+  ],
+  "gprof2dot": [
+   "gprof2dot",
+   1
+  ],
+  "heaptrack": [
+   "heaptrack",
+   7
+  ],
+  "likwid": [
+   "likwid",
+   3
+  ],
+  "memray": [
+   "memray",
+   8
+  ],
+  "perf": [
+   "linux perf",
+   17
+  ],
+  "pprof": [
+   "pprof",
+   55
+  ],
+  "py-spy": [
+   "py-spy",
+   11
+  ],
+  "speedscope": [
+   "speedscope",
+   6
+  ],
+  "tprof": [
+   "tprof",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

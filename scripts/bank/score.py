@@ -13,7 +13,10 @@ Bit Flip and Works on my machine (the owner hand-picks those):
      section shared by several answers counts for none), Stack Exchange question counts on its tag (four sites,
      synonyms followed; one-word dictionary words skipped, any case: their tags mean something else), how many distro
      families package it (Repology), and GitHub stars of its upstream repo (Repology's links; only a repo whose
-     description or topics name the prompt's subject; scripts/sources/github_stars.py, cached).
+     description or topics name the prompt's subject; scripts/sources/github_stars.py, cached), and how many
+     different people wrote its name on Hacker News in the last two years (runs/<id>/hn-mentions.json, written by
+     recency.py from the local copy: the answer's bare phrase only, never one that needs a context word, and only
+     a phrase link-judge.py --phrases has not found to mean something else; see MENTIONS).
   3. tier (a category where nothing clears the Off-by-one bar gets its top MIN_HEAD there):
      familiarity >= HEAD["off-by-one"] -> Off-by-one; >= HEAD["npe"] -> Null pointer exception; below the
      head, Jev cannot tell answers apart (its scores flatten into near-ties), so evidence decides: LIFT-level ->
@@ -66,6 +69,16 @@ SOME = (1500, 10, 20)
 # no article, 1 question, 64k stars), and Jev underrates them too. Stars count only for a repo whose description or
 # topics name the prompt's subject (a word of it), so a same-named project elsewhere never lends its stars.
 STARS = {"strong": 5000, "some": 1000}
+# Hacker News (owner, 2026-12-05): different people who wrote the answer's bare phrase in two years. Fitted by
+# rarity, not to the target shares: among the 9,861 answers with their own article and a bare phrase, 25% have
+# SOME's 1,500 readers and 10% STRONG's 5,000, and as many have 18 and 99 people. People, not mentions (StackGhost:
+# 1,301 mentions by 6 people). Never a phrase with a context word ("air" near "r" is 29,482 posts, none about the
+# formatter), never a lift into the head. A phrase made only of everyday words ("my domain", "type confusion")
+# counts once the judge has passed it; any phrase the judge calls another thing's ("asml", the lithography company,
+# for Abstract State Machine Language) is on not-this-phrase.json and never counts. The judge passes what the
+# article and tag judges pass: the answer's own, and a parent's when the phrase is the entry's name (`passes`).
+MENTIONS = {"strong": 99, "some": 18}
+NOT_PHRASES = HERE / "not-this-phrase.json"
 # Evidence this strong lifts an answer Jev puts below the head into Null pointer exception (clicks or stars alone;
 # Stack Exchange only with some clicks or stars too): what a typical Null pointer exception answer has. Never into
 # Off-by-one, which stays Jev's call.
@@ -153,6 +166,25 @@ def not_tags() -> dict[str, dict[str, set[str]]]:
     return {cid: {n: {misses.norm(t) for t in ts} for n, ts in per.items()} for cid, per in json.loads(NOT_TAGS.read_text()).items()}
 
 
+def not_phrases() -> dict[str, dict[str, set[str]]]:
+    """Category -> answer -> Hacker News phrases that usually mean something else there (a namesake, a parent, or
+    plain speech). Written by link-judge.py --phrases --apply; a denied phrase's people count for nothing."""
+    return {cid: {n: set(ps) for n, ps in per.items()} for cid, per in json.loads(NOT_PHRASES.read_text()).items()}
+
+
+def everyday(phrase: str, words: set[str]) -> bool:
+    """A phrase made only of dictionary words, with no digit: it may be ordinary speech ("that depends")."""
+    return not re.search(r"\d", phrase) and all(w in words for w in re.findall(r"[^\W\d_]+", phrase))
+
+
+def passes(verdict: str | None, phrase: str, name: str) -> bool:
+    """The judge's verdict on a phrase lets it count: the answer's own, or a parent's when the phrase is the answer's
+    name (as for articles and tags: the people writing it know the name, and the name is the answer). The entry's
+    name only, not its other accepted names: those are loose ("git repo" for the subcommand repo, "phoronix" for
+    the Phoronix Test Suite, "iosevka" for Iosevka Term), and with them the parent's whole crowd came along."""
+    return verdict == "own" or (verdict == "parent" and misses.norm(phrase) == misses.norm(name))
+
+
 class Evidence:
     def __init__(self, ids: list[str]) -> None:
         import common  # noqa: E402  # pyright: ignore[reportMissingImports]  (scripts/sources/common.py)
@@ -163,6 +195,12 @@ class Evidence:
         self.prompt_link: dict[str, str] = {}
         self.denied = pipeline.not_articles()
         self.denied_tags = not_tags()
+        self.denied_phrases = not_phrases()
+        # A category recency.py never measured from the local copy has no file: no mentions, as it has no rises.
+        runs = REPO / "scripts" / "bank" / "runs"
+        self.mentions = {cid: json.loads(f.read_text())["people"] for cid in ids if (f := runs / cid / "hn-mentions.json").exists()}
+        self.judged_phrases = {cid: {n: (v["title"], v["verdict"]) for n, v in json.loads(f.read_text()).items()}
+                               for cid in ids if (f := runs / cid / "phrase-judge.json").exists()}
         for p in (REPO / "bank" / "links").glob("*.json"):
             d = json.loads(p.read_text())
             self.links[p.stem] = self.undenied(d.get("answers", {}), self.denied.get(p.stem, {}))
@@ -260,6 +298,18 @@ class Evidence:
         return {misses.norm(n) for n in names if not (" " not in n and n.lower() in self.dict_words)
                 and (se_short or len(misses.norm(n)) > 3)}
 
+    def said(self, cid: str, name: str) -> tuple[str | None, int, bool]:
+        """The answer's Hacker News phrase, the people who wrote it, and whether they count (see MENTIONS)."""
+        phrase, people = self.mentions.get(cid, {}).get(name, (None, 0))
+        if phrase is None:
+            return None, 0, False
+        if phrase in self.denied_phrases.get(cid, {}).get(name, ()):
+            return phrase, people, False
+        if not everyday(phrase, self.dict_words):
+            return phrase, people, True
+        asked, verdict = self.judged_phrases.get(cid, {}).get(name, (None, None))
+        return phrase, people, asked == phrase and passes(verdict, phrase, name)
+
     def of(self, cid: str, prompt: str, a: dict) -> dict:
         url = self.links.get(cid, {}).get(a["name"])
         found = self.found.get(cid, {}).get(a["name"])
@@ -285,11 +335,22 @@ class Evidence:
         # So is a section link ("Bluetooth#L2CAP": the readers came for Bluetooth).
         shared = t is not None and (bool(url and "#" in url) or
                                     sum(1 for u in self.links.get(cid, {}).values() if self.title(u) == t) > 1)
+        phrase, said, counts = self.said(cid, a["name"])
         return {"clicks": self.clicks.get(t, 0) if t and not shared else 0, "wiki": t, "bare": bare, "se": se, "tags": tags, "families": fam,
-                "stars": stars, "repo": repo}
+                "stars": stars, "repo": repo, "people": said if counts else 0, "phrase": phrase, "said": said}
 
 
 def evidence_level(e: dict) -> str:
+    """The level of an answer's evidence. Hacker News people raise it to some or strong, never to a lift."""
+    level = level_without_mentions(e)
+    if level in ("none", "some") and e["people"] >= MENTIONS["strong"]:
+        return "strong"
+    if level == "none" and e["people"] >= MENTIONS["some"]:
+        return "some"
+    return level
+
+
+def level_without_mentions(e: dict) -> str:
     # A tag can be a namesake ("gui", "svn", "Apollo"), so Stack Exchange lifts only with clicks or stars behind it.
     clicks = 0 if e["bare"] else e["clicks"]
     if clicks >= LIFT["clicks"] or e["stars"] >= LIFT["stars"] or (
@@ -396,7 +457,7 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
     lines = [f"# Scoring: {cid} ({prompt})", "",
              f"{n} answers (Bit Flip and Works on my machine left out); {sum(r['routed'] for r in rows)} routed to Haiku "
              f"(Jev confidence < {ROUTE_BELOW}). Head: familiarity >= {HEAD}. Tail by evidence: strong {STRONG}, some "
-             f"{SOME} (clicks/month, Stack Exchange questions, distro families).", "",
+             f"{SOME} (clicks/month, Stack Exchange questions, distro families); Hacker News people {MENTIONS}.", "",
              "| tier | new | bank today | of the new, confirmed lines that disagree |", "|---|---|---|---|"]
     for t in TIERS:
         g = [r for r in rows if r["tier"] == t]
@@ -405,7 +466,7 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
     same = sum(r["tier"] == r["bank"] for r in rows)
     lines += ["", f"Same tier as today: {same}/{n} ({same / n:.0%}).", ""]
     fmt = lambda r: (f"{r['name']} {r['fam']:.1f}{'*' if r['routed'] else ''}"  # noqa: E731
-                     f" [{r['ev']['clicks']}c {r['ev']['se']}q {r['ev']['families']}f {r['ev']['stars']}s]"
+                     f" [{r['ev']['clicks']}c {r['ev']['se']}q {r['ev']['families']}f {r['ev']['stars']}s {r['ev']['people']}p]"
                      f"{'^' if r['level'] == 'lift' and r['fam'] < HEAD['npe'] else ''}")
     for t in TIERS:
         g = sorted((r for r in rows if r["tier"] == t), key=lambda r: (-r["fam"], -r["ev"]["clicks"]))
@@ -423,7 +484,7 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
         lines += ["## Confirmed lines the scores disagree with (never moved)", "",
                   *[f"- {r['name']}: {r['bank']} in the bank, scores say {r['tier']} ({fmt(r)})" for r in dis], ""]
     lines.append("`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence "
-                 f"{LIFT}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]")
+                 f"{LIFT}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]")
     return "\n".join(lines) + "\n"
 
 

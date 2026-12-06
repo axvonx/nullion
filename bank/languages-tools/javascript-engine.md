@@ -28,6 +28,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - njs | NGINX JavaScript (auto)
 - Jurassic (auto)
 - Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
+- LibJS (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
@@ -43,7 +44,6 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Nova (auto)
 - Engine262 (auto)
 - Kiesel (auto)
-- LibJS (auto)
 - JS-Interpreter (auto)
 - Hermes (auto)
 - KJS (auto)

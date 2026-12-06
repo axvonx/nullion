@@ -4,7 +4,7 @@
 
 ## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **RTX PRO Blackwell**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "rtx pro 6000": 0 in the two years to 2024-12, 252 since (195 of them in the last 12 months), by 0 people before and 159 since in 166 threads
+- **RTX PRO Blackwell**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "rtx pro 6000": 0 in the two years to 2024-12, 252 since (195 of them in the last 12 months), by 0 people before and 159 since in 166 threads
 
 ## 2. Risen, but already in the head: no lift (3)
 
@@ -14,9 +14,9 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
-- **B200** (Heisenbug today) — hn "nvidia b200": 1 in the two years to 2024-12, 52 since (36 of them in the last 12 months), by 1 people before and 39 since in 49 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **B200** (Race condition today) — hn "nvidia b200": 1 in the two years to 2024-12, 52 since (36 of them in the last 12 months), by 1 people before and 39 since in 49 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Cirrus Logic GD5446** (Heisenbug today) — hn "cirrus logic": 4 in the two years to 2024-12, 20 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Multi-Color Graphics Array** (Heisenbug today) — hn "mcga": 12 in the two years to 2024-12, 26 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Multi-Color Graphics Array** (Race condition today) — hn "mcga": 12 in the two years to 2024-12, 26 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **RIVA 128** (Race condition today) — hn "riva 128": 10 in the two years to 2024-12, 31 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)

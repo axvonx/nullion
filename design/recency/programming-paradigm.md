@@ -13,8 +13,8 @@
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
+- **functional reactive programming** (Race condition today) — wiki Functional_reactive_programming: 3,629 -> 757 readers a month
 - **symbolic programming** (Heisenbug today) — wiki Symbolic_programming: 801 -> 227 readers a month
-- **functional reactive programming** (Heisenbug today) — wiki Functional_reactive_programming: 3,629 -> 757 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

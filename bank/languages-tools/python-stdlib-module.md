@@ -169,6 +169,7 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - pstats (auto)
 - sched (auto)
 - imghdr (auto)
+- weakref (auto)
 
 ## Heisenbug
 - annotationlib (auto)
@@ -188,7 +189,6 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - collections.abc (auto)
 - textwrap (auto)
 - tomllib (auto)
-- weakref (auto)
 - resource (auto)
 - dis (auto)
 - code (auto)

@@ -1,0 +1,119 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Cray floating point": [
+   "cray floating-point",
+   1
+  ],
+  "FP8": [
+   "8-bit floating point",
+   9
+  ],
+  "FP8 E4M3": [
+   "e4m3",
+   10
+  ],
+  "FP8 E5M2": [
+   "e5m2",
+   4
+  ],
+  "IBM HFP": [
+   "hexadecimal floating point",
+   2
+  ],
+  "Intel 8087 80-bit extended": [
+   "80-bit extended precision",
+   7
+  ],
+  "MIL-STD-1750A floating point": [
+   "mil-std-1750a",
+   2
+  ],
+  "MXFP4": [
+   "mxfp4",
+   143
+  ],
+  "MXFP6": [
+   "mxfp6",
+   4
+  ],
+  "MXFP8": [
+   "mxfp8",
+   26
+  ],
+  "NVFP4": [
+   "nvfp4",
+   224
+  ],
+  "TF32": [
+   "tf32",
+   6
+  ],
+  "Type III unum": [
+   "type iii unum",
+   1
+  ],
+  "bfloat16": [
+   "bf16",
+   344
+  ],
+  "binary128": [
+   "binary128",
+   2
+  ],
+  "binary16": [
+   "fp16",
+   390
+  ],
+  "binary256": [
+   "octuple-precision",
+   1
+  ],
+  "binary32": [
+   "fp32",
+   228
+  ],
+  "binary64": [
+   "fp64",
+   148
+  ],
+  "decimal128": [
+   "decimal128",
+   5
+  ],
+  "decimal32": [
+   "decimal32",
+   4
+  ],
+  "decimal64": [
+   "decimal64",
+   6
+  ],
+  "double-double": [
+   "double-double arithmetic",
+   4
+  ],
+  "posit": [
+   "posit arithmetic",
+   4
+  ],
+  "posit16": [
+   "posit16",
+   2
+  ],
+  "posit32": [
+   "posit32",
+   1
+  ],
+  "posit64": [
+   "posit64",
+   1
+  ],
+  "unum": [
+   "unums",
+   9
+  ]
+ },
+ "since": "2024-12-01"
+}

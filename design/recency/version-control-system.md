@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **Jujutsu** (Race condition today) — hn "jujutsu + git": 156 in the two years to 2024-12, 607 since (300 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Source Depot** (Heisenbug today) — hn "source depot": 4 in the two years to 2024-12, 34 since (2 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Source Depot** (Race condition today) — hn "source depot": 4 in the two years to 2024-12, 34 since (2 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

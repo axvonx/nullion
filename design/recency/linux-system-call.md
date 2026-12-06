@@ -10,8 +10,8 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **mlock** (Heisenbug today) — hn "mlock": 43 in the two years to 2024-12, 60 since (46 of them in the last 12 months), by 36 people before and 47 since in 33 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
-- **rseq** (Heisenbug today) — hn "rseq": 16 in the two years to 2024-12, 53 since (34 of them in the last 12 months), by 14 people before and 36 since in 18 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **mlock** (Race condition today) — hn "mlock": 43 in the two years to 2024-12, 60 since (46 of them in the last 12 months), by 36 people before and 47 since in 33 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **rseq** (Race condition today) — hn "rseq": 16 in the two years to 2024-12, 53 since (34 of them in the last 12 months), by 14 people before and 36 since in 18 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 

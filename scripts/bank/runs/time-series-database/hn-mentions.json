@@ -1,0 +1,91 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Amazon Timestream": [
+   "timestream",
+   13
+  ],
+  "Azure Data Explorer": [
+   "azure data explorer",
+   3
+  ],
+  "ClickHouse": [
+   "clickhouse",
+   1164
+  ],
+  "DolphinDB": [
+   "dolphindb",
+   7
+  ],
+  "Druid": [
+   "apache druid",
+   5
+  ],
+  "Grafana Mimir": [
+   "grafana mimir",
+   6
+  ],
+  "GreptimeDB": [
+   "greptimedb",
+   17
+  ],
+  "IRONdb": [
+   "irondb",
+   1
+  ],
+  "InfluxDB": [
+   "influxdb",
+   124
+  ],
+  "KairosDB": [
+   "kairosdb",
+   2
+  ],
+  "M3DB": [
+   "m3db",
+   3
+  ],
+  "PHD Historian": [
+   "phd historian",
+   2
+  ],
+  "QuestDB": [
+   "questdb",
+   39
+  ],
+  "RRDtool": [
+   "rrdtool",
+   17
+  ],
+  "SiriDB": [
+   "siridb",
+   1
+  ],
+  "TDengine": [
+   "tdengine",
+   4
+  ],
+  "TimescaleDB": [
+   "timescaledb",
+   123
+  ],
+  "Timestream for InfluxDB": [
+   "timestream for influxdb",
+   1
+  ],
+  "TsFile": [
+   "tsfile",
+   1
+  ],
+  "VictoriaMetrics": [
+   "victoriametrics",
+   81
+  ],
+  "Wonderware Historian": [
+   "wonderware historian",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

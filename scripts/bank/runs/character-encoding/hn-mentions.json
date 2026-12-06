@@ -1,0 +1,455 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ASCII": [
+   "us-ascii",
+   20
+  ],
+  "ATASCII": [
+   "atascii",
+   4
+  ],
+  "Ascii85": [
+   "base85",
+   6
+  ],
+  "Atari ST character set": [
+   "atari st character set",
+   1
+  ],
+  "BCD": [
+   "bcdic",
+   2
+  ],
+  "Base32": [
+   "base32",
+   58
+  ],
+  "Base64": [
+   "base64",
+   990
+  ],
+  "Baudot code": [
+   "baudot",
+   25
+  ],
+  "Big5": [
+   "code page 950",
+   1
+  ],
+  "Big5-HKSCS": [
+   "hkscs",
+   1
+  ],
+  "BinHex": [
+   "binhex",
+   3
+  ],
+  "Braille ASCII": [
+   "braille ascii",
+   1
+  ],
+  "CDC display code": [
+   "cdc display code",
+   2
+  ],
+  "CESU-8": [
+   "cesu-8",
+   5
+  ],
+  "CP1006": [
+   "cp1006",
+   1
+  ],
+  "CP437": [
+   "cp437",
+   24
+  ],
+  "CP737": [
+   "cp737",
+   1
+  ],
+  "CP850": [
+   "cp850",
+   2
+  ],
+  "CP852": [
+   "ibm852",
+   1
+  ],
+  "CP855": [
+   "ibm855",
+   1
+  ],
+  "CP857": [
+   "ibm857",
+   1
+  ],
+  "CP862": [
+   "ibm862",
+   1
+  ],
+  "CP864": [
+   "ibm864",
+   1
+  ],
+  "CP866": [
+   "ibm866",
+   1
+  ],
+  "Chinese Character Code for Information Interchange": [
+   "cccii",
+   1
+  ],
+  "Code page 951": [
+   "code page 951",
+   1
+  ],
+  "DEC RADIX 50": [
+   "radix-50",
+   1
+  ],
+  "EBCDIC": [
+   "ebcdic",
+   82
+  ],
+  "EUC-CN": [
+   "gb2312",
+   5
+  ],
+  "EUC-JP": [
+   "euc-jp",
+   6
+  ],
+  "EUC-KR": [
+   "euc-kr",
+   3
+  ],
+  "Fieldata": [
+   "fieldata",
+   1
+  ],
+  "GB 18030": [
+   "gb18030",
+   5
+  ],
+  "GSM 03.38": [
+   "gsm 7-bit",
+   1
+  ],
+  "HZ": [
+   "hz-gb-2312",
+   1
+  ],
+  "IBM 1130": [
+   "ibm-1130",
+   13
+  ],
+  "IBM 1364": [
+   "ibm-1364",
+   1
+  ],
+  "IBM 1390": [
+   "ibm-1390",
+   1
+  ],
+  "IBM 1399": [
+   "ibm-1399",
+   1
+  ],
+  "IBM-933": [
+   "ibm-933",
+   1
+  ],
+  "ISO 2022": [
+   "iso 2022",
+   12
+  ],
+  "ISO 646": [
+   "iso 646",
+   4
+  ],
+  "ISO 6937": [
+   "iso 6937",
+   1
+  ],
+  "ISO 8859": [
+   "iso-8859",
+   62
+  ],
+  "ISO 8859-1": [
+   "iso-8859-1",
+   44
+  ],
+  "ISO 8859-10": [
+   "iso-8859-10",
+   1
+  ],
+  "ISO 8859-13": [
+   "iso-8859-13",
+   1
+  ],
+  "ISO 8859-14": [
+   "iso-8859-14",
+   1
+  ],
+  "ISO 8859-15": [
+   "iso-8859-15",
+   5
+  ],
+  "ISO 8859-16": [
+   "iso-8859-16",
+   1
+  ],
+  "ISO 8859-2": [
+   "iso-8859-2",
+   3
+  ],
+  "ISO 8859-3": [
+   "iso-8859-3",
+   2
+  ],
+  "ISO 8859-4": [
+   "iso-8859-4",
+   1
+  ],
+  "ISO 8859-5": [
+   "iso-8859-5",
+   1
+  ],
+  "ISO 8859-6": [
+   "iso-8859-6",
+   1
+  ],
+  "ISO 8859-7": [
+   "iso-8859-7",
+   3
+  ],
+  "ISO 8859-8": [
+   "iso-8859-8",
+   1
+  ],
+  "ISO 8859-9": [
+   "8859-9",
+   2
+  ],
+  "ISO-2022-JP": [
+   "iso-2022-jp",
+   4
+  ],
+  "ISO-2022-KR": [
+   "iso-2022-kr",
+   1
+  ],
+  "Indian Script Code for Information Interchange": [
+   "iscii",
+   1
+  ],
+  "JIS X 0201": [
+   "jis x 0201",
+   2
+  ],
+  "JIS X 0208": [
+   "jis x 0208",
+   2
+  ],
+  "JIS X 0213": [
+   "jisx0213",
+   1
+  ],
+  "Johab": [
+   "johab",
+   1
+  ],
+  "KOI-8": [
+   "koi8",
+   7
+  ],
+  "KOI8-R": [
+   "koi8-r",
+   6
+  ],
+  "KOI8-RU": [
+   "koi8-ru",
+   1
+  ],
+  "KOI8-U": [
+   "koi8-u",
+   2
+  ],
+  "Latin-Greek": [
+   "latin-greek",
+   45
+  ],
+  "Lotus Multi-Byte Character Set": [
+   "lotus multi-byte character set",
+   1
+  ],
+  "MARC-8": [
+   "marc-8",
+   1
+  ],
+  "Mac OS Roman": [
+   "macroman",
+   3
+  ],
+  "Morse code": [
+   "morse code",
+   318
+  ],
+  "MouseText": [
+   "mousetext",
+   2
+  ],
+  "PETSCII": [
+   "petscii",
+   38
+  ],
+  "Punycode": [
+   "punycode",
+   58
+  ],
+  "Shift JIS": [
+   "shift jis",
+   22
+  ],
+  "Shift JIS-2004": [
+   "shift_jis-2004",
+   1
+  ],
+  "Standard Compression Scheme for Unicode": [
+   "scsu",
+   1
+  ],
+  "TIS-620": [
+   "tis-620",
+   1
+  ],
+  "TRON": [
+   "tron code",
+   3
+  ],
+  "UCS-2": [
+   "ucs-2",
+   68
+  ],
+  "UTF-16": [
+   "utf-16",
+   272
+  ],
+  "UTF-16BE": [
+   "utf-16be",
+   13
+  ],
+  "UTF-16LE": [
+   "utf-16le",
+   11
+  ],
+  "UTF-32": [
+   "utf-32",
+   73
+  ],
+  "UTF-32BE": [
+   "utf-32be",
+   3
+  ],
+  "UTF-32LE": [
+   "utf-32le",
+   2
+  ],
+  "UTF-7": [
+   "utf-7",
+   14
+  ],
+  "UTF-8": [
+   "utf-8",
+   1113
+  ],
+  "UTF-EBCDIC": [
+   "utf-ebcdic",
+   6
+  ],
+  "UUencode": [
+   "uuencode",
+   15
+  ],
+  "Unicode": [
+   "unicode",
+   2372
+  ],
+  "Universal Coded Character Set": [
+   "iso 10646",
+   3
+  ],
+  "Windows-1250": [
+   "windows-1250",
+   3
+  ],
+  "Windows-1251": [
+   "windows-1251",
+   4
+  ],
+  "Windows-1252": [
+   "windows-1252",
+   32
+  ],
+  "Windows-1253": [
+   "windows-1253",
+   1
+  ],
+  "Windows-1254": [
+   "windows-1254",
+   1
+  ],
+  "Windows-1255": [
+   "windows-1255",
+   1
+  ],
+  "Windows-1256": [
+   "windows-1256",
+   1
+  ],
+  "Windows-1257": [
+   "windows-1257",
+   1
+  ],
+  "Windows-1258": [
+   "windows-1258",
+   1
+  ],
+  "Windows-874": [
+   "windows-874",
+   1
+  ],
+  "Xerox Character Code Standard": [
+   "xccs",
+   1
+  ],
+  "Xxencoding": [
+   "xxencoding",
+   1
+  ],
+  "YUSCII": [
+   "yuscii",
+   2
+  ],
+  "extended ASCII": [
+   "extended ascii",
+   27
+  ],
+  "percent-encoding": [
+   "url encoding",
+   37
+  ],
+  "quoted-printable": [
+   "quoted-printable",
+   13
+  ],
+  "yEnc": [
+   "yenc",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

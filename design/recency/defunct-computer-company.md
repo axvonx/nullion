@@ -19,7 +19,7 @@
 - **PortalPlayer** (Heisenbug today) — wiki PortalPlayer: 342 readers a month in 2024-11, 1,255 now (Hacker News does not agree)
 - **RCA Corporation** (Memory leak today) — wiki RCA_Corporation: no recorded readers in 2024-11 under this or a former title, 13,695 a month now (Hacker News does not agree)
 - **Redback Networks** (Heisenbug today) — wiki Redback_Networks: 218 readers a month in 2024-11, 827 now (Hacker News does not agree)
-- **Signetics** (Heisenbug today) — hn "signetics": 10 in the two years to 2024-12, 20 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Signetics** (Race condition today) — hn "signetics": 10 in the two years to 2024-12, 20 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Sperry Corporation** (Race condition today) — hn "sperry + univac": 8 in the two years to 2024-12, 21 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Tandy Corporation** (Null pointer exception today) — hn "tandy corporation": 0 in the two years to 2024-12, 20 since (1 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Tundra Semiconductor** (Heisenbug today) — wiki Tundra_Semiconductor: 76 readers a month in 2024-11, 346 now (Hacker News does not agree)

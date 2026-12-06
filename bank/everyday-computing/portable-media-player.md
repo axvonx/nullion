@@ -28,6 +28,8 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Discman | Sony Discman | Sony Multimedia CD-ROM Player | CD Walkman | Portable CD player (auto)
 - Archos | Archos AV series | Archos Generation 4 | Archos Generation 5 | Archos Generation 6 | Archos Generation 7 | Archos PMA400 (auto)
 - Sansa | SanDisk Sansa | Sansa Fuze | Sansa Fuze+ | Sansa c200 series | Sansa e200 series | SanDisk portable media players (auto)
+- Samsung Yepp | Yepp | Samsung YP-R0 | Samsung YP-R1 | Samsung YP-S3 (auto)
+- FiiO | FiiO X Series | FiiO X3 Portable Music Player (auto)
 
 ## Heisenbug
 - iPodLinux (auto)
@@ -51,9 +53,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Cowon Plenue | Cowon Z2 Plenue | Plenue (auto)
 - iRiver Clix | Clix (auto)
 - Gigabeat | Toshiba Gigabeat (auto)
-- Samsung Yepp | Yepp | Samsung YP-R0 | Samsung YP-R1 | Samsung YP-S3 (auto)
 - RCA Lyra | Lyra (auto)
-- FiiO | FiiO X Series | FiiO X3 Portable Music Player (auto)
 - HiBy | HiBy Music (auto)
 - Philips GoGear | GoGear (auto)
 - Portable Media Center | Windows Portable Media Center (auto)

@@ -1,0 +1,479 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "3DMark": [
+   "3dmark",
+   17
+  ],
+  "ARC-AGI": [
+   "arc-agi",
+   633
+  ],
+  "AnTuTu": [
+   "antutu",
+   6
+  ],
+  "ApacheBench": [
+   "apache bench",
+   4
+  ],
+  "BABILong": [
+   "babilong",
+   5
+  ],
+  "BIG-Bench Hard": [
+   "big-bench hard",
+   3
+  ],
+  "BIG-bench": [
+   "big-bench",
+   13
+  ],
+  "Benchmark.js": [
+   "benchmark.js",
+   6
+  ],
+  "BenchmarkDotNet": [
+   "benchmarkdotnet",
+   13
+  ],
+  "Bonnie++": [
+   "bonnie++",
+   2
+  ],
+  "C-Eval": [
+   "c-eval",
+   5
+  ],
+  "CMMLU": [
+   "cmmlu",
+   3
+  ],
+  "CRUXEval": [
+   "cruxeval",
+   1
+  ],
+  "Cinebench": [
+   "cinebench",
+   39
+  ],
+  "CodeXGLUE": [
+   "codexglue",
+   2
+  ],
+  "CoreMark": [
+   "coremark",
+   13
+  ],
+  "CrystalDiskMark": [
+   "crystaldiskmark",
+   5
+  ],
+  "DAWNBench": [
+   "dawnbench",
+   1
+  ],
+  "DaCapo": [
+   "dacapo",
+   1
+  ],
+  "EEMBC": [
+   "eembc",
+   2
+  ],
+  "EQ-Bench": [
+   "eqbench",
+   33
+  ],
+  "FFSB": [
+   "ffsb",
+   1
+  ],
+  "Fhourstones": [
+   "fhourstones",
+   1
+  ],
+  "GFXBench": [
+   "gfxbench",
+   1
+  ],
+  "GPQA": [
+   "gpqa",
+   104
+  ],
+  "Geekbench": [
+   "geekbench",
+   265
+  ],
+  "Geekbench AI": [
+   "geekbench ai",
+   2
+  ],
+  "Google Benchmark": [
+   "google benchmark",
+   11
+  ],
+  "Graph500": [
+   "graph500",
+   5
+  ],
+  "HPCG": [
+   "hpcg",
+   3
+  ],
+  "HPL": [
+   "high-performance linpack",
+   1
+  ],
+  "HammerDB": [
+   "hammerdb",
+   5
+  ],
+  "HellaSwag": [
+   "hellaswag",
+   14
+  ],
+  "HumanEval": [
+   "humaneval",
+   48
+  ],
+  "Humanity's Last Exam": [
+   "humanity's last exam",
+   118
+  ],
+  "IFEval": [
+   "ifeval",
+   17
+  ],
+  "IOzone": [
+   "iozone",
+   1
+  ],
+  "ImageNet Large Scale Visual Recognition Challenge": [
+   "imagenet large scale visual recognition challenge",
+   3
+  ],
+  "Iometer": [
+   "iometer",
+   1
+  ],
+  "JMH": [
+   "java microbenchmark harness",
+   2
+  ],
+  "JMeter": [
+   "jmeter",
+   30
+  ],
+  "JSONSchemaBench": [
+   "jsonschemabench",
+   3
+  ],
+  "JetStream": [
+   "jetstream 2",
+   1
+  ],
+  "LINPACK": [
+   "linpack",
+   30
+  ],
+  "LegalBench": [
+   "legalbench",
+   1
+  ],
+  "Livermore loops": [
+   "livermore loops",
+   1
+  ],
+  "Locust": [
+   "locust.io",
+   3
+  ],
+  "LongBench": [
+   "longbench",
+   6
+  ],
+  "MBPP": [
+   "mbpp",
+   8
+  ],
+  "MLPerf": [
+   "mlperf",
+   25
+  ],
+  "MMLU": [
+   "mmlu",
+   141
+  ],
+  "MMLU-Pro": [
+   "mmlu-pro",
+   33
+  ],
+  "MMLU-Redux": [
+   "mmlu-redux",
+   3
+  ],
+  "MMMU": [
+   "mmmu",
+   19
+  ],
+  "MemTest86": [
+   "memtest86",
+   36
+  ],
+  "NAS Parallel Benchmarks": [
+   "nas parallel benchmarks",
+   2
+  ],
+  "NBench": [
+   "nbench",
+   1
+  ],
+  "PCMark": [
+   "pcmark",
+   1
+  ],
+  "PassMark": [
+   "passmark",
+   60
+  ],
+  "PerfKitBenchmarker": [
+   "perfkitbenchmarker",
+   1
+  ],
+  "Phoronix Test Suite": [
+   "phoronix",
+   768
+  ],
+  "Prime95": [
+   "prime95",
+   14
+  ],
+  "Putnam-AXIOM": [
+   "putnam-axiom",
+   3
+  ],
+  "QASMBench": [
+   "qasmbench",
+   1
+  ],
+  "Rodinia": [
+   "rodinia",
+   3
+  ],
+  "SIPp": [
+   "sipp",
+   12
+  ],
+  "SMHasher": [
+   "smhasher",
+   15
+  ],
+  "SPEC CPU": [
+   "specint",
+   18
+  ],
+  "SPECpower": [
+   "specpower",
+   1
+  ],
+  "SPECviewperf": [
+   "specviewperf",
+   1
+  ],
+  "STREAM": [
+   "stream benchmark",
+   1
+  ],
+  "Speedometer": [
+   "speedometer 3",
+   13
+  ],
+  "SunSpider": [
+   "sunspider",
+   2
+  ],
+  "Super PI": [
+   "super pi",
+   1
+  ],
+  "SuperGLUE": [
+   "superglue",
+   60
+  ],
+  "Sysbench": [
+   "sysbench",
+   16
+  ],
+  "TPC-C": [
+   "tpc-c",
+   16
+  ],
+  "TPC-DS": [
+   "tpc-ds",
+   17
+  ],
+  "TPC-E": [
+   "tpc-e",
+   2
+  ],
+  "TPC-H": [
+   "tpc-h",
+   47
+  ],
+  "The Computer Language Benchmarks Game": [
+   "benchmarks game",
+   26
+  ],
+  "TruthfulQA": [
+   "truthfulqa",
+   17
+  ],
+  "Tsung": [
+   "tsung",
+   7
+  ],
+  "Unigine Heaven": [
+   "unigine heaven",
+   1
+  ],
+  "Unigine Superposition": [
+   "unigine superposition",
+   1
+  ],
+  "UnixBench": [
+   "unixbench",
+   1
+  ],
+  "UserBenchmark": [
+   "userbenchmark",
+   10
+  ],
+  "Webbench": [
+   "webbench",
+   4
+  ],
+  "YCSB": [
+   "ycsb",
+   4
+  ],
+  "asv": [
+   "airspeed velocity",
+   9
+  ],
+  "benchmark-ips": [
+   "benchmark/ips",
+   1
+  ],
+  "benchmark-memory": [
+   "benchmark-memory",
+   3
+  ],
+  "criterion": [
+   "criterion.rs",
+   1
+  ],
+  "dbench": [
+   "dbench",
+   1
+  ],
+  "ddosify": [
+   "ddosify",
+   1
+  ],
+  "derailed benchmarks": [
+   "derailed_benchmarks",
+   1
+  ],
+  "fio": [
+   "flexible i/o tester",
+   1
+  ],
+  "glmark2": [
+   "glmark2",
+   2
+  ],
+  "hackbench": [
+   "hackbench",
+   1
+  ],
+  "ioping": [
+   "ioping",
+   1
+  ],
+  "iorate": [
+   "iorate",
+   4
+  ],
+  "iperf": [
+   "iperf",
+   42
+  ],
+  "lmbench": [
+   "lmbench",
+   1
+  ],
+  "lzbench": [
+   "lzbench",
+   7
+  ],
+  "memtier_benchmark": [
+   "memtier",
+   4
+  ],
+  "netperf": [
+   "netperf",
+   3
+  ],
+  "pgbench": [
+   "pgbench",
+   12
+  ],
+  "pmbw": [
+   "pmbw",
+   1
+  ],
+  "pytest-benchmark": [
+   "pytest-benchmark",
+   2
+  ],
+  "railsbench": [
+   "railsbench",
+   2
+  ],
+  "redis-benchmark": [
+   "redis-benchmark",
+   9
+  ],
+  "shellbench": [
+   "shellbench",
+   1
+  ],
+  "speedtest-cli": [
+   "speedtest-cli",
+   1
+  ],
+  "stress-ng": [
+   "stress-ng",
+   11
+  ],
+  "stressapptest": [
+   "stressapptest",
+   2
+  ],
+  "typometer": [
+   "typometer",
+   5
+  ],
+  "wrk": [
+   "wrk2",
+   3
+  ],
+  "y-cruncher": [
+   "y-cruncher",
+   10
+  ]
+ },
+ "since": "2024-12-01"
+}

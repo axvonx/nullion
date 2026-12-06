@@ -54,6 +54,11 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
 - Deep Deterministic Policy Gradient | DDPG (auto)
 - temporal difference learning (auto)
+- imitation learning (auto)
+- neuroevolution (auto)
+- NNUE | efficiently updatable neural network (auto)
+- evolution strategies (auto)
+- MuZero (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -71,7 +76,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Lazy Theta* (auto)
 - drama manager (auto)
 - 0x88 board representation | 0x88 (auto)
-- imitation learning (auto)
 - expectiminimax | expectiminimax algorithm (auto)
 - quiescence search (auto)
 - principal variation search | PVS | NegaScout (auto)
@@ -79,7 +83,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - rapidly exploring random tree | RRT (auto)
 - contraction hierarchies (auto)
 - blackboard architecture | blackboard system (auto)
-- neuroevolution (auto)
 - any-angle path planning (auto)
 - move ordering (auto)
 - transposition table (auto)
@@ -89,7 +92,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - null-move heuristic | null-move pruning (auto)
 - late move reductions | LMR (auto)
 - aspiration window | aspiration search (auto)
-- NNUE | efficiently updatable neural network (auto)
 - Zobrist hashing | Zobrist keys (auto)
 - potential fields (auto)
 - utility curves (auto)
@@ -97,7 +99,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Unity ML-Agents | ML-Agents (auto)
 - counterfactual regret minimisation | CFR (auto)
 - Bayesian opponent modelling (auto)
-- evolution strategies (auto)
 - hierarchical reinforcement learning | HRL (auto)
 - SARSA | State-Action-Reward-State-Action (auto)
 - upper confidence bounds for trees | UCT | Upper Confidence Bound applied to Trees (auto)
@@ -106,7 +107,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - behavior selection algorithm | behaviour selection algorithm (auto)
 - Radiant AI (auto)
 - Nash equilibrium solver (auto)
-- MuZero (auto)
 
 ## Bit Flip
 - proof-number search | PNS

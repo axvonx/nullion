@@ -63,6 +63,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - bibtex-tidy (auto)
 - treefmt (auto)
 - sqruff (auto)
+- jq (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -160,7 +161,6 @@ id: code-formatter · domain: languages-tools · status: approved
 - gnatpp (auto)
 - hackfmt (auto)
 - JuliaFormatter (auto)
-- jq (auto)
 - txtpbfmt (auto)
 
 ## Bit Flip

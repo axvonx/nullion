@@ -2,7 +2,7 @@
 
 222 categories, 35298 answers, each compared with itself two years ago (2024-12 against now). Nothing here edits the bank. The rule is in `scripts/bank/recency.py`'s docstring.
 
-- Confirmed rises that lift a scored tail tier by one: 59 (3 are `(auto)` lines `score.py --recency --apply` would move), out of 29263 `(auto)` tail lines.
+- Confirmed rises that lift a scored tail tier by one: 59 (0 are `(auto)` lines `score.py --recency --apply` would move), out of 29245 `(auto)` tail lines.
 - Risen but already in the head: 46. One signal only (not acted on): 660. Fallen (report only): 609.
 - Tides, 2024-12 to now (median over answers each source saw then): Wikipedia x0.59, Hacker News x0.84. Hacker News counted in: local copy of Hacker News, indexed 2026-12-05.
 - Articles to check: 24. Answers no query finds: 262.
@@ -72,10 +72,10 @@
 | it-outage | 76 | 29 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | keyboard-layout | 57 | 51 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | media-player | 144 | 121 | 0 | 0 | 0 | 2 | 4 | 0 | 0 |
-| mobile-operating-system | 75 | 65 | 1 | 0 | 0 | 8 | 1 | 0 | 1 |
+| mobile-operating-system | 75 | 64 | 1 | 0 | 0 | 8 | 1 | 0 | 1 |
 | removable-storage | 89 | 72 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | search-engine | 121 | 106 | 0 | 0 | 0 | 7 | 9 | 0 | 0 |
-| social-network | 205 | 159 | 2 | 0 | 2 | 4 | 20 | 0 | 1 |
+| social-network | 205 | 158 | 2 | 0 | 2 | 4 | 20 | 0 | 1 |
 | software-failure | 51 | 18 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | spreadsheet-function | 168 | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | timekeeping-bug | 14 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -92,7 +92,7 @@
 | bluetooth-profile | 55 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | bootloader | 63 | 53 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
 | bus-standard | 82 | 57 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| computing-benchmark | 233 | 165 | 3 | 0 | 0 | 8 | 10 | 0 | 1 |
+| computing-benchmark | 233 | 163 | 3 | 0 | 0 | 8 | 10 | 0 | 1 |
 | cpu-side-channel-attack | 68 | 58 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | cpu-socket | 77 | 59 | 0 | 0 | 0 | 1 | 3 | 1 | 0 |
 | cryptographic-attack | 109 | 76 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -103,7 +103,7 @@
 | elliptic-curve | 67 | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | error-code | 89 | 74 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | exploit-mitigation | 61 | 40 | 0 | 0 | 0 | 6 | 0 | 0 | 1 |
-| floating-point-format | 58 | 55 | 2 | 0 | 0 | 3 | 0 | 0 | 0 |
+| floating-point-format | 58 | 53 | 2 | 0 | 0 | 3 | 0 | 0 | 0 |
 | fuzzer | 76 | 61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | gpu-microarchitecture | 71 | 49 | 1 | 0 | 0 | 3 | 2 | 0 | 0 |
 | hardware-description-language | 59 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -112,7 +112,7 @@
 | home-computer-1980s | 70 | 46 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | hypervisor | 59 | 45 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
 | instruction-set-architecture | 127 | 113 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| intel-microarchitecture | 64 | 39 | 1 | 0 | 0 | 2 | 4 | 0 | 2 |
+| intel-microarchitecture | 64 | 38 | 1 | 0 | 0 | 2 | 4 | 0 | 2 |
 | lgbtq-person-in-computing | 17 | 13 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | malware-family | 725 | 653 | 0 | 0 | 0 | 10 | 5 | 1 | 0 |
 | memory-technology | 44 | 15 | 0 | 0 | 3 | 1 | 1 | 0 | 0 |
@@ -131,7 +131,7 @@
 | x86-cpu-feature-flag | 84 | 46 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | x86-instruction | 1043 | 1003 | 0 | 0 | 0 | 7 | 3 | 0 | 1 |
 | architectural-pattern | 68 | 27 | 0 | 0 | 0 | 1 | 5 | 0 | 0 |
-| bug | 118 | 63 | 2 | 1 | 1 | 5 | 2 | 0 | 0 |
+| bug | 118 | 62 | 2 | 0 | 1 | 5 | 2 | 0 | 0 |
 | bug-tracker | 60 | 43 | 0 | 0 | 0 | 4 | 1 | 0 | 0 |
 | build-tool | 78 | 57 | 0 | 0 | 0 | 2 | 3 | 0 | 2 |
 | ci-service | 60 | 40 | 0 | 0 | 0 | 3 | 1 | 0 | 0 |
@@ -148,9 +148,9 @@
 | domain-specific-language | 353 | 297 | 1 | 0 | 1 | 11 | 14 | 0 | 0 |
 | frontend-ui-library | 76 | 56 | 0 | 0 | 0 | 2 | 10 | 0 | 0 |
 | garbage-collection-algorithm | 42 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| git-hosting-service | 57 | 47 | 2 | 0 | 0 | 2 | 2 | 0 | 0 |
+| git-hosting-service | 57 | 46 | 2 | 0 | 0 | 2 | 2 | 0 | 0 |
 | git-subcommand | 157 | 123 | 1 | 0 | 0 | 11 | 1 | 0 | 0 |
-| ide | 70 | 52 | 1 | 0 | 0 | 1 | 8 | 0 | 0 |
+| ide | 70 | 51 | 1 | 0 | 0 | 1 | 8 | 0 | 0 |
 | javascript-engine | 43 | 40 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | language-feature | 57 | 8 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 | logging-library | 72 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
@@ -163,7 +163,7 @@
 | programming-paradigm | 84 | 66 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | python-stdlib-module | 319 | 204 | 0 | 0 | 0 | 5 | 3 | 0 | 10 |
 | refactoring | 75 | 25 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| rust-crate | 878 | 670 | 1 | 0 | 0 | 24 | 1 | 0 | 3 |
+| rust-crate | 878 | 669 | 1 | 0 | 0 | 24 | 1 | 0 | 3 |
 | software-license | 500 | 474 | 0 | 0 | 0 | 7 | 3 | 0 | 2 |
 | software-metric | 78 | 36 | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
 | state-management-library | 59 | 46 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
@@ -173,7 +173,7 @@
 | terminal-emulator | 75 | 46 | 0 | 0 | 2 | 5 | 0 | 0 | 0 |
 | test-framework | 77 | 51 | 0 | 0 | 0 | 3 | 3 | 0 | 0 |
 | testing-technique | 112 | 43 | 0 | 0 | 2 | 7 | 14 | 0 | 0 |
-| text-editor | 202 | 175 | 1 | 1 | 1 | 2 | 7 | 0 | 6 |
+| text-editor | 202 | 174 | 1 | 0 | 1 | 2 | 7 | 0 | 6 |
 | version-control-system | 56 | 52 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | web-framework | 129 | 100 | 0 | 0 | 0 | 2 | 11 | 0 | 0 |
 | web-server | 89 | 78 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
@@ -199,8 +199,8 @@
 | memory-allocator | 53 | 33 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
 | memory-consistency-model | 59 | 44 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | monitoring-system | 66 | 31 | 0 | 0 | 0 | 3 | 4 | 0 | 0 |
-| network-protocol | 574 | 502 | 2 | 1 | 0 | 9 | 20 | 0 | 0 |
-| operating-system | 2178 | 2052 | 14 | 0 | 3 | 59 | 36 | 3 | 12 |
+| network-protocol | 574 | 501 | 2 | 0 | 0 | 9 | 20 | 0 | 0 |
+| operating-system | 2178 | 2051 | 14 | 0 | 3 | 59 | 36 | 3 | 12 |
 | routing-protocol | 74 | 68 | 0 | 0 | 0 | 1 | 6 | 0 | 1 |
 | scheduling-algorithm | 128 | 102 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | socket-address-family | 61 | 58 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -216,7 +216,7 @@
 | named-graph | 375 | 304 | 0 | 0 | 0 | 5 | 9 | 1 | 0 |
 | character-encoding | 422 | 405 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
 | copy-protection | 89 | 69 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| map-software | 316 | 286 | 4 | 0 | 0 | 7 | 6 | 0 | 0 |
+| map-software | 316 | 284 | 4 | 0 | 0 | 7 | 6 | 0 | 0 |
 | music-software | 186 | 178 | 2 | 0 | 0 | 2 | 2 | 0 | 0 |
 | payment-system | 404 | 367 | 3 | 0 | 0 | 13 | 18 | 1 | 0 |
 | portable-media-player | 45 | 35 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -224,9 +224,9 @@
 | wiki | 97 | 78 | 0 | 0 | 0 | 3 | 4 | 0 | 0 |
 | xr-headset | 49 | 30 | 2 | 0 | 1 | 2 | 9 | 0 | 0 |
 | classic-ai-program | 173 | 154 | 0 | 0 | 0 | 9 | 5 | 0 | 0 |
-| graphics-card | 237 | 193 | 1 | 0 | 3 | 4 | 2 | 0 | 0 |
+| graphics-card | 237 | 192 | 1 | 0 | 3 | 4 | 2 | 0 | 0 |
 | sigint-codename | 95 | 82 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| system-on-chip | 539 | 445 | 2 | 0 | 0 | 9 | 11 | 0 | 0 |
+| system-on-chip | 539 | 444 | 2 | 0 | 0 | 9 | 11 | 0 | 0 |
 | cms | 156 | 136 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
 | language-designer | 138 | 94 | 0 | 0 | 0 | 6 | 3 | 0 | 0 |
 | process-vm | 79 | 62 | 0 | 0 | 0 | 5 | 1 | 0 | 0 |
@@ -244,11 +244,11 @@
 
 ### mobile-operating-system
 
-- **/e/**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "/e/os": 235 in the two years to 2024-12, 528 since (353 of them in the last 12 months), by 122 people before and 239 since in 199 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
+- **/e/**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "/e/os": 235 in the two years to 2024-12, 528 since (353 of them in the last 12 months), by 122 people before and 239 since in 199 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
 
 ### social-network
 
-- **Moltbook**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "moltbook": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads
+- **Moltbook**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "moltbook": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads
 - **Xiaohongshu**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "xiaohongshu": 26 in the two years to 2024-12, 123 since (25 of them in the last 12 months), by 24 people before and 107 since in 74 threads
 
 ### web-browser
@@ -262,14 +262,14 @@
 
 ### computing-benchmark
 
-- **ARC-AGI**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "arc-agi": 77 in the two years to 2024-12, 1,059 since (623 of them in the last 12 months), by 59 people before and 633 since in 428 threads
-- **GPQA**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "gpqa": 21 in the two years to 2024-12, 131 since (72 of them in the last 12 months), by 17 people before and 104 since in 105 threads
+- **ARC-AGI**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "arc-agi": 77 in the two years to 2024-12, 1,059 since (623 of them in the last 12 months), by 59 people before and 633 since in 428 threads
+- **GPQA**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "gpqa": 21 in the two years to 2024-12, 131 since (72 of them in the last 12 months), by 17 people before and 104 since in 105 threads
 - **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 90 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
 
 ### floating-point-format
 
-- **MXFP4**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 143 since in 122 threads
-- **NVFP4**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "nvfp4": 0 in the two years to 2024-12, 371 since (340 of them in the last 12 months), by 0 people before and 224 since in 226 threads
+- **MXFP4**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 143 since in 122 threads
+- **NVFP4**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "nvfp4": 0 in the two years to 2024-12, 371 since (340 of them in the last 12 months), by 0 people before and 224 since in 226 threads
 
 ### gpu-microarchitecture
 
@@ -277,7 +277,7 @@
 
 ### intel-microarchitecture
 
-- **Panther Lake**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "panther lake": 22 in the two years to 2024-12, 278 since (218 of them in the last 12 months), by 10 people before and 130 since in 172 threads
+- **Panther Lake**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "panther lake": 22 in the two years to 2024-12, 278 since (218 of them in the last 12 months), by 10 people before and 130 since in 172 threads
 
 ### turing-award-winner
 
@@ -285,8 +285,8 @@
 
 ### bug
 
-- **Insecure direct object reference**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "idor": 18 in the two years to 2024-12, 59 since (37 of them in the last 12 months), by 17 people before and 52 since in 50 threads
-- **Server-side request forgery**: scored Race condition -> Memory leak; already there in the bank: no move — hn "ssrf": 53 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 41 people before and 135 since in 131 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now
+- **Insecure direct object reference**: scored Race condition -> Memory leak; already there in the bank: no move — hn "idor": 18 in the two years to 2024-12, 59 since (37 of them in the last 12 months), by 17 people before and 52 since in 50 threads
+- **Server-side request forgery**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ssrf": 53 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 41 people before and 135 since in 131 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now
 
 ### domain-specific-language
 
@@ -294,7 +294,7 @@
 
 ### git-hosting-service
 
-- **Codeberg**: scored Race condition -> Memory leak; already there in the bank: no move — hn "codeberg": 913 in the two years to 2024-12, 3,524 since (2,680 of them in the last 12 months), by 547 people before and 1,879 since in 1,635 threads; wiki Codeberg: 1,549 readers a month in 2024-11, 3,237 now
+- **Codeberg**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "codeberg": 913 in the two years to 2024-12, 3,524 since (2,680 of them in the last 12 months), by 547 people before and 1,879 since in 1,635 threads; wiki Codeberg: 1,549 readers a month in 2024-11, 3,237 now
 - **Forgejo**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "forgejo": 361 in the two years to 2024-12, 1,830 since (1,342 of them in the last 12 months), by 220 people before and 1,047 since in 591 threads; wiki Forgejo: no recorded readers in 2024-11 under this or a former title, 5,379 a month now
 
 ### git-subcommand
@@ -303,7 +303,7 @@
 
 ### ide
 
-- **Cursor**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "cursor ai": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads
+- **Cursor**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "cursor ai": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads
 
 ### programming-language
 
@@ -311,45 +311,45 @@
 
 ### rust-crate
 
-- **ratatui**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "ratatui": 97 in the two years to 2024-12, 317 since (221 of them in the last 12 months), by 57 people before and 221 since in 204 threads
+- **ratatui**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ratatui": 97 in the two years to 2024-12, 317 since (221 of them in the last 12 months), by 57 people before and 221 since in 204 threads
 
 ### text-editor
 
-- **MS-DOS Editor**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "microsoft-edit": 10 in the two years to 2024-12, 64 since (28 of them in the last 12 months), by 10 people before and 55 since in 40 threads
+- **MS-DOS Editor**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "microsoft-edit": 10 in the two years to 2024-12, 64 since (28 of them in the last 12 months), by 10 people before and 55 since in 40 threads
 
 ### network-protocol
 
-- **Registration Data Access Protocol**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "rdap": 30 in the two years to 2024-12, 140 since (49 of them in the last 12 months), by 19 people before and 110 since in 64 threads
-- **VXLAN**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "vxlan": 55 in the two years to 2024-12, 71 since (55 of them in the last 12 months), by 45 people before and 58 since in 36 threads; wiki VXLAN: no recorded readers in 2024-11 under this or a former title, 2,322 a month now
+- **Registration Data Access Protocol**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "rdap": 30 in the two years to 2024-12, 140 since (49 of them in the last 12 months), by 19 people before and 110 since in 64 threads
+- **VXLAN**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vxlan": 55 in the two years to 2024-12, 71 since (55 of them in the last 12 months), by 45 people before and 58 since in 36 threads; wiki VXLAN: no recorded readers in 2024-11 under this or a former title, 2,322 a month now
 
 ### operating-system
 
 - **Android 16**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "android 16": 5 in the two years to 2024-12, 350 since (157 of them in the last 12 months), by 5 people before and 241 since in 228 threads
 - **Android XR**: scored Race condition -> Memory leak; already there in the bank: no move — hn "android xr": 7 in the two years to 2024-12, 73 since (13 of them in the last 12 months), by 7 people before and 59 since in 38 threads; wiki Android_XR: no recorded readers in 2024-11 under this or a former title, 1,942 a month now
-- **AnduinOS**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "anduinos": 0 in the two years to 2024-12, 23 since (3 of them in the last 12 months), by 0 people before and 19 since in 11 threads; wiki AnduinOS: no recorded readers in 2024-11 under this or a former title, 539 a month now
+- **AnduinOS**: scored Race condition -> Memory leak; already there in the bank: no move — hn "anduinos": 0 in the two years to 2024-12, 23 since (3 of them in the last 12 months), by 0 people before and 19 since in 11 threads; wiki AnduinOS: no recorded readers in 2024-11 under this or a former title, 539 a month now
 - **Azure Linux**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "azure linux": 35 in the two years to 2024-12, 80 since (64 of them in the last 12 months), by 33 people before and 61 since in 43 threads
 - **CachyOS**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "cachyos": 61 in the two years to 2024-12, 741 since (507 of them in the last 12 months), by 33 people before and 420 since in 358 threads; wiki CachyOS: no recorded readers in 2024-11 under this or a former title, 11,004 a month now
-- **Debian Trixie**: scored Race condition -> Memory leak; already there in the bank: no move — hn "debian 13": 19 in the two years to 2024-12, 279 since (151 of them in the last 12 months), by 19 people before and 225 since in 208 threads
+- **Debian Trixie**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "debian 13": 19 in the two years to 2024-12, 279 since (151 of them in the last 12 months), by 19 people before and 225 since in 208 threads
 - **Googlebook OS**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "googlebook": 1 in the two years to 2024-12, 166 since (165 of them in the last 12 months), by 1 people before and 141 since in 56 threads; wiki Googlebook_OS: no recorded readers in 2024-11 under this or a former title, 25,479 a month now
 - **iPadOS 26**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ipados 26": 0 in the two years to 2024-12, 127 since (48 of them in the last 12 months), by 0 people before and 105 since in 108 threads; wiki IPadOS_26: no recorded readers in 2024-11 under this or a former title, 7,234 a month now
 - **iPadOS 27**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ipados 27": 0 in the two years to 2024-12, 42 since (42 of them in the last 12 months), by 0 people before and 37 since in 21 threads; wiki IPadOS_27: no recorded readers in 2024-11 under this or a former title, 14,444 a month now
-- **KDE Linux**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "kde linux": 14 in the two years to 2024-12, 101 since (42 of them in the last 12 months), by 13 people before and 85 since in 54 threads; wiki KDE_Linux: no recorded readers in 2024-11 under this or a former title, 905 a month now
+- **KDE Linux**: scored Race condition -> Memory leak; already there in the bank: no move — hn "kde linux": 14 in the two years to 2024-12, 101 since (42 of them in the last 12 months), by 13 people before and 85 since in 54 threads; wiki KDE_Linux: no recorded readers in 2024-11 under this or a former title, 905 a month now
 - **Knoppix**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "knoppix": 37 in the two years to 2024-12, 109 since (91 of them in the last 12 months), by 29 people before and 99 since in 35 threads
 - **Nura**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "postmarket os": 7 in the two years to 2024-12, 21 since (11 of them in the last 12 months), by 7 people before and 18 since in 17 threads; wiki Nura_(operating_system): 3,768 readers a month in 2024-11, 8,591 now
-- **VibeOS**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "vibeos": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now
+- **VibeOS**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vibeos": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now
 - **Visopsys**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "visopsys": 1 in the two years to 2024-12, 22 since (5 of them in the last 12 months), by 1 people before and 15 since in 7 threads; wiki Visopsys: 142 readers a month in 2024-11, 320 now
 
 ### socket-address-family
 
-- **AF_ALG**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "af_alg": 0 in the two years to 2024-12, 84 since (84 of them in the last 12 months), by 0 people before and 63 since in 30 threads
-- **AF_VSOCK**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "vsock": 18 in the two years to 2024-12, 68 since (47 of them in the last 12 months), by 17 people before and 57 since in 46 threads
+- **AF_ALG**: scored Race condition -> Memory leak; already there in the bank: no move — hn "af_alg": 0 in the two years to 2024-12, 84 since (84 of them in the last 12 months), by 0 people before and 63 since in 30 threads
+- **AF_VSOCK**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vsock": 18 in the two years to 2024-12, 68 since (47 of them in the last 12 months), by 17 people before and 57 since in 46 threads
 
 ### map-software
 
-- **CoMaps**: scored Race condition -> Memory leak; already there in the bank: no move — hn "comaps": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 78 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now
-- **Komoot**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "komoot": 45 in the two years to 2024-12, 129 since (51 of them in the last 12 months), by 38 people before and 98 since in 44 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now
-- **Panoramax**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "panoramax": 15 in the two years to 2024-12, 37 since (30 of them in the last 12 months), by 4 people before and 22 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now
-- **StreetComplete**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "streetcomplete": 111 in the two years to 2024-12, 172 since (155 of them in the last 12 months), by 85 people before and 116 since in 33 threads
+- **CoMaps**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "comaps": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 78 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now
+- **Komoot**: scored Race condition -> Memory leak; already there in the bank: no move — hn "komoot": 45 in the two years to 2024-12, 129 since (51 of them in the last 12 months), by 38 people before and 98 since in 44 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now
+- **Panoramax**: scored Race condition -> Memory leak; already there in the bank: no move — hn "panoramax": 15 in the two years to 2024-12, 37 since (30 of them in the last 12 months), by 4 people before and 22 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now
+- **StreetComplete**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "streetcomplete": 111 in the two years to 2024-12, 172 since (155 of them in the last 12 months), by 85 people before and 116 since in 33 threads
 
 ### music-software
 
@@ -358,7 +358,7 @@
 
 ### payment-system
 
-- **Bizum**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "bizum": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now
+- **Bizum**: scored Race condition -> Memory leak; already there in the bank: no move — hn "bizum": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now
 - **Vipps**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vipps": 24 in the two years to 2024-12, 58 since (43 of them in the last 12 months), by 20 people before and 38 since in 29 threads; wiki Vipps: 1,006 readers a month in 2024-11, 3,731 now
 - **Wero**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "wero + wallet": 4 in the two years to 2024-12, 75 since (62 of them in the last 12 months), by 4 people before and 57 since in 38 threads; wiki Wero: 3,222 readers a month in 2024-11, 6,942 now
 
@@ -373,10 +373,10 @@
 
 ### graphics-card
 
-- **RTX PRO Blackwell**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "rtx pro 6000": 0 in the two years to 2024-12, 252 since (195 of them in the last 12 months), by 0 people before and 159 since in 166 threads
+- **RTX PRO Blackwell**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "rtx pro 6000": 0 in the two years to 2024-12, 252 since (195 of them in the last 12 months), by 0 people before and 159 since in 166 threads
 
 ### system-on-chip
 
-- **Apple M3 Ultra**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "m3 ultra": 48 in the two years to 2024-12, 560 since (313 of them in the last 12 months), by 44 people before and 351 since in 244 threads
-- **Apple M5**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "apple m5": 3 in the two years to 2024-12, 104 since (81 of them in the last 12 months), by 3 people before and 96 since in 88 threads
+- **Apple M3 Ultra**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "m3 ultra": 48 in the two years to 2024-12, 560 since (313 of them in the last 12 months), by 44 people before and 351 since in 244 threads
+- **Apple M5**: scored Race condition -> Memory leak; already there in the bank: no move — hn "apple m5": 3 in the two years to 2024-12, 104 since (81 of them in the last 12 months), by 3 people before and 96 since in 88 threads
 

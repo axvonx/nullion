@@ -1,6 +1,6 @@
 # Scoring: multiplication-algorithm (Name a multiplication algorithm)
 
-59 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
@@ -14,11 +14,11 @@ Same tier as today: 59/59 (100%).
 
 ## Off-by-one (1)
 
-long multiplication 5.3 [0c 0q 1f 0s]
+long multiplication 5.3 [0c 0q 1f 0s 0p]
 
 ## Null pointer exception (4)
 
-Shift-and-add multiplication 3.1 [0c 0q 0f 0s], Karatsuba 2.6 [5869c 93q 0f 0s], Booth's algorithm 2.4 [0c 0q 0f 0s], Russian peasant multiplication 2.2 [0c 0q 0f 0s]
+Shift-and-add multiplication 3.1 [0c 0q 0f 0s 0p], Karatsuba 2.6 [5869c 93q 0f 0s 36p], Booth's algorithm 2.4 [0c 0q 0f 0s 0p], Russian peasant multiplication 2.2 [0c 0q 0f 0s 2p]
 
 ## Memory leak (0)
 
@@ -26,10 +26,10 @@ Shift-and-add multiplication 3.1 [0c 0q 0f 0s], Karatsuba 2.6 [5869c 93q 0f 0s],
 
 ## Race condition (4)
 
-FOIL method 1.8 [1909c 0q 0f 0s], Schönhage–Strassen algorithm 1.2 [2986c 0q 0f 0s], Montgomery multiplication 0.9 [0c 15q 0f 0s], Napier's bones 0.8 [3127c 0q 0f 0s]
+FOIL method 1.8 [1909c 0q 0f 0s 0p], Schönhage–Strassen algorithm 1.2 [2986c 0q 0f 0s 4p], Montgomery multiplication 0.9 [0c 15q 0f 0s 2p], Napier's bones 0.8 [3127c 0q 0f 0s 3p]
 
 ## Heisenbug (50)
 
-FFT-based multiplication 1.9 [0c 0q 0f 0s], Array multiplier 1.8 [0c 0q 0f 0s], Sequential shift-add multiplier 1.8 [0c 0q 0f 0s], Ancient Egyptian multiplication 1.8 [0c 0q 0f 0s], Lattice multiplication 1.7 [0c 0q 0f 0s], Iterative logarithmic multiplier 1.5 [0c 0q 0f 0s], Vedic multiplication 1.4 [0c 0q 0f 0s], Carry-save multiplier 1.3 [0c 0q 0f 0s], Wallace tree 1.3 [1132c 0q 0f 0s], Chinese finger multiplication 1.3 [0c 0q 0f 0s], Bit-serial multiplier 1.3 [0c 0q 0f 0s], Modified Booth encoding 1.2 [0c 0q 0f 0s], Toom–Cook multiplication 1.2 [0c 0q 0f 0s], Number-theoretic transform multiplication 1.1 [0c 0q 0f 0s], Ethiopian multiplication 1.0 [0c 0q 0f 0s], Systolic array multiplier 1.0 [0c 0q 0f 0s], Radix-8 Booth encoding 0.9 [0c 0q 0f 0s], Baugh–Wooley 0.8 [0c 0q 0f 0s], Booth-encoded array multiplier 0.8 [0c 0q 0f 0s], Dadda multiplier 0.8 [795c 0q 0f 0s], Toom-4 0.7 [0c 0q 0f 0s], CORDIC-based multiplication 0.7 [0c 0q 0f 0s], Truncated FFT multiplication 0.7 [0c 0q 0f 0s], Comba multiplication 0.7 [0c 0q 0f 0s], Pezaris array multiplier 0.7 [0c 0q 0f 0s], Chinese-remainder-theorem multiplication 0.6 [0c 0q 0f 0s], Quarter-square multiplication 0.6 [0c 0q 0f 0s], Booth-encoded Wallace tree 0.6 [0c 0q 0f 0s], Winograd polynomial multiplication 0.6 [0c 0q 0f 0s], Montgomery reduction 0.6 [0c 0q 0f 0s], RNS multiplication 0.6 [537c 0q 0f 0s], Winograd's inner-product trick 0.5 [0c 0q 0f 0s], Canonical signed digit multiplication 0.5 [0c 0q 0f 0s], Nussbaumer multiplication 0.5 [0c 0q 0f 0s], Kronecker substitution 0.5 [224c 0q 0f 0s], Modified Baugh–Wooley 0.5 [0c 0q 0f 0s], 4:2 compressor tree multiplier 0.4 [0c 0q 0f 0s], Toom-2.5 0.4 [0c 0q 0f 0s], Plantard multiplication 0.4 [0c 0q 0f 0s], Mastrovito multiplier 0.4 [0c 0q 0f 0s], Shoup multiplication 0.4 [0c 0q 0f 0s], Karatsuba over GF(2^m) 0.3 [0c 0q 0f 0s], Interleaved modular multiplication 0.3 [0c 0q 0f 0s], Barrett reduction 0.3 [575c 0q 0f 0s], Mitchell's logarithmic multiplier 0.3 [0c 0q 0f 0s], Brickell's modular multiplication 0.3 [0c 0q 0f 0s], Fürer's algorithm 0.3 [0c 0q 0f 0s], Massey–Omura multiplier 0.3 [0c 0q 0f 0s], Covanov–Thomé algorithm 0.2 [0c 0q 0f 0s], Crandall's Mersenne-prime multiplication 0.2 [0c 0q 0f 0s]
+FFT-based multiplication 1.9 [0c 0q 0f 0s 1p], Array multiplier 1.8 [0c 0q 0f 0s 0p], Sequential shift-add multiplier 1.8 [0c 0q 0f 0s 0p], Ancient Egyptian multiplication 1.8 [0c 0q 0f 0s 0p], Lattice multiplication 1.7 [0c 0q 0f 0s 1p], Iterative logarithmic multiplier 1.5 [0c 0q 0f 0s 0p], Vedic multiplication 1.4 [0c 0q 0f 0s 0p], Carry-save multiplier 1.3 [0c 0q 0f 0s 0p], Wallace tree 1.3 [1132c 0q 0f 0s 1p], Chinese finger multiplication 1.3 [0c 0q 0f 0s 0p], Bit-serial multiplier 1.3 [0c 0q 0f 0s 0p], Modified Booth encoding 1.2 [0c 0q 0f 0s 0p], Toom–Cook multiplication 1.2 [0c 0q 0f 0s 0p], Number-theoretic transform multiplication 1.1 [0c 0q 0f 0s 0p], Ethiopian multiplication 1.0 [0c 0q 0f 0s 0p], Systolic array multiplier 1.0 [0c 0q 0f 0s 0p], Radix-8 Booth encoding 0.9 [0c 0q 0f 0s 1p], Baugh–Wooley 0.8 [0c 0q 0f 0s 0p], Booth-encoded array multiplier 0.8 [0c 0q 0f 0s 0p], Dadda multiplier 0.8 [795c 0q 0f 0s 3p], Toom-4 0.7 [0c 0q 0f 0s 0p], CORDIC-based multiplication 0.7 [0c 0q 0f 0s 0p], Truncated FFT multiplication 0.7 [0c 0q 0f 0s 0p], Comba multiplication 0.7 [0c 0q 0f 0s 0p], Pezaris array multiplier 0.7 [0c 0q 0f 0s 0p], Chinese-remainder-theorem multiplication 0.6 [0c 0q 0f 0s 0p], Quarter-square multiplication 0.6 [0c 0q 0f 0s 0p], Booth-encoded Wallace tree 0.6 [0c 0q 0f 0s 1p], Winograd polynomial multiplication 0.6 [0c 0q 0f 0s 1p], Montgomery reduction 0.6 [0c 0q 0f 0s 2p], RNS multiplication 0.6 [537c 0q 0f 0s 0p], Winograd's inner-product trick 0.5 [0c 0q 0f 0s 1p], Canonical signed digit multiplication 0.5 [0c 0q 0f 0s 0p], Nussbaumer multiplication 0.5 [0c 0q 0f 0s 0p], Kronecker substitution 0.5 [224c 0q 0f 0s 0p], Modified Baugh–Wooley 0.5 [0c 0q 0f 0s 0p], 4:2 compressor tree multiplier 0.4 [0c 0q 0f 0s 0p], Toom-2.5 0.4 [0c 0q 0f 0s 0p], Plantard multiplication 0.4 [0c 0q 0f 0s 0p], Mastrovito multiplier 0.4 [0c 0q 0f 0s 0p], Shoup multiplication 0.4 [0c 0q 0f 0s 0p], Karatsuba over GF(2^m) 0.3 [0c 0q 0f 0s 0p], Interleaved modular multiplication 0.3 [0c 0q 0f 0s 0p], Barrett reduction 0.3 [575c 0q 0f 0s 3p], Mitchell's logarithmic multiplier 0.3 [0c 0q 0f 0s 0p], Brickell's modular multiplication 0.3 [0c 0q 0f 0s 0p], Fürer's algorithm 0.3 [0c 0q 0f 0s 0p], Massey–Omura multiplier 0.3 [0c 0q 0f 0s 0p], Covanov–Thomé algorithm 0.2 [0c 0q 0f 0s 0p], Crandall's Mersenne-prime multiplication 0.2 [0c 0q 0f 0s 0p]
 
-`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

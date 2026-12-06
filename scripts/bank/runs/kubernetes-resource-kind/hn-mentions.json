@@ -1,0 +1,107 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "CSIDriver": [
+   "csidriver",
+   1
+  ],
+  "CSINode": [
+   "csinode",
+   1
+  ],
+  "ClusterRole": [
+   "clusterrole",
+   2
+  ],
+  "ClusterRoleBinding": [
+   "clusterrolebindings",
+   1
+  ],
+  "ConfigMap": [
+   "configmap",
+   33
+  ],
+  "CronJob": [
+   "cronjob",
+   193
+  ],
+  "CustomResourceDefinition": [
+   "custom resource definition",
+   3
+  ],
+  "DaemonSet": [
+   "daemonset",
+   25
+  ],
+  "EndpointSlice": [
+   "endpointslices",
+   1
+  ],
+  "HorizontalPodAutoscaler": [
+   "horizontalpodautoscaler",
+   7
+  ],
+  "LimitRange": [
+   "limitranges",
+   1
+  ],
+  "MutatingAdmissionPolicy": [
+   "mutating admission policy",
+   1
+  ],
+  "NetworkPolicy": [
+   "networkpolicy",
+   11
+  ],
+  "PersistentVolume": [
+   "persistentvolume",
+   3
+  ],
+  "PersistentVolumeClaim": [
+   "persistentvolumeclaim",
+   3
+  ],
+  "PodTemplate": [
+   "podtemplate",
+   2
+  ],
+  "ReplicaSet": [
+   "replicaset",
+   13
+  ],
+  "ReplicationController": [
+   "replicationcontrollers",
+   1
+  ],
+  "ResourceQuota": [
+   "resourcequotas",
+   2
+  ],
+  "RoleBinding": [
+   "rolebindings",
+   1
+  ],
+  "RuntimeClass": [
+   "runtimeclass",
+   4
+  ],
+  "ServiceAccount": [
+   "serviceaccount",
+   5
+  ],
+  "StatefulSet": [
+   "statefulset",
+   20
+  ],
+  "StorageClass": [
+   "storageclass",
+   4
+  ],
+  "ValidatingAdmissionPolicy": [
+   "validating admission policy",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

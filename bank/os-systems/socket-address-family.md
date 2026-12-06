@@ -16,10 +16,11 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_CAN | PF_CAN | SocketCAN (auto)
 - AF_NETLINK | netlink | netlink family | PF_NETLINK | Linux netlink (auto)
 - AF_NETBIOS | NetBIOS (auto)
-
-## Race condition
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
+
+## Race condition
+- AF_XDP | xdp | PF_XDP (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -53,7 +54,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_ROUTE | PF_ROUTE | routing socket (auto)
 - AF_IPX | PF_IPX | Novell IPX | IPX (auto)
 - AF_LINK | PF_LINK (auto)
-- AF_XDP | xdp | PF_XDP (auto)
 - AF_X25 | x25 | PF_X25 (auto)
 - AF_APPLETALK | atalk | PF_APPLETALK (auto)
 - AF_DECnet | PF_DECnet | DECnet (auto)

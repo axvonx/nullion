@@ -1,0 +1,292 @@
+{
+ "ALGOL": {
+  "title": "algol",
+  "verdict": "own",
+  "about": "ALGOL programming language"
+ },
+ "Raku": {
+  "title": "perl 6",
+  "verdict": "own",
+  "about": "Raku's former name, Perl 6"
+ },
+ "ML": {
+  "title": "standard ml",
+  "verdict": "parent",
+  "about": "Standard ML language and its implementations"
+ },
+ "Object Pascal": {
+  "title": "object pascal",
+  "verdict": "own",
+  "about": "Object Pascal language (Delphi's language)"
+ },
+ "MIT/GNU Scheme": {
+  "title": "mit-scheme",
+  "verdict": "own",
+  "about": "MIT Scheme implementation"
+ },
+ "QuakeC": {
+  "title": "quakec",
+  "verdict": "own",
+  "about": "Quake's scripting language QuakeC"
+ },
+ "Interlisp": {
+  "title": "interlisp",
+  "verdict": "own",
+  "about": "Interlisp Lisp dialect"
+ },
+ "CMU Common Lisp": {
+  "title": "cmucl",
+  "verdict": "own",
+  "about": "CMUCL Common Lisp implementation"
+ },
+ "JAL": {
+  "title": "just another language",
+  "verdict": "namesake",
+  "about": "ordinary phrase, 'just another language'"
+ },
+ "Just BASIC": {
+  "title": "just basic",
+  "verdict": "namesake",
+  "about": "ordinary phrase, 'just basic' (simply basic)"
+ },
+ "Sawzall": {
+  "title": "sawzall",
+  "verdict": "own",
+  "about": "Google's Sawzall log-analysis language"
+ },
+ "Visual Basic 6": {
+  "title": "visual basic 6",
+  "verdict": "own",
+  "about": "Visual Basic 6 language"
+ },
+ "colorForth": {
+  "title": "colorforth",
+  "verdict": "own",
+  "about": "Chuck Moore's colorForth language"
+ },
+ "THINK C": {
+  "title": "think c",
+  "verdict": "own",
+  "about": "THINK C Macintosh compiler"
+ },
+ "Z80 assembly": {
+  "title": "z80 assembly",
+  "verdict": "own",
+  "about": "Z80 assembly language"
+ },
+ "SUBLEQ": {
+  "title": "subleq",
+  "verdict": "own",
+  "about": "SUBLEQ one-instruction computer language"
+ },
+ "Abstract State Machine Language": {
+  "title": "asml",
+  "verdict": "namesake",
+  "about": "ASML, the lithography company"
+ },
+ "Ada 83": {
+  "title": "ada 83",
+  "verdict": "own",
+  "about": "Ada 83 language standard"
+ },
+ "EX-BASIC": {
+  "title": "commodore basic",
+  "verdict": "parent",
+  "about": "Commodore BASIC on C64/PET"
+ },
+ "68000 assembly": {
+  "title": "68k assembly",
+  "verdict": "own",
+  "about": "Motorola 68000 assembly language"
+ },
+ "RISC-V assembly language": {
+  "title": "risc-v assembly",
+  "verdict": "own",
+  "about": "RISC-V assembly language"
+ },
+ "C with Classes": {
+  "title": "c with classes",
+  "verdict": "own",
+  "about": "Stroustrup's early C++, C with Classes"
+ },
+ "ARM NEON": {
+  "title": "arm neon",
+  "verdict": "parent",
+  "about": "ARM NEON SIMD extension and intrinsics"
+ },
+ "IBM Advanced BASIC": {
+  "title": "basica",
+  "verdict": "own",
+  "about": "IBM BASICA, PC BASIC dialect"
+ },
+ "SPARQL 1.0": {
+  "title": "sparql",
+  "verdict": "parent",
+  "about": "SPARQL RDF query language"
+ },
+ "SPARQL 1.1 Query Language": {
+  "title": "sparql",
+  "verdict": "parent",
+  "about": "SPARQL RDF query language"
+ },
+ "Access BASIC": {
+  "title": "access basic",
+  "verdict": "own",
+  "about": "Microsoft Access BASIC (Access Basic)"
+ },
+ "EdgeQL": {
+  "title": "edgeql",
+  "verdict": "own",
+  "about": "EdgeDB's EdgeQL query language"
+ },
+ "ARM assembly": {
+  "title": "arm assembly",
+  "verdict": "own",
+  "about": "ARM assembly language"
+ },
+ "PlusCal": {
+  "title": "pluscal",
+  "verdict": "own",
+  "about": "PlusCal algorithm language for TLA+"
+ },
+ "Altair BASIC": {
+  "title": "altair basic",
+  "verdict": "own",
+  "about": "Microsoft's Altair BASIC for the Altair 8800"
+ },
+ "SNOBOL": {
+  "title": "snobol",
+  "verdict": "own",
+  "about": "SNOBOL string-processing language"
+ },
+ "Microsoft Small Basic": {
+  "title": "small basic",
+  "verdict": "own",
+  "about": "Microsoft Small Basic language"
+ },
+ "Inform": {
+  "title": "inform 7",
+  "verdict": "parent",
+  "about": "Inform 7 interactive fiction language"
+ },
+ "Modula-3": {
+  "title": "modula-3",
+  "verdict": "own",
+  "about": "Modula-3 language"
+ },
+ "UCSD Pascal": {
+  "title": "ucsd pascal",
+  "verdict": "own",
+  "about": "UCSD Pascal system"
+ },
+ "Maclisp": {
+  "title": "maclisp",
+  "verdict": "own",
+  "about": "Maclisp Lisp dialect"
+ },
+ "Integer BASIC": {
+  "title": "integer basic",
+  "verdict": "own",
+  "about": "Apple Integer BASIC"
+ },
+ "A#": {
+  "title": "a♯ programming language",
+  "verdict": "namesake",
+  "about": "Microsoft's C♯ language, query ending 'a♯ programming language'"
+ },
+ "Applesoft BASIC": {
+  "title": "applesoft",
+  "verdict": "own",
+  "about": "Applesoft BASIC on Apple II"
+ },
+ "Atari BASIC": {
+  "title": "atari basic",
+  "verdict": "own",
+  "about": "Atari BASIC"
+ },
+ "BBC BASIC": {
+  "title": "bbc basic",
+  "verdict": "own",
+  "about": "BBC BASIC language"
+ },
+ "ALGOL W": {
+  "title": "algol w",
+  "verdict": "own",
+  "about": "ALGOL W language"
+ },
+ "HyperTalk": {
+  "title": "hypertalk",
+  "verdict": "own",
+  "about": "HyperCard's HyperTalk scripting language"
+ },
+ "ARexx": {
+  "title": "arexx",
+  "verdict": "own",
+  "about": "ARexx Amiga scripting language"
+ },
+ "Etoys": {
+  "title": "etoys",
+  "verdict": "own",
+  "about": "Etoys Squeak educational programming environment"
+ },
+ "Data Language Interface": {
+  "title": "dl/i",
+  "verdict": "namesake",
+  "about": "IBM's DL/I database language"
+ },
+ "GPSS": {
+  "title": "gpss",
+  "verdict": "own",
+  "about": "GPSS simulation language"
+ },
+ "Metamath": {
+  "title": "metamath",
+  "verdict": "own",
+  "about": "Metamath proof language and system"
+ },
+ "Sass": {
+  "title": "scss",
+  "verdict": "own",
+  "about": "SCSS, Sass's CSS-like syntax"
+ },
+ "Io": {
+  "title": "io language",
+  "verdict": "own",
+  "about": "the Io programming language"
+ },
+ "Pony": {
+  "title": "ponylang",
+  "verdict": "own",
+  "about": "the Pony programming language"
+ },
+ "PL/M": {
+  "title": "pl/m",
+  "verdict": "own",
+  "about": "PL/M, Intel's systems programming language"
+ },
+ "High Level Assembly": {
+  "title": "high level assembly",
+  "verdict": "own",
+  "about": "Randall Hyde's High Level Assembly language"
+ },
+ "MAD": {
+  "title": "mad/i",
+  "verdict": "own",
+  "about": "MAD/I, a Michigan Algorithm Decoder variant"
+ },
+ "HolyC": {
+  "title": "holyc",
+  "verdict": "own",
+  "about": "Terry Davis's TempleOS programming language HolyC"
+ },
+ "Dark": {
+  "title": "darklang",
+  "verdict": "own",
+  "about": "Darklang, the deploy-focused programming language"
+ },
+ "SmallBASIC": {
+  "title": "small basic",
+  "verdict": "namesake",
+  "about": "Microsoft Small Basic, or BASIC dialects generally"
+ }
+}

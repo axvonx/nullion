@@ -1,0 +1,119 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Apache Commons Logging": [
+   "commons-logging",
+   5
+  ],
+  "Easylogging++": [
+   "easylogging++",
+   1
+  ],
+  "Logback": [
+   "logback",
+   17
+  ],
+  "Microsoft.Extensions.Logging": [
+   "microsoft.extensions.logging",
+   4
+  ],
+  "Monolog": [
+   "monolog",
+   19
+  ],
+  "NLog": [
+   "nlog",
+   20
+  ],
+  "Python logging module": [
+   "python logging",
+   10
+  ],
+  "SLF4J": [
+   "slf4j",
+   21
+  ],
+  "Serilog": [
+   "serilog",
+   6
+  ],
+  "env_logger": [
+   "env_logger",
+   3
+  ],
+  "glog": [
+   "glog",
+   8
+  ],
+  "java.util.logging": [
+   "java.util.logging",
+   3
+  ],
+  "log": [
+   "log crate",
+   4
+  ],
+  "log4cpp": [
+   "log4cpp",
+   1
+  ],
+  "log4cxx": [
+   "log4cxx",
+   1
+  ],
+  "log4j": [
+   "log4j",
+   200
+  ],
+  "log4js": [
+   "log4js",
+   2
+  ],
+  "log4net": [
+   "log4net",
+   4
+  ],
+  "log4rs": [
+   "log4rs",
+   1
+  ],
+  "logrus": [
+   "logrus",
+   8
+  ],
+  "loguru": [
+   "loguru",
+   13
+  ],
+  "reload4j": [
+   "reload4j",
+   1
+  ],
+  "slog": [
+   "log/slog",
+   16
+  ],
+  "spdlog": [
+   "spdlog",
+   5
+  ],
+  "structlog": [
+   "structlog",
+   10
+  ],
+  "tracing": [
+   "tracing crate",
+   5
+  ],
+  "zap": [
+   "uber zap",
+   3
+  ],
+  "zerolog": [
+   "zerolog",
+   6
+  ]
+ },
+ "since": "2024-12-01"
+}

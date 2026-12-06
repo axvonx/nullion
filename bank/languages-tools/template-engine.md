@@ -53,6 +53,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Quicktemplate (auto)
 - Selmer (auto)
 - Embperl (auto)
+- Askama (auto)
 
 ## Heisenbug
 - Open Power Template (auto)
@@ -60,7 +61,6 @@ id: template-engine · domain: languages-tools · status: approved
 - doT (auto)
 - hmpl (auto)
 - Slim (auto)
-- Askama (auto)
 - Tenjin (auto)
 - Erubi (auto)
 - etlua (auto)

@@ -44,6 +44,9 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - cx16 (auto)
 - sha512 (auto)
 
+## Race condition
+- TDX | Trust Domain Extensions | Intel TDX (auto)
+
 ## Heisenbug
 - AMX | Advanced Matrix Extensions (auto)
 - PadLock | VIA PadLock (auto)
@@ -62,7 +65,6 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - TSC-deadline timer (auto)
 - XSAVEOPT (auto)
 - CLWB (auto)
-- TDX | Trust Domain Extensions | Intel TDX (auto)
 - LA57 | Intel 5-level paging | 5-level paging (auto)
 - CLDEMOTE (auto)
 - MOVDIRI (auto)

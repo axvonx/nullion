@@ -12,7 +12,7 @@
 
 - **RC4** (Off-by-one today) — hn "arcfour": 20 in the two years to 2024-12, 528 since (357 of them in the last 12 months), by 2 people before and 6 since in 314 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Schlüsselgerät 41** (Heisenbug today) — wiki Schlüsselgerät_41: 278 readers a month in 2024-11, 780 now (Hacker News does not agree)
-- **XChaCha20** (Heisenbug today) — hn "xchacha20": 12 in the two years to 2024-12, 32 since (23 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **XChaCha20** (Race condition today) — hn "xchacha20": 12 in the two years to 2024-12, 32 since (23 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

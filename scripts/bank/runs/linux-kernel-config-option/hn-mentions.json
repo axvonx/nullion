@@ -1,0 +1,687 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "6LoWPAN": [
+   "6lowpan",
+   5
+  ],
+  "9P": [
+   "9p protocol",
+   13
+  ],
+  "ACPI": [
+   "acpi",
+   281
+  ],
+  "AFS": [
+   "andrew file system",
+   6
+  ],
+  "ATM": [
+   "asynchronous transfer mode",
+   5
+  ],
+  "AppArmor": [
+   "apparmor",
+   183
+  ],
+  "BPF": [
+   "ebpf",
+   722
+  ],
+  "Btrfs": [
+   "btrfs",
+   771
+  ],
+  "CIFS": [
+   "cifs",
+   64
+  ],
+  "CMA": [
+   "contiguous memory allocator",
+   2
+  ],
+  "CONFIG_KASAN": [
+   "kasan",
+   12
+  ],
+  "CONFIG_LOCKDEP": [
+   "lockdep",
+   2
+  ],
+  "CONFIG_MODULES": [
+   "config_modules",
+   2
+  ],
+  "CONFIG_PRINTK": [
+   "printk",
+   9
+  ],
+  "CONFIG_SMP": [
+   "symmetric multiprocessing",
+   9
+  ],
+  "CONFIG_TRANSPARENT_HUGEPAGE": [
+   "config_transparent_hugepage",
+   1
+  ],
+  "Ceph": [
+   "cephfs",
+   38
+  ],
+  "Direct Rendering Manager": [
+   "direct rendering manager",
+   31
+  ],
+  "EROFS": [
+   "erofs",
+   19
+  ],
+  "F2FS": [
+   "f2fs",
+   20
+  ],
+  "FAT": [
+   "vfat",
+   19
+  ],
+  "FUSE": [
+   "filesystem in userspace",
+   5
+  ],
+  "GFS2": [
+   "gfs2",
+   1
+  ],
+  "HFS+": [
+   "hfsplus",
+   2
+  ],
+  "IEEE 802.15.4": [
+   "ieee 802.15.4",
+   9
+  ],
+  "IMA": [
+   "integrity measurement architecture",
+   3
+  ],
+  "IPv4": [
+   "ipv4",
+   1858
+  ],
+  "IPv6": [
+   "ipv6",
+   2459
+  ],
+  "ISO 9660": [
+   "iso9660",
+   11
+  ],
+  "JFFS2": [
+   "jffs2",
+   3
+  ],
+  "JFS": [
+   "journaled file system",
+   5
+  ],
+  "KASAN": [
+   "kasan",
+   12
+  ],
+  "KASLR": [
+   "kaslr",
+   29
+  ],
+  "KCOV": [
+   "kcov",
+   1
+  ],
+  "KGDB": [
+   "kgdb",
+   5
+  ],
+  "KSM": [
+   "kernel samepage merging",
+   1
+  ],
+  "KSMBD": [
+   "ksmbd",
+   18
+  ],
+  "KVM": [
+   "kernel-based virtual machine",
+   6
+  ],
+  "Linux Security Modules": [
+   "linux security modules",
+   4
+  ],
+  "Linux framebuffer": [
+   "fbdev",
+   21
+  ],
+  "Linux kernel crypto API": [
+   "kernel crypto api",
+   3
+  ],
+  "Linux namespaces": [
+   "linux namespaces",
+   72
+  ],
+  "LoadPin": [
+   "loadpin",
+   1
+  ],
+  "MCTP": [
+   "mctp",
+   2
+  ],
+  "MPLS": [
+   "mpls",
+   71
+  ],
+  "MPTCP": [
+   "mptcp",
+   87
+  ],
+  "Memory Technology Device": [
+   "memory technology device",
+   1
+  ],
+  "NFC": [
+   "near field communication",
+   5
+  ],
+  "NFS": [
+   "network file system",
+   34
+  ],
+  "NFSD": [
+   "nfsd",
+   9
+  ],
+  "NILFS2": [
+   "nilfs",
+   10
+  ],
+  "NTFS": [
+   "ntfs",
+   446
+  ],
+  "NUMA": [
+   "numa",
+   276
+  ],
+  "NUMA balancing": [
+   "numa balancing",
+   3
+  ],
+  "NetLabel": [
+   "netlabel",
+   3
+  ],
+  "Netfilter": [
+   "netfilter",
+   72
+  ],
+  "Netlink": [
+   "netlink",
+   39
+  ],
+  "OCFS2": [
+   "ocfs2",
+   4
+  ],
+  "Open Sound System": [
+   "open sound system",
+   1
+  ],
+  "Open vSwitch": [
+   "open vswitch",
+   8
+  ],
+  "OverlayFS": [
+   "overlayfs",
+   91
+  ],
+  "PID namespaces": [
+   "pid namespaces",
+   16
+  ],
+  "PREEMPT RT": [
+   "preempt_rt",
+   19
+  ],
+  "QNX4": [
+   "qnx4",
+   3
+  ],
+  "QNX6": [
+   "qnx6",
+   2
+  ],
+  "RAM drive": [
+   "ram disk",
+   166
+  ],
+  "ReiserFS": [
+   "reiserfs",
+   59
+  ],
+  "RxRPC": [
+   "rxrpc",
+   15
+  ],
+  "SCTP": [
+   "sctp",
+   105
+  ],
+  "SELinux": [
+   "selinux",
+   401
+  ],
+  "SafeSetID": [
+   "safesetid",
+   2
+  ],
+  "SocketCAN": [
+   "socketcan",
+   3
+  ],
+  "SquashFS": [
+   "squashfs",
+   50
+  ],
+  "SunRPC": [
+   "sunrpc",
+   7
+  ],
+  "TCP BBR": [
+   "bbr congestion control",
+   7
+  ],
+  "TLS": [
+   "ktls",
+   38
+  ],
+  "TOMOYO": [
+   "tomoyo",
+   6
+  ],
+  "TUN/TAP": [
+   "tun/tap",
+   19
+  ],
+  "TUX web server": [
+   "tux web server",
+   1
+  ],
+  "UBIFS": [
+   "ubifs",
+   4
+  ],
+  "UBSAN": [
+   "ubsan",
+   90
+  ],
+  "UDF": [
+   "universal disk format",
+   1
+  ],
+  "USB": [
+   "universal serial bus",
+   7
+  ],
+  "User-mode Linux": [
+   "user-mode linux",
+   36
+  ],
+  "Video4Linux": [
+   "v4l2",
+   32
+  ],
+  "VirtIO": [
+   "virtio",
+   178
+  ],
+  "WireGuard": [
+   "wireguard",
+   1709
+  ],
+  "XDP": [
+   "express data path",
+   3
+  ],
+  "XFRM": [
+   "xfrm",
+   5
+  ],
+  "audit": [
+   "linux audit",
+   3
+  ],
+  "autofs": [
+   "autofs",
+   8
+  ],
+  "autogroups": [
+   "autogroup",
+   1
+  ],
+  "batman-adv": [
+   "batman-adv",
+   2
+  ],
+  "bcache": [
+   "bcache",
+   23
+  ],
+  "bcachefs": [
+   "bcachefs",
+   312
+  ],
+  "befs": [
+   "beos file system",
+   3
+  ],
+  "binfmt misc": [
+   "binfmt_misc",
+   48
+  ],
+  "block tracer": [
+   "blktrace",
+   2
+  ],
+  "bridge": [
+   "ethernet bridge",
+   19
+  ],
+  "cgroups": [
+   "cgroups",
+   335
+  ],
+  "checkpoint/restore": [
+   "criu",
+   59
+  ],
+  "configfs": [
+   "configfs",
+   4
+  ],
+  "cpufreq": [
+   "cpufreq",
+   14
+  ],
+  "cpuset": [
+   "cpuset",
+   6
+  ],
+  "cramfs": [
+   "cramfs",
+   3
+  ],
+  "debugfs": [
+   "debugfs",
+   9
+  ],
+  "device mapper": [
+   "device-mapper",
+   20
+  ],
+  "devpts": [
+   "devpts",
+   2
+  ],
+  "dm-cache": [
+   "dm-cache",
+   11
+  ],
+  "dm-crypt": [
+   "dm-crypt",
+   34
+  ],
+  "eCryptfs": [
+   "ecryptfs",
+   6
+  ],
+  "efivarfs": [
+   "efivarfs",
+   4
+  ],
+  "energy-aware scheduling": [
+   "energy-aware scheduling",
+   4
+  ],
+  "epoll": [
+   "epoll",
+   207
+  ],
+  "evdev": [
+   "evdev",
+   18
+  ],
+  "exFAT": [
+   "exfat",
+   73
+  ],
+  "ext2": [
+   "ext2",
+   71
+  ],
+  "ext3": [
+   "ext3",
+   34
+  ],
+  "ext4": [
+   "ext4",
+   444
+  ],
+  "freezer": [
+   "cgroup freezer",
+   2
+  ],
+  "fs-verity": [
+   "fs-verity",
+   7
+  ],
+  "ftrace": [
+   "ftrace",
+   23
+  ],
+  "function tracer": [
+   "ftrace",
+   23
+  ],
+  "futex": [
+   "futex",
+   90
+  ],
+  "hibernation": [
+   "suspend to disk",
+   30
+  ],
+  "high memory": [
+   "highmem",
+   5
+  ],
+  "hugetlbfs": [
+   "hugetlbfs",
+   3
+  ],
+  "initial ramdisk": [
+   "initramfs",
+   157
+  ],
+  "inotify": [
+   "inotify",
+   93
+  ],
+  "io_uring": [
+   "io_uring",
+   564
+  ],
+  "journaling block device": [
+   "jbd2",
+   1
+  ],
+  "kdump": [
+   "kdump",
+   7
+  ],
+  "kernel page-table isolation": [
+   "kpti",
+   4
+  ],
+  "kexec": [
+   "kexec",
+   53
+  ],
+  "kprobes": [
+   "kprobes",
+   11
+  ],
+  "libATA": [
+   "libata",
+   4
+  ],
+  "livepatch": [
+   "livepatch",
+   18
+  ],
+  "loadable kernel module": [
+   "kernel modules",
+   332
+  ],
+  "lockdep": [
+   "lockdep",
+   2
+  ],
+  "lockdown": [
+   "kernel lockdown",
+   15
+  ],
+  "loop device": [
+   "loop device",
+   5
+  ],
+  "mac80211": [
+   "mac80211",
+   2
+  ],
+  "memory compaction": [
+   "memory compaction",
+   14
+  ],
+  "memory hotplug": [
+   "memory hotplug",
+   3
+  ],
+  "network block device": [
+   "network block device",
+   4
+  ],
+  "network namespaces": [
+   "network namespaces",
+   66
+  ],
+  "nftables": [
+   "nftables",
+   190
+  ],
+  "perf events": [
+   "perf_event",
+   9
+  ],
+  "procfs": [
+   "procfs",
+   31
+  ],
+  "pstore": [
+   "pstore",
+   4
+  ],
+  "quota": [
+   "disk quota",
+   12
+  ],
+  "ramfs": [
+   "ramfs",
+   21
+  ],
+  "resctrl": [
+   "resctrl",
+   1
+  ],
+  "rfkill": [
+   "rfkill",
+   6
+  ],
+  "romfs": [
+   "romfs",
+   3
+  ],
+  "seccomp": [
+   "seccomp",
+   286
+  ],
+  "secretmem": [
+   "memfd_secret",
+   4
+  ],
+  "suspend": [
+   "suspend to ram",
+   53
+  ],
+  "swap": [
+   "swap space",
+   106
+  ],
+  "switchdev": [
+   "switchdev",
+   9
+  ],
+  "swsusp": [
+   "swsusp",
+   1
+  ],
+  "sysfs": [
+   "sysfs",
+   31
+  ],
+  "tmpfs": [
+   "tmpfs",
+   203
+  ],
+  "tracefs": [
+   "tracefs",
+   1
+  ],
+  "transparent huge pages": [
+   "transparent huge pages",
+   14
+  ],
+  "user namespaces": [
+   "user namespaces",
+   95
+  ],
+  "userfaultfd": [
+   "userfaultfd",
+   23
+  ],
+  "zram": [
+   "zram",
+   172
+  ],
+  "zsmalloc": [
+   "zsmalloc",
+   1
+  ],
+  "zswap": [
+   "zswap",
+   109
+  ]
+ },
+ "since": "2024-12-01"
+}

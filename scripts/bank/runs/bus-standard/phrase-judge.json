@@ -1,0 +1,37 @@
+{
+ "CEC": {
+  "title": "hdmi-cec",
+  "verdict": "parent",
+  "about": "HDMI CEC, the control feature of HDMI"
+ },
+ "MMC": {
+  "title": "emmc",
+  "verdict": "own",
+  "about": "eMMC flash storage in devices"
+ },
+ "MIPI": {
+  "title": "mipi",
+  "verdict": "own",
+  "about": "MIPI interfaces for cameras and displays"
+ },
+ "EISA": {
+  "title": "eisa",
+  "verdict": "own",
+  "about": "EISA bus in old PCs"
+ },
+ "SDIO": {
+  "title": "sdio",
+  "verdict": "own",
+  "about": "SDIO interface for SD cards and peripherals"
+ },
+ "NuBus": {
+  "title": "nubus",
+  "verdict": "own",
+  "about": "Apple NuBus expansion bus in Macs"
+ },
+ "Centronics": {
+  "title": "centronics",
+  "verdict": "own",
+  "about": "Centronics parallel printer port/connector"
+ }
+}

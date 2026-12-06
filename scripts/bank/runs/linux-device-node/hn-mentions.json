@@ -1,0 +1,207 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "/dev/apm_bios": [
+   "apm_bios",
+   1
+  ],
+  "/dev/audio": [
+   "/dev/audio",
+   3
+  ],
+  "/dev/console": [
+   "/dev/console",
+   89
+  ],
+  "/dev/cuse": [
+   "/dev/cuse",
+   2
+  ],
+  "/dev/dri/card0": [
+   "dri/card0",
+   1
+  ],
+  "/dev/dsp": [
+   "/dev/dsp",
+   10
+  ],
+  "/dev/fb0": [
+   "/dev/fb0",
+   11
+  ],
+  "/dev/fd0": [
+   "/dev/fd0",
+   1
+  ],
+  "/dev/fuse": [
+   "/dev/fuse",
+   1
+  ],
+  "/dev/hda": [
+   "/dev/hda",
+   4
+  ],
+  "/dev/hwrng": [
+   "hwrng",
+   8
+  ],
+  "/dev/input/js0": [
+   "/dev/input/js0",
+   1
+  ],
+  "/dev/input/mouse0": [
+   "/dev/input/mouse0",
+   1
+  ],
+  "/dev/kmem": [
+   "/dev/kmem",
+   7
+  ],
+  "/dev/kvm": [
+   "/dev/kvm",
+   24
+  ],
+  "/dev/loop-control": [
+   "loop-control",
+   52
+  ],
+  "/dev/loop0": [
+   "loop0",
+   1
+  ],
+  "/dev/lp0": [
+   "/dev/lp0",
+   4
+  ],
+  "/dev/md0": [
+   "/dev/md0",
+   1
+  ],
+  "/dev/mem": [
+   "/dev/mem",
+   19
+  ],
+  "/dev/mmcblk0": [
+   "mmcblk0",
+   1
+  ],
+  "/dev/net/tun": [
+   "net/tun",
+   2
+  ],
+  "/dev/null": [
+   "dev/null",
+   546
+  ],
+  "/dev/nvidia0": [
+   "/dev/nvidia0",
+   2
+  ],
+  "/dev/nvidiactl": [
+   "nvidiactl",
+   1
+  ],
+  "/dev/nvme0n1": [
+   "nvme0n1",
+   10
+  ],
+  "/dev/port": [
+   "/dev/port",
+   9
+  ],
+  "/dev/ppp": [
+   "/dev/ppp",
+   1
+  ],
+  "/dev/ptmx": [
+   "ptmx",
+   1
+  ],
+  "/dev/pts/0": [
+   "pts/0",
+   8
+  ],
+  "/dev/ram0": [
+   "/dev/ram0",
+   2
+  ],
+  "/dev/random": [
+   "/dev/random",
+   103
+  ],
+  "/dev/rtc0": [
+   "/dev/rtc",
+   1
+  ],
+  "/dev/sda": [
+   "/dev/sda",
+   35
+  ],
+  "/dev/snapshot": [
+   "/dev/snapshot",
+   7
+  ],
+  "/dev/sr0": [
+   "/dev/sr0",
+   2
+  ],
+  "/dev/st0": [
+   "/dev/st1",
+   1
+  ],
+  "/dev/tpm": [
+   "/dev/tpm0",
+   1
+  ],
+  "/dev/tty": [
+   "/dev/tty",
+   13
+  ],
+  "/dev/tty0": [
+   "/dev/tty1",
+   2
+  ],
+  "/dev/ttyACM0": [
+   "ttyacm0",
+   5
+  ],
+  "/dev/ttyS0": [
+   "ttys0",
+   6
+  ],
+  "/dev/ttyUSB0": [
+   "ttyusb0",
+   9
+  ],
+  "/dev/ttyprintk": [
+   "ttyprintk",
+   1
+  ],
+  "/dev/uinput": [
+   "uinput",
+   10
+  ],
+  "/dev/urandom": [
+   "urandom",
+   146
+  ],
+  "/dev/vhost-net": [
+   "vhost-net",
+   1
+  ],
+  "/dev/vhost-vsock": [
+   "vhost-vsock",
+   1
+  ],
+  "/dev/video0": [
+   "/dev/video0",
+   4
+  ],
+  "/dev/zero": [
+   "dev/zero",
+   54
+  ]
+ },
+ "since": "2024-12-01"
+}

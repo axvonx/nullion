@@ -74,6 +74,8 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Coccinelle (auto)
 - Splint (auto)
 - kondo | clj-kondo (auto)
+- govulncheck (auto)
+- SPARK (auto)
 
 ## Heisenbug
 - CPAchecker (auto)
@@ -89,7 +91,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - ConQAT (auto)
 - VeriFlux (auto)
 - SofCheck Inspector | SofCheck (auto)
-- govulncheck (auto)
 - CodeSonar | GrammaTech CodeSonar (auto)
 - ESC/Java | Extended Static Checker for Java (auto)
 - Cflow (auto)
@@ -122,7 +123,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Chord (auto)
 - Sparse (auto)
 - Clippy (auto)
-- SPARK (auto)
 - GCC -fanalyzer (auto)
 - ThreadSafe (auto)
 - Fluctuat (auto)

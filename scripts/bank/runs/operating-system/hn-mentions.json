@@ -1,0 +1,3899 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "/e/OS": [
+   "/e/os",
+   239
+  ],
+  "386BSD": [
+   "386bsd",
+   44
+  ],
+  "4.3BSD": [
+   "4.3bsd",
+   23
+  ],
+  "68K/OS": [
+   "68k/os",
+   1
+  ],
+  "86-DOS": [
+   "86-dos",
+   26
+  ],
+  "9front": [
+   "9front",
+   104
+  ],
+  "A/UX": [
+   "a/ux",
+   852
+  ],
+  "ALT Linux": [
+   "alt linux",
+   1
+  ],
+  "AMIBIOS": [
+   "amibios",
+   1
+  ],
+  "AMSDOS": [
+   "amsdos",
+   1
+  ],
+  "AOS/VS": [
+   "aos/vs",
+   14
+  ],
+  "AOSC OS": [
+   "aosc",
+   7
+  ],
+  "AROS Research Operating System": [
+   "amiga research operating system",
+   2
+  ],
+  "AUSTRUMI Linux": [
+   "austrumi",
+   1
+  ],
+  "Absolute Linux": [
+   "absolute linux",
+   1
+  ],
+  "Academic Operating System": [
+   "academic operating system",
+   1
+  ],
+  "Acorn MOS": [
+   "acorn mos",
+   1
+  ],
+  "Ageless Linux": [
+   "ageless linux",
+   12
+  ],
+  "Akaros": [
+   "akaros",
+   1
+  ],
+  "AliOS": [
+   "alios",
+   2
+  ],
+  "AlmaLinux": [
+   "almalinux",
+   76
+  ],
+  "Alpine Linux": [
+   "alpine linux",
+   212
+  ],
+  "Amazon Linux": [
+   "amazon linux",
+   68
+  ],
+  "AmiKit": [
+   "amikit",
+   3
+  ],
+  "Amiga Unix": [
+   "amix",
+   20
+  ],
+  "AmigaDOS": [
+   "amigados",
+   26
+  ],
+  "AmigaOS": [
+   "amigaos",
+   122
+  ],
+  "Android 10": [
+   "android 10",
+   59
+  ],
+  "Android 11": [
+   "android 11",
+   59
+  ],
+  "Android 12": [
+   "android 12",
+   57
+  ],
+  "Android 13": [
+   "android 13",
+   85
+  ],
+  "Android 14": [
+   "android 14",
+   77
+  ],
+  "Android 15": [
+   "android 15",
+   141
+  ],
+  "Android 16": [
+   "android 16",
+   241
+  ],
+  "Android 17": [
+   "android 17",
+   102
+  ],
+  "Android 7.1": [
+   "android 7.1",
+   1
+  ],
+  "Android Auto": [
+   "android auto",
+   602
+  ],
+  "Android Automotive": [
+   "android automotive",
+   49
+  ],
+  "Android Canary": [
+   "android canary",
+   3
+  ],
+  "Android Cupcake": [
+   "android 1.5",
+   5
+  ],
+  "Android Eclair": [
+   "android 2.0",
+   4
+  ],
+  "Android Froyo": [
+   "android 2.2",
+   3
+  ],
+  "Android Gingerbread": [
+   "android 2.3",
+   11
+  ],
+  "Android Go": [
+   "android go",
+   30
+  ],
+  "Android Honeycomb": [
+   "android 3.0",
+   2
+  ],
+  "Android Ice Cream Sandwich": [
+   "android ice cream sandwich",
+   4
+  ],
+  "Android Jelly Bean": [
+   "android jelly bean",
+   2
+  ],
+  "Android KitKat": [
+   "android kitkat",
+   4
+  ],
+  "Android Lollipop": [
+   "android 5.0",
+   6
+  ],
+  "Android Marshmallow": [
+   "android 6.0",
+   10
+  ],
+  "Android Nougat": [
+   "android 7",
+   29
+  ],
+  "Android Open Source Project": [
+   "aosp",
+   709
+  ],
+  "Android Oreo": [
+   "android oreo",
+   3
+  ],
+  "Android TV": [
+   "android tv",
+   352
+  ],
+  "Android Things": [
+   "android things",
+   10
+  ],
+  "Android XR": [
+   "android xr",
+   59
+  ],
+  "Android on Raspberry Pi": [
+   "android raspberry pi",
+   1
+  ],
+  "Android-x86": [
+   "android-x86",
+   14
+  ],
+  "AnduinOS": [
+   "anduinos",
+   19
+  ],
+  "Antergos": [
+   "antergos",
+   6
+  ],
+  "Apache Mynewt": [
+   "mynewt",
+   4
+  ],
+  "Apollo Domain": [
+   "domain/os",
+   12
+  ],
+  "Apple DOS": [
+   "apple dos",
+   6
+  ],
+  "Apple GS/OS": [
+   "gs/os",
+   5
+  ],
+  "Apple Pascal": [
+   "apple pascal",
+   21
+  ],
+  "Apple ProDOS": [
+   "prodos",
+   7
+  ],
+  "Apple SOS": [
+   "sophisticated operating system",
+   1
+  ],
+  "ArcaOS": [
+   "arcaos",
+   16
+  ],
+  "Arch Hurd": [
+   "arch hurd",
+   1
+  ],
+  "Arch Linux": [
+   "arch linux",
+   693
+  ],
+  "Arch Linux 32": [
+   "archlinux32",
+   3
+  ],
+  "Arch Linux ARM": [
+   "arch linux arm",
+   10
+  ],
+  "ArchLabs": [
+   "archlabs",
+   1
+  ],
+  "Archcraft": [
+   "archcraft",
+   1
+  ],
+  "Armbian Linux": [
+   "armbian",
+   63
+  ],
+  "Army Secure Operating System": [
+   "army secure operating system",
+   1
+  ],
+  "Artix Linux": [
+   "artix linux",
+   9
+  ],
+  "Asahi Linux": [
+   "asahi linux",
+   527
+  ],
+  "AsteroidOS": [
+   "asteroidos",
+   19
+  ],
+  "Astra Linux": [
+   "astra linux",
+   5
+  ],
+  "Atari DOS": [
+   "atari dos",
+   6
+  ],
+  "Atari System V": [
+   "atari system v",
+   1
+  ],
+  "Atari TOS": [
+   "atari tos",
+   6
+  ],
+  "AtheOS": [
+   "atheos",
+   5
+  ],
+  "Athena OS": [
+   "athena os",
+   2
+  ],
+  "Atomic-OS": [
+   "atomic-os",
+   6
+  ],
+  "Aurora": [
+   "aurora os",
+   3
+  ],
+  "Aurora OS": [
+   "aurora os",
+   3
+  ],
+  "Autoware": [
+   "autoware",
+   2
+  ],
+  "Azure Linux": [
+   "azure linux",
+   61
+  ],
+  "Azure Sphere": [
+   "azure sphere",
+   4
+  ],
+  "B-right/V": [
+   "b-right/v",
+   1
+  ],
+  "BS2000": [
+   "bs2000",
+   1
+  ],
+  "BSD": [
+   "4.4bsd",
+   29
+  ],
+  "BSD/OS": [
+   "bsdi",
+   21
+  ],
+  "BTRON": [
+   "btron",
+   8
+  ],
+  "BackBox": [
+   "backbox",
+   1
+  ],
+  "BackTrack": [
+   "backtrack linux",
+   3
+  ],
+  "Banyan VINES": [
+   "banyan vines",
+   6
+  ],
+  "BareMetal": [
+   "baremetal os",
+   13
+  ],
+  "Barrelfish": [
+   "barrelfish",
+   18
+  ],
+  "BasicLinux": [
+   "basiclinux",
+   2
+  ],
+  "Batocera.linux": [
+   "batocera",
+   11
+  ],
+  "BeOS R5": [
+   "beos r5",
+   9
+  ],
+  "Bedrock Linux": [
+   "bedrock linux",
+   9
+  ],
+  "Big Linux": [
+   "biglinux",
+   2
+  ],
+  "Binary Runtime Environment for Wireless": [
+   "binary runtime environment for wireless",
+   1
+  ],
+  "Bitrig": [
+   "bitrig",
+   18
+  ],
+  "BlackArch Linux": [
+   "blackarch",
+   2
+  ],
+  "BlackBerry 10": [
+   "bb10",
+   17
+  ],
+  "BlackBerry OS": [
+   "blackberry os",
+   18
+  ],
+  "BlendOS": [
+   "blendos",
+   5
+  ],
+  "Bliss OS": [
+   "bliss os",
+   2
+  ],
+  "BluOS": [
+   "bluos",
+   4
+  ],
+  "BlueEyedOS": [
+   "blueeyedos",
+   2
+  ],
+  "BlueOS": [
+   "blueos",
+   2
+  ],
+  "Bodhi Linux": [
+   "bodhi linux",
+   8
+  ],
+  "Boot-root": [
+   "tomsrtbt",
+   7
+  ],
+  "BrazilFW": [
+   "brazilfw",
+   1
+  ],
+  "BunsenLabs": [
+   "bunsenlabs",
+   7
+  ],
+  "Burroughs MCP": [
+   "unisys mcp",
+   5
+  ],
+  "CCDOS": [
+   "ccdos",
+   1
+  ],
+  "CP/CMS": [
+   "cp/cms",
+   4
+  ],
+  "CP/M": [
+   "cp/m",
+   316
+  ],
+  "CP/M Plus": [
+   "cp/m 3",
+   6
+  ],
+  "CP/M-68K": [
+   "cp/m-68k",
+   5
+  ],
+  "CP/M-86": [
+   "cp/m-86",
+   33
+  ],
+  "CRUX": [
+   "crux linux",
+   2
+  ],
+  "CX/UX": [
+   "cx/ux",
+   2
+  ],
+  "CachyOS": [
+   "cachyos",
+   420
+  ],
+  "Cairo": [
+   "windows cairo",
+   1
+  ],
+  "Calculate Linux": [
+   "calculate linux",
+   2
+  ],
+  "Caldera OpenLinux": [
+   "caldera openlinux",
+   3
+  ],
+  "CalyxOS": [
+   "calyxos",
+   98
+  ],
+  "CapROS": [
+   "capros",
+   6
+  ],
+  "CatOS": [
+   "catos",
+   7
+  ],
+  "CentOS": [
+   "centos",
+   293
+  ],
+  "CentOS Stream": [
+   "centos stream",
+   45
+  ],
+  "Chakra Linux": [
+   "kdemod",
+   1
+  ],
+  "Cherry OS": [
+   "cherryos",
+   1
+  ],
+  "ChibiOS/RT": [
+   "chibios",
+   2
+  ],
+  "Chimera Linux": [
+   "chimera linux",
+   60
+  ],
+  "ChimeraOS": [
+   "chimeraos",
+   18
+  ],
+  "ChromeOS": [
+   "chromeos",
+   668
+  ],
+  "ChromeOS Flex": [
+   "chromeos flex",
+   47
+  ],
+  "ChromiumOS": [
+   "chromiumos",
+   42
+  ],
+  "ChrysaLisp": [
+   "chrysalisp",
+   4
+  ],
+  "Cisco IOS": [
+   "cisco ios",
+   30
+  ],
+  "Cisco IOS XE": [
+   "ios-xe",
+   5
+  ],
+  "Classic Mac OS": [
+   "classic mac os",
+   123
+  ],
+  "Clear Linux OS": [
+   "clear linux",
+   42
+  ],
+  "ClearOS": [
+   "clearos",
+   2
+  ],
+  "Clockwork OS": [
+   "clockwork os",
+   1
+  ],
+  "Clonezilla Live": [
+   "clonezilla live",
+   1
+  ],
+  "CloudLinux": [
+   "cloudlinux",
+   9
+  ],
+  "Cobalt Qube": [
+   "cobalt qube",
+   1
+  ],
+  "Collapse OS": [
+   "collapse os",
+   31
+  ],
+  "College Linux": [
+   "college linux",
+   2
+  ],
+  "ColorOS": [
+   "coloros",
+   13
+  ],
+  "Commodore BASIC V2": [
+   "commodore basic v2",
+   1
+  ],
+  "Commodore DOS": [
+   "commodore dos",
+   1
+  ],
+  "Compatible Time-Sharing System": [
+   "compatible time-sharing system",
+   3
+  ],
+  "Concurrent CP/M": [
+   "concurrent cp/m",
+   7
+  ],
+  "Concurrent DOS": [
+   "concurrent dos",
+   8
+  ],
+  "Conectiva": [
+   "conectiva",
+   2
+  ],
+  "Container Linux": [
+   "coreos",
+   97
+  ],
+  "Container-Optimized OS": [
+   "container-optimized os",
+   3
+  ],
+  "Contiki": [
+   "contiki",
+   9
+  ],
+  "Contiki-NG": [
+   "contiki-ng",
+   1
+  ],
+  "CopperheadOS": [
+   "copperheados",
+   15
+  ],
+  "CoreELEC": [
+   "coreelec",
+   15
+  ],
+  "Corel Linux": [
+   "corel linux",
+   13
+  ],
+  "Cosmoe": [
+   "cosmoe",
+   11
+  ],
+  "Coyote Linux": [
+   "coyote linux",
+   3
+  ],
+  "Coyotos": [
+   "coyotos",
+   3
+  ],
+  "CrunchBang Linux": [
+   "crunchbang",
+   15
+  ],
+  "CrunchBang Plus Plus": [
+   "crunchbang++",
+   4
+  ],
+  "CutefishOS": [
+   "cutefishos",
+   1
+  ],
+  "DD-WRT": [
+   "dd-wrt",
+   83
+  ],
+  "DEC MICA": [
+   "dec mica",
+   1
+  ],
+  "DESQview": [
+   "desqview",
+   55
+  ],
+  "DG/UX": [
+   "dg/ux",
+   10
+  ],
+  "DOS Plus": [
+   "dos plus",
+   3
+  ],
+  "DOS/360": [
+   "dos/360",
+   3
+  ],
+  "DOS/VS": [
+   "dos/vs",
+   4
+  ],
+  "DR-DOS": [
+   "dr-dos",
+   65
+  ],
+  "DR-WebSpyder": [
+   "webspyder",
+   1
+  ],
+  "DRYOS": [
+   "dryos",
+   3
+  ],
+  "DSLinux": [
+   "dslinux",
+   4
+  ],
+  "Damn Small Linux": [
+   "damn small linux",
+   26
+  ],
+  "Darik's Boot and Nuke": [
+   "dban",
+   14
+  ],
+  "Dartmouth Time Sharing System": [
+   "dartmouth time sharing system",
+   5
+  ],
+  "Darwin": [
+   "darwin os",
+   2
+  ],
+  "Data General AOS": [
+   "aos/vs",
+   14
+  ],
+  "Data General RDOS": [
+   "data general rdos",
+   1
+  ],
+  "Debian 12 \"bookworm\"": [
+   "debian 12",
+   148
+  ],
+  "Debian Bullseye": [
+   "debian 11",
+   30
+  ],
+  "Debian Buster": [
+   "debian 10",
+   16
+  ],
+  "Debian Etch": [
+   "debian etch",
+   2
+  ],
+  "Debian GNU/Hurd": [
+   "debian",
+   4195
+  ],
+  "Debian GNU/kFreeBSD": [
+   "kfreebsd",
+   11
+  ],
+  "Debian Hamm": [
+   "debian hamm",
+   1
+  ],
+  "Debian Lenny": [
+   "debian 5.0",
+   1
+  ],
+  "Debian Live": [
+   "debian live",
+   10
+  ],
+  "Debian Potato": [
+   "debian potato",
+   3
+  ],
+  "Debian Pure Blend": [
+   "debian pure blend",
+   1
+  ],
+  "Debian Sarge": [
+   "debian sarge",
+   3
+  ],
+  "Debian Slink": [
+   "debian slink",
+   1
+  ],
+  "Debian Squeeze": [
+   "debian squeeze",
+   2
+  ],
+  "Debian Trixie": [
+   "debian 13",
+   225
+  ],
+  "Debian Wheezy": [
+   "debian wheezy",
+   3
+  ],
+  "Debian Woody": [
+   "debian woody",
+   5
+  ],
+  "Deepin": [
+   "deepin",
+   22
+  ],
+  "DemoLinux": [
+   "demolinux",
+   1
+  ],
+  "Desinfec't": [
+   "desinfec't",
+   1
+  ],
+  "Deutsche Linux-Distribution": [
+   "deutsche linux-distribution",
+   2
+  ],
+  "Devuan": [
+   "devuan",
+   116
+  ],
+  "DietPi": [
+   "dietpi",
+   25
+  ],
+  "DiskStation Manager": [
+   "synology dsm",
+   13
+  ],
+  "Ditana": [
+   "ditana",
+   3
+  ],
+  "DivestOS": [
+   "divestos",
+   28
+  ],
+  "Domain/OS": [
+   "domain/os",
+   12
+  ],
+  "DragonFly BSD": [
+   "dragonflybsd",
+   46
+  ],
+  "Dusk OS": [
+   "duskos",
+   33
+  ],
+  "Dynebolic": [
+   "dynebolic",
+   3
+  ],
+  "Dynix": [
+   "dynix",
+   7
+  ],
+  "EKA1": [
+   "eka1",
+   1
+  ],
+  "EMUI": [
+   "emui",
+   3
+  ],
+  "EPOC": [
+   "epoc32",
+   1
+  ],
+  "EXEC": [
+   "univac exec",
+   1
+  ],
+  "EXOS": [
+   "enterprise exos",
+   1
+  ],
+  "EasyOS": [
+   "easyos",
+   9
+  ],
+  "EasyPeasy": [
+   "easypeasy",
+   2
+  ],
+  "Elastix": [
+   "elastix",
+   1
+  ],
+  "Embeddable Linux Kernel Subset": [
+   "embeddable linux kernel subset",
+   1
+  ],
+  "Emmabuntüs": [
+   "emmabuntüs",
+   2
+  ],
+  "EmuTOS": [
+   "emutos",
+   5
+  ],
+  "Endless OS": [
+   "endless os",
+   11
+  ],
+  "EulerOS": [
+   "euleros",
+   10
+  ],
+  "Eumel": [
+   "eumel",
+   3
+  ],
+  "Exherbo": [
+   "exherbo",
+   8
+  ],
+  "FREESCO": [
+   "freesco",
+   4
+  ],
+  "FTOS": [
+   "ftos",
+   4
+  ],
+  "Familiar Linux": [
+   "familiar linux",
+   9
+  ],
+  "Fedora CoreOS": [
+   "fedora coreos",
+   32
+  ],
+  "Fedora Linux": [
+   "fedora linux",
+   91
+  ],
+  "Finnix": [
+   "finnix",
+   9
+  ],
+  "Fire OS": [
+   "fire os",
+   7
+  ],
+  "Firefox OS": [
+   "firefox os",
+   120
+  ],
+  "Fiwix": [
+   "fiwix",
+   7
+  ],
+  "FlexOS": [
+   "flexos",
+   4
+  ],
+  "Floppyfw": [
+   "floppyfw",
+   2
+  ],
+  "FortiOS": [
+   "fortios",
+   4
+  ],
+  "Fox Linux": [
+   "fox linux",
+   2
+  ],
+  "Free60": [
+   "free60",
+   2
+  ],
+  "FreeBSD": [
+   "freebsd",
+   1757
+  ],
+  "FreeDOS": [
+   "freedos",
+   131
+  ],
+  "FreeRTOS": [
+   "freertos",
+   128
+  ],
+  "FreedomBox": [
+   "freedombox",
+   8
+  ],
+  "Freespire": [
+   "freespire",
+   1
+  ],
+  "Freetz": [
+   "freetz",
+   2
+  ],
+  "Frugalware Linux": [
+   "frugalware",
+   1
+  ],
+  "Fuchsia": [
+   "google fuchsia",
+   17
+  ],
+  "FuguIta": [
+   "fuguita",
+   2
+  ],
+  "Funtoo Linux": [
+   "funtoo",
+   2
+  ],
+  "FuryBSD": [
+   "furybsd",
+   2
+  ],
+  "Fuzix OS": [
+   "fuzix",
+   26
+  ],
+  "FydeOS": [
+   "fydeos",
+   8
+  ],
+  "GEMDOS": [
+   "gemdos",
+   3
+  ],
+  "GEMSOS": [
+   "gemsos",
+   1
+  ],
+  "GNOME OS": [
+   "gnome os",
+   44
+  ],
+  "GNU": [
+   "gnu's not unix",
+   24
+  ],
+  "GNU Guix System": [
+   "guix system",
+   24
+  ],
+  "GNU Mach": [
+   "gnu mach",
+   4
+  ],
+  "GNU-Darwin": [
+   "gnu-darwin",
+   3
+  ],
+  "GNU/Hurd": [
+   "gnu/hurd",
+   112
+  ],
+  "GNUinOS": [
+   "gnuinos",
+   1
+  ],
+  "GalliumOS": [
+   "galliumos",
+   5
+  ],
+  "GendBuntu": [
+   "gendbuntu",
+   17
+  ],
+  "Genera": [
+   "symbolics genera",
+   8
+  ],
+  "General Comprehensive Operating System": [
+   "gcos",
+   9
+  ],
+  "Genode": [
+   "genode",
+   56
+  ],
+  "Gentoo GNU/Hurd": [
+   "gentoo hurd",
+   4
+  ],
+  "Gentoo Linux": [
+   "gentoo",
+   808
+  ],
+  "Gentoo/FreeBSD": [
+   "gentoo/freebsd",
+   4
+  ],
+  "GhostBSD": [
+   "ghostbsd",
+   28
+  ],
+  "Glass OS": [
+   "glass os",
+   5
+  ],
+  "Gnoppix": [
+   "gnoppix",
+   1
+  ],
+  "GoboLinux": [
+   "gobolinux",
+   29
+  ],
+  "Google TV": [
+   "google tv",
+   245
+  ],
+  "Googlebook OS": [
+   "googlebook",
+   141
+  ],
+  "GrapheneOS": [
+   "grapheneos",
+   2128
+  ],
+  "Grml": [
+   "grml",
+   12
+  ],
+  "HP Multi-Programming Executive": [
+   "mpe/ix",
+   1
+  ],
+  "HP-UX": [
+   "hp-ux",
+   175
+  ],
+  "Haiku": [
+   "beos",
+   386
+  ],
+  "Halium": [
+   "halium",
+   24
+  ],
+  "Hardened Gentoo": [
+   "hardened gentoo",
+   1
+  ],
+  "HardenedBSD": [
+   "hardenedbsd",
+   15
+  ],
+  "HarmonyOS 2.0": [
+   "harmonyos 2",
+   1
+  ],
+  "HarmonyOS NEXT": [
+   "harmonyos",
+   171
+  ],
+  "Harvey OS": [
+   "harvey os",
+   2
+  ],
+  "HelenOS": [
+   "helenos",
+   4
+  ],
+  "Hiren's BootCD": [
+   "hirens bootcd",
+   3
+  ],
+  "Home Assistant OS": [
+   "home assistant os",
+   19
+  ],
+  "HongMeng Kernel": [
+   "hongmeng",
+   16
+  ],
+  "Huayra Linux": [
+   "huayra",
+   3
+  ],
+  "Hyperbola GNU/Linux-libre": [
+   "hyperbola gnu/linux",
+   2
+  ],
+  "I5 OS": [
+   "i5/os",
+   1
+  ],
+  "IBM 4680 OS": [
+   "ibm 4680",
+   1
+  ],
+  "IBM 4690 OS": [
+   "ibm 4690",
+   1
+  ],
+  "IBM 7090/94 IBSYS": [
+   "ibsys",
+   2
+  ],
+  "IBM 8100 DPCX": [
+   "dpcx",
+   1
+  ],
+  "IBM 8100 DPPX": [
+   "dppx",
+   1
+  ],
+  "IBM AIX": [
+   "ibm aix",
+   28
+  ],
+  "IBM CP-40": [
+   "cp-40",
+   1
+  ],
+  "IBM DPPX": [
+   "dppx",
+   1
+  ],
+  "IBM PC DOS": [
+   "pc-dos",
+   61
+  ],
+  "IBM System/38 CPF": [
+   "system/38",
+   13
+  ],
+  "IBM Workplace OS": [
+   "workplace os",
+   12
+  ],
+  "IBM i": [
+   "as/400",
+   156
+  ],
+  "INTEGRITY-178B": [
+   "integrity-178b",
+   1
+  ],
+  "IOS XR": [
+   "ios-xr",
+   8
+  ],
+  "IPCop": [
+   "ipcop",
+   2
+  ],
+  "IPFire": [
+   "ipfire",
+   7
+  ],
+  "IRIX": [
+   "irix",
+   199
+  ],
+  "IS-DOS": [
+   "is-dos",
+   10
+  ],
+  "ISIS": [
+   "isis-ii",
+   1
+  ],
+  "ISIS-II": [
+   "isis-ii",
+   1
+  ],
+  "ITS": [
+   "incompatible timesharing system",
+   3
+  ],
+  "Imagineos": [
+   "imagine os",
+   3
+  ],
+  "IncludeOS": [
+   "includeos",
+   10
+  ],
+  "Inferno": [
+   "inferno os",
+   10
+  ],
+  "Inspur K-UX": [
+   "k-ux",
+   6
+  ],
+  "Integrity": [
+   "integrity rtos",
+   4
+  ],
+  "Interactive Unix": [
+   "interactive unix",
+   2
+  ],
+  "JX": [
+   "jx os",
+   1
+  ],
+  "JavaOS": [
+   "javaos",
+   6
+  ],
+  "JeOS": [
+   "jeos",
+   2
+  ],
+  "JesusFreke ROM": [
+   "jesusfreke",
+   1
+  ],
+  "Jlime": [
+   "jlime",
+   3
+  ],
+  "Joli OS": [
+   "joli os",
+   1
+  ],
+  "Junos": [
+   "junos",
+   24
+  ],
+  "KDE Linux": [
+   "kde linux",
+   85
+  ],
+  "KDE neon": [
+   "kde neon",
+   39
+  ],
+  "KISS Linux": [
+   "kiss linux",
+   5
+  ],
+  "KSOS": [
+   "ksos",
+   4
+  ],
+  "KaiOS": [
+   "kaios",
+   78
+  ],
+  "Kaisen Linux": [
+   "kaisen linux",
+   1
+  ],
+  "Kali Linux": [
+   "kali linux",
+   60
+  ],
+  "KallistiOS": [
+   "kallistios",
+   6
+  ],
+  "Kanotix": [
+   "kanotix",
+   3
+  ],
+  "KeyKOS": [
+   "keykos",
+   9
+  ],
+  "KnightOS": [
+   "knightos",
+   4
+  ],
+  "Knoppix": [
+   "knoppix",
+   99
+  ],
+  "Knoppix STD": [
+   "knoppix std",
+   2
+  ],
+  "KolibriOS": [
+   "kolibrios",
+   22
+  ],
+  "Korora": [
+   "korora",
+   1
+  ],
+  "Kubuntu": [
+   "kubuntu",
+   224
+  ],
+  "L4": [
+   "l4 microkernel",
+   9
+  ],
+  "L4Linux": [
+   "l4linux",
+   5
+  ],
+  "LAN Manager": [
+   "lan manager",
+   15
+  ],
+  "LANtastic": [
+   "lantastic",
+   7
+  ],
+  "LNX-BBC": [
+   "lnx-bbc",
+   2
+  ],
+  "LXLE Linux": [
+   "lxle",
+   1
+  ],
+  "Lakka": [
+   "lakka",
+   2
+  ],
+  "LastOSLinux": [
+   "lastos",
+   1
+  ],
+  "LiMux": [
+   "limux",
+   40
+  ],
+  "Libranet": [
+   "libranet",
+   1
+  ],
+  "LibreCMC": [
+   "librecmc",
+   1
+  ],
+  "LibreELEC": [
+   "libreelec",
+   42
+  ],
+  "LineageOS": [
+   "lineageos",
+   597
+  ],
+  "LineageOS for microG": [
+   "lineageos for microg",
+   3
+  ],
+  "Linspire": [
+   "lindows",
+   18
+  ],
+  "LinuX-gamers": [
+   "linux-gamers",
+   50
+  ],
+  "Linux": [
+   "linux",
+   24118
+  ],
+  "Linux Kodachi": [
+   "linux kodachi",
+   1
+  ],
+  "Linux Lite": [
+   "linux lite",
+   6
+  ],
+  "Linux Mint": [
+   "linux mint",
+   497
+  ],
+  "Linux Mint Debian Edition": [
+   "lmde",
+   20
+  ],
+  "Linux Router Project": [
+   "linux router project",
+   2
+  ],
+  "Linux Unified Kernel": [
+   "longene",
+   2
+  ],
+  "Linux XP": [
+   "linux xp",
+   1
+  ],
+  "Linux for PlayStation 2": [
+   "ps2 linux",
+   12
+  ],
+  "LinuxFX": [
+   "linuxfx",
+   1
+  ],
+  "LinuxPPC": [
+   "linuxppc",
+   1
+  ],
+  "Linvo": [
+   "linvo",
+   1
+  ],
+  "Lisa Office System": [
+   "lisa os",
+   11
+  ],
+  "LiteOS": [
+   "liteos",
+   3
+  ],
+  "LuneOS": [
+   "luneos",
+   3
+  ],
+  "Lycoris": [
+   "lycoris desktop/lx",
+   1
+  ],
+  "LynxOS": [
+   "lynxos",
+   2
+  ],
+  "MCC Interim Linux": [
+   "mcc interim",
+   5
+  ],
+  "MEPIS": [
+   "mepis",
+   2
+  ],
+  "MINI-UNIX": [
+   "mini-unix",
+   2
+  ],
+  "MINIX 3": [
+   "minix3",
+   15
+  ],
+  "MIPS RISC/os": [
+   "mips risc/os",
+   1
+  ],
+  "MIUI": [
+   "miui",
+   17
+  ],
+  "MMURTL": [
+   "mmurtl",
+   1
+  ],
+  "MP/M": [
+   "mp/m",
+   17
+  ],
+  "MP/M-86": [
+   "mp/m-86",
+   2
+  ],
+  "MS-DOS": [
+   "ms-dos",
+   654
+  ],
+  "MS-DOS 2.0": [
+   "dos 2.0",
+   20
+  ],
+  "MS-DOS 4.0": [
+   "ms-dos 4.0",
+   6
+  ],
+  "MS-DOS 6.22": [
+   "dos 6.22",
+   27
+  ],
+  "MS-DOS 7": [
+   "ms-dos 7",
+   3
+  ],
+  "MSX-DOS": [
+   "msx-dos",
+   5
+  ],
+  "MVS": [
+   "ibm mvs",
+   3
+  ],
+  "MVS/SP": [
+   "mvs/sp",
+   1
+  ],
+  "MVS/XA": [
+   "mvs/xa",
+   2
+  ],
+  "MX Linux": [
+   "mx linux",
+   49
+  ],
+  "MaRTE OS": [
+   "marte os",
+   1
+  ],
+  "Mac OS 8": [
+   "mac os 8",
+   32
+  ],
+  "Mac OS 9": [
+   "mac os 9",
+   111
+  ],
+  "Mac OS X 10.0": [
+   "mac os x 10.0",
+   16
+  ],
+  "Mac OS X 10.1": [
+   "os x 10.1",
+   6
+  ],
+  "Mac OS X Leopard": [
+   "os x 10.5",
+   9
+  ],
+  "Mac OS X Lion": [
+   "os x lion",
+   14
+  ],
+  "Mac OS X Panther": [
+   "mac os x 10.3",
+   5
+  ],
+  "Mac OS X Public Beta": [
+   "mac os x public beta",
+   6
+  ],
+  "Mac OS X Server 1.0": [
+   "os x server 1.0",
+   1
+  ],
+  "Mac OS X Snow Leopard": [
+   "os x 10.6",
+   19
+  ],
+  "Mac OS X Tiger": [
+   "os x tiger",
+   26
+  ],
+  "MacDroid": [
+   "macdroid",
+   1
+  ],
+  "Mach": [
+   "mach kernel",
+   50
+  ],
+  "MachTen": [
+   "machten",
+   3
+  ],
+  "MacroMag OS": [
+   "macromag os",
+   1
+  ],
+  "Maemo": [
+   "maemo",
+   116
+  ],
+  "Maemo Leste": [
+   "maemo leste",
+   8
+  ],
+  "Mageia": [
+   "mageia",
+   12
+  ],
+  "Magic Linux": [
+   "magic linux",
+   2
+  ],
+  "Mandriva Linux": [
+   "mandriva",
+   30
+  ],
+  "MeeGo": [
+   "meego",
+   108
+  ],
+  "MenuetOS": [
+   "menuetos",
+   27
+  ],
+  "Meta Horizon OS": [
+   "meta horizon os",
+   7
+  ],
+  "MiNT": [
+   "mint is now tos",
+   1
+  ],
+  "Michigan Terminal System": [
+   "michigan terminal system",
+   3
+  ],
+  "Microsoft Forefront": [
+   "microsoft forefront",
+   1
+  ],
+  "Microsoft Windows 98 Second Edition": [
+   "windows 98 se",
+   18
+  ],
+  "MidnightBSD": [
+   "midnightbsd",
+   12
+  ],
+  "MikeOS": [
+   "mikeos",
+   2
+  ],
+  "MilaX": [
+   "milax",
+   1
+  ],
+  "Minimal Linux Live": [
+   "minimal linux live",
+   2
+  ],
+  "Minix": [
+   "minix",
+   211
+  ],
+  "Miosix": [
+   "miosix",
+   1
+  ],
+  "MirOS BSD": [
+   "mirbsd",
+   5
+  ],
+  "MirageOS": [
+   "mirageos",
+   30
+  ],
+  "MkLinux": [
+   "mklinux",
+   42
+  ],
+  "MoKee OpenSource": [
+   "mokee",
+   1
+  ],
+  "MoKee ROM": [
+   "mokee",
+   1
+  ],
+  "Moblin": [
+   "moblin",
+   14
+  ],
+  "MocaccinoOS": [
+   "mocaccinoos",
+   1
+  ],
+  "MonkeyLinux": [
+   "monkeylinux",
+   1
+  ],
+  "MorphOS": [
+   "morphos",
+   25
+  ],
+  "Motoblur": [
+   "motoblur",
+   1
+  ],
+  "MoviX": [
+   "movix",
+   1
+  ],
+  "MuLinux": [
+   "mulinux",
+   4
+  ],
+  "Multi-tasking MS-DOS 4.0": [
+   "multitasking ms-dos 4.0",
+   1
+  ],
+  "MultiTOS": [
+   "multitos",
+   4
+  ],
+  "Multics": [
+   "multics",
+   106
+  ],
+  "Multiuser DOS": [
+   "multiuser dos",
+   4
+  ],
+  "Murena": [
+   "murena",
+   98
+  ],
+  "NLTSS": [
+   "nltss",
+   1
+  ],
+  "NOS": [
+   "nos/ve",
+   3
+  ],
+  "NOS/VE": [
+   "nos/ve",
+   3
+  ],
+  "NST": [
+   "network security toolkit",
+   1
+  ],
+  "NVIDIA DGX OS": [
+   "dgx os",
+   28
+  ],
+  "NX-OS": [
+   "nx-os",
+   3
+  ],
+  "NanoBSD": [
+   "nanobsd",
+   5
+  ],
+  "Nanolinux": [
+   "nanolinux",
+   1
+  ],
+  "NeXT Computer": [
+   "next computer",
+   83
+  ],
+  "NeXTSTEP": [
+   "nextstep",
+   319
+  ],
+  "Nemo Mobile": [
+   "nemo mobile",
+   1
+  ],
+  "NeoKylin": [
+   "neokylin",
+   1
+  ],
+  "Neptune": [
+   "windows neptune",
+   1
+  ],
+  "NetBSD": [
+   "netbsd",
+   549
+  ],
+  "NetHunter": [
+   "nethunter",
+   6
+  ],
+  "NetWare": [
+   "netware",
+   104
+  ],
+  "Newton OS": [
+   "newtonos",
+   5
+  ],
+  "NexentaStor": [
+   "nexentastor",
+   2
+  ],
+  "NextBSD": [
+   "nextbsd",
+   8
+  ],
+  "NimbleX": [
+   "nimblex",
+   1
+  ],
+  "Nintendo IOS": [
+   "nintendo ios",
+   4
+  ],
+  "Nintendo Switch system software": [
+   "nintendo switch system software",
+   1
+  ],
+  "Nitrux": [
+   "nitrux",
+   3
+  ],
+  "NixOS": [
+   "nixos",
+   1646
+  ],
+  "Nobara": [
+   "nobara",
+   38
+  ],
+  "NodeOS": [
+   "nodeos",
+   1
+  ],
+  "Nokia OS": [
+   "nokia os",
+   2
+  ],
+  "NomadBSD": [
+   "nomadbsd",
+   2
+  ],
+  "NonStop Kernel": [
+   "nonstop kernel",
+   2
+  ],
+  "NonStop OS": [
+   "nonstop kernel",
+   2
+  ],
+  "NorthStar DOS": [
+   "north star dos",
+   2
+  ],
+  "Not Another Completely Heuristic Operating System": [
+   "nachos",
+   30
+  ],
+  "NothingOS": [
+   "nothing os",
+   7
+  ],
+  "Nukernel": [
+   "nukernel",
+   1
+  ],
+  "Nura": [
+   "postmarketos",
+   328
+  ],
+  "Nut/OS": [
+   "nut/os",
+   1
+  ],
+  "NuttX": [
+   "nuttx",
+   28
+  ],
+  "Nyarch": [
+   "nyarch",
+   1
+  ],
+  "ONTAP": [
+   "ontap",
+   7
+  ],
+  "OPENSTEP": [
+   "openstep",
+   69
+  ],
+  "OPNsense": [
+   "opnsense",
+   263
+  ],
+  "OS 2200": [
+   "os 2200",
+   8
+  ],
+  "OS X El Capitan": [
+   "os x el capitan",
+   4
+  ],
+  "OS X Mavericks": [
+   "os x 10.9",
+   8
+  ],
+  "OS X Mountain Lion": [
+   "os x 10.8",
+   3
+  ],
+  "OS X Yosemite": [
+   "os x yosemite",
+   3
+  ],
+  "OS-9": [
+   "os-9",
+   190
+  ],
+  "OS/2": [
+   "os/2",
+   534
+  ],
+  "OS/2 Warp": [
+   "os/2 warp",
+   64
+  ],
+  "OS/2 Warp 4": [
+   "os/2 warp 4",
+   9
+  ],
+  "OS/2 Warp Server": [
+   "warp server",
+   3
+  ],
+  "OS/360": [
+   "os/360",
+   22
+  ],
+  "OS/360 MVT": [
+   "os/360 mvt",
+   1
+  ],
+  "OS/390": [
+   "os/390",
+   3
+  ],
+  "OS/400": [
+   "os/400",
+   31
+  ],
+  "OS/VS": [
+   "os/vs",
+   33
+  ],
+  "OS/VS1": [
+   "os/vs1",
+   1
+  ],
+  "OS/VS2": [
+   "os/vs2",
+   2
+  ],
+  "OS4000": [
+   "os4000",
+   1
+  ],
+  "OSF/1": [
+   "tru64",
+   32
+  ],
+  "OSMC": [
+   "osmc",
+   12
+  ],
+  "OSx86": [
+   "osx86",
+   3
+  ],
+  "Oberon": [
+   "oberon operating system",
+   1
+  ],
+  "OcNOS": [
+   "ocnos",
+   1
+  ],
+  "OpenBSD": [
+   "openbsd",
+   1192
+  ],
+  "OpenDOS": [
+   "opendos",
+   3
+  ],
+  "OpenDarwin": [
+   "opendarwin",
+   9
+  ],
+  "OpenDingux": [
+   "opendingux",
+   2
+  ],
+  "OpenELEC": [
+   "openelec",
+   5
+  ],
+  "OpenEuler": [
+   "openeuler",
+   6
+  ],
+  "OpenHD": [
+   "openhd",
+   4
+  ],
+  "OpenHarmony": [
+   "openharmony",
+   24
+  ],
+  "OpenIPC": [
+   "openipc",
+   31
+  ],
+  "OpenIndiana": [
+   "openindiana",
+   37
+  ],
+  "OpenMandriva": [
+   "openmandriva",
+   12
+  ],
+  "OpenMediaVault": [
+   "openmediavault",
+   22
+  ],
+  "OpenSolaris": [
+   "opensolaris",
+   76
+  ],
+  "OpenTX": [
+   "opentx",
+   1
+  ],
+  "OpenVMS": [
+   "openvms",
+   91
+  ],
+  "OpenWrt": [
+   "openwrt",
+   869
+  ],
+  "OpenZaurus": [
+   "openzaurus",
+   2
+  ],
+  "Openmoko Linux": [
+   "openmoko",
+   23
+  ],
+  "Openwall Project": [
+   "openwall gnu/*/linux",
+   1
+  ],
+  "Oracle Linux": [
+   "oracle linux",
+   42
+  ],
+  "Origin OS": [
+   "originos",
+   2
+  ],
+  "OsFree": [
+   "osfree",
+   2
+  ],
+  "OxygenOS": [
+   "oxygenos",
+   14
+  ],
+  "PC-MOS/386": [
+   "pc-mos",
+   3
+  ],
+  "PC/IX": [
+   "pc/ix",
+   3
+  ],
+  "PCLinuxOS": [
+   "pclinuxos",
+   5
+  ],
+  "PEN/GEOS": [
+   "pen/geos",
+   1
+  ],
+  "PICO OS": [
+   "pixo os",
+   2
+  ],
+  "PRIMOS": [
+   "primos",
+   4
+  ],
+  "PTS-DOS": [
+   "pts-dos",
+   1
+  ],
+  "PWB/UNIX": [
+   "programmer's workbench",
+   3
+  ],
+  "Palm OS": [
+   "palmos",
+   96
+  ],
+  "Pardus": [
+   "pardus",
+   5
+  ],
+  "Parrot OS": [
+   "parrot security",
+   2
+  ],
+  "Parsix": [
+   "parsix",
+   2
+  ],
+  "PenPoint OS": [
+   "penpoint os",
+   2
+  ],
+  "Peppermint Linux OS": [
+   "peppermint os",
+   3
+  ],
+  "Phoenix/MVS": [
+   "phoenix/mvs",
+   1
+  ],
+  "Photon OS": [
+   "photon os",
+   2
+  ],
+  "Pi-KVM": [
+   "pikvm",
+   64
+  ],
+  "Pick": [
+   "pick operating system",
+   2
+  ],
+  "Pidora": [
+   "pidora",
+   4
+  ],
+  "PikaOS": [
+   "pikaos",
+   6
+  ],
+  "PikeOS": [
+   "pikeos",
+   3
+  ],
+  "PingOO": [
+   "pingoo",
+   12
+  ],
+  "Pinguy OS": [
+   "pinguy",
+   1
+  ],
+  "Plasma Mobile": [
+   "plasma mobile",
+   55
+  ],
+  "PlayStation 4 system software": [
+   "orbis os",
+   1
+  ],
+  "PlayStation Portable system software": [
+   "psp firmware",
+   6
+  ],
+  "Pocket Linux": [
+   "pocket linux",
+   8
+  ],
+  "Pocket PC": [
+   "pocket pc",
+   26
+  ],
+  "PocketPC 2000": [
+   "pocket pc 2000",
+   2
+  ],
+  "PorteuX": [
+   "porteux",
+   6
+  ],
+  "Porteus": [
+   "porteus",
+   7
+  ],
+  "Proxmox Backup Server": [
+   "proxmox backup server",
+   25
+  ],
+  "Proxmox Mail Gateway": [
+   "proxmox mail gateway",
+   3
+  ],
+  "Proxmox Virtual Environment": [
+   "proxmox",
+   950
+  ],
+  "Puppy Linux": [
+   "puppy linux",
+   34
+  ],
+  "PureDarwin": [
+   "puredarwin",
+   27
+  ],
+  "PureOS": [
+   "pureos",
+   32
+  ],
+  "Q4OS": [
+   "q4os",
+   13
+  ],
+  "Qt Extended": [
+   "qtopia",
+   1
+  ],
+  "QtMoko": [
+   "qtmoko",
+   2
+  ],
+  "Quantian": [
+   "quantian",
+   4
+  ],
+  "Qubes OS": [
+   "qubes",
+   334
+  ],
+  "R9": [
+   "r9 plan 9",
+   1
+  ],
+  "REAL/32": [
+   "real/32",
+   3
+  ],
+  "REAL/NG": [
+   "real/ng",
+   1
+  ],
+  "REMnux": [
+   "remnux",
+   2
+  ],
+  "RISC OS": [
+   "risc os",
+   76
+  ],
+  "RISC iX": [
+   "risc ix",
+   6
+  ],
+  "RMX": [
+   "irmx",
+   3
+  ],
+  "ROCK Linux": [
+   "rock linux",
+   2
+  ],
+  "ROM-DOS": [
+   "rom-dos",
+   1
+  ],
+  "RS-DOS": [
+   "rs-dos",
+   1
+  ],
+  "RSTS/E": [
+   "rsts/e",
+   7
+  ],
+  "RSX-11": [
+   "rsx-11",
+   17
+  ],
+  "RT-11": [
+   "rt-11",
+   14
+  ],
+  "RT-Thread": [
+   "rt-thread",
+   1
+  ],
+  "RTEMS": [
+   "rtems",
+   46
+  ],
+  "RTXC Quadros": [
+   "rtxc",
+   1
+  ],
+  "RancherOS": [
+   "rancheros",
+   2
+  ],
+  "Raspberry Pi OS": [
+   "raspbian",
+   79
+  ],
+  "Raspbian": [
+   "raspbian",
+   79
+  ],
+  "ReactOS": [
+   "reactos",
+   267
+  ],
+  "Recalbox": [
+   "recalbox",
+   1
+  ],
+  "Red Flag Linux": [
+   "red flag linux",
+   2
+  ],
+  "Red Hat Enterprise Linux": [
+   "rhel",
+   609
+  ],
+  "Red Hat Linux": [
+   "red hat linux",
+   56
+  ],
+  "Red Star OS": [
+   "red star os",
+   17
+  ],
+  "RedHawk Linux": [
+   "redhawk linux",
+   1
+  ],
+  "Redcore Linux": [
+   "redcore linux",
+   1
+  ],
+  "Redox": [
+   "redox os",
+   86
+  ],
+  "Refracta": [
+   "refracta",
+   1
+  ],
+  "RefreshOS": [
+   "refreshos",
+   2
+  ],
+  "Research Unix": [
+   "unix v7",
+   12
+  ],
+  "RetroPie": [
+   "retropie",
+   12
+  ],
+  "Robigalia": [
+   "robigalia",
+   2
+  ],
+  "Rockbox": [
+   "rockbox",
+   112
+  ],
+  "Rocky Linux": [
+   "rocky linux",
+   86
+  ],
+  "Roku OS": [
+   "roku os",
+   7
+  ],
+  "RouterOS": [
+   "routeros",
+   54
+  ],
+  "Russian Fedora Remix": [
+   "fedora",
+   2232
+  ],
+  "S60": [
+   "symbian s60",
+   10
+  ],
+  "SAMity Linux": [
+   "tamu linux",
+   1
+  ],
+  "SINIX": [
+   "sinix",
+   4
+  ],
+  "SMSQ/E": [
+   "smsq/e",
+   1
+  ],
+  "SUPER-UX": [
+   "super-ux",
+   1
+  ],
+  "SUSE Linux": [
+   "suse",
+   428
+  ],
+  "SUSE Linux Enterprise Desktop": [
+   "suse linux enterprise desktop",
+   1
+  ],
+  "SUSE Linux Enterprise Server": [
+   "sles",
+   30
+  ],
+  "Sabayon Linux": [
+   "sabayon",
+   2
+  ],
+  "Sailfish OS": [
+   "sailfish os",
+   103
+  ],
+  "Scientific Linux": [
+   "scientific linux",
+   12
+  ],
+  "ScreenOS": [
+   "screenos",
+   1
+  ],
+  "SeaBIOS": [
+   "seabios",
+   18
+  ],
+  "SerenityOS": [
+   "serenityos",
+   132
+  ],
+  "Series 30+": [
+   "series 30+",
+   1
+  ],
+  "Series 40": [
+   "series 40",
+   8
+  ],
+  "ShredOS": [
+   "shredos",
+   4
+  ],
+  "Siduction": [
+   "siduction",
+   3
+  ],
+  "Sinclair QDOS": [
+   "sinclair qdos",
+   1
+  ],
+  "SkyOS": [
+   "skyos",
+   8
+  ],
+  "Slackware": [
+   "slackware",
+   337
+  ],
+  "Slax": [
+   "slax",
+   29
+  ],
+  "SliTaz": [
+   "slitaz",
+   4
+  ],
+  "SlugOS": [
+   "slugos",
+   1
+  ],
+  "SmartOS": [
+   "smartos",
+   68
+  ],
+  "SmoothWall": [
+   "smoothwall",
+   4
+  ],
+  "Snowlinux": [
+   "snowlinux",
+   3
+  ],
+  "Softlanding Linux System": [
+   "softlanding linux system",
+   3
+  ],
+  "Solaris": [
+   "solaris",
+   763
+  ],
+  "Solaris version 1.x": [
+   "solaris 1.x",
+   2
+  ],
+  "Solaris version 10": [
+   "solaris 10",
+   26
+  ],
+  "Solaris version 9": [
+   "solaris 9",
+   7
+  ],
+  "SolydXK": [
+   "solydxk",
+   1
+  ],
+  "Sony NEWS": [
+   "newsos",
+   1
+  ],
+  "Sophos Firewall OS": [
+   "sfos",
+   24
+  ],
+  "Sortix": [
+   "sortix",
+   1
+  ],
+  "Source Mage": [
+   "source mage",
+   1
+  ],
+  "SpiralLinux": [
+   "spiral linux",
+   3
+  ],
+  "Spri": [
+   "sprite os",
+   2
+  ],
+  "StartOS": [
+   "startos",
+   2
+  ],
+  "SteamOS": [
+   "steamos",
+   842
+  ],
+  "Storm Linux": [
+   "storm linux",
+   1
+  ],
+  "Stratus VOS": [
+   "stratus vos",
+   8
+  ],
+  "Suicide Linux": [
+   "suicide linux",
+   7
+  ],
+  "SunOS": [
+   "sunos",
+   206
+  ],
+  "SymbOS": [
+   "symbos",
+   9
+  ],
+  "Symbian": [
+   "symbian",
+   218
+  ],
+  "SysLinuxOS": [
+   "syslinuxos",
+   1
+  ],
+  "System 7": [
+   "mac os 7",
+   24
+  ],
+  "System Software 5": [
+   "system software 5",
+   2
+  ],
+  "System Support Program": [
+   "system support program",
+   1
+  ],
+  "SystemRescue": [
+   "systemrescue",
+   4
+  ],
+  "T-Kernel": [
+   "t-kernel",
+   1
+  ],
+  "T2 SDE": [
+   "t2 sde",
+   5
+  ],
+  "TENEX": [
+   "tenex",
+   15
+  ],
+  "THE multiprogramming system": [
+   "the multiprogramming system",
+   1
+  ],
+  "TI‐RTOS": [
+   "sys/bios",
+   1
+  ],
+  "TOPS-10": [
+   "tops-10",
+   25
+  ],
+  "TOPS-20": [
+   "tops-20",
+   21
+  ],
+  "TRON": [
+   "btron",
+   8
+  ],
+  "TRSDOS": [
+   "trsdos",
+   3
+  ],
+  "TSS-8": [
+   "tss/8",
+   1
+  ],
+  "TSS/360": [
+   "tss/360",
+   1
+  ],
+  "TSS/370": [
+   "tss/370",
+   2
+  ],
+  "TSX-32": [
+   "tsx-32",
+   1
+  ],
+  "TWRP": [
+   "twrp",
+   21
+  ],
+  "Tails": [
+   "tails os",
+   6
+  ],
+  "Taligent": [
+   "taligent",
+   26
+  ],
+  "TeaM-TL": [
+   "team-tl",
+   2
+  ],
+  "ThreadX": [
+   "threadx",
+   18
+  ],
+  "TiMOS": [
+   "timos",
+   2
+  ],
+  "Tinix": [
+   "tinix",
+   1
+  ],
+  "Tiny Core Linux": [
+   "tiny core linux",
+   25
+  ],
+  "TinyOS": [
+   "tinyos",
+   8
+  ],
+  "Titan Supervisor": [
+   "titan supervisor",
+   1
+  ],
+  "Tizen": [
+   "tizen",
+   107
+  ],
+  "ToaruOS": [
+   "toaruos",
+   2
+  ],
+  "Tock": [
+   "tock os",
+   2
+  ],
+  "Tomato": [
+   "tomatousb",
+   1
+  ],
+  "Tor-ramdisk": [
+   "tor-ramdisk",
+   1
+  ],
+  "Toro kernel": [
+   "torokernel",
+   4
+  ],
+  "Transaction Processing Facility": [
+   "transaction processing facility",
+   4
+  ],
+  "Trinux": [
+   "trinux",
+   1
+  ],
+  "Trisquel": [
+   "trisquel",
+   13
+  ],
+  "TrueNAS": [
+   "truenas",
+   361
+  ],
+  "TrueOS": [
+   "trueos",
+   2
+  ],
+  "Trusted Solaris": [
+   "trusted solaris",
+   3
+  ],
+  "TrustedBSD": [
+   "trustedbsd",
+   3
+  ],
+  "Trustix": [
+   "trustix",
+   2
+  ],
+  "TurboDOS": [
+   "turbodos",
+   2
+  ],
+  "Turbolinux": [
+   "turbolinux",
+   3
+  ],
+  "TurnKey Linux Virtual Appliance Library": [
+   "turnkey linux",
+   2
+  ],
+  "Tuxedo OS": [
+   "tuxedo os",
+   5
+  ],
+  "UCSD p-System": [
+   "ucsd p-system",
+   23
+  ],
+  "UNICOS": [
+   "unicos",
+   13
+  ],
+  "UNIX System III": [
+   "unix system iii",
+   3
+  ],
+  "UNIX System Services": [
+   "unix system services",
+   1
+  ],
+  "UNIX System V": [
+   "sysv",
+   162
+  ],
+  "UOS": [
+   "unified operating system",
+   2
+  ],
+  "UP-UX": [
+   "up-ux",
+   11
+  ],
+  "UTS": [
+   "amdahl uts",
+   1
+  ],
+  "UTX-32": [
+   "utx-32",
+   1
+  ],
+  "Ubuntu": [
+   "ubuntu",
+   5098
+  ],
+  "Ubuntu 18.04 LTS": [
+   "ubuntu 18.04",
+   23
+  ],
+  "Ubuntu 24.04": [
+   "ubuntu 24.04",
+   251
+  ],
+  "Ubuntu Budgie": [
+   "ubuntu budgie",
+   2
+  ],
+  "Ubuntu Cinnamon": [
+   "ubuntu cinnamon",
+   4
+  ],
+  "Ubuntu Core": [
+   "ubuntu core",
+   28
+  ],
+  "Ubuntu GNOME": [
+   "ubuntu gnome",
+   31
+  ],
+  "Ubuntu Kylin": [
+   "ubuntu kylin",
+   2
+  ],
+  "Ubuntu MATE": [
+   "ubuntu mate",
+   21
+  ],
+  "Ubuntu Mobile": [
+   "ubuntu mobile",
+   6
+  ],
+  "Ubuntu Netbook Edition": [
+   "ubuntu netbook remix",
+   1
+  ],
+  "Ubuntu Server Edition": [
+   "ubuntu server",
+   142
+  ],
+  "Ubuntu Studio": [
+   "ubuntu studio",
+   14
+  ],
+  "Ubuntu Touch": [
+   "ubuntu touch",
+   141
+  ],
+  "Ubuntu Unity": [
+   "ubuntu unity",
+   23
+  ],
+  "Ubuntu Web": [
+   "ubuntu web",
+   1
+  ],
+  "Ubuntu for Android": [
+   "ubuntu for android",
+   2
+  ],
+  "Ultramarine Linux": [
+   "ultramarine linux",
+   6
+  ],
+  "Ultrix": [
+   "ultrix",
+   52
+  ],
+  "UniFLEX": [
+   "uniflex",
+   1
+  ],
+  "Unity Linux": [
+   "unity linux",
+   2
+  ],
+  "Univention Corporate Server": [
+   "univention corporate server",
+   3
+  ],
+  "Unix": [
+   "unix",
+   4955
+  ],
+  "UnixWare": [
+   "unixware",
+   13
+  ],
+  "Unununium": [
+   "unununium",
+   1
+  ],
+  "VAX VMM": [
+   "vax vmm",
+   1
+  ],
+  "VAXELN": [
+   "vaxeln",
+   2
+  ],
+  "VIDAA": [
+   "vidaa",
+   8
+  ],
+  "VM-CP": [
+   "vm/370",
+   13
+  ],
+  "VM/386": [
+   "vm/386",
+   2
+  ],
+  "VMware ESXi": [
+   "esxi",
+   77
+  ],
+  "VPS/VM": [
+   "vps/vm",
+   11
+  ],
+  "VS/9": [
+   "vs/9",
+   40
+  ],
+  "VSE": [
+   "dos/vse",
+   2
+  ],
+  "Vanilla OS": [
+   "vanilla os",
+   13
+  ],
+  "VectorLinux": [
+   "vector linux",
+   2
+  ],
+  "Venix": [
+   "venix",
+   7
+  ],
+  "Versatile Real-Time Executive": [
+   "vrtx",
+   2
+  ],
+  "Version 6 Unix": [
+   "unix v6",
+   19
+  ],
+  "Version 8 Unix": [
+   "unix v8",
+   2
+  ],
+  "VibeOS": [
+   "vibeos",
+   26
+  ],
+  "Visopsys": [
+   "visopsys",
+   15
+  ],
+  "Void Linux": [
+   "void linux",
+   81
+  ],
+  "Volumio": [
+   "volumio",
+   2
+  ],
+  "VxWorks": [
+   "vxworks",
+   62
+  ],
+  "VyOS": [
+   "vyos",
+   42
+  ],
+  "Vyatta": [
+   "vyatta",
+   14
+  ],
+  "WHAX": [
+   "whoppix",
+   2
+  ],
+  "WarpOS": [
+   "warpos",
+   2
+  ],
+  "Wave OS": [
+   "wave os",
+   1
+  ],
+  "Wear OS": [
+   "wear os",
+   42
+  ],
+  "Whonix": [
+   "whonix",
+   42
+  ],
+  "Wienux": [
+   "wienux",
+   3
+  ],
+  "WinLinux": [
+   "winlinux",
+   1
+  ],
+  "Wind River Linux": [
+   "wind river linux",
+   2
+  ],
+  "Windows": [
+   "microsoft windows",
+   660
+  ],
+  "Windows 10": [
+   "windows 10",
+   1821
+  ],
+  "Windows 10 Home": [
+   "windows 10 home",
+   13
+  ],
+  "Windows 10 IoT": [
+   "windows 10 iot",
+   33
+  ],
+  "Windows 10 S": [
+   "windows 10 s",
+   5
+  ],
+  "Windows 10 Version 1607": [
+   "windows 10 version 1607",
+   1
+  ],
+  "Windows 10 version 1709": [
+   "fall creators update",
+   3
+  ],
+  "Windows 10 version 1809": [
+   "windows 10 1809",
+   5
+  ],
+  "Windows 10, version 21H2": [
+   "windows 10 21h2",
+   5
+  ],
+  "Windows 10, version 22H2": [
+   "windows 10 22h2",
+   5
+  ],
+  "Windows 11": [
+   "windows 11",
+   3172
+  ],
+  "Windows 12": [
+   "windows 12",
+   120
+  ],
+  "Windows 2.0": [
+   "windows 2.0",
+   28
+  ],
+  "Windows 2.1": [
+   "windows/386",
+   20
+  ],
+  "Windows 2000": [
+   "windows 2000",
+   513
+  ],
+  "Windows 3.0": [
+   "windows 3.0",
+   92
+  ],
+  "Windows 3.1": [
+   "windows 3.1",
+   423
+  ],
+  "Windows 3.2": [
+   "windows 3.2",
+   1
+  ],
+  "Windows 3.x": [
+   "windows 3.x",
+   103
+  ],
+  "Windows 7": [
+   "windows 7",
+   921
+  ],
+  "Windows 8": [
+   "windows 8",
+   559
+  ],
+  "Windows 8.1": [
+   "windows 8.1",
+   59
+  ],
+  "Windows 95": [
+   "windows 95",
+   1141
+  ],
+  "Windows 95 OSR2": [
+   "windows 95 osr2",
+   4
+  ],
+  "Windows 98": [
+   "windows 98",
+   540
+  ],
+  "Windows Azure": [
+   "windows azure",
+   26
+  ],
+  "Windows Embedded CE 6.0": [
+   "windows ce 6.0",
+   1
+  ],
+  "Windows Embedded Compact": [
+   "windows ce",
+   104
+  ],
+  "Windows Home Server": [
+   "windows home server",
+   5
+  ],
+  "Windows IoT": [
+   "windows iot",
+   29
+  ],
+  "Windows IoT Core": [
+   "windows iot core",
+   2
+  ],
+  "Windows IoT Enterprise": [
+   "windows 11 iot enterprise",
+   23
+  ],
+  "Windows ME": [
+   "winme",
+   20
+  ],
+  "Windows Mobile": [
+   "windows mobile",
+   181
+  ],
+  "Windows Mobile 2003": [
+   "windows mobile 2003",
+   1
+  ],
+  "Windows Mobile 6.0": [
+   "windows mobile 6",
+   16
+  ],
+  "Windows Mobile 6.5": [
+   "windows mobile 6.5",
+   4
+  ],
+  "Windows Mobile Smartphone": [
+   "windows mobile smartphone",
+   2
+  ],
+  "Windows NT": [
+   "windows nt",
+   551
+  ],
+  "Windows NT 3.1": [
+   "windows nt 3.1",
+   30
+  ],
+  "Windows NT 3.1 Advanced Server": [
+   "windows nt advanced server",
+   2
+  ],
+  "Windows NT 3.5": [
+   "nt 3.5",
+   27
+  ],
+  "Windows NT 3.51": [
+   "windows nt 3.51",
+   16
+  ],
+  "Windows NT 4.0": [
+   "nt 4.0",
+   67
+  ],
+  "Windows NT Server 3.5": [
+   "windows nt 3.5",
+   8
+  ],
+  "Windows NT Server 3.51": [
+   "windows nt 3.51",
+   16
+  ],
+  "Windows NT Server 4.0": [
+   "nt server 4.0",
+   2
+  ],
+  "Windows Nashville": [
+   "windows nashville",
+   1
+  ],
+  "Windows Phone": [
+   "windows phone",
+   485
+  ],
+  "Windows Phone 8": [
+   "windows phone 8",
+   34
+  ],
+  "Windows Preinstallation Environment": [
+   "windows pe",
+   26
+  ],
+  "Windows RT": [
+   "windows rt",
+   47
+  ],
+  "Windows Server 2000": [
+   "windows 2000 server",
+   14
+  ],
+  "Windows Server 2003": [
+   "windows server 2003",
+   30
+  ],
+  "Windows Server 2008": [
+   "windows server 2008",
+   20
+  ],
+  "Windows Server 2008 R2": [
+   "windows server 2008 r2",
+   7
+  ],
+  "Windows Server 2012": [
+   "windows server 2012",
+   20
+  ],
+  "Windows Server 2012 R2": [
+   "windows server 2012 r2",
+   8
+  ],
+  "Windows Server 2016": [
+   "windows server 2016",
+   9
+  ],
+  "Windows Server 2019": [
+   "windows server 2019",
+   9
+  ],
+  "Windows Server 2022": [
+   "windows server 2022",
+   17
+  ],
+  "Windows Server 2025": [
+   "windows server 2025",
+   38
+  ],
+  "Windows Server 2028": [
+   "windows server 2028",
+   4
+  ],
+  "Windows XP": [
+   "windows xp",
+   1115
+  ],
+  "Windows XP Embedded": [
+   "windows xp embedded",
+   3
+  ],
+  "Windows XP Home": [
+   "windows xp home",
+   6
+  ],
+  "Windows XP Media Center Edition": [
+   "xp media center",
+   2
+  ],
+  "Windows XP Professional": [
+   "xp professional",
+   6
+  ],
+  "Windows XP Professional x64 Edition": [
+   "windows xp x64",
+   5
+  ],
+  "Windows XP Tablet PC Edition": [
+   "xp tablet pc edition",
+   3
+  ],
+  "Windows computer": [
+   "windows laptop",
+   565
+  ],
+  "Windows for Workgroups": [
+   "windows for workgroups",
+   28
+  ],
+  "Windows for Workgroups 3.11": [
+   "windows for workgroups",
+   28
+  ],
+  "Windows 10 Mobile": [
+   "windows 10 mobile",
+   11
+  ],
+  "Winux": [
+   "wubuntu",
+   5
+  ],
+  "Wireless identification and sensing platform": [
+   "wireless identification and sensing platform",
+   1
+  ],
+  "XCP-ng": [
+   "xcp-ng",
+   41
+  ],
+  "XOS": [
+   "xerox operating system",
+   1
+  ],
+  "XOberon": [
+   "xoberon",
+   2
+  ],
+  "XPUD": [
+   "xpud",
+   1
+  ],
+  "XTS-400": [
+   "xts-400",
+   1
+  ],
+  "Xandros": [
+   "xandros",
+   4
+  ],
+  "Xbox 360 system software": [
+   "xbox 360 dashboard",
+   2
+  ],
+  "Xbox Mode": [
+   "xbox mode",
+   8
+  ],
+  "Xbox One and Xbox Series X/S system software": [
+   "xbox os",
+   8
+  ],
+  "Xebian": [
+   "xebian",
+   1
+  ],
+  "Xenix": [
+   "xenix",
+   101
+  ],
+  "Xenta OS": [
+   "nexenta os",
+   1
+  ],
+  "Xiaomi HyperOS": [
+   "hyperos",
+   17
+  ],
+  "Xinu": [
+   "xinu",
+   15
+  ],
+  "Xubuntu": [
+   "xubuntu",
+   97
+  ],
+  "Yellow Dog Linux": [
+   "yellow dog linux",
+   20
+  ],
+  "Yggdrasil Linux/GNU/X": [
+   "yggdrasil linux",
+   6
+  ],
+  "Yocto Project": [
+   "yocto project",
+   15
+  ],
+  "YunoHost": [
+   "yunohost",
+   31
+  ],
+  "Yurix": [
+   "yurix",
+   1
+  ],
+  "Zentyal": [
+   "zentyal",
+   1
+  ],
+  "Zephyr": [
+   "zephyr rtos",
+   34
+  ],
+  "Zeta": [
+   "yellowtab zeta",
+   1
+  ],
+  "ZevenOS": [
+   "zevenos",
+   1
+  ],
+  "ZipSlack": [
+   "zipslack",
+   2
+  ],
+  "Zorin OS": [
+   "zorin",
+   172
+  ],
+  "antiX": [
+   "antix",
+   34
+  ],
+  "arkOS": [
+   "arkos",
+   18
+  ],
+  "audioOS": [
+   "audioos",
+   3
+  ],
+  "axle OS": [
+   "axleos",
+   2
+  ],
+  "brickOS": [
+   "brickos",
+   2
+  ],
+  "bridgeOS": [
+   "bridgeos",
+   2
+  ],
+  "crDroid": [
+   "crdroid",
+   11
+  ],
+  "eComStation": [
+   "ecomstation",
+   3
+  ],
+  "ekkoBSD": [
+   "ekkobsd",
+   1
+  ],
+  "elementary OS": [
+   "elementary os",
+   43
+  ],
+  "emteria.OS": [
+   "emteria",
+   1
+  ],
+  "fli4l": [
+   "fli4l",
+   3
+  ],
+  "gLinux": [
+   "glinux",
+   9
+  ],
+  "gNewSense": [
+   "gnewsense",
+   1
+  ],
+  "hackable:1": [
+   "hackable:1",
+   2
+  ],
+  "helloSystem": [
+   "hellosystem",
+   9
+  ],
+  "iOS": [
+   "iphone os",
+   52
+  ],
+  "iOS 27": [
+   "ios 27",
+   313
+  ],
+  "iPadOS": [
+   "ipados",
+   726
+  ],
+  "iPadOS 14": [
+   "ipados 14",
+   3
+  ],
+  "iPadOS 15": [
+   "ipados 15",
+   4
+  ],
+  "iPadOS 16": [
+   "ipados 16",
+   10
+  ],
+  "iPadOS 17": [
+   "ipados 17",
+   10
+  ],
+  "iPadOS 18": [
+   "ipados 18",
+   33
+  ],
+  "iPadOS 26": [
+   "ipados 26",
+   105
+  ],
+  "iPadOS 27": [
+   "ipados 27",
+   37
+  ],
+  "iPhone Linux": [
+   "iphone linux",
+   5
+  ],
+  "iPodLinux": [
+   "ipodlinux",
+   5
+  ],
+  "illumos": [
+   "illumos",
+   185
+  ],
+  "leJOS": [
+   "lejos",
+   6
+  ],
+  "m0n0wall": [
+   "m0n0wall",
+   4
+  ],
+  "macOS": [
+   "macos",
+   12760
+  ],
+  "macOS Big Sur": [
+   "macos big sur",
+   17
+  ],
+  "macOS Catalina": [
+   "macos catalina",
+   19
+  ],
+  "macOS High Sierra": [
+   "macos 10.13",
+   10
+  ],
+  "macOS Mojave": [
+   "macos 10.14",
+   14
+  ],
+  "macOS Monterey": [
+   "macos monterey",
+   15
+  ],
+  "macOS Sequoia": [
+   "macos 15",
+   239
+  ],
+  "macOS Server": [
+   "os x server",
+   34
+  ],
+  "macOS Sierra": [
+   "macos sierra",
+   7
+  ],
+  "macOS Sonoma": [
+   "macos 14",
+   70
+  ],
+  "macOS Tahoe": [
+   "macos 26",
+   483
+  ],
+  "macOS Ventura": [
+   "macos ventura",
+   18
+  ],
+  "machine code monitor": [
+   "machine language monitor",
+   3
+  ],
+  "nUbuntu": [
+   "nubuntu",
+   1
+  ],
+  "openKylin": [
+   "openkylin",
+   4
+  ],
+  "openMosix": [
+   "openmosix",
+   3
+  ],
+  "openSUSE": [
+   "opensuse",
+   297
+  ],
+  "openSUSE MicroOS": [
+   "microos",
+   30
+  ],
+  "osakaOS": [
+   "osakaos",
+   2
+  ],
+  "pSOS": [
+   "psos",
+   19
+  ],
+  "pfSense": [
+   "pfsense",
+   193
+  ],
+  "rPath": [
+   "rpath",
+   35
+  ],
+  "ravynOS": [
+   "ravynos",
+   22
+  ],
+  "seL4": [
+   "sel4",
+   244
+  ],
+  "secureblue": [
+   "secureblue",
+   28
+  ],
+  "skiftOS": [
+   "skiftos",
+   4
+  ],
+  "the Linux Schools Project": [
+   "skolelinux",
+   1
+  ],
+  "tvOS": [
+   "tvos",
+   161
+  ],
+  "tvOS 10": [
+   "tvos 10",
+   1
+  ],
+  "tvOS 14": [
+   "tvos 14",
+   2
+  ],
+  "tvOS 15": [
+   "tvos 15",
+   1
+  ],
+  "tvOS 26": [
+   "tvos 26",
+   10
+  ],
+  "visionOS": [
+   "visionos",
+   197
+  ],
+  "visionOS 2": [
+   "visionos 2",
+   7
+  ],
+  "visionOS 26": [
+   "visionos 26",
+   15
+  ],
+  "visionOS 27": [
+   "visionos 27",
+   5
+  ],
+  "watchOS": [
+   "watchos",
+   192
+  ],
+  "watchOS 1": [
+   "watchos 1.0",
+   1
+  ],
+  "watchOS 10": [
+   "watchos 10",
+   7
+  ],
+  "watchOS 11": [
+   "watchos 11",
+   5
+  ],
+  "watchOS 2": [
+   "watchos 2",
+   1
+  ],
+  "watchOS 26": [
+   "watchos 26",
+   18
+  ],
+  "watchOS 3": [
+   "watchos 3",
+   2
+  ],
+  "watchOS 4": [
+   "watchos 4",
+   1
+  ],
+  "watchOS 6": [
+   "watchos 6",
+   2
+  ],
+  "watchOS 7": [
+   "watchos 7.0",
+   1
+  ],
+  "watchOS 9": [
+   "watchos 9",
+   2
+  ],
+  "webOS": [
+   "webos",
+   326
+  ],
+  "webOS Open Source Edition": [
+   "webos ose",
+   1
+  ],
+  "z/OS": [
+   "z/os",
+   97
+  ],
+  "z/TPF": [
+   "z/tpf",
+   5
+  ],
+  "z/VM": [
+   "z/vm",
+   13
+  ],
+  "ΜnOS": [
+   "munos",
+   1
+  ],
+  "μClinux": [
+   "uclinux",
+   22
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -62,6 +62,7 @@ id: test-framework · domain: languages-tools · status: approved
 - ShellSpec (auto)
 - DejaGnu (auto)
 - Linux Test Project | LTP (auto)
+- fast-check (auto)
 
 ## Heisenbug
 - LeanCheck (auto)
@@ -83,7 +84,6 @@ id: test-framework · domain: languages-tools · status: approved
 - Tasty (auto)
 - Unity (auto)
 - KUnit | Kernel Unit Testing Framework | Linux KUnit (auto)
-- fast-check (auto)
 - kselftest | Linux Kernel Selftests (auto)
 - ATF | Automated Testing Framework (auto)
 - Protractor (auto)

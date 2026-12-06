@@ -1,0 +1,71 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  ".bss": [
+   ".bss",
+   15
+  ],
+  ".debug_info": [
+   ".debug_info",
+   1
+  ],
+  ".dynstr": [
+   ".dynstr",
+   2
+  ],
+  ".eh_frame_hdr": [
+   ".eh_frame_hdr",
+   1
+  ],
+  ".got": [
+   "global offset table",
+   4
+  ],
+  ".got.plt": [
+   ".got.plt",
+   1
+  ],
+  ".init_array": [
+   ".init_array",
+   4
+  ],
+  ".interp": [
+   ".interp",
+   4
+  ],
+  ".note.gnu.property": [
+   ".note.gnu.property",
+   1
+  ],
+  ".plt": [
+   "procedure linkage table",
+   2
+  ],
+  ".rela.dyn": [
+   ".rela.dyn",
+   1
+  ],
+  ".rela.plt": [
+   ".rela.plt",
+   1
+  ],
+  ".rodata": [
+   ".rodata",
+   17
+  ],
+  ".strtab": [
+   ".strtab",
+   1
+  ],
+  ".symtab": [
+   ".symtab",
+   1
+  ],
+  "__ksymtab": [
+   "__ksymtab",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -43,6 +43,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Kolmogorov–Arnold network | KAN | Kolmogorov–Arnold Networks (auto)
 - Boltzmann machine (auto)
 - Hopfield network | Hopfield net (auto)
+- RWKV | Receptance Weighted Key Value (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -113,7 +114,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Reformer (auto)
 - pointer network | Ptr-Net (auto)
 - S4 | Structured state space sequence model (auto)
-- RWKV | Receptance Weighted Key Value (auto)
 - message passing neural network | MPNN (auto)
 - graph isomorphism network (auto)
 - stacked autoencoder | SAE (auto)

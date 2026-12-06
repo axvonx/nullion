@@ -1,0 +1,91 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ARMv8": [
+   "armv8 memory model",
+   1
+  ],
+  "C# memory model": [
+   "c# memory model",
+   1
+  ],
+  "C++11 memory model": [
+   "c++ memory model",
+   20
+  ],
+  "DRF-0": [
+   "drf-0",
+   1
+  ],
+  "DRF-1": [
+   "drf-1",
+   1
+  ],
+  "Go memory model": [
+   "go memory model",
+   8
+  ],
+  "Java memory model": [
+   "java memory model",
+   13
+  ],
+  "Linux kernel memory model": [
+   "lkmm",
+   1
+  ],
+  "PTX memory model": [
+   "ptx memory model",
+   1
+  ],
+  "RC11": [
+   "rc11",
+   1
+  ],
+  "RCpc": [
+   "rcpc",
+   3
+  ],
+  "RISC-V RVWMO": [
+   "rvwmo",
+   3
+  ],
+  "SC-DRF": [
+   "sc-drf",
+   1
+  ],
+  "SPARC RMO": [
+   "relaxed memory order",
+   2
+  ],
+  "WebAssembly memory model": [
+   "wasm memory model",
+   1
+  ],
+  "causal memory": [
+   "causal memory",
+   2
+  ],
+  "linearizability": [
+   "linearizability",
+   29
+  ],
+  "release-acquire model": [
+   "release-acquire",
+   8
+  ],
+  "scope consistency": [
+   "scope consistency",
+   1
+  ],
+  "sequential consistency": [
+   "sequential consistency",
+   25
+  ],
+  "x86-TSO": [
+   "x86-tso",
+   9
+  ]
+ },
+ "since": "2024-12-01"
+}

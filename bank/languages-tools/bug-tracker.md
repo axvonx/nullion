@@ -35,10 +35,14 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Tuleap (auto)
 - Polarion | Siemens Polarion (auto)
 - Axosoft OnTime | OnTime (auto)
+- Linear (auto)
 
 ## Race condition
 - Phabricator Maniphest | Maniphest (auto)
 - ChiliProject (auto)
+- Phorge (auto)
+- Google Issue Tracker | Buganizer (auto)
+- Debbugs | Debian Bug Tracking System (auto)
 
 ## Heisenbug
 - GNATS (auto)
@@ -50,8 +54,6 @@ id: bug-tracker · domain: languages-tools · status: approved
 - codebeamer (auto)
 - BugNet (auto)
 - BugHerd (auto)
-- Phorge (auto)
-- Linear (auto)
 - Flyspray (auto)
 - Roundup | Roundup Issue Tracker (auto)
 - Savannah | GNU Savannah (auto)
@@ -66,8 +68,6 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Zoho BugTracker (auto)
 - Rally | Rally Software (auto)
 - Gitee issues (auto)
-- Google Issue Tracker | Buganizer (auto)
-- Debbugs | Debian Bug Tracking System (auto)
 - Lighthouse (auto)
 - Shortcut (auto)
 - Codebase | Codebase HQ (auto)

@@ -46,6 +46,8 @@ id: web-attack · domain: hardware-security-history · status: approved
 
 ## Race condition
 - DNS rebinding (auto)
+- prototype pollution | proto pollution | prototype pollution attack (auto)
+- HTTP request smuggling | request smuggling | HTTP smuggling (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
@@ -64,7 +66,6 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Session puzzling | session variable overloading (auto)
 - CRLF injection | carriage return line feed injection (auto)
 - HTTP response splitting (auto)
-- prototype pollution | proto pollution | prototype pollution attack (auto)
 - tabnabbing | reverse tabnabbing (auto)
 - LDAP injection (auto)
 - XPath injection (auto)
@@ -72,7 +73,6 @@ id: web-attack · domain: hardware-security-history · status: approved
 - PHP object injection | PHP deserialization (auto)
 - GraphQL injection (auto)
 - HTTP parameter pollution | HPP (auto)
-- HTTP request smuggling | request smuggling | HTTP smuggling (auto)
 - web cache deception | cache deception (auto)
 - XS-Leaks | XS-Leak | cross-site leaks (auto)
 - client-side path traversal | CSPT (auto)

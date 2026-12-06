@@ -12,7 +12,7 @@
 
 - **logind** (Null pointer exception today) — hn "systemd-logind": 11 in the two years to 2024-12, 26 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **mDNSResponder** (Heisenbug today) — hn "mdnsresponder": 10 in the two years to 2024-12, 20 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **systemd-homed** (Heisenbug today) — hn "homed + systemd": 15 in the two years to 2024-12, 31 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **systemd-homed** (Race condition today) — hn "homed + systemd": 15 in the two years to 2024-12, 31 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **telnetd** (Null pointer exception today) — hn "telnetd": 10 in the two years to 2024-12, 61 since (59 of them in the last 12 months), by 9 people before and 45 since in 19 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (4)

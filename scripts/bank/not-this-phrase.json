@@ -1,0 +1,382 @@
+{
+ "approximate-nearest-neighbor-index": {
+  "FANNG": [
+   "fanng"
+  ]
+ },
+ "architectural-pattern": {
+  "self-contained system": [
+   "self-contained system"
+  ]
+ },
+ "arm-core": {
+  "StrongARM": [
+   "strongarm"
+  ]
+ },
+ "bug-tracker": {
+  "Bugs Everywhere": [
+   "bugs everywhere"
+  ]
+ },
+ "bus-standard": {
+  "CEC": [
+   "hdmi-cec"
+  ]
+ },
+ "character-encoding": {
+  "Latin-Greek": [
+   "latin-greek"
+  ]
+ },
+ "clustering-algorithm": {
+  "X-means": [
+   "x-means"
+  ]
+ },
+ "column-encoding-scheme": {
+  "frame of reference": [
+   "frame-of-reference"
+  ]
+ },
+ "combinatorial-optimization-heuristic": {
+  "Or-opt": [
+   "or-opt"
+  ]
+ },
+ "complexity-class": {
+  "ATIME": [
+   "atime"
+  ],
+  "DSPACE": [
+   "dspace"
+  ],
+  "EXP": [
+   "exponential time"
+  ]
+ },
+ "computing-benchmark": {
+  "Phoronix Test Suite": [
+   "phoronix"
+  ]
+ },
+ "defunct-computer-company": {
+  "Apollo Computer": [
+   "apollo computer"
+  ],
+  "Control Data Corporation": [
+   "control data"
+  ],
+  "Data General": [
+   "data general"
+  ],
+  "Datapoint": [
+   "datapoint"
+  ],
+  "Grid Systems": [
+   "grid systems"
+  ],
+  "Vector Graphic": [
+   "vector graphic"
+  ]
+ },
+ "dependency-injection-framework": {
+  "that-depends": [
+   "that-depends"
+  ]
+ },
+ "game-ai-technique": {
+  "OpenAI Gym-style environments": [
+   "openai gym"
+  ]
+ },
+ "git-subcommand": {
+  "refs": [
+   "git-refs"
+  ],
+  "repo": [
+   "git repo"
+  ],
+  "version": [
+   "git-version"
+  ]
+ },
+ "graphics-card": {
+  "Mali": [
+   "arm mali"
+  ]
+ },
+ "ide": {
+  "VisualAge for Java": [
+   "visualage"
+  ]
+ },
+ "image-file-format": {
+  "JBIG": [
+   "jbig2"
+  ]
+ },
+ "instant-messenger": {
+  "Message Session Relay Protocol": [
+   "msrp"
+  ]
+ },
+ "instruction-set-architecture": {
+  "CDC 6000 series": [
+   "cdc 6600"
+  ]
+ },
+ "intel-microarchitecture": {
+  "Willamette": [
+   "willamette"
+  ]
+ },
+ "linux-device-node": {
+  "/dev/loop-control": [
+   "loop-control"
+  ]
+ },
+ "linux-kernel-config-option": {
+  "checkpoint/restore": [
+   "criu"
+  ],
+  "function tracer": [
+   "ftrace"
+  ]
+ },
+ "linux-kernel-thread": {
+  "events": [
+   "events/0"
+  ]
+ },
+ "linux-tracing-tool": {
+  "bitesize": [
+   "bitesize"
+  ]
+ },
+ "malware-family": {
+  "DollarRevenue": [
+   "dollar revenue"
+  ]
+ },
+ "microprocessor": {
+  "National SC/MP": [
+   "scmp"
+  ]
+ },
+ "named-graph": {
+  "Ptolemaic graph": [
+   "ptolemaic"
+  ],
+  "two-graph": [
+   "two-graphs"
+  ]
+ },
+ "non-cryptographic-hash-function": {
+  "lookup3": [
+   "one-at-a-time"
+  ]
+ },
+ "operating-system": {
+  "A/UX": [
+   "a/ux"
+  ],
+  "LinuX-gamers": [
+   "linux-gamers"
+  ],
+  "OS-9": [
+   "os-9"
+  ],
+  "VS/9": [
+   "vs/9"
+  ],
+  "Windows for Workgroups 3.11": [
+   "windows for workgroups"
+  ]
+ },
+ "payment-system": {
+  "Faster Payments": [
+   "faster payments"
+  ],
+  "Heartland Payment Systems": [
+   "global payments"
+  ],
+  "Microsoft Pay": [
+   "microsoft pay"
+  ]
+ },
+ "programming-language": {
+  "A#": [
+   "a♯ programming language"
+  ],
+  "Abstract State Machine Language": [
+   "asml"
+  ],
+  "Data Language Interface": [
+   "dl/i"
+  ],
+  "EX-BASIC": [
+   "commodore basic"
+  ],
+  "Inform": [
+   "inform 7"
+  ],
+  "JAL": [
+   "just another language"
+  ],
+  "Just BASIC": [
+   "just basic"
+  ],
+  "ML": [
+   "standard ml"
+  ],
+  "SPARQL 1.0": [
+   "sparql"
+  ],
+  "SPARQL 1.1 Query Language": [
+   "sparql"
+  ],
+  "SmallBASIC": [
+   "small basic"
+  ]
+ },
+ "proof-system": {
+  "Dynamic logic": [
+   "dynamic logic"
+  ],
+  "Logical framework": [
+   "logical framework"
+  ]
+ },
+ "python-stdlib-module": {
+  "concurrent.interpreters": [
+   "_interpreters"
+  ]
+ },
+ "rust-crate": {
+  "async-executor": [
+   "async-executor"
+  ],
+  "async-task": [
+   "async-task"
+  ],
+  "custom-error": [
+   "custom-error"
+  ],
+  "derive-more": [
+   "derive-more"
+  ],
+  "event-listener": [
+   "event-listener"
+  ],
+  "same-file": [
+   "same-file"
+  ],
+  "sized-chunks": [
+   "sized-chunks"
+  ],
+  "supports-unicode": [
+   "supports-unicode"
+  ],
+  "version-ranges": [
+   "version-ranges"
+  ],
+  "vm-memory": [
+   "vm-memory"
+  ],
+  "write-json": [
+   "write-json"
+  ]
+ },
+ "software-license": {
+  "Affero General Public License v1.0 only": [
+   "affero general public license"
+  ],
+  "Artistic License 1.0": [
+   "artistic license"
+  ]
+ },
+ "software-metric": {
+  "NOC": [
+   "number of children"
+  ],
+  "essential complexity": [
+   "essential complexity"
+  ]
+ },
+ "string-matching-algorithm": {
+  "SA-IS": [
+   "sa-is"
+  ],
+  "Shift-Or": [
+   "shift-or"
+  ]
+ },
+ "template-engine": {
+  "HTML::Template": [
+   "html::template"
+  ]
+ },
+ "text-editor": {
+  "se": [
+   "screen editor"
+  ]
+ },
+ "top-level-domain": {
+  "at": [
+   "at domain"
+  ],
+  "by": [
+   "by domain"
+  ],
+  "do": [
+   "do domain"
+  ],
+  "hn": [
+   "hn domain"
+  ],
+  "my": [
+   "my domain"
+  ],
+  "so": [
+   "so domain"
+  ],
+  "to": [
+   "to domain"
+  ]
+ },
+ "typeface": {
+  "ITC Avant Garde": [
+   "avant garde"
+  ],
+  "Iosevka Term": [
+   "iosevka"
+  ],
+  "Recursive": [
+   "recursive code"
+  ]
+ },
+ "version-control-system": {
+  "RCS": [
+   "revision control system"
+  ]
+ },
+ "web-framework": {
+  "Microdot": [
+   "microdot"
+  ],
+  "TODAY-Web": [
+   "today-web"
+  ]
+ },
+ "windows-version": {
+  "Windows/386": [
+   "windows/386"
+  ]
+ },
+ "xr-headset": {
+  "Ivan Sutherland's head-mounted 3D display": [
+   "sword of damocles"
+  ]
+ }
+}

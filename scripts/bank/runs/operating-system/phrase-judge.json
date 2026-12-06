@@ -1,0 +1,442 @@
+{
+ "Debian Trixie": {
+  "title": "debian 13",
+  "verdict": "own",
+  "about": "Debian 13 release (Trixie)"
+ },
+ "seL4": {
+  "title": "sel4",
+  "verdict": "own",
+  "about": "seL4 verified microkernel"
+ },
+ "Multics": {
+  "title": "multics",
+  "verdict": "own",
+  "about": "Multics operating system"
+ },
+ "Asahi Linux": {
+  "title": "asahi linux",
+  "verdict": "own",
+  "about": "Asahi Linux on Apple Silicon"
+ },
+ "Rockbox": {
+  "title": "rockbox",
+  "verdict": "own",
+  "about": "Rockbox firmware for music players"
+ },
+ "AmigaOS": {
+  "title": "amigaos",
+  "verdict": "own",
+  "about": "AmigaOS, Amiga operating system"
+ },
+ "Xenix": {
+  "title": "xenix",
+  "verdict": "own",
+  "about": "Microsoft Xenix Unix variant"
+ },
+ "Mac OS 9": {
+  "title": "mac os 9",
+  "verdict": "own",
+  "about": "Classic Mac OS 9"
+ },
+ "IRIX": {
+  "title": "irix",
+  "verdict": "own",
+  "about": "SGI IRIX Unix"
+ },
+ "SerenityOS": {
+  "title": "serenityos",
+  "verdict": "own",
+  "about": "SerenityOS hobby operating system"
+ },
+ "AnduinOS": {
+  "title": "anduinos",
+  "verdict": "own",
+  "about": "AnduinOS Linux distribution"
+ },
+ "KDE Linux": {
+  "title": "kde linux",
+  "verdict": "own",
+  "about": "KDE Linux distribution"
+ },
+ "VibeOS": {
+  "title": "vibeos",
+  "verdict": "own",
+  "about": "VibeOS, vibe-coded hobby OS"
+ },
+ "NetWare": {
+  "title": "netware",
+  "verdict": "own",
+  "about": "Novell NetWare network OS"
+ },
+ "Barrelfish": {
+  "title": "barrelfish",
+  "verdict": "own",
+  "about": "Barrelfish research operating system"
+ },
+ "Version 6 Unix": {
+  "title": "unix v6",
+  "verdict": "own",
+  "about": "Unix Version 6 (Research Unix)"
+ },
+ "AmigaDOS": {
+  "title": "amigados",
+  "verdict": "own",
+  "about": "AmigaDOS, Amiga's disk OS"
+ },
+ "OS/400": {
+  "title": "os/400",
+  "verdict": "own",
+  "about": "IBM OS/400 for AS/400"
+ },
+ "Apple Pascal": {
+  "title": "apple pascal",
+  "verdict": "own",
+  "about": "Apple Pascal system on Apple II"
+ },
+ "DESQview": {
+  "title": "desqview",
+  "verdict": "own",
+  "about": "DESQview DOS multitasker"
+ },
+ "NuttX": {
+  "title": "nuttx",
+  "verdict": "own",
+  "about": "NuttX RTOS"
+ },
+ "YunoHost": {
+  "title": "yunohost",
+  "verdict": "own",
+  "about": "YunoHost self-hosting server distribution"
+ },
+ "DivestOS": {
+  "title": "divestos",
+  "verdict": "own",
+  "about": "DivestOS Android fork"
+ },
+ "Windows 12": {
+  "title": "windows 12",
+  "verdict": "own",
+  "about": "rumored next Windows version"
+ },
+ "pSOS": {
+  "title": "psos",
+  "verdict": "own",
+  "about": "pSOS real-time operating system"
+ },
+ "OSF/1": {
+  "title": "tru64",
+  "verdict": "own",
+  "about": "Tru64 UNIX from DEC"
+ },
+ "Bitrig": {
+  "title": "bitrig",
+  "verdict": "own",
+  "about": "Bitrig OpenBSD fork"
+ },
+ "GNOME OS": {
+  "title": "gnome os",
+  "verdict": "own",
+  "about": "GNOME OS distribution"
+ },
+ "DietPi": {
+  "title": "dietpi",
+  "verdict": "own",
+  "about": "DietPi Raspberry Pi lightweight distribution"
+ },
+ "ravynOS": {
+  "title": "ravynos",
+  "verdict": "own",
+  "about": "ravynOS macOS-like FreeBSD system"
+ },
+ "Fuzix OS": {
+  "title": "fuzix",
+  "verdict": "own",
+  "about": "Fuzix Unix for small machines"
+ },
+ "OPENSTEP": {
+  "title": "openstep",
+  "verdict": "own",
+  "about": "OpenStep NeXT API/operating system"
+ },
+ "arkOS": {
+  "title": "arkos",
+  "verdict": "own",
+  "about": "arkOS self-hosting server OS"
+ },
+ "UCSD p-System": {
+  "title": "ucsd p-system",
+  "verdict": "own",
+  "about": "UCSD p-System Pascal OS"
+ },
+ "Halium": {
+  "title": "halium",
+  "verdict": "own",
+  "about": "Halium Android-kernel Linux mobile layer"
+ },
+ "Collapse OS": {
+  "title": "collapse os",
+  "verdict": "own",
+  "about": "Collapse OS post-collapse operating system"
+ },
+ "watchOS 26": {
+  "title": "watchos 26",
+  "verdict": "own",
+  "about": "Apple watchOS 26 release"
+ },
+ "PureDarwin": {
+  "title": "puredarwin",
+  "verdict": "own",
+  "about": "PureDarwin open-source Darwin distribution"
+ },
+ "Pi-KVM": {
+  "title": "pikvm",
+  "verdict": "parent",
+  "about": "PiKVM Raspberry Pi KVM-over-IP"
+ },
+ "9front": {
+  "title": "9front",
+  "verdict": "own",
+  "about": "9front Plan 9 fork"
+ },
+ "openSUSE MicroOS": {
+  "title": "microos",
+  "verdict": "own",
+  "about": "openSUSE MicroOS immutable distribution"
+ },
+ "secureblue": {
+  "title": "secureblue",
+  "verdict": "own",
+  "about": "secureblue hardened Fedora Atomic image"
+ },
+ "Home Assistant OS": {
+  "title": "home assistant os",
+  "verdict": "own",
+  "about": "Home Assistant OS"
+ },
+ "Windows 10 IoT": {
+  "title": "windows 10 iot",
+  "verdict": "own",
+  "about": "Windows 10 IoT editions"
+ },
+ "VS/9": {
+  "title": "vs/9",
+  "verdict": "namesake",
+  "about": "VS/9 mainframe OS (or Vs/9 hotel?)"
+ },
+ "MS-DOS 6.22": {
+  "title": "dos 6.22",
+  "verdict": "own",
+  "about": "MS-DOS version 6.22"
+ },
+ "GNU/Hurd": {
+  "title": "gnu/hurd",
+  "verdict": "own",
+  "about": "GNU Hurd kernel/system"
+ },
+ "Ubuntu Core": {
+  "title": "ubuntu core",
+  "verdict": "own",
+  "about": "Ubuntu Core IoT distribution"
+ },
+ "Sophos Firewall OS": {
+  "title": "sfos",
+  "verdict": "own",
+  "about": "Sophos Firewall OS"
+ },
+ "NVIDIA DGX OS": {
+  "title": "dgx os",
+  "verdict": "own",
+  "about": "NVIDIA DGX OS"
+ },
+ "ChimeraOS": {
+  "title": "chimeraos",
+  "verdict": "own",
+  "about": "ChimeraOS, Linux gaming console distro"
+ },
+ "LinuX-gamers": {
+  "title": "linux-gamers",
+  "verdict": "namesake",
+  "about": "Linux gamers, ordinary words"
+ },
+ "MirageOS": {
+  "title": "mirageos",
+  "verdict": "own",
+  "about": "MirageOS unikernel library OS"
+ },
+ "Dusk OS": {
+  "title": "duskos",
+  "verdict": "own",
+  "about": "DuskOS Forth-based operating system"
+ },
+ "OpenIPC": {
+  "title": "openipc",
+  "verdict": "own",
+  "about": "OpenIPC open IP camera firmware"
+ },
+ "MS-DOS 2.0": {
+  "title": "dos 2.0",
+  "verdict": "own",
+  "about": "MS-DOS version 2.0"
+ },
+ "Murena": {
+  "title": "murena",
+  "verdict": "parent",
+  "about": "Murena, de-Googled phone/e/OS company"
+ },
+ "MenuetOS": {
+  "title": "menuetos",
+  "verdict": "own",
+  "about": "MenuetOS assembly-written operating system"
+ },
+ "4.3BSD": {
+  "title": "4.3bsd",
+  "verdict": "own",
+  "about": "4.3BSD Unix release"
+ },
+ "Genode": {
+  "title": "genode",
+  "verdict": "own",
+  "about": "Genode OS framework"
+ },
+ "OS/2 Warp": {
+  "title": "os/2 warp",
+  "verdict": "own",
+  "about": "IBM OS/2 Warp"
+ },
+ "Windows for Workgroups": {
+  "title": "windows for workgroups",
+  "verdict": "own",
+  "about": "Windows for Workgroups, Microsoft Windows 3.1 variant"
+ },
+ "Yellow Dog Linux": {
+  "title": "yellow dog linux",
+  "verdict": "own",
+  "about": "Yellow Dog Linux for PowerPC"
+ },
+ "MorphOS": {
+  "title": "morphos",
+  "verdict": "own",
+  "about": "MorphOS Amiga-like operating system"
+ },
+ "Ubuntu GNOME": {
+  "title": "ubuntu gnome",
+  "verdict": "own",
+  "about": "Ubuntu GNOME flavor/GNOME on Ubuntu"
+ },
+ "A/UX": {
+  "title": "a/ux",
+  "verdict": "namesake",
+  "about": "Apple A/UX, or 'a/ux' as alternatives text"
+ },
+ "OS/360": {
+  "title": "os/360",
+  "verdict": "own",
+  "about": "IBM OS/360 mainframe system"
+ },
+ "GoboLinux": {
+  "title": "gobolinux",
+  "verdict": "own",
+  "about": "GoboLinux distro"
+ },
+ "Ultrix": {
+  "title": "ultrix",
+  "verdict": "own",
+  "about": "DEC Ultrix Unix"
+ },
+ "TOPS-20": {
+  "title": "tops-20",
+  "verdict": "own",
+  "about": "DEC TOPS-20 operating system"
+ },
+ "CP/M-86": {
+  "title": "cp/m-86",
+  "verdict": "own",
+  "about": "CP/M-86 operating system"
+ },
+ "TOPS-10": {
+  "title": "tops-10",
+  "verdict": "own",
+  "about": "DEC TOPS-10 operating system"
+ },
+ "LiMux": {
+  "title": "limux",
+  "verdict": "own",
+  "about": "LiMux, Munich's Linux migration"
+ },
+ "MkLinux": {
+  "title": "mklinux",
+  "verdict": "own",
+  "about": "MkLinux, Linux on Mach for PowerPC"
+ },
+ "GNU Guix System": {
+  "title": "guix system",
+  "verdict": "own",
+  "about": "Guix System, GNU Guix distro"
+ },
+ "AsteroidOS": {
+  "title": "asteroidos",
+  "verdict": "own",
+  "about": "AsteroidOS smartwatch operating system"
+ },
+ "Openmoko Linux": {
+  "title": "openmoko",
+  "verdict": "own",
+  "about": "Openmoko phone project"
+ },
+ "OS-9": {
+  "title": "os-9",
+  "verdict": "namesake",
+  "about": "OS-9 Microware OS, or Mac OS 9 typos"
+ },
+ "Amiga Unix": {
+  "title": "amix",
+  "verdict": "own",
+  "about": "Amix, Amiga Unix"
+ },
+ "Nobara": {
+  "title": "nobara",
+  "verdict": "own",
+  "about": "Nobara Linux, Fedora-based gaming distro"
+ },
+ "Windows for Workgroups 3.11": {
+  "title": "windows for workgroups",
+  "verdict": "parent",
+  "about": "Windows for Workgroups, Microsoft Windows 3.1 variant"
+ },
+ "BSD/OS": {
+  "title": "bsdi",
+  "verdict": "own",
+  "about": "BSDi, BSD/OS vendor"
+ },
+ "OS/VS": {
+  "title": "os/vs",
+  "verdict": "own",
+  "about": "IBM OS/VS mainframe operating systems"
+ },
+ "SeaBIOS": {
+  "title": "seabios",
+  "verdict": "parent",
+  "about": "SeaBIOS open-source x86 BIOS"
+ },
+ "Plasma Mobile": {
+  "title": "plasma mobile",
+  "verdict": "own",
+  "about": "KDE Plasma Mobile phone interface"
+ },
+ "Proxmox Backup Server": {
+  "title": "proxmox backup server",
+  "verdict": "own",
+  "about": "Proxmox Backup Server, backup software"
+ },
+ "/e/OS": {
+  "title": "/e/os",
+  "verdict": "own",
+  "about": "/e/OS de-Googled Android fork"
+ },
+ "rPath": {
+  "title": "rpath",
+  "verdict": "own",
+  "about": "rPath, Linux distro and software company"
+ }
+}

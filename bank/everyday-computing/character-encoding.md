@@ -45,6 +45,7 @@ id: character-encoding · domain: everyday-computing · status: approved
 - Windows-1250 | cp1250 | MS1250 | nls_cp1250 | ibm-1250_P100-1995 | ibm-5346 (auto)
 - CP437 | ibm437 | nls_cp437 | ibm-437_P100-1995 | Code page 437 | DOS Latin US (auto)
 - Mac OS Roman | mac_roman | macintosh | macROMnn | Macintosh Latin encoding | Macintosh Roman (auto)
+- PETSCII | PET ASCII | Commodore ASCII (auto)
 
 ## Heisenbug
 - UTF-7-IMAP | modified UTF-7 (auto)
@@ -428,7 +429,6 @@ id: character-encoding · domain: everyday-computing · status: approved
 - GSM 03.38 | gsm-03.38-2009 | GSM 7-bit (auto)
 - Indian Script Code for Information Interchange | ISCII (auto)
 - BCD | BCD (character encoding) | BCDIC | Binary-coded decimal (auto)
-- PETSCII | PET ASCII | Commodore ASCII (auto)
 - BinHex | BinHex 4.0 | HQX (auto)
 - yEnc (auto)
 - American Morse code (auto)

@@ -1,0 +1,22 @@
+{
+ "Source Depot": {
+  "title": "source depot",
+  "verdict": "own",
+  "about": "Microsoft's internal Perforce-based version control system"
+ },
+ "RCS": {
+  "title": "revision control system",
+  "verdict": "namesake",
+  "about": "generic 'revision control system' as a concept, or Git"
+ },
+ "Pijul": {
+  "title": "pijul",
+  "verdict": "own",
+  "about": "Pijul, the patch-based version control system"
+ },
+ "SCCS": {
+  "title": "sccs",
+  "verdict": "own",
+  "about": "SCCS, the old Unix source code control system"
+ }
+}

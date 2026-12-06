@@ -23,8 +23,8 @@
 - **Nuitka** (Memory leak today) — hn "nuitka": 127 -> 29
 - **Jython** (Memory leak today) — hn "jython": 124 -> 46
 - **CCL** (Race condition today) — hn "ccl + lisp": 51 -> 20
+- **Nvidia CUDA Compiler** (Race condition today) — wiki Nvidia_CUDA_Compiler: 793 -> 208 readers a month
 - **Ark Compiler** (Heisenbug today) — wiki Ark_Compiler: 598 -> 123 readers a month
-- **Nvidia CUDA Compiler** (Heisenbug today) — wiki Nvidia_CUDA_Compiler: 793 -> 208 readers a month
 - **Intel Fortran Compiler** (Heisenbug today) — wiki Intel_Fortran_Compiler: 866 -> 208 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

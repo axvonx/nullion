@@ -1,0 +1,1547 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ModemManager": [
+   "modemmanager",
+   14
+  ],
+  "NetAuthAgent": [
+   "netauthagent",
+   2
+  ],
+  "NetworkManager": [
+   "networkmanager",
+   79
+  ],
+  "PipeWire": [
+   "pipewire",
+   355
+  ],
+  "WindowServer": [
+   "windowserver",
+   46
+  ],
+  "accounts-daemon": [
+   "accountsservice",
+   2
+  ],
+  "acpid": [
+   "acpid",
+   1
+  ],
+  "adbd": [
+   "adbd",
+   6
+  ],
+  "afpd": [
+   "afpd",
+   2
+  ],
+  "airportd": [
+   "airportd",
+   3
+  ],
+  "amfid": [
+   "amfid",
+   1
+  ],
+  "amsaccountsd": [
+   "amsaccountsd",
+   1
+  ],
+  "amsengagementd": [
+   "amsengagementd",
+   1
+  ],
+  "amsondevicestoraged": [
+   "amsondevicestoraged",
+   1
+  ],
+  "anacron": [
+   "anacron",
+   10
+  ],
+  "apcupsd": [
+   "apcupsd",
+   3
+  ],
+  "apt-cacher-ng": [
+   "apt-cacher-ng",
+   2
+  ],
+  "armagetronad-dedicated": [
+   "armagetronad",
+   1
+  ],
+  "arpwatch": [
+   "arpwatch",
+   2
+  ],
+  "at-spi2-registryd": [
+   "at-spi2",
+   9
+  ],
+  "atd": [
+   "at daemon",
+   1
+  ],
+  "audiomxd": [
+   "audiomxd",
+   2
+  ],
+  "auditd": [
+   "auditd",
+   27
+  ],
+  "avahi-daemon": [
+   "avahi-daemon",
+   11
+  ],
+  "babeld": [
+   "babeld",
+   2
+  ],
+  "bcron-sched": [
+   "bcron",
+   1
+  ],
+  "beanstalkd": [
+   "beanstalkd",
+   10
+  ],
+  "betaenrollmentd": [
+   "betaenrollmentd",
+   1
+  ],
+  "bfdd": [
+   "bfdd",
+   3
+  ],
+  "bgpd": [
+   "bgpd",
+   3
+  ],
+  "biboumi": [
+   "biboumi",
+   2
+  ],
+  "binkd": [
+   "binkd",
+   3
+  ],
+  "bitlbee": [
+   "bitlbee",
+   9
+  ],
+  "blacklistd": [
+   "blocklistd",
+   2
+  ],
+  "bluealsa": [
+   "bluealsa",
+   1
+  ],
+  "bluetoothd": [
+   "bluetoothd",
+   9
+  ],
+  "bootpd": [
+   "bootpd",
+   1
+  ],
+  "bpftune": [
+   "bpftune",
+   2
+  ],
+  "brltty": [
+   "brltty",
+   2
+  ],
+  "bsnmpd": [
+   "bsnmpd",
+   1
+  ],
+  "businessservicesd": [
+   "businessservicesd",
+   1
+  ],
+  "cdemu-daemon": [
+   "cdemu",
+   2
+  ],
+  "cfprefsd": [
+   "cfprefsd",
+   1
+  ],
+  "chasquid": [
+   "chasquid",
+   2
+  ],
+  "chronyd": [
+   "chronyd",
+   13
+  ],
+  "ckb-next-daemon": [
+   "ckb-next",
+   1
+  ],
+  "clamav-daemon": [
+   "clamd",
+   2
+  ],
+  "clamd": [
+   "clamd",
+   2
+  ],
+  "cloudphotod": [
+   "cloudphotod",
+   1
+  ],
+  "collectd": [
+   "collectd",
+   5
+  ],
+  "colord": [
+   "colord",
+   5
+  ],
+  "conmand": [
+   "conmand",
+   1
+  ],
+  "connmand": [
+   "connman",
+   4
+  ],
+  "contactsd": [
+   "contactsd",
+   3
+  ],
+  "containerd": [
+   "containerd",
+   166
+  ],
+  "coreaudiod": [
+   "coreaudiod",
+   8
+  ],
+  "corespotlightd": [
+   "corespotlightd",
+   2
+  ],
+  "coresymbolicationd": [
+   "coresymbolicationd",
+   1
+  ],
+  "corosync": [
+   "corosync",
+   8
+  ],
+  "coturn": [
+   "coturn",
+   19
+  ],
+  "cron": [
+   "cron",
+   1830
+  ],
+  "crowdsec": [
+   "crowdsec",
+   50
+  ],
+  "cups-browsed": [
+   "cups-browsed",
+   1
+  ],
+  "cupsd": [
+   "cupsd",
+   5
+  ],
+  "curvedns": [
+   "curvedns",
+   1
+  ],
+  "cyrus-imapd": [
+   "cyrus-imapd",
+   2
+  ],
+  "dbus-broker": [
+   "dbus-broker",
+   2
+  ],
+  "dbus-daemon": [
+   "dbus",
+   253
+  ],
+  "dhcpd": [
+   "dhcpd",
+   43
+  ],
+  "dicod": [
+   "dicod",
+   1
+  ],
+  "dictd": [
+   "dictd",
+   4
+  ],
+  "diskarbitrationd": [
+   "diskarbitrationd",
+   1
+  ],
+  "distcc": [
+   "distcc",
+   29
+  ],
+  "dlt-system": [
+   "dlt-system",
+   1
+  ],
+  "dnscache": [
+   "dnscache",
+   7
+  ],
+  "dnscrypt-proxy": [
+   "dnscrypt-proxy",
+   15
+  ],
+  "dnsdist": [
+   "dnsdist",
+   6
+  ],
+  "dnsmasq": [
+   "dnsmasq",
+   199
+  ],
+  "docker-registry": [
+   "docker-registry",
+   102
+  ],
+  "dockerd": [
+   "docker daemon",
+   109
+  ],
+  "duetexpertd": [
+   "duetexpertd",
+   3
+  ],
+  "earlyoom": [
+   "earlyoom",
+   46
+  ],
+  "ejabberd": [
+   "ejabberd",
+   61
+  ],
+  "epmd": [
+   "epmd",
+   7
+  ],
+  "ergochat": [
+   "ergochat",
+   4
+  ],
+  "etcd": [
+   "etcd",
+   234
+  ],
+  "evinced": [
+   "evinced",
+   23
+  ],
+  "exim": [
+   "exim4",
+   10
+  ],
+  "fairplayd": [
+   "fairplayd",
+   1
+  ],
+  "fapolicyd": [
+   "fapolicyd",
+   3
+  ],
+  "fastnetmon": [
+   "fastnetmon",
+   1
+  ],
+  "fcgiwrap": [
+   "fcgiwrap",
+   5
+  ],
+  "feedbackd": [
+   "feedbackd",
+   1
+  ],
+  "findmybeaconingd": [
+   "findmybeaconingd",
+   1
+  ],
+  "findmydeviced": [
+   "findmydeviced",
+   2
+  ],
+  "fingerd": [
+   "fingerd",
+   13
+  ],
+  "followupd": [
+   "followupd",
+   1
+  ],
+  "fprintd": [
+   "fprintd",
+   5
+  ],
+  "freeradius": [
+   "freeradius",
+   2
+  ],
+  "fseventsd": [
+   "fseventsd",
+   5
+  ],
+  "ftpd": [
+   "ftpd",
+   10
+  ],
+  "fwknopd": [
+   "fwknop",
+   13
+  ],
+  "fwupd": [
+   "fwupd",
+   52
+  ],
+  "gdm3": [
+   "gdm3",
+   1
+  ],
+  "generativeexperiencesd": [
+   "generativeexperiencesd",
+   2
+  ],
+  "geoanalyticsd": [
+   "geoanalyticsd",
+   1
+  ],
+  "gnome-keyring-daemon": [
+   "gnome-keyring",
+   16
+  ],
+  "gnome-remote-desktop-daemon": [
+   "gnome-remote-desktop",
+   12
+  ],
+  "goa-daemon": [
+   "gnome-online-accounts",
+   4
+  ],
+  "gpg-agent": [
+   "gpg-agent",
+   31
+  ],
+  "gpsd": [
+   "gpsd",
+   6
+  ],
+  "greetd": [
+   "greetd",
+   2
+  ],
+  "gssproxy": [
+   "gssproxy",
+   1
+  ],
+  "haproxy": [
+   "haproxy",
+   247
+  ],
+  "haveged": [
+   "haveged",
+   3
+  ],
+  "homeenergyd": [
+   "homeenergyd",
+   1
+  ],
+  "hostapd": [
+   "hostapd",
+   28
+  ],
+  "httpd": [
+   "httpd",
+   233
+  ],
+  "i2pd": [
+   "i2pd",
+   8
+  ],
+  "icinga2": [
+   "icinga2",
+   3
+  ],
+  "identityservicesd": [
+   "identityservicesd",
+   1
+  ],
+  "incrond": [
+   "incrond",
+   2
+  ],
+  "inetd": [
+   "inetd",
+   47
+  ],
+  "init": [
+   "init process",
+   36
+  ],
+  "inputanalyticsd": [
+   "inputanalyticsd",
+   1
+  ],
+  "inspircd": [
+   "inspircd",
+   3
+  ],
+  "ipmievd": [
+   "ipmitool",
+   4
+  ],
+  "ircd": [
+   "irc server",
+   111
+  ],
+  "irqbalance": [
+   "irqbalance",
+   1
+  ],
+  "iscsid": [
+   "iscsid",
+   2
+  ],
+  "jabberd": [
+   "jabberd",
+   1
+  ],
+  "jackd": [
+   "jackd",
+   6
+  ],
+  "kamailio": [
+   "kamailio",
+   4
+  ],
+  "kea-dhcp4": [
+   "kea-dhcp4",
+   1
+  ],
+  "kea-dhcp6": [
+   "kea-dhcp6",
+   1
+  ],
+  "keepalived": [
+   "keepalived",
+   15
+  ],
+  "keyboxd": [
+   "gnupg",
+   136
+  ],
+  "khugepaged": [
+   "khugepaged",
+   2
+  ],
+  "klogd": [
+   "klogd",
+   1
+  ],
+  "knockd": [
+   "knockd",
+   7
+  ],
+  "knotd": [
+   "knot dns",
+   6
+  ],
+  "knowledgeconstructiond": [
+   "knowledgeconstructiond",
+   3
+  ],
+  "kresd": [
+   "knot resolver",
+   9
+  ],
+  "ksmbd": [
+   "ksmbd",
+   18
+  ],
+  "ksoftirqd": [
+   "ksoftirqd",
+   2
+  ],
+  "kswapd": [
+   "kswapd",
+   4
+  ],
+  "kthreadd": [
+   "kthreadd",
+   1
+  ],
+  "launchd": [
+   "launchd",
+   134
+  ],
+  "libvirtd": [
+   "libvirtd",
+   10
+  ],
+  "lightdm": [
+   "lightdm",
+   16
+  ],
+  "lighttpd": [
+   "lighttpd",
+   40
+  ],
+  "locationd": [
+   "locationd",
+   1
+  ],
+  "logid": [
+   "logiops",
+   5
+  ],
+  "logind": [
+   "logind",
+   55
+  ],
+  "loginwindow": [
+   "loginwindow",
+   4
+  ],
+  "lsyncd": [
+   "lsyncd",
+   6
+  ],
+  "lvmpolld": [
+   "lvmpolld",
+   1
+  ],
+  "lxcfs": [
+   "lxcfs",
+   3
+  ],
+  "lxdm": [
+   "lxdm",
+   1
+  ],
+  "mDNSResponder": [
+   "mdnsresponder",
+   17
+  ],
+  "mDNSResponderHelper": [
+   "mdnsresponderhelper",
+   1
+  ],
+  "mactelnetd": [
+   "mactelnet",
+   1
+  ],
+  "mbpfan": [
+   "mbpfan",
+   1
+  ],
+  "mds": [
+   "mds_stores",
+   5
+  ],
+  "mds_stores": [
+   "mds_stores",
+   5
+  ],
+  "mdworker": [
+   "mdworker",
+   4
+  ],
+  "mdworker_shared": [
+   "mdworker_shared",
+   2
+  ],
+  "mediaanalysisd": [
+   "mediaanalysisd",
+   14
+  ],
+  "memcached": [
+   "memcached",
+   174
+  ],
+  "merecat": [
+   "merecat",
+   1
+  ],
+  "mgmtd": [
+   "mgmtd",
+   1
+  ],
+  "mini-httpd": [
+   "mini_httpd",
+   2
+  ],
+  "minidlnad": [
+   "minidlna",
+   9
+  ],
+  "miniflux": [
+   "miniflux",
+   100
+  ],
+  "miredo-server": [
+   "miredo",
+   1
+  ],
+  "mobileactivationd": [
+   "mobileactivationd",
+   1
+  ],
+  "mobileassetd": [
+   "mobileassetd",
+   1
+  ],
+  "mongod": [
+   "mongod",
+   2
+  ],
+  "mosquitto": [
+   "mosquitto",
+   41
+  ],
+  "mountd": [
+   "mountd",
+   2
+  ],
+  "moused": [
+   "moused",
+   18
+  ],
+  "mptcpd": [
+   "mptcpd",
+   1
+  ],
+  "munged": [
+   "munged",
+   42
+  ],
+  "mysqld": [
+   "mysqld",
+   11
+  ],
+  "named": [
+   "bind9",
+   27
+  ],
+  "nats-server": [
+   "nats-server",
+   20
+  ],
+  "nbd-server": [
+   "nbd-server",
+   4
+  ],
+  "ndppd": [
+   "ndppd",
+   3
+  ],
+  "nearbyd": [
+   "nearbyd",
+   1
+  ],
+  "nehelper": [
+   "nehelper",
+   1
+  ],
+  "netatalk": [
+   "netatalk",
+   15
+  ],
+  "nfcd": [
+   "nfcd",
+   2
+  ],
+  "nfsd": [
+   "nfsd",
+   9
+  ],
+  "nginx": [
+   "nginx",
+   2221
+  ],
+  "ngircd": [
+   "ngircd",
+   3
+  ],
+  "nmbd": [
+   "nmbd",
+   1
+  ],
+  "notification-daemon": [
+   "notification-daemon",
+   6
+  ],
+  "notify-osd": [
+   "notify-osd",
+   1
+  ],
+  "notifyd": [
+   "notifyd",
+   2
+  ],
+  "ns-slapd": [
+   "389 directory server",
+   2
+  ],
+  "nscd": [
+   "nscd",
+   13
+  ],
+  "nslcd": [
+   "nslcd",
+   2
+  ],
+  "nsurlsessiond": [
+   "nsurlsessiond",
+   4
+  ],
+  "ntfy": [
+   "ntfy.sh",
+   47
+  ],
+  "ntpd": [
+   "ntpd",
+   48
+  ],
+  "oahd": [
+   "oahd",
+   1
+  ],
+  "ocspd": [
+   "ocspd",
+   1
+  ],
+  "ofonod": [
+   "ofono",
+   1
+  ],
+  "oidentd": [
+   "oidentd",
+   1
+  ],
+  "olad": [
+   "open lighting architecture",
+   1
+  ],
+  "online-auth-agent": [
+   "online-auth-agent",
+   1
+  ],
+  "openbgpd": [
+   "openbgpd",
+   9
+  ],
+  "opendkim": [
+   "opendkim",
+   21
+  ],
+  "opendmarc": [
+   "opendmarc",
+   8
+  ],
+  "openiked": [
+   "openiked",
+   1
+  ],
+  "openntpd": [
+   "openntpd",
+   7
+  ],
+  "opensmtpd": [
+   "opensmtpd",
+   42
+  ],
+  "openvpn": [
+   "openvpn",
+   264
+  ],
+  "osanalyticshelper": [
+   "osanalyticshelper",
+   1
+  ],
+  "ospf6d": [
+   "ospf6d",
+   1
+  ],
+  "ospfd": [
+   "ospfd",
+   1
+  ],
+  "osspd": [
+   "osspd",
+   1
+  ],
+  "packagekitd": [
+   "packagekit",
+   5
+  ],
+  "pbrd": [
+   "pbrd",
+   3
+  ],
+  "pcscd": [
+   "pcscd",
+   1
+  ],
+  "pdns_recursor": [
+   "pdns recursor",
+   1
+  ],
+  "pgbouncer": [
+   "pgbouncer",
+   169
+  ],
+  "pgpool": [
+   "pgpool",
+   13
+  ],
+  "photoanalysisd": [
+   "photoanalysisd",
+   9
+  ],
+  "pipewire-pulse": [
+   "pipewire-pulse",
+   7
+  ],
+  "polkitd": [
+   "polkitd",
+   1
+  ],
+  "portsentry": [
+   "portsentry",
+   1
+  ],
+  "postgres": [
+   "postgresql",
+   4934
+  ],
+  "power-profiles-daemon": [
+   "power-profiles-daemon",
+   5
+  ],
+  "pppd": [
+   "pppd",
+   10
+  ],
+  "privoxy": [
+   "privoxy",
+   9
+  ],
+  "proactiveeventtrackerd": [
+   "proactiveeventtrackerd",
+   1
+  ],
+  "proftpd": [
+   "proftpd",
+   6
+  ],
+  "prometheus-alertmanager": [
+   "alertmanager",
+   27
+  ],
+  "prometheus-blackbox-exporter": [
+   "blackbox exporter",
+   4
+  ],
+  "prometheus-nginx-exporter": [
+   "nginx-prometheus-exporter",
+   1
+  ],
+  "prometheus-node-exporter": [
+   "prometheus-node-exporter",
+   6
+  ],
+  "prometheus-postgres-exporter": [
+   "postgres_exporter",
+   2
+  ],
+  "prometheus-pushgateway": [
+   "pushgateway",
+   8
+  ],
+  "prometheus-redis-exporter": [
+   "redis_exporter",
+   1
+  ],
+  "prometheus-snmp-exporter": [
+   "snmp-exporter",
+   2
+  ],
+  "promotedcontentd": [
+   "promotedcontentd",
+   1
+  ],
+  "pulseaudio": [
+   "pulseaudio",
+   213
+  ],
+  "pure-ftpd": [
+   "pureftpd",
+   2
+  ],
+  "qmail": [
+   "qmail",
+   68
+  ],
+  "quasselcore": [
+   "quassel core",
+   1
+  ],
+  "radvd": [
+   "radvd",
+   7
+  ],
+  "rapportd": [
+   "rapportd",
+   1
+  ],
+  "rarpd": [
+   "rarpd",
+   1
+  ],
+  "rblsmtpd": [
+   "ucspi-tcp",
+   2
+  ],
+  "readsb": [
+   "readsb",
+   4
+  ],
+  "realmd": [
+   "realmd",
+   1
+  ],
+  "redis-sentinel": [
+   "redis-sentinel",
+   5
+  ],
+  "redis-server": [
+   "redis",
+   3693
+  ],
+  "redsocks": [
+   "redsocks",
+   1
+  ],
+  "remctld": [
+   "remctl",
+   1
+  ],
+  "restic-rest-server": [
+   "restic-rest-server",
+   7
+  ],
+  "rinetd": [
+   "rinetd",
+   2
+  ],
+  "ripd": [
+   "ripd",
+   1
+  ],
+  "ripngd": [
+   "ripngd",
+   1
+  ],
+  "rngd": [
+   "rngd",
+   13
+  ],
+  "routined": [
+   "routined",
+   1
+  ],
+  "rpc.lockd": [
+   "rpc.lockd",
+   1
+  ],
+  "rpcbind": [
+   "portmap",
+   6
+  ],
+  "rrdcached": [
+   "rrdcached",
+   1
+  ],
+  "rspamd": [
+   "rspamd",
+   49
+  ],
+  "rsyslogd": [
+   "rsyslog",
+   38
+  ],
+  "rtcreportingd": [
+   "rtcreportingd",
+   1
+  ],
+  "rtkit-daemon": [
+   "rtkit",
+   14
+  ],
+  "rtpengine": [
+   "rtpengine",
+   2
+  ],
+  "rtsold": [
+   "rtsold",
+   3
+  ],
+  "runit": [
+   "runit",
+   85
+  ],
+  "rwhod": [
+   "rwhod",
+   1
+  ],
+  "rygel": [
+   "rygel",
+   1
+  ],
+  "samhain": [
+   "samhain",
+   2
+  ],
+  "sandboxd": [
+   "sandboxd",
+   2
+  ],
+  "sddm": [
+   "sddm",
+   40
+  ],
+  "sdpd": [
+   "sdpd",
+   5
+  ],
+  "searchpartyd": [
+   "searchpartyd",
+   1
+  ],
+  "seatd": [
+   "seatd",
+   7
+  ],
+  "secinitd": [
+   "secinitd",
+   1
+  ],
+  "sendmail": [
+   "sendmail",
+   140
+  ],
+  "shairport-sync": [
+   "shairport-sync",
+   6
+  ],
+  "sharingd": [
+   "sharingd",
+   1
+  ],
+  "shiny-server": [
+   "shiny-server",
+   1
+  ],
+  "siriactionsd": [
+   "siriactionsd",
+   3
+  ],
+  "siriinferenced": [
+   "siriinferenced",
+   1
+  ],
+  "siriknowledged": [
+   "siriknowledged",
+   2
+  ],
+  "slapd": [
+   "slapd",
+   5
+  ],
+  "slim": [
+   "slimframework",
+   1
+  ],
+  "slurmctld": [
+   "slurmctld",
+   1
+  ],
+  "slurmd": [
+   "slurmd",
+   1
+  ],
+  "smbd": [
+   "smbd",
+   2
+  ],
+  "smtpd": [
+   "smtpd",
+   14
+  ],
+  "snapd": [
+   "snapd",
+   40
+  ],
+  "snapperd": [
+   "snapperd",
+   1
+  ],
+  "sndiod": [
+   "sndiod",
+   7
+  ],
+  "sniproxy": [
+   "sniproxy",
+   1
+  ],
+  "snmpd": [
+   "snmpd",
+   1
+  ],
+  "snowflake-proxy": [
+   "snowflake-proxy",
+   3
+  ],
+  "socklog": [
+   "socklog",
+   2
+  ],
+  "speakersafetyd": [
+   "speakersafetyd",
+   2
+  ],
+  "speech-dispatcher": [
+   "speech-dispatcher",
+   11
+  ],
+  "spice-vdagent": [
+   "spice-vdagent",
+   1
+  ],
+  "spotlightknowledged": [
+   "spotlightknowledged",
+   1
+  ],
+  "ssh-agent": [
+   "ssh-agent",
+   215
+  ],
+  "sshd": [
+   "openssh",
+   566
+  ],
+  "sshguard": [
+   "sshguard",
+   6
+  ],
+  "sslh": [
+   "sslh",
+   6
+  ],
+  "sssd": [
+   "sssd",
+   28
+  ],
+  "suggestd": [
+   "suggestd",
+   1
+  ],
+  "supervise-daemon": [
+   "supervise-daemon",
+   2
+  ],
+  "suricata": [
+   "suricata",
+   25
+  ],
+  "svlogd": [
+   "svlogd",
+   1
+  ],
+  "swaync": [
+   "swaync",
+   1
+  ],
+  "swtransparencyd": [
+   "swtransparencyd",
+   1
+  ],
+  "swupdate": [
+   "swupdate",
+   5
+  ],
+  "sympa": [
+   "sympa",
+   7
+  ],
+  "symptomsd": [
+   "symptomsd",
+   1
+  ],
+  "syncthing": [
+   "syncthing",
+   793
+  ],
+  "syslog-ng": [
+   "syslog-ng",
+   11
+  ],
+  "syslogd": [
+   "syslogd",
+   16
+  ],
+  "syspolicyd": [
+   "syspolicyd",
+   4
+  ],
+  "sysprofd": [
+   "sysprof",
+   2
+  ],
+  "systemd": [
+   "systemd",
+   2715
+  ],
+  "systemd-homed": [
+   "systemd-homed",
+   19
+  ],
+  "systemd-hostnamed": [
+   "hostnamed",
+   2
+  ],
+  "systemd-journal-gatewayd": [
+   "systemd-journal-gatewayd",
+   2
+  ],
+  "systemd-journald": [
+   "journald",
+   120
+  ],
+  "systemd-machined": [
+   "systemd-machined",
+   3
+  ],
+  "systemd-networkd": [
+   "networkd",
+   82
+  ],
+  "systemd-nsresourced": [
+   "nsresourced",
+   3
+  ],
+  "systemd-oomd": [
+   "systemd-oomd",
+   31
+  ],
+  "systemd-portabled": [
+   "systemd-portabled",
+   2
+  ],
+  "systemd-resolved": [
+   "systemd-resolved",
+   83
+  ],
+  "systemd-socket-proxyd": [
+   "systemd-socket-proxyd",
+   4
+  ],
+  "systemd-timesyncd": [
+   "timesyncd",
+   38
+  ],
+  "systemd-userdbd": [
+   "userdbd",
+   3
+  ],
+  "tayga": [
+   "tayga",
+   8
+  ],
+  "tccd": [
+   "tccd",
+   1
+  ],
+  "tcmu-runner": [
+   "tcmu-runner",
+   1
+  ],
+  "tcpd": [
+   "tcpd",
+   1
+  ],
+  "telnetd": [
+   "telnetd",
+   45
+  ],
+  "tftpd": [
+   "tftpd",
+   4
+  ],
+  "thermald": [
+   "thermald",
+   4
+  ],
+  "tiny-dfr": [
+   "tiny-dfr",
+   1
+  ],
+  "tinydns": [
+   "tinydns",
+   11
+  ],
+  "tor": [
+   "the onion router",
+   9
+  ],
+  "transmission-daemon": [
+   "transmission-daemon",
+   4
+  ],
+  "trustd": [
+   "trustd",
+   4
+  ],
+  "udevd": [
+   "udevd",
+   16
+  ],
+  "ulogd": [
+   "ulogd2",
+   1
+  ],
+  "unbound": [
+   "unbound daemon",
+   1
+  ],
+  "upower": [
+   "upower",
+   9
+  ],
+  "usbguard-daemon": [
+   "usbguard",
+   4
+  ],
+  "usbmuxd": [
+   "usbmuxd",
+   1
+  ],
+  "usernoted": [
+   "usernoted",
+   3
+  ],
+  "v2ray": [
+   "v2ray",
+   38
+  ],
+  "valkey-server": [
+   "valkey-server",
+   5
+  ],
+  "victoria-metrics": [
+   "victoriametrics",
+   81
+  ],
+  "vsftpd": [
+   "vsftpd",
+   3
+  ],
+  "watchdog": [
+   "watchdogd",
+   2
+  ],
+  "webdis": [
+   "webdis",
+   3
+  ],
+  "webfsd": [
+   "webfsd",
+   1
+  ],
+  "winbind": [
+   "winbind",
+   5
+  ],
+  "wireplumber": [
+   "wireplumber",
+   22
+  ],
+  "wpa_supplicant": [
+   "wpa_supplicant",
+   36
+  ],
+  "wsdd2": [
+   "wsdd2",
+   1
+  ],
+  "xfconfd": [
+   "xfconf",
+   1
+  ],
+  "xinetd": [
+   "xinetd",
+   4
+  ],
+  "xrdp": [
+   "xrdp",
+   32
+  ],
+  "xsand": [
+   "xsand",
+   1
+  ],
+  "xscreensaver": [
+   "xscreensaver",
+   79
+  ],
+  "xsettingsd": [
+   "xsettingsd",
+   2
+  ],
+  "yadifad": [
+   "yadifa",
+   2
+  ],
+  "yubikey-agent": [
+   "yubikey-agent",
+   1
+  ],
+  "yubikey-touch-detector": [
+   "yubikey-touch-detector",
+   3
+  ],
+  "zabbix_agentd": [
+   "zabbix-agent",
+   1
+  ],
+  "zfs-fuse": [
+   "zfs-fuse",
+   2
+  ],
+  "zfsd": [
+   "zfsd",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

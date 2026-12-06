@@ -1,0 +1,191 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Boolean blindness": [
+   "boolean blindness",
+   4
+  ],
+  "abstraction inversion": [
+   "abstraction inversion",
+   2
+  ],
+  "analysis paralysis": [
+   "analysis paralysis",
+   194
+  ],
+  "anemic domain model": [
+   "anemic domain model",
+   9
+  ],
+  "big ball of mud": [
+   "big ball of mud",
+   123
+  ],
+  "buggy tests": [
+   "buggy tests",
+   2
+  ],
+  "callback hell": [
+   "callback hell",
+   61
+  ],
+  "cargo cult programming": [
+   "cargo cult programming",
+   42
+  ],
+  "conditional complexity": [
+   "conditional complexity",
+   2
+  ],
+  "constant interface": [
+   "constant interface",
+   2
+  ],
+  "copy-paste programming": [
+   "copy-paste programming",
+   6
+  ],
+  "data clumps": [
+   "data clump",
+   1
+  ],
+  "dead code": [
+   "dead code",
+   476
+  ],
+  "divergent change": [
+   "divergent change",
+   1
+  ],
+  "duplicated code": [
+   "duplicate code",
+   171
+  ],
+  "erratic test": [
+   "flaky tests",
+   109
+  ],
+  "error hiding": [
+   "error hiding",
+   1
+  ],
+  "feature envy": [
+   "feature envy",
+   1
+  ],
+  "flag argument": [
+   "flag argument",
+   2
+  ],
+  "fragile test": [
+   "brittle test",
+   10
+  ],
+  "golden hammer": [
+   "golden hammer",
+   11
+  ],
+  "hard code": [
+   "hardcoding",
+   263
+  ],
+  "hard-to-test code": [
+   "untestable code",
+   3
+  ],
+  "imperative loops": [
+   "imperative loops",
+   8
+  ],
+  "inconsistent names": [
+   "inconsistent names",
+   3
+  ],
+  "inner-platform effect": [
+   "inner-platform effect",
+   15
+  ],
+  "interface bloat": [
+   "interface bloat",
+   2
+  ],
+  "large class": [
+   "god object",
+   41
+  ],
+  "lasagna code": [
+   "lasagna code",
+   8
+  ],
+  "long method": [
+   "long function",
+   45
+  ],
+  "long parameter list": [
+   "long parameter list",
+   3
+  ],
+  "magic number": [
+   "magic number",
+   218
+  ],
+  "magic string": [
+   "magic string",
+   39
+  ],
+  "message chains": [
+   "message chains",
+   5
+  ],
+  "obscure test": [
+   "obscure test",
+   3
+  ],
+  "obscured intent": [
+   "obscured intent",
+   2
+  ],
+  "oddball solution": [
+   "oddball solution",
+   1
+  ],
+  "primitive obsession": [
+   "primitive obsession",
+   16
+  ],
+  "ravioli code": [
+   "ravioli code",
+   8
+  ],
+  "reinvent the wheel": [
+   "reinventing the wheel",
+   664
+  ],
+  "sensitive equality": [
+   "sensitive equality",
+   1
+  ],
+  "sequential coupling": [
+   "temporal coupling",
+   7
+  ],
+  "shotgun surgery": [
+   "shotgun surgery",
+   7
+  ],
+  "slow tests": [
+   "slow tests",
+   21
+  ],
+  "spaghetti code": [
+   "spaghetti code",
+   535
+  ],
+  "yo-yo problem": [
+   "yo-yo problem",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

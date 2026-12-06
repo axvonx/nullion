@@ -1,0 +1,375 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "AmbientCapabilities": [
+   "ambientcapabilities",
+   4
+  ],
+  "BindPaths": [
+   "bindpaths",
+   2
+  ],
+  "BindReadOnlyPaths": [
+   "bindreadonlypaths",
+   2
+  ],
+  "BindsTo": [
+   "bindsto",
+   4
+  ],
+  "CPUQuota": [
+   "cpuquota",
+   3
+  ],
+  "CPUSchedulingPolicy": [
+   "cpuschedulingpolicy",
+   1
+  ],
+  "CPUWeight": [
+   "cpuweight",
+   2
+  ],
+  "CapabilityBoundingSet": [
+   "capabilityboundingset",
+   6
+  ],
+  "ConditionFileIsExecutable": [
+   "conditionfileisexecutable",
+   1
+  ],
+  "ConfigurationDirectory": [
+   "configurationdirectory",
+   1
+  ],
+  "DefaultDependencies": [
+   "defaultdependencies",
+   1
+  ],
+  "DisableControllers": [
+   "disablecontrollers",
+   1
+  ],
+  "DynamicUser": [
+   "dynamicuser",
+   9
+  ],
+  "EnvironmentFile": [
+   "environmentfile",
+   1
+  ],
+  "ExecCondition": [
+   "execcondition",
+   2
+  ],
+  "ExecReload": [
+   "execreload",
+   1
+  ],
+  "ExecSearchPath": [
+   "execsearchpath",
+   1
+  ],
+  "ExecStart": [
+   "execstart",
+   38
+  ],
+  "ExecStartPost": [
+   "execstartpost",
+   4
+  ],
+  "ExecStartPre": [
+   "execstartpre",
+   11
+  ],
+  "ExecStop": [
+   "execstop",
+   11
+  ],
+  "ExecStopPost": [
+   "execstoppost",
+   2
+  ],
+  "FixedRandomDelay": [
+   "fixedrandomdelay",
+   2
+  ],
+  "GuessMainPID": [
+   "guessmainpid",
+   1
+  ],
+  "IOSchedulingClass": [
+   "ioschedulingclass",
+   1
+  ],
+  "IOWeight": [
+   "ioweight",
+   2
+  ],
+  "IPAddressDeny": [
+   "ipaddressdeny",
+   2
+  ],
+  "InaccessiblePaths": [
+   "inaccessiblepaths",
+   1
+  ],
+  "KillMode": [
+   "killmode",
+   3
+  ],
+  "LimitNOFILE": [
+   "limitnofile",
+   4
+  ],
+  "LimitNPROC": [
+   "limitnproc",
+   1
+  ],
+  "ListenDatagram": [
+   "listendatagram",
+   1
+  ],
+  "ListenStream": [
+   "listenstream",
+   1
+  ],
+  "LoadCredential": [
+   "loadcredential",
+   2
+  ],
+  "LoadCredentialEncrypted": [
+   "loadcredentialencrypted",
+   2
+  ],
+  "LockPersonality": [
+   "lockpersonality",
+   1
+  ],
+  "LogFilterPatterns": [
+   "logfilterpatterns",
+   2
+  ],
+  "LogNamespace": [
+   "lognamespace",
+   1
+  ],
+  "MemoryDenyWriteExecute": [
+   "memorydenywriteexecute",
+   3
+  ],
+  "MemoryHigh": [
+   "memoryhigh",
+   4
+  ],
+  "MemoryMax": [
+   "memorymax",
+   5
+  ],
+  "MemoryMin": [
+   "memorymin",
+   1
+  ],
+  "MemorySwapMax": [
+   "memoryswapmax",
+   2
+  ],
+  "NetworkNamespacePath": [
+   "networknamespacepath",
+   1
+  ],
+  "NoNewPrivileges": [
+   "nonewprivileges",
+   7
+  ],
+  "OOMScoreAdjust": [
+   "oomscoreadjust",
+   4
+  ],
+  "OnActiveSec": [
+   "onactivesec",
+   1
+  ],
+  "OnCalendar": [
+   "oncalendar",
+   12
+  ],
+  "PrivateDevices": [
+   "privatedevices",
+   4
+  ],
+  "PrivateIPC": [
+   "privateipc",
+   1
+  ],
+  "PrivateNetwork": [
+   "privatenetwork",
+   2
+  ],
+  "PrivateTmp": [
+   "privatetmp",
+   8
+  ],
+  "PrivateUsers": [
+   "privateusers",
+   1
+  ],
+  "ProcSubset": [
+   "procsubset",
+   1
+  ],
+  "ProtectClock": [
+   "protectclock",
+   1
+  ],
+  "ProtectControlGroups": [
+   "protectcontrolgroups",
+   1
+  ],
+  "ProtectHome": [
+   "protecthome",
+   7
+  ],
+  "ProtectHostname": [
+   "protecthostname",
+   1
+  ],
+  "ProtectKernelLogs": [
+   "protectkernellogs",
+   1
+  ],
+  "ProtectKernelModules": [
+   "protectkernelmodules",
+   1
+  ],
+  "ProtectKernelTunables": [
+   "protectkerneltunables",
+   1
+  ],
+  "ProtectProc": [
+   "protectproc",
+   1
+  ],
+  "ProtectSystem": [
+   "protectsystem",
+   9
+  ],
+  "RandomizedDelaySec": [
+   "randomizeddelaysec",
+   12
+  ],
+  "RandomizedOffsetSec": [
+   "randomizedoffsetsec",
+   3
+  ],
+  "ReadOnlyPaths": [
+   "readonlypaths",
+   2
+  ],
+  "ReadWritePaths": [
+   "readwritepaths",
+   3
+  ],
+  "RemainAfterExit": [
+   "remainafterexit",
+   6
+  ],
+  "RequiredBy": [
+   "requiredby",
+   1
+  ],
+  "RequiresMountsFor": [
+   "requiresmountsfor",
+   3
+  ],
+  "RestartPreventExitStatus": [
+   "restartpreventexitstatus",
+   1
+  ],
+  "RestartSec": [
+   "restartsec",
+   2
+  ],
+  "RestrictAddressFamilies": [
+   "restrictaddressfamilies",
+   6
+  ],
+  "RestrictNamespaces": [
+   "restrictnamespaces",
+   3
+  ],
+  "RestrictRealtime": [
+   "restrictrealtime",
+   1
+  ],
+  "RestrictSUIDSGID": [
+   "restrictsuidsgid",
+   2
+  ],
+  "RootMStack": [
+   "rootmstack",
+   1
+  ],
+  "RuntimeDirectory": [
+   "runtimedirectory",
+   1
+  ],
+  "StartupCPUWeight": [
+   "startupcpuweight",
+   1
+  ],
+  "StateDirectory": [
+   "statedirectory",
+   3
+  ],
+  "SyslogIdentifier": [
+   "syslogidentifier",
+   1
+  ],
+  "SystemCallArchitectures": [
+   "systemcallarchitectures",
+   3
+  ],
+  "SystemCallFilter": [
+   "systemcallfilter",
+   3
+  ],
+  "TasksMax": [
+   "tasksmax",
+   1
+  ],
+  "TemporaryFileSystem": [
+   "temporaryfilesystem",
+   3
+  ],
+  "TimeoutIdleSec": [
+   "timeoutidlesec",
+   1
+  ],
+  "TimeoutSec": [
+   "timeoutsec",
+   4
+  ],
+  "TimeoutStopSec": [
+   "timeoutstopsec",
+   2
+  ],
+  "TimerSlackNSec": [
+   "timerslacknsec",
+   1
+  ],
+  "WantedBy": [
+   "wantedby",
+   16
+  ],
+  "WantsMountsFor": [
+   "wantsmountsfor",
+   1
+  ],
+  "WatchdogSec": [
+   "watchdogsec",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

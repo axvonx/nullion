@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
-- **Sanity** (Heisenbug today) — hn "sanity.io": 20 in the two years to 2024-12, 72 since (53 of them in the last 12 months), by 18 people before and 45 since in 63 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **Sanity** (Race condition today) — hn "sanity.io": 20 in the two years to 2024-12, 72 since (53 of them in the last 12 months), by 18 people before and 45 since in 63 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **SPIP** (Race condition today) — wiki SPIP: 321 readers a month in 2024-11, 1,263 now (Hacker News does not agree)
 - **vBulletin** (Memory leak today) — wiki VBulletin: 1,162 readers a month in 2024-11, 10,428 now (Hacker News does not agree)
 

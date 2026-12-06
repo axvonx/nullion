@@ -25,12 +25,12 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - SimHash (auto)
 - NMSLIB | Non-Metric Space Library (auto)
 - USearch (auto)
+- RaBitQ (auto)
+- DiskANN (auto)
 
 ## Heisenbug
-- RaBitQ (auto)
 - spectral hashing (auto)
 - NN-Descent (auto)
-- DiskANN (auto)
 - SPANN (auto)
 - FANNG (auto)
 - FALCONN | FAst Lookups Of Cosine and Other Nearest Neighbors (auto)

@@ -1,0 +1,92 @@
+{
+ "ratatui": {
+  "title": "ratatui",
+  "verdict": "own",
+  "about": "Rust terminal UI library"
+ },
+ "bumpalo": {
+  "title": "bumpalo",
+  "verdict": "own",
+  "about": "Rust bump allocator arena crate"
+ },
+ "version-ranges": {
+  "title": "version-ranges",
+  "verdict": "namesake",
+  "about": "version ranges in package dependency resolution"
+ },
+ "write-json": {
+  "title": "write-json",
+  "verdict": "namesake",
+  "about": "writing JSON output, generic phrase"
+ },
+ "sized-chunks": {
+  "title": "sized-chunks",
+  "verdict": "namesake",
+  "about": "chunks of a given size, generic phrase"
+ },
+ "supports-unicode": {
+  "title": "supports-unicode",
+  "verdict": "namesake",
+  "about": "terminal unicode support detection"
+ },
+ "zlib-rs": {
+  "title": "zlib-rs",
+  "verdict": "own",
+  "about": "Rust zlib implementation, fast compression"
+ },
+ "askama": {
+  "title": "askama",
+  "verdict": "own",
+  "about": "Rust Jinja-like template engine"
+ },
+ "async-executor": {
+  "title": "async-executor",
+  "verdict": "namesake",
+  "about": "async executors in Rust generally"
+ },
+ "custom-error": {
+  "title": "custom-error",
+  "verdict": "namesake",
+  "about": "custom error types or messages, generic"
+ },
+ "derive-more": {
+  "title": "derive-more",
+  "verdict": "namesake",
+  "about": "wanting derive more, generic phrase"
+ },
+ "vm-memory": {
+  "title": "vm-memory",
+  "verdict": "namesake",
+  "about": "virtual machine memory, generic phrase"
+ },
+ "wayland-client": {
+  "title": "wayland-client",
+  "verdict": "parent",
+  "about": "Wayland client library or clients"
+ },
+ "wayland-server": {
+  "title": "wayland-server",
+  "verdict": "parent",
+  "about": "Wayland server library or servers"
+ },
+ "same-file": {
+  "title": "same-file",
+  "verdict": "namesake",
+  "about": "same file, generic phrase"
+ },
+ "async-task": {
+  "title": "async-task",
+  "verdict": "namesake",
+  "about": "async task, generic concurrency term"
+ },
+ "event-listener": {
+  "title": "event-listener",
+  "verdict": "namesake",
+  "about": "DOM event listener in JavaScript"
+ },
+ "bstr": {
+  "title": "bstr",
+  "verdict": "own",
+  "about": "Rust byte string crate"
+ }
+}

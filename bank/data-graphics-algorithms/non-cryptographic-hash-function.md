@@ -33,6 +33,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
+- BLAKE2 | blake2b | blake2s (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -89,7 +90,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - fasthash (auto)
 - MUM | mum_v3 | MUM-hash (auto)
 - FarmHash | farmhash-c (auto)
-- BLAKE2 | blake2b | blake2s (auto)
 - FNV-1 (auto)
 - Longitudinal redundancy check (auto)
 - BSD checksum (auto)

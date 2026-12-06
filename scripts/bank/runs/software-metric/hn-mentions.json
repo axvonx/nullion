@@ -1,0 +1,163 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Apdex": [
+   "apdex",
+   3
+  ],
+  "CBO": [
+   "coupling between objects",
+   1
+  ],
+  "DORA metrics": [
+   "dora metrics",
+   29
+  ],
+  "Halstead complexity measures": [
+   "halstead metrics",
+   1
+  ],
+  "LCOM": [
+   "lcom",
+   2
+  ],
+  "MC/DC coverage": [
+   "mc/dc",
+   22
+  ],
+  "MTTR": [
+   "mttr",
+   81
+  ],
+  "NOC": [
+   "number of children",
+   216
+  ],
+  "NOM": [
+   "number of methods",
+   19
+  ],
+  "RFC": [
+   "response for a class",
+   1
+  ],
+  "SNAP points": [
+   "snap points",
+   1
+  ],
+  "availability": [
+   "system availability",
+   12
+  ],
+  "branch coverage": [
+   "branch coverage",
+   59
+  ],
+  "burndown": [
+   "burndown chart",
+   7
+  ],
+  "code churn": [
+   "code churn",
+   88
+  ],
+  "code coverage": [
+   "test coverage",
+   1043
+  ],
+  "cognitive complexity": [
+   "cognitive complexity",
+   66
+  ],
+  "condition coverage": [
+   "condition coverage",
+   3
+  ],
+  "coupling factor": [
+   "coupling factor",
+   2
+  ],
+  "cyclomatic complexity": [
+   "cyclomatic complexity",
+   155
+  ],
+  "defect density": [
+   "defect rate",
+   98
+  ],
+  "defect removal efficiency": [
+   "defect removal efficiency",
+   1
+  ],
+  "deployment frequency": [
+   "deployment frequency",
+   8
+  ],
+  "design complexity": [
+   "design complexity",
+   42
+  ],
+  "escaped defects": [
+   "defect escape rate",
+   2
+  ],
+  "essential complexity": [
+   "essential complexity",
+   154
+  ],
+  "function points": [
+   "function points",
+   8
+  ],
+  "lines of code": [
+   "lines of code",
+   4297
+  ],
+  "mean time between failures": [
+   "mtbf",
+   86
+  ],
+  "mean time to detect": [
+   "mttd",
+   4
+  ],
+  "mean time to failure": [
+   "mttf",
+   14
+  ],
+  "mutation score": [
+   "mutation score",
+   1
+  ],
+  "p99 latency": [
+   "p99 latency",
+   69
+  ],
+  "path coverage": [
+   "path coverage",
+   14
+  ],
+  "requests per second": [
+   "requests per second",
+   368
+  ],
+  "statement coverage": [
+   "statement coverage",
+   6
+  ],
+  "story points": [
+   "story points",
+   232
+  ],
+  "technical debt ratio": [
+   "technical debt ratio",
+   1
+  ],
+  "velocity": [
+   "team velocity",
+   39
+  ]
+ },
+ "since": "2024-12-01"
+}

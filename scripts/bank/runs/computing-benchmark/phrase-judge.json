@@ -1,0 +1,42 @@
+{
+ "Phoronix Test Suite": {
+  "title": "phoronix",
+  "verdict": "parent",
+  "about": "Phoronix website, Linux benchmark news and articles"
+ },
+ "ARC-AGI": {
+  "title": "arc-agi",
+  "verdict": "own",
+  "about": "ARC-AGI AI reasoning benchmark"
+ },
+ "GPQA": {
+  "title": "gpqa",
+  "verdict": "own",
+  "about": "GPQA AI benchmark of graduate-level questions"
+ },
+ "SuperGLUE": {
+  "title": "superglue",
+  "verdict": "own",
+  "about": "SuperGLUE NLP benchmark"
+ },
+ "MMMU": {
+  "title": "mmmu",
+  "verdict": "own",
+  "about": "MMMU multimodal AI benchmark"
+ },
+ "MMLU-Pro": {
+  "title": "mmlu-pro",
+  "verdict": "own",
+  "about": "MMLU-Pro LLM benchmark"
+ },
+ "HumanEval": {
+  "title": "humaneval",
+  "verdict": "own",
+  "about": "HumanEval LLM code generation benchmark"
+ },
+ "EQ-Bench": {
+  "title": "eqbench",
+  "verdict": "own",
+  "about": "EQ-Bench LLM emotional intelligence benchmark"
+ }
+}

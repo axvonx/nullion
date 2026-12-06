@@ -1,0 +1,415 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ABA problem": [
+   "aba problem",
+   18
+  ],
+  "ANSI injection": [
+   "ansi escape injection",
+   2
+  ],
+  "Algorithm downgrade": [
+   "downgrade attack",
+   24
+  ],
+  "Argument injection": [
+   "argument injection",
+   13
+  ],
+  "Assertion failure": [
+   "assertion failure",
+   16
+  ],
+  "Billion laughs attack": [
+   "billion laughs",
+   10
+  ],
+  "Bit rot": [
+   "bit rot",
+   177
+  ],
+  "Buffer over-read": [
+   "buffer over-read",
+   4
+  ],
+  "Buffer under-read": [
+   "buffer under-read",
+   1
+  ],
+  "Buffer underwrite": [
+   "buffer underrun",
+   5
+  ],
+  "CRLF injection": [
+   "crlf injection",
+   5
+  ],
+  "CSV injection": [
+   "formula injection",
+   4
+  ],
+  "Character encoding bug": [
+   "mojibake",
+   39
+  ],
+  "Clickjacking": [
+   "clickjacking",
+   66
+  ],
+  "Code injection": [
+   "code injection",
+   88
+  ],
+  "Command injection": [
+   "command injection",
+   97
+  ],
+  "Confused deputy": [
+   "confused deputy",
+   76
+  ],
+  "Cross-site WebSocket hijacking": [
+   "cswsh",
+   1
+  ],
+  "Cross-site scripting": [
+   "cross-site scripting",
+   55
+  ],
+  "DLL preloading": [
+   "dll hijacking",
+   1
+  ],
+  "Dangling pointer": [
+   "dangling pointer",
+   47
+  ],
+  "Dependency confusion": [
+   "dependency confusion",
+   32
+  ],
+  "Deserialization of untrusted data": [
+   "insecure deserialization",
+   4
+  ],
+  "Divide by zero": [
+   "division by zero",
+   140
+  ],
+  "Double-checked locking": [
+   "double-checked locking",
+   8
+  ],
+  "Eval injection": [
+   "eval injection",
+   1
+  ],
+  "File descriptor leak": [
+   "fd leak",
+   5
+  ],
+  "Floating-point precision error": [
+   "rounding error",
+   1083
+  ],
+  "Format string bug": [
+   "format string vulnerability",
+   1
+  ],
+  "GPS week number rollover": [
+   "gps week number rollover",
+   6
+  ],
+  "HTTP request smuggling": [
+   "http request smuggling",
+   13
+  ],
+  "HTTP request splitting": [
+   "http response splitting",
+   2
+  ],
+  "Handle leak": [
+   "handle leak",
+   1
+  ],
+  "Heap-based buffer overflow": [
+   "heap overflow",
+   28
+  ],
+  "Higgs-bugson": [
+   "higgs-bugson",
+   7
+  ],
+  "Improper null termination": [
+   "non-null-terminated",
+   5
+  ],
+  "Information disclosure": [
+   "information leak",
+   49
+  ],
+  "Insecure direct object reference": [
+   "idor",
+   52
+  ],
+  "Integer underflow": [
+   "integer underflow",
+   9
+  ],
+  "Intent spoofing": [
+   "intent spoofing",
+   1
+  ],
+  "LDAP injection": [
+   "ldap injection",
+   2
+  ],
+  "Leap year problem": [
+   "leap year bug",
+   2
+  ],
+  "Livelock": [
+   "livelock",
+   23
+  ],
+  "Log forging": [
+   "log injection",
+   4
+  ],
+  "Logic error": [
+   "logic error",
+   129
+  ],
+  "Mass assignment": [
+   "mass assignment",
+   7
+  ],
+  "NoSQL injection": [
+   "nosql injection",
+   1
+  ],
+  "Numeric truncation error": [
+   "integer truncation",
+   2
+  ],
+  "Open redirect": [
+   "open redirect",
+   15
+  ],
+  "Out-of-bounds array index": [
+   "out of bounds access",
+   68
+  ],
+  "Out-of-bounds read": [
+   "out-of-bounds read",
+   33
+  ],
+  "Out-of-bounds write": [
+   "memory corruption",
+   403
+  ],
+  "Parser differential": [
+   "parser differential",
+   13
+  ],
+  "Path traversal": [
+   "path traversal",
+   110
+  ],
+  "Prompt injection": [
+   "prompt injection",
+   2002
+  ],
+  "Prototype pollution": [
+   "prototype pollution",
+   23
+  ],
+  "ReDoS": [
+   "redos",
+   65
+  ],
+  "Reflection injection": [
+   "unsafe reflection",
+   4
+  ],
+  "Remote file inclusion": [
+   "remote file inclusion",
+   1
+  ],
+  "Resource exhaustion": [
+   "resource exhaustion",
+   88
+  ],
+  "Resource leak": [
+   "resource leak",
+   18
+  ],
+  "SQL injection": [
+   "sql injection",
+   600
+  ],
+  "Schrödinbug": [
+   "schrödinbug",
+   1
+  ],
+  "Scunthorpe problem": [
+   "scunthorpe",
+   61
+  ],
+  "Server-side request forgery": [
+   "ssrf",
+   135
+  ],
+  "Signal handler race condition": [
+   "signal handler race condition",
+   1
+  ],
+  "Sorcerer's Apprentice syndrome": [
+   "sorcerers apprentice syndrome",
+   1
+  ],
+  "Stack-based buffer overflow": [
+   "stack buffer overflow",
+   13
+  ],
+  "Stale file descriptor": [
+   "stale file descriptor",
+   1
+  ],
+  "Stale pointer bug": [
+   "stale pointer",
+   7
+  ],
+  "Syntax error": [
+   "syntax error",
+   282
+  ],
+  "TOCTOU": [
+   "toctou",
+   101
+  ],
+  "Tabnabbing": [
+   "tabnabbing",
+   1
+  ],
+  "Timezone bug": [
+   "timezone bug",
+   8
+  ],
+  "Type confusion": [
+   "type confusion",
+   87
+  ],
+  "Type error": [
+   "type error",
+   236
+  ],
+  "Uncaught exception": [
+   "uncaught exception",
+   23
+  ],
+  "Unexpected sign extension": [
+   "sign extension bug",
+   1
+  ],
+  "Use of uninitialized variable": [
+   "uninitialized memory",
+   130
+  ],
+  "Write-what-where condition": [
+   "write-what-where",
+   5
+  ],
+  "XML injection": [
+   "xml injection",
+   2
+  ],
+  "XPath injection": [
+   "xpath injection",
+   1
+  ],
+  "XXE": [
+   "xml external entity",
+   6
+  ],
+  "Y2038": [
+   "year 2038 problem",
+   13
+  ],
+  "Y2K": [
+   "millennium bug",
+   13
+  ],
+  "bit flip": [
+   "bit flip",
+   187
+  ],
+  "buffer overflow": [
+   "buffer overflow",
+   316
+  ],
+  "catastrophic cancellation": [
+   "catastrophic cancellation",
+   9
+  ],
+  "double free": [
+   "double-free",
+   129
+  ],
+  "false sharing": [
+   "false sharing",
+   62
+  ],
+  "infinite loop": [
+   "infinite loop",
+   559
+  ],
+  "integer overflow": [
+   "integer overflow",
+   232
+  ],
+  "memory leak": [
+   "memory leak",
+   460
+  ],
+  "null pointer dereference": [
+   "null pointer dereference",
+   47
+  ],
+  "off-by-one": [
+   "off-by-one",
+   465
+  ],
+  "priority inversion": [
+   "priority inversion",
+   34
+  ],
+  "race condition": [
+   "race condition",
+   588
+  ],
+  "segfault": [
+   "segfault",
+   403
+  ],
+  "silent data corruption": [
+   "silent data corruption",
+   44
+  ],
+  "torn write": [
+   "torn write",
+   9
+  ],
+  "use-after-free": [
+   "use-after-free",
+   494
+  ],
+  "wild pointer": [
+   "wild pointer",
+   3
+  ]
+ },
+ "since": "2024-12-01"
+}

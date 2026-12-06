@@ -1,0 +1,203 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ALTQ": [
+   "altq",
+   1
+  ],
+  "BEAM scheduler": [
+   "beam scheduler",
+   7
+  ],
+  "C-LOOK": [
+   "c-look",
+   16
+  ],
+  "CAKE": [
+   "sch_cake",
+   2
+  ],
+  "Cilk": [
+   "cilk",
+   5
+  ],
+  "CoDel": [
+   "codel",
+   27
+  ],
+  "Completely Fair Scheduler": [
+   "completely fair scheduler",
+   2
+  ],
+  "Core scheduling": [
+   "core scheduling",
+   16
+  ],
+  "Deadline scheduler": [
+   "mq-deadline",
+   5
+  ],
+  "Deficit Weighted Round Robin": [
+   "dwrr",
+   2
+  ],
+  "Dominant resource fairness": [
+   "dominant resource fairness",
+   1
+  ],
+  "EEVDF": [
+   "eevdf",
+   16
+  ],
+  "Elevator algorithm": [
+   "elevator algorithm",
+   13
+  ],
+  "Energy aware scheduling": [
+   "energy-aware scheduling",
+   4
+  ],
+  "FQ-CoDel": [
+   "fq_codel",
+   11
+  ],
+  "Fair queuing": [
+   "fair queueing",
+   8
+  ],
+  "First come first served": [
+   "first come first served",
+   68
+  ],
+  "Fixed-priority pre-emptive scheduling": [
+   "fpps",
+   1
+  ],
+  "GMP scheduler": [
+   "go scheduler",
+   10
+  ],
+  "Gang scheduling": [
+   "gang scheduling",
+   7
+  ],
+  "Global EDF": [
+   "g-edf",
+   1
+  ],
+  "Hierarchical fair-service curve": [
+   "hfsc",
+   2
+  ],
+  "LOOK": [
+   "look algorithm",
+   1
+  ],
+  "Lottery scheduling": [
+   "lottery scheduler",
+   1
+  ],
+  "MuQSS": [
+   "muqss",
+   1
+  ],
+  "O(1) scheduler": [
+   "o(1) scheduler",
+   1
+  ],
+  "O(n) scheduler": [
+   "o(n) scheduler",
+   1
+  ],
+  "Priority scheduling": [
+   "priority scheduling",
+   5
+  ],
+  "Proportional share scheduling": [
+   "fair-share scheduling",
+   1
+  ],
+  "Rate-monotonic scheduling": [
+   "rate-monotonic scheduling",
+   2
+  ],
+  "Rotating Staircase Deadline": [
+   "rsdl",
+   2
+  ],
+  "Round robin": [
+   "round-robin scheduling",
+   4
+  ],
+  "SCHED_DEADLINE": [
+   "sched_deadline",
+   1
+  ],
+  "SCHED_FIFO": [
+   "sched_fifo",
+   6
+  ],
+  "SCHED_IDLE": [
+   "sched_idle",
+   1
+  ],
+  "SCHED_NORMAL": [
+   "sched_other",
+   1
+  ],
+  "SCHED_RR": [
+   "sched_rr",
+   4
+  ],
+  "Shortest job first": [
+   "shortest job first",
+   4
+  ],
+  "Shortest seek first": [
+   "sstf",
+   1
+  ],
+  "Stack resource policy": [
+   "stack resource policy",
+   1
+  ],
+  "Stochastic Fair Blue": [
+   "stochastic fair blue",
+   2
+  ],
+  "Stride scheduling": [
+   "stride scheduling",
+   1
+  ],
+  "Token bucket": [
+   "token bucket",
+   42
+  ],
+  "Weighted fair queueing": [
+   "weighted fair queuing",
+   1
+  ],
+  "Weighted round robin": [
+   "weighted round robin",
+   6
+  ],
+  "Work stealing": [
+   "work stealing",
+   101
+  ],
+  "scx_bpfland": [
+   "scx_bpfland",
+   4
+  ],
+  "scx_cosmos": [
+   "scx_cosmos",
+   1
+  ],
+  "scx_lavd": [
+   "lavd",
+   15
+  ]
+ },
+ "since": "2024-12-01"
+}

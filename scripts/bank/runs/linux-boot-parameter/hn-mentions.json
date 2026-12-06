@@ -1,0 +1,243 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "acpi": [
+   "acpi=off",
+   1
+  ],
+  "amd_iommu": [
+   "amd_iommu=",
+   2
+  ],
+  "apparmor": [
+   "apparmor=0",
+   1
+  ],
+  "cgroup_no_v1": [
+   "cgroup_no_v1",
+   1
+  ],
+  "console": [
+   "console=ttys0",
+   3
+  ],
+  "disable_ipv6": [
+   "disable_ipv6=1",
+   3
+  ],
+  "enforcing": [
+   "enforcing=0",
+   3
+  ],
+  "ftrace": [
+   "ftrace=",
+   23
+  ],
+  "hugepages": [
+   "hugepages=",
+   34
+  ],
+  "hugepagesz": [
+   "hugepagesz",
+   1
+  ],
+  "ima": [
+   "integrity measurement architecture",
+   3
+  ],
+  "init": [
+   "init=/bin/sh",
+   4
+  ],
+  "init_on_free": [
+   "init_on_free",
+   1
+  ],
+  "initrd": [
+   "initrd=",
+   114
+  ],
+  "intel_idle.max_cstate": [
+   "intel_idle.max_cstate",
+   1
+  ],
+  "intel_iommu": [
+   "intel_iommu=on",
+   2
+  ],
+  "iommu": [
+   "iommu=pt",
+   3
+  ],
+  "ipv6.disable": [
+   "ipv6.disable=1",
+   1
+  ],
+  "isolcpus": [
+   "isolcpus",
+   7
+  ],
+  "l1tf": [
+   "l1tf",
+   7
+  ],
+  "lapic": [
+   "lapic=",
+   3
+  ],
+  "lockdown": [
+   "lockdown=integrity",
+   1
+  ],
+  "maxcpus": [
+   "maxcpus=",
+   2
+  ],
+  "mds": [
+   "microarchitectural data sampling",
+   1
+  ],
+  "memmap": [
+   "memmap=",
+   15
+  ],
+  "mitigations": [
+   "mitigations=off",
+   12
+  ],
+  "nfsroot": [
+   "nfsroot=",
+   1
+  ],
+  "nmi_watchdog": [
+   "nmi_watchdog",
+   1
+  ],
+  "noapic": [
+   "noapic",
+   3
+  ],
+  "nohz": [
+   "nohz",
+   8
+  ],
+  "nohz_full": [
+   "nohz_full=",
+   6
+  ],
+  "nomodeset": [
+   "nomodeset",
+   4
+  ],
+  "nosmt": [
+   "nosmt",
+   2
+  ],
+  "oops": [
+   "oops=panic",
+   1
+  ],
+  "page_alloc.shuffle": [
+   "page_alloc.shuffle",
+   1
+  ],
+  "panic": [
+   "panic=10",
+   1
+  ],
+  "pci": [
+   "pci=realloc",
+   1
+  ],
+  "pcie_aspm": [
+   "pcie_aspm=off",
+   1
+  ],
+  "pti": [
+   "kpti",
+   4
+  ],
+  "quiet": [
+   "quiet splash",
+   2
+  ],
+  "rcu_nocbs": [
+   "rcu_nocbs",
+   4
+  ],
+  "rcupdate.rcu_expedited": [
+   "rcupdate.rcu_expedited",
+   2
+  ],
+  "rdinit": [
+   "rdinit",
+   1
+  ],
+  "resume": [
+   "resume=uuid",
+   5
+  ],
+  "retbleed": [
+   "retbleed=",
+   5
+  ],
+  "ro": [
+   "ro root",
+   5
+  ],
+  "root": [
+   "root=uuid",
+   1
+  ],
+  "rootflags": [
+   "rootflags",
+   1
+  ],
+  "rootfstype": [
+   "rootfstype",
+   1
+  ],
+  "scsi_mod.scan": [
+   "scsi_mod.scan",
+   1
+  ],
+  "security": [
+   "security=selinux",
+   3
+  ],
+  "selinux": [
+   "selinux=1",
+   4
+  ],
+  "swiotlb": [
+   "swiotlb=",
+   1
+  ],
+  "threadirqs": [
+   "threadirqs",
+   1
+  ],
+  "tp_printk": [
+   "tp_printk",
+   1
+  ],
+  "transparent_hugepage": [
+   "transparent_hugepage=",
+   4
+  ],
+  "tsc": [
+   "tsc=reliable",
+   2
+  ],
+  "usbcore.autosuspend": [
+   "usbcore.autosuspend",
+   4
+  ],
+  "vmscape": [
+   "vmscape",
+   8
+  ]
+ },
+ "since": "2024-12-01"
+}

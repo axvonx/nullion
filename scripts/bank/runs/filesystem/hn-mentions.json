@@ -1,0 +1,363 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "9P": [
+   "9p protocol",
+   13
+  ],
+  "AFS": [
+   "openafs",
+   8
+  ],
+  "APFS": [
+   "apfs",
+   250
+  ],
+  "AXFS": [
+   "axfs",
+   1
+  ],
+  "BeFS": [
+   "befs",
+   15
+  ],
+  "Btrfs": [
+   "btrfs",
+   771
+  ],
+  "CIFS": [
+   "cifs",
+   64
+  ],
+  "CP/M file system": [
+   "cp/m filesystem",
+   2
+  ],
+  "Ceph": [
+   "ceph",
+   339
+  ],
+  "CephFS": [
+   "cephfs",
+   38
+  ],
+  "EROFS": [
+   "erofs",
+   19
+  ],
+  "F2FS": [
+   "f2fs",
+   20
+  ],
+  "FAT16": [
+   "fat16",
+   24
+  ],
+  "FAT32": [
+   "fat32",
+   112
+  ],
+  "FATX": [
+   "fatx",
+   1
+  ],
+  "Files-11": [
+   "files-11",
+   5
+  ],
+  "GFS2": [
+   "global file system",
+   2
+  ],
+  "GPFS": [
+   "gpfs",
+   10
+  ],
+  "GlusterFS": [
+   "glusterfs",
+   27
+  ],
+  "HAMMER2": [
+   "hammer2",
+   15
+  ],
+  "HFS": [
+   "hierarchical file system",
+   16
+  ],
+  "HFS+": [
+   "hfs+",
+   64
+  ],
+  "HPFS": [
+   "hpfs",
+   18
+  ],
+  "Hierarchical File System": [
+   "hierarchical file system",
+   16
+  ],
+  "ISO 9660": [
+   "iso9660",
+   11
+  ],
+  "JFFS": [
+   "jffs2",
+   3
+  ],
+  "JFFS2": [
+   "jffs2",
+   3
+  ],
+  "JFS": [
+   "journaled file system",
+   5
+  ],
+  "LTFS": [
+   "ltfs",
+   15
+  ],
+  "Live File System": [
+   "live file system",
+   1
+  ],
+  "MFS": [
+   "macintosh file system",
+   3
+  ],
+  "NFS": [
+   "network file system",
+   34
+  ],
+  "NILFS2": [
+   "nilfs",
+   10
+  ],
+  "NTFS": [
+   "ntfs",
+   446
+  ],
+  "OCFS": [
+   "ocfs2",
+   4
+  ],
+  "OCFS2": [
+   "ocfs2",
+   4
+  ],
+  "Oracle ACFS": [
+   "asm cluster file system",
+   1
+  ],
+  "OverlayFS": [
+   "overlayfs",
+   91
+  ],
+  "QNX4": [
+   "qnx4",
+   3
+  ],
+  "QNX6": [
+   "qnx6",
+   2
+  ],
+  "ROMFS": [
+   "romfs",
+   3
+  ],
+  "ReFS": [
+   "resilient file system",
+   7
+  ],
+  "Reiser4": [
+   "reiser4",
+   8
+  ],
+  "Rubberhose": [
+   "rubberhose",
+   6
+  ],
+  "Smart File System": [
+   "smartfilesystem",
+   1
+  ],
+  "SquashFS": [
+   "squashfs",
+   50
+  ],
+  "TFAT": [
+   "tfat",
+   2
+  ],
+  "Tux3": [
+   "tux3",
+   3
+  ],
+  "UBIFS": [
+   "ubifs",
+   4
+  ],
+  "UDF": [
+   "universal disk format",
+   1
+  ],
+  "UFS": [
+   "unix file system",
+   11
+  ],
+  "UMSDOS": [
+   "umsdos",
+   3
+  ],
+  "V7FS": [
+   "v7fs",
+   1
+  ],
+  "VMFS": [
+   "vmfs",
+   12
+  ],
+  "VxFS": [
+   "vxfs",
+   2
+  ],
+  "WAFL": [
+   "wafl",
+   6
+  ],
+  "WinFS": [
+   "winfs",
+   36
+  ],
+  "Xsan": [
+   "xsan",
+   4
+  ],
+  "YAFFS": [
+   "yaffs",
+   1
+  ],
+  "ZFS": [
+   "openzfs",
+   212
+  ],
+  "autofs": [
+   "autofs",
+   8
+  ],
+  "bcachefs": [
+   "bcachefs",
+   312
+  ],
+  "bindfs": [
+   "bindfs",
+   2
+  ],
+  "configfs": [
+   "configfs",
+   4
+  ],
+  "cramfs": [
+   "cramfs",
+   3
+  ],
+  "debugfs": [
+   "debugfs",
+   9
+  ],
+  "devfs": [
+   "devfs",
+   6
+  ],
+  "devpts": [
+   "devpts",
+   2
+  ],
+  "eCryptfs": [
+   "ecryptfs",
+   6
+  ],
+  "efivarfs": [
+   "efivarfs",
+   4
+  ],
+  "exFAT": [
+   "exfat",
+   73
+  ],
+  "ext2": [
+   "ext2",
+   71
+  ],
+  "ext3": [
+   "ext3",
+   34
+  ],
+  "ext4": [
+   "ext4",
+   444
+  ],
+  "hostfs": [
+   "hostfs",
+   1
+  ],
+  "hugetlbfs": [
+   "hugetlbfs",
+   3
+  ],
+  "kernfs": [
+   "kernfs",
+   1
+  ],
+  "lofs": [
+   "lofs",
+   8
+  ],
+  "ntfs3": [
+   "ntfs3",
+   15
+  ],
+  "nullfs": [
+   "nullfs",
+   3
+  ],
+  "procfs": [
+   "procfs",
+   31
+  ],
+  "pstore": [
+   "pstore",
+   4
+  ],
+  "ramfs": [
+   "ramfs",
+   21
+  ],
+  "resctrl": [
+   "resctrl",
+   1
+  ],
+  "sysfs": [
+   "sysfs",
+   31
+  ],
+  "tmpfs": [
+   "tmpfs",
+   203
+  ],
+  "tracefs": [
+   "tracefs",
+   1
+  ],
+  "unionfs": [
+   "unionfs",
+   5
+  ],
+  "virtiofs": [
+   "virtiofs",
+   33
+  ]
+ },
+ "since": "2024-12-01"
+}

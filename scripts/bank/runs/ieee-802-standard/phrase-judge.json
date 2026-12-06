@@ -1,0 +1,42 @@
+{
+ "802.1AB": {
+  "title": "lldp",
+  "verdict": "own",
+  "about": "LLDP, link layer discovery protocol"
+ },
+ "802.3ab": {
+  "title": "1000base-t",
+  "verdict": "own",
+  "about": "1000BASE-T gigabit Ethernet over copper"
+ },
+ "802.11ah": {
+  "title": "802.11ah",
+  "verdict": "own",
+  "about": "Wi-Fi HaLow, sub-GHz low-power Wi-Fi"
+ },
+ "10BASE2": {
+  "title": "10base2",
+  "verdict": "own",
+  "about": "10BASE2 thin coax Ethernet"
+ },
+ "802.11r": {
+  "title": "802.11r",
+  "verdict": "own",
+  "about": "802.11r fast BSS transition roaming"
+ },
+ "25 Gigabit Ethernet": {
+  "title": "25gbe",
+  "verdict": "own",
+  "about": "25 Gigabit Ethernet networking"
+ },
+ "802.3bt": {
+  "title": "poe++",
+  "verdict": "own",
+  "about": "Power over Ethernet, PoE++ 802.3bt"
+ },
+ "802.3an": {
+  "title": "10gbase-t",
+  "verdict": "own",
+  "about": "10GBASE-T 10 gigabit Ethernet over twisted pair"
+ }
+}

@@ -67,10 +67,12 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Avi Wigderson | Wigderson (auto)
 - Shafi Goldwasser | Goldwasser (auto)
 - Raj Reddy | Reddy (auto)
+- Kenneth Iverson | Kenneth E. Iverson | Iverson | Ken Iverson (auto)
+- Peter Naur | Naur (auto)
+- William Kahan | Kahan (auto)
 
 ## Heisenbug
 - Juris Hartmanis | Hartmanis (auto)
-- Kenneth Iverson | Kenneth E. Iverson | Iverson | Ken Iverson (auto)
 - Richard Stearns | Richard E. Stearns | Stearns (auto)
 - Robin Milner | Milner (auto)
 - Amir Pnueli | Pnueli (auto)
@@ -81,7 +83,6 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - James Wilkinson | James H. Wilkinson | Wilkinson | Jim Wilkinson (auto)
 - Michael Rabin | Michael O. Rabin | Rabin (auto)
 - Pat Hanrahan | Hanrahan | Patrick Hanrahan (auto)
-- Peter Naur | Naur (auto)
 - Silvio Micali | Micali (auto)
 - E. Allen Emerson | Allen Emerson | E. A. Emerson (auto)
 - Edmund Clarke | Edmund M. Clarke | Ed Clarke (auto)
@@ -90,7 +91,6 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Leslie Valiant | Valiant (auto)
 - Maurice Wilkes | Maurice V. Wilkes | Wilkes (auto)
 - Ole-Johan Dahl | Dahl (auto)
-- William Kahan | Kahan (auto)
 - Charles Bennett | Charles H. Bennett (auto)
 - Joseph Sifakis | Sifakis (auto)
 

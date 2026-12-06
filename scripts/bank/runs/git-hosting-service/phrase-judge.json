@@ -1,0 +1,42 @@
+{
+ "Codeberg": {
+  "title": "codeberg",
+  "verdict": "own",
+  "about": "Codeberg git hosting service"
+ },
+ "SourceHut": {
+  "title": "sourcehut",
+  "verdict": "own",
+  "about": "SourceHut git hosting forge"
+ },
+ "Savannah": {
+  "title": "savannah.gnu.org",
+  "verdict": "own",
+  "about": "GNU Savannah hosting site"
+ },
+ "Soft Serve": {
+  "title": "soft-serve",
+  "verdict": "own",
+  "about": "Soft Serve self-hosted git server (Charm)"
+ },
+ "Gitee": {
+  "title": "gitee",
+  "verdict": "own",
+  "about": "Gitee Chinese git hosting platform"
+ },
+ "OneDev": {
+  "title": "onedev",
+  "verdict": "own",
+  "about": "OneDev self-hosted git server"
+ },
+ "Phorge": {
+  "title": "phorge",
+  "verdict": "own",
+  "about": "Phorge, Phabricator fork code review"
+ },
+ "repo.or.cz": {
+  "title": "repo.or.cz",
+  "verdict": "own",
+  "about": "repo.or.cz git hosting site"
+ }
+}

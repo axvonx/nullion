@@ -26,6 +26,8 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Rec. 709 | BT.709 | ITU-R BT.709 | itur_bt_709 (auto)
 - YPbPr | YPrPb (auto)
 - CIELUV | CIE L*u*v* | Luv (auto)
+- linear RGB | RGB linear | Linear light RGB (auto)
+- Display P3 (auto)
 
 ## Heisenbug
 - Best RGB (auto)
@@ -52,7 +54,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - HWB | Hue Whiteness Blackness (auto)
 - Rec. 601 | BT.601 | ITU-R BT.601 | CCIR 601 (auto)
 - Rec. 2100 | BT.2100 | ITU-R BT.2100 (auto)
-- linear RGB | RGB linear | Linear light RGB (auto)
 - scRGB | IEC 61966-2-2 (auto)
 - ACES | ACEScg | ACES AP1 | Academy Color Encoding System (auto)
 - Adobe Wide Gamut RGB | Adobe Wide Gamut (auto)
@@ -77,7 +78,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - DJI D-Gamut | D-Gamut (auto)
 - ITU-R BT.470 | BT.470 | itur_bt_470 (auto)
 - HSI | Hue Saturation Intensity (auto)
-- Display P3 (auto)
 - CIE xyY | xyY | CIE xyY color | Yxy (auto)
 - Hunter Lab (auto)
 - P3-D65 (auto)

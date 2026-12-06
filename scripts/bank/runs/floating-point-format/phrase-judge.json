@@ -1,0 +1,17 @@
+{
+ "MXFP4": {
+  "title": "mxfp4",
+  "verdict": "own",
+  "about": "MXFP4 4-bit microscaling format (e.g. gpt-oss weights)"
+ },
+ "NVFP4": {
+  "title": "nvfp4",
+  "verdict": "own",
+  "about": "NVIDIA's 4-bit FP4 format on Blackwell"
+ },
+ "MXFP8": {
+  "title": "mxfp8",
+  "verdict": "own",
+  "about": "MXFP8 8-bit microscaling format for training"
+ }
+}

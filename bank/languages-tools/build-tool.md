@@ -56,6 +56,8 @@ id: build-tool · domain: languages-tools · status: approved
 - Mill (auto)
 - OMake (auto)
 - dmake (auto)
+- xmake (auto)
+- Rolldown (auto)
 
 ## Heisenbug
 - remake (auto)
@@ -79,9 +81,7 @@ id: build-tool · domain: languages-tools · status: approved
 - GYP | Generate Your Projects (auto)
 - NAnt (auto)
 - muon (auto)
-- xmake (auto)
 - Qbs | Qt Build Suite (auto)
-- Rolldown (auto)
 - Mage (auto)
 - Rebar (auto)
 - EasyBuild (auto)

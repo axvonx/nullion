@@ -1,0 +1,42 @@
+{
+ "bcachefs": {
+  "title": "bcachefs",
+  "verdict": "own",
+  "about": "bcachefs copy-on-write filesystem in Linux kernel"
+ },
+ "userfaultfd": {
+  "title": "userfaultfd",
+  "verdict": "own",
+  "about": "userfaultfd Linux syscall for user-space page faults"
+ },
+ "KSMBD": {
+  "title": "ksmbd",
+  "verdict": "own",
+  "about": "ksmbd in-kernel SMB server"
+ },
+ "EROFS": {
+  "title": "erofs",
+  "verdict": "own",
+  "about": "EROFS read-only Linux filesystem"
+ },
+ "binfmt misc": {
+  "title": "binfmt_misc",
+  "verdict": "own",
+  "about": "binfmt_misc kernel feature for running arbitrary binary formats"
+ },
+ "function tracer": {
+  "title": "ftrace",
+  "verdict": "parent",
+  "about": "ftrace Linux kernel tracing framework"
+ },
+ "checkpoint/restore": {
+  "title": "criu",
+  "verdict": "parent",
+  "about": "CRIU checkpoint/restore tool for Linux processes"
+ },
+ "livepatch": {
+  "title": "livepatch",
+  "verdict": "own",
+  "about": "livepatch Linux kernel live patching"
+ }
+}

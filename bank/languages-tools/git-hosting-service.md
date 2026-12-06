@@ -15,6 +15,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - GitHub Enterprise | GHE | GHES (auto)
 - Azure Repos (auto)
 - Forgejo (auto)
+- Codeberg (auto)
 
 ## Memory leak
 - AWS CodeCommit | CodeCommit (auto)
@@ -37,36 +38,35 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - RhodeCode (auto)
 - SCM-Manager (auto)
 - Gitorious (auto)
-- Codeberg (auto)
+- SourceHut | sr.ht (auto)
 
 ## Race condition
 - Kallithea (auto)
 - GitBucket (auto)
 - ProjectLocker (auto)
+- Savannah | savannah.gnu.org (auto)
+- Soft Serve (auto)
+- Gitee | gitee.com (auto)
+- OneDev (auto)
+- Phorge (auto)
+- repo.or.cz (auto)
 
 ## Heisenbug
 - Apache Allura | Allura (auto)
-- SourceHut | sr.ht (auto)
-- Savannah | savannah.gnu.org (auto)
 - Radicle (auto)
 - Kiln | Fog Creek Kiln (auto)
-- Soft Serve (auto)
 - Girocco (auto)
 - Perforce Helix TeamHub | TeamHub | Helix TeamHub (auto)
 - FusionForge (auto)
 - Perforce Git Fusion | Git Fusion (auto)
 - GitHub AE | GHAE (auto)
 - CollabNet TeamForge | TeamForge (auto)
-- Gitee | gitee.com (auto)
 - Pagure (auto)
 - Google Cloud Source Repositories | Cloud Source Repositories (auto)
 - Beanstalk | beanstalkapp.com (auto)
-- OneDev (auto)
-- Phorge (auto)
 - JetBrains Space (auto)
 - Alioth | alioth.debian.org (auto)
 - Coding.net (auto)
-- repo.or.cz (auto)
 - Codebase | Codebase HQ (auto)
 
 ## Bit Flip

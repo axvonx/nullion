@@ -52,6 +52,10 @@ id: code-smell · domain: languages-tools · status: approved
 
 ## Memory leak
 - analysis paralysis | Paralysis by Analysis (auto)
+- erratic test | Flaky Test (auto)
+
+## Race condition
+- slow tests (auto)
 
 ## Heisenbug
 - alternative classes with different interfaces (auto)
@@ -62,13 +66,11 @@ id: code-smell · domain: languages-tools · status: approved
 - assertion roulette (auto)
 - conditional test logic (auto)
 - obscure test (auto)
-- erratic test | Flaky Test (auto)
 - buggy tests (auto)
 - developers not writing tests (auto)
 - frequent debugging (auto)
 - hard-to-test code | Untestable Code (auto)
 - manual intervention (auto)
-- slow tests (auto)
 - test logic in production (auto)
 - binary operator in name (auto)
 - dubious abstraction (auto)

@@ -1,0 +1,71 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ARC": [
+   "adaptive replacement",
+   6
+  ],
+  "BRRIP": [
+   "brrip",
+   1
+  ],
+  "CLOCK": [
+   "clock algorithm",
+   2
+  ],
+  "LFU": [
+   "least-frequently-used",
+   4
+  ],
+  "LIRS": [
+   "lirs",
+   11
+  ],
+  "LRU": [
+   "least recently used",
+   23
+  ],
+  "LRU-K": [
+   "lru-k",
+   1
+  ],
+  "MGLRU": [
+   "mglru",
+   13
+  ],
+  "MRU": [
+   "most recently used",
+   30
+  ],
+  "NRU": [
+   "not recently used",
+   2
+  ],
+  "S3-FIFO": [
+   "s3-fifo",
+   5
+  ],
+  "SLRU": [
+   "segmented lru",
+   2
+  ],
+  "TinyLFU": [
+   "tinylfu",
+   5
+  ],
+  "W-TinyLFU": [
+   "w-tinylfu",
+   2
+  ],
+  "random replacement": [
+   "random replacement",
+   1
+  ],
+  "tree-PLRU": [
+   "tree-plru",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

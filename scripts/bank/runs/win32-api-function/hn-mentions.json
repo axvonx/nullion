@@ -1,0 +1,171 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "BitBlt": [
+   "bitblt",
+   29
+  ],
+  "CloseHandle": [
+   "closehandle",
+   6
+  ],
+  "CoCreateInstance": [
+   "cocreateinstance",
+   1
+  ],
+  "CoTaskMemFree": [
+   "cotaskmemfree",
+   1
+  ],
+  "CreateEvent": [
+   "createeventa",
+   1
+  ],
+  "CreateFile": [
+   "createfile",
+   12
+  ],
+  "CreateProcess": [
+   "createprocess",
+   21
+  ],
+  "CreateRemoteThread": [
+   "createremotethread",
+   4
+  ],
+  "CreateThread": [
+   "createthread",
+   7
+  ],
+  "CreateToolhelp32Snapshot": [
+   "createtoolhelp32snapshot",
+   1
+  ],
+  "CreateWindowEx": [
+   "createwindowex",
+   7
+  ],
+  "DuplicateHandle": [
+   "duplicatehandle",
+   1
+  ],
+  "EnterCriticalSection": [
+   "entercriticalsection",
+   2
+  ],
+  "ExAllocatePool": [
+   "exallocatepool",
+   1
+  ],
+  "ExAllocatePool2": [
+   "exallocatepool2",
+   1
+  ],
+  "FindFirstFile": [
+   "findfirstfile",
+   1
+  ],
+  "GetLastError": [
+   "getlasterror",
+   8
+  ],
+  "GetOverlappedResult": [
+   "getoverlappedresult",
+   1
+  ],
+  "GetProcAddress": [
+   "getprocaddress",
+   8
+  ],
+  "HeapAlloc": [
+   "heapalloc",
+   7
+  ],
+  "LoadLibrary": [
+   "loadlibrary",
+   18
+  ],
+  "MapViewOfFile": [
+   "mapviewoffile",
+   1
+  ],
+  "MessageBox": [
+   "messageboxa",
+   3
+  ],
+  "NtQueryInformationProcess": [
+   "ntqueryinformationprocess",
+   1
+  ],
+  "OpenProcess": [
+   "openprocess",
+   3
+  ],
+  "QueueUserAPC": [
+   "queueuserapc",
+   6
+  ],
+  "ReadProcessMemory": [
+   "readprocessmemory",
+   3
+  ],
+  "SHGetKnownFolderPath": [
+   "shgetknownfolderpath",
+   1
+  ],
+  "SetWindowsHookEx": [
+   "setwindowshookex",
+   5
+  ],
+  "ShellExecute": [
+   "shellexecute",
+   6
+  ],
+  "ShellExecuteEx": [
+   "shellexecuteex",
+   1
+  ],
+  "SignalObjectAndWait": [
+   "signalobjectandwait",
+   1
+  ],
+  "VirtualAlloc": [
+   "virtualalloc",
+   21
+  ],
+  "VirtualAllocEx": [
+   "virtualallocex",
+   2
+  ],
+  "WSAStartup": [
+   "wsastartup",
+   1
+  ],
+  "WSAWaitForMultipleEvents": [
+   "wsawaitformultipleevents",
+   1
+  ],
+  "WaitForSingleObject": [
+   "waitforsingleobject",
+   7
+  ],
+  "WaitOnAddress": [
+   "waitonaddress",
+   13
+  ],
+  "WriteProcessMemory": [
+   "writeprocessmemory",
+   4
+  ],
+  "ZwCreateFile": [
+   "zwcreatefile",
+   1
+  ],
+  "getaddrinfo": [
+   "getaddrinfo",
+   71
+  ]
+ },
+ "since": "2024-12-01"
+}

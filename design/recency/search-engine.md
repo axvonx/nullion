@@ -23,11 +23,11 @@
 - **Bing** (Off-by-one today) — hn "bing + search": 3,658 -> 1,116
 - **Sourcegraph** (Null pointer exception today) — hn "sourcegraph": 688 -> 200
 - **You.com** (Race condition today) — hn "you.com": 182 -> 32
+- **CiteSeerX** (Race condition today) — hn "citeseerx": 123 -> 34; wiki CiteSeerX: 2,972 -> 628 readers a month
 - **HotelsCombined** (Heisenbug today) — wiki HotelsCombined: 616 -> 175 readers a month
 - **Neeva** (Heisenbug today) — hn "neeva": 280 -> 9
 - **Exalead** (Heisenbug today) — wiki Exalead: 1,061 -> 199 readers a month
 - **Rambler** (Heisenbug today) — wiki Rambler_(portal): 11,542 -> 1,128 readers a month
-- **CiteSeerX** (Heisenbug today) — hn "citeseerx": 123 -> 34; wiki CiteSeerX: 2,972 -> 628 readers a month
 - **Google Blog Search** (Heisenbug today) — wiki Google_Blog_Search: 482 -> 43 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

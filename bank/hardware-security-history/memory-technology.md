@@ -42,17 +42,17 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - High Bandwidth Memory | HBM | HBM2 | HBM3 (auto)
 - CompactFlash | CF card | CompactFlash card (auto)
 - core memory | magnetic core memory | magnetic core (auto)
+- 3D XPoint | Optane | XPoint | Intel Optane (auto)
 
 ## Race condition
-- 3D XPoint | Optane | XPoint | Intel Optane (auto)
 - MRAM | magnetoresistive RAM | magnetoresistive random access memory (auto)
 - FRAM | FeRAM | ferroelectric RAM (auto)
 - ReRAM | RRAM | resistive RAM (auto)
 - Williams tube (auto)
+- bubble memory | magnetic bubble memory (auto)
 
 ## Heisenbug
 - drum memory | magnetic drum | drum storage (auto)
-- bubble memory | magnetic bubble memory (auto)
 - OTP memory | one-time programmable memory | OTP (auto)
 - phase-change memory | PCM | PRAM | PCRAM (auto)
 - mercury delay line (auto)

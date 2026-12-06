@@ -54,6 +54,7 @@ id: software-metric · domain: languages-tools · status: approved
 ## Race condition
 - Apdex | Application Performance Index (auto)
 - LCOM | lack of cohesion of methods (auto)
+- MC/DC coverage (auto)
 
 ## Heisenbug
 - number of arguments | NARGS (auto)
@@ -83,7 +84,6 @@ id: software-metric · domain: languages-tools · status: approved
 - ABC software metric | ABC metric | abc (auto)
 - COSMIC functional size measurement | COSMIC | COSMIC FFP (auto)
 - relational cohesion (auto)
-- MC/DC coverage (auto)
 - failure intensity (auto)
 - feature points (auto)
 - Henry-Kafura information flow (auto)

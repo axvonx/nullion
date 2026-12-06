@@ -10,14 +10,14 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **Pico CSS** (Heisenbug today) — hn "pico css": 14 in the two years to 2024-12, 40 since (21 of them in the last 12 months) (a new name for a known thing: "picocss" had 59 before and 49 since)
+- **Pico CSS** (Race condition today) — hn "pico css": 14 in the two years to 2024-12, 40 since (21 of them in the last 12 months) (a new name for a known thing: "picocss" had 59 before and 49 since)
 - **Skeleton** (Heisenbug today) — hn "skeleton + boilerplate": 9 in the two years to 2024-12, 22 since (14 of them in the last 12 months) (a new name for a known thing: "skeleton + css" had 21 before and 14 since)
 
 ## 4. Fallen (report only, by the owner's rule) (3)
 
 - **Bootstrap** (Off-by-one today) — wiki Bootstrap_(front-end_framework): 16,260 -> 4,405 readers a month
 - **Bulma** (Null pointer exception today) — hn "bulma + css": 74 -> 23
-- **Tachyons** (Heisenbug today) — hn "tachyons": 93 -> 35
+- **Tachyons** (Race condition today) — hn "tachyons": 93 -> 35
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

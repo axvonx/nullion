@@ -46,20 +46,20 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - NetCDF (auto)
 - EDIFACT (auto)
 - HOCON (auto)
+- JSON5 (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
 - Hjson (auto)
-- JSON5 (auto)
 - Simple Binary Encoding (auto)
 - JSONC (auto)
 - Ion | Amazon Ion (auto)
   note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
+- Bencode | BitTorrent bencode (auto)
 
 ## Heisenbug
-- Bencode | BitTorrent bencode (auto)
 - UBJSON | Universal Binary JSON (auto)
 - Gob | Go gob | encoding/gob (auto)
 - Smile | Smile binary JSON | Smile (data interchange format) (auto)

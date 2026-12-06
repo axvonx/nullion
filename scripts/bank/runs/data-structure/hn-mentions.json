@@ -1,0 +1,715 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "2-3-4 tree": [
+   "2-3-4 tree",
+   1
+  ],
+  "AA tree": [
+   "aa trees",
+   1
+  ],
+  "ACPI table": [
+   "acpi table",
+   10
+  ],
+  "AVL tree": [
+   "avl tree",
+   20
+  ],
+  "B+ tree": [
+   "b+ tree",
+   44
+  ],
+  "B-epsilon tree": [
+   "fractal tree",
+   4
+  ],
+  "B-heap": [
+   "b-heap",
+   1
+  ],
+  "B-tree": [
+   "b-tree",
+   264
+  ],
+  "BK-tree": [
+   "bk-tree",
+   1
+  ],
+  "Bw-tree": [
+   "bw-tree",
+   1
+  ],
+  "CLH queue": [
+   "clh lock",
+   1
+  ],
+  "Cartesian tree": [
+   "cartesian trees",
+   1
+  ],
+  "ChainMap": [
+   "chainmap",
+   2
+  ],
+  "Ctrie": [
+   "ctrie",
+   1
+  ],
+  "DAWG": [
+   "directed acyclic word graph",
+   1
+  ],
+  "DenseMap": [
+   "densemap",
+   3
+  ],
+  "FM-index": [
+   "fm-index",
+   10
+  ],
+  "Fenwick tree": [
+   "fenwick tree",
+   6
+  ],
+  "Fibonacci heap": [
+   "fibonacci heap",
+   4
+  ],
+  "GADDAG": [
+   "gaddag",
+   2
+  ],
+  "GIN": [
+   "generalized inverted index",
+   1
+  ],
+  "HyperLogLog": [
+   "hyperloglog",
+   40
+  ],
+  "Judy array": [
+   "judy arrays",
+   3
+  ],
+  "LPM trie": [
+   "lpm trie",
+   4
+  ],
+  "LSM tree": [
+   "lsm-tree",
+   55
+  ],
+  "MapVector": [
+   "mapvector",
+   1
+  ],
+  "Merkle tree": [
+   "merkle tree",
+   160
+  ],
+  "MinHash": [
+   "minhash",
+   11
+  ],
+  "R-tree": [
+   "r-tree",
+   23
+  ],
+  "RRB vector": [
+   "rrb vector",
+   4
+  ],
+  "Retrieval Data Structure": [
+   "retrieval data structure",
+   1
+  ],
+  "SLRU": [
+   "slru",
+   1
+  ],
+  "SetVector": [
+   "setvector",
+   1
+  ],
+  "SimHash": [
+   "simhash",
+   11
+  ],
+  "SmallVector": [
+   "smallvector",
+   2
+  ],
+  "Stern–Brocot tree": [
+   "stern–brocot tree",
+   2
+  ],
+  "Swiss table": [
+   "swisstable",
+   17
+  ],
+  "Treiber stack": [
+   "treiber stack",
+   3
+  ],
+  "UB-tree": [
+   "ub-tree",
+   1
+  ],
+  "VList": [
+   "vlist",
+   1
+  ],
+  "XOR linked list": [
+   "xor-linked list",
+   2
+  ],
+  "Y-fast trie": [
+   "y-fast trie",
+   1
+  ],
+  "abstract syntax tree": [
+   "syntax tree",
+   215
+  ],
+  "adaptive radix tree": [
+   "adaptive radix tree",
+   8
+  ],
+  "adjacency list": [
+   "adjacency list",
+   14
+  ],
+  "adjacency matrix": [
+   "adjacency matrix",
+   16
+  ],
+  "approximate membership query filter": [
+   "approximate membership query",
+   1
+  ],
+  "array": [
+   "std::vector",
+   210
+  ],
+  "association list": [
+   "association list",
+   6
+  ],
+  "auxiliary vector": [
+   "auxiliary vector",
+   3
+  ],
+  "binary decision diagram": [
+   "robdd",
+   1
+  ],
+  "binary search tree": [
+   "binary search tree",
+   21
+  ],
+  "binary space partitioning tree": [
+   "binary space partitioning",
+   11
+  ],
+  "binary tree": [
+   "binary tree",
+   237
+  ],
+  "bit array": [
+   "bitset",
+   56
+  ],
+  "bit field": [
+   "bitfield",
+   77
+  ],
+  "bitboard": [
+   "bitboards",
+   8
+  ],
+  "bloom filter": [
+   "bloom filters",
+   233
+  ],
+  "bounded MPMC queue": [
+   "mpmc queue",
+   13
+  ],
+  "bounding volume hierarchy": [
+   "bounding volume hierarchy",
+   1
+  ],
+  "call graph": [
+   "call graph",
+   136
+  ],
+  "circular linked list": [
+   "circular linked list",
+   2
+  ],
+  "compressed suffix array": [
+   "compressed suffix arrays",
+   1
+  ],
+  "concurrent skip list": [
+   "concurrentskiplistmap",
+   4
+  ],
+  "control flow graph": [
+   "flow graph",
+   73
+  ],
+  "count-min sketch": [
+   "count-min sketch",
+   5
+  ],
+  "counting Bloom filter": [
+   "counting bloom filters",
+   5
+  ],
+  "cuckoo filter": [
+   "cuckoo filters",
+   13
+  ],
+  "cuckoo hash table": [
+   "cuckoo hashing",
+   11
+  ],
+  "dancing links": [
+   "dancing links",
+   17
+  ],
+  "decision tree": [
+   "decision tree",
+   328
+  ],
+  "deque": [
+   "deque",
+   85
+  ],
+  "deterministic acyclic finite state automaton": [
+   "dafsa",
+   3
+  ],
+  "difference list": [
+   "difference lists",
+   3
+  ],
+  "directed acyclic graph": [
+   "directed acyclic graph",
+   68
+  ],
+  "disjoint-set": [
+   "union-find",
+   28
+  ],
+  "distributed hash table": [
+   "distributed hash table",
+   16
+  ],
+  "dominator tree": [
+   "dominator tree",
+   4
+  ],
+  "doubly connected edge list": [
+   "dcel",
+   1
+  ],
+  "doubly linked list": [
+   "doubly-linked list",
+   80
+  ],
+  "dynamic perfect hash table": [
+   "dynamic perfect hashing",
+   2
+  ],
+  "dynamic perfect hashing": [
+   "dynamic perfect hashing",
+   2
+  ],
+  "e-graph": [
+   "egraph",
+   13
+  ],
+  "edge list": [
+   "edge list",
+   7
+  ],
+  "enfilade": [
+   "enfilades",
+   1
+  ],
+  "exponential search tree": [
+   "exponential tree",
+   1
+  ],
+  "expression tree": [
+   "expression tree",
+   39
+  ],
+  "file allocation table": [
+   "file allocation table",
+   4
+  ],
+  "file descriptor table": [
+   "file descriptor table",
+   5
+  ],
+  "finger tree": [
+   "finger trees",
+   4
+  ],
+  "free list": [
+   "free list",
+   49
+  ],
+  "gap buffer": [
+   "gap buffer",
+   9
+  ],
+  "generalized suffix tree": [
+   "generalized suffix tree",
+   2
+  ],
+  "global offset table": [
+   "global offset table",
+   4
+  ],
+  "graph": [
+   "directed graph",
+   96
+  ],
+  "graph-structured stack": [
+   "graph-structured stack",
+   1
+  ],
+  "hash array mapped trie": [
+   "hamt",
+   18
+  ],
+  "hash table": [
+   "hash table",
+   388
+  ],
+  "hash trie": [
+   "hash trie",
+   2
+  ],
+  "heap": [
+   "binary heap",
+   13
+  ],
+  "hlist": [
+   "hlist",
+   1
+  ],
+  "hopscotch hashing": [
+   "hopscotch hashing",
+   2
+  ],
+  "inode table": [
+   "inode table",
+   2
+  ],
+  "interval tree": [
+   "interval trees",
+   8
+  ],
+  "intset": [
+   "intset",
+   1
+  ],
+  "inverted index": [
+   "inverted index",
+   50
+  ],
+  "inverted page table": [
+   "inverted page tables",
+   1
+  ],
+  "jump table": [
+   "jump table",
+   55
+  ],
+  "k-ary tree": [
+   "k-ary trees",
+   1
+  ],
+  "k-d tree": [
+   "kd-tree",
+   10
+  ],
+  "kfifo": [
+   "kfifo",
+   1
+  ],
+  "left-leaning red–black tree": [
+   "llrb",
+   1
+  ],
+  "linear hashing": [
+   "linear hashing",
+   1
+  ],
+  "linear octree": [
+   "linear octree",
+   2
+  ],
+  "linked data structure": [
+   "linked data structures",
+   7
+  ],
+  "linked list": [
+   "linked list",
+   501
+  ],
+  "lookaside list": [
+   "lookaside lists",
+   1
+  ],
+  "lookup table": [
+   "lookup table",
+   470
+  ],
+  "matrix": [
+   "2d array",
+   49
+  ],
+  "max-heap": [
+   "max-heap",
+   25
+  ],
+  "mergeable heap": [
+   "mergeable heap",
+   1
+  ],
+  "min-heap": [
+   "min-heap",
+   12
+  ],
+  "min-max heap": [
+   "min-max heap",
+   6
+  ],
+  "multimap": [
+   "multimap",
+   12
+  ],
+  "multiset": [
+   "multiset",
+   28
+  ],
+  "octree": [
+   "octree",
+   40
+  ],
+  "order-statistic tree": [
+   "order-statistic tree",
+   1
+  ],
+  "page table": [
+   "page table",
+   124
+  ],
+  "palindrome tree": [
+   "eertree",
+   1
+  ],
+  "parse tree": [
+   "parse tree",
+   71
+  ],
+  "partition table": [
+   "partition table",
+   43
+  ],
+  "perfect hash table": [
+   "perfect hashing",
+   39
+  ],
+  "piece table": [
+   "piece table",
+   13
+  ],
+  "posting list": [
+   "posting lists",
+   11
+  ],
+  "priority queue": [
+   "priority queue",
+   93
+  ],
+  "process table": [
+   "process table",
+   12
+  ],
+  "quadtree": [
+   "quadtree",
+   45
+  ],
+  "queue": [
+   "fifo queue",
+   20
+  ],
+  "quotient filter": [
+   "quotient filters",
+   1
+  ],
+  "ring buffer": [
+   "ring buffer",
+   179
+  ],
+  "roaring bitmap": [
+   "roaring bitmaps",
+   23
+  ],
+  "rope": [
+   "rope data structure",
+   6
+  ],
+  "rose tree": [
+   "rose tree",
+   1
+  ],
+  "routing table": [
+   "routing table",
+   105
+  ],
+  "scatter-gather list": [
+   "scatterlist",
+   1
+  ],
+  "scene graph": [
+   "scene graph",
+   62
+  ],
+  "search tree": [
+   "search tree",
+   96
+  ],
+  "segment tree": [
+   "segment trees",
+   2
+  ],
+  "self-balancing binary search tree": [
+   "balanced binary search tree",
+   2
+  ],
+  "self-organizing list": [
+   "self-organizing list",
+   1
+  ],
+  "skew heap": [
+   "skew heap",
+   1
+  ],
+  "skip list": [
+   "skiplist",
+   31
+  ],
+  "socket buffer": [
+   "sk_buff",
+   6
+  ],
+  "soft heap": [
+   "soft heap",
+   1
+  ],
+  "sorted array": [
+   "sorted array",
+   33
+  ],
+  "spaghetti stack": [
+   "spaghetti stack",
+   1
+  ],
+  "sparse matrix": [
+   "sparse matrix",
+   60
+  ],
+  "splay tree": [
+   "splay tree",
+   8
+  ],
+  "stack": [
+   "call stack",
+   427
+  ],
+  "suffix array": [
+   "suffix array",
+   13
+  ],
+  "suffix tree": [
+   "suffix tree",
+   12
+  ],
+  "symbol table": [
+   "symbol table",
+   61
+  ],
+  "ternary tree": [
+   "ternary trees",
+   4
+  ],
+  "threaded binary tree": [
+   "threaded binary tree",
+   1
+  ],
+  "treap": [
+   "treaps",
+   8
+  ],
+  "tree": [
+   "red-black tree",
+   44
+  ],
+  "trie": [
+   "trie",
+   167
+  ],
+  "tuple": [
+   "tuple",
+   591
+  ],
+  "unrolled linked list": [
+   "unrolled linked lists",
+   3
+  ],
+  "van Emde Boas tree": [
+   "van emde boas",
+   7
+  ],
+  "variable-length array": [
+   "variable-length array",
+   11
+  ],
+  "virtual table": [
+   "vtable",
+   201
+  ],
+  "wavelet tree": [
+   "wavelet tree",
+   5
+  ],
+  "weight-balanced tree": [
+   "weight-balanced tree",
+   1
+  ],
+  "winged edge": [
+   "winged-edge",
+   1
+  ],
+  "xor filter": [
+   "xor filter",
+   6
+  ],
+  "ziplist": [
+   "ziplist",
+   3
+  ]
+ },
+ "since": "2024-12-01"
+}

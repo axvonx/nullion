@@ -1,0 +1,72 @@
+{
+ "Server-side request forgery": {
+  "title": "ssrf",
+  "verdict": "own",
+  "about": "SSRF vulnerability class in web applications"
+ },
+ "TOCTOU": {
+  "title": "toctou",
+  "verdict": "own",
+  "about": "TOCTOU race condition vulnerabilities"
+ },
+ "ABA problem": {
+  "title": "aba problem",
+  "verdict": "own",
+  "about": "ABA problem in lock-free concurrent algorithms"
+ },
+ "Insecure direct object reference": {
+  "title": "idor",
+  "verdict": "own",
+  "about": "IDOR access control vulnerability in web apps"
+ },
+ "Out-of-bounds read": {
+  "title": "out-of-bounds read",
+  "verdict": "own",
+  "about": "reading memory beyond buffer bounds, a vulnerability"
+ },
+ "Prototype pollution": {
+  "title": "prototype pollution",
+  "verdict": "own",
+  "about": "JavaScript prototype pollution vulnerability"
+ },
+ "ReDoS": {
+  "title": "redos",
+  "verdict": "own",
+  "about": "regex denial of service via backtracking"
+ },
+ "Information disclosure": {
+  "title": "information leak",
+  "verdict": "own",
+  "about": "leaking sensitive data, a security flaw"
+ },
+ "Resource exhaustion": {
+  "title": "resource exhaustion",
+  "verdict": "own",
+  "about": "running out of CPU, memory, or other resources"
+ },
+ "Dependency confusion": {
+  "title": "dependency confusion",
+  "verdict": "own",
+  "about": "supply-chain attack via public package name collision"
+ },
+ "Algorithm downgrade": {
+  "title": "downgrade attack",
+  "verdict": "own",
+  "about": "forcing weaker protocol or crypto versions, e.g. TLS"
+ },
+ "Type confusion": {
+  "title": "type confusion",
+  "verdict": "own",
+  "about": "type confusion bugs in JIT engines, C++"
+ },
+ "bit flip": {
+  "title": "bit flip",
+  "verdict": "own",
+  "about": "random memory bit errors, cosmic rays, hardware faults"
+ },
+ "silent data corruption": {
+  "title": "silent data corruption",
+  "verdict": "own",
+  "about": "hardware faults silently corrupting data, e.g. CPU defects"
+ }
+}

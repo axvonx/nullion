@@ -25,6 +25,7 @@ id: ide · domain: languages-tools · status: approved
 - Xcode | Apple Xcode (auto)
 - Arduino IDE | Arduino | Arduino Software (auto)
 - Spyder | spyder3 | Spyder IDE (auto)
+- Cursor (auto)
 
 ## Memory leak
 - GNOME Builder (auto)
@@ -63,7 +64,6 @@ id: ide · domain: languages-tools · status: approved
 ## Race condition
 - Pyzo (auto)
 - Dolphin Smalltalk (auto)
-- Cursor (auto)
 
 ## Heisenbug
 - Xwpe (auto)

@@ -1,0 +1,42 @@
+{
+ "mypyc": {
+  "title": "mypyc",
+  "verdict": "own",
+  "about": "mypyc, the mypy-based Python-to-C compiler"
+ },
+ "CMUCL": {
+  "title": "cmucl",
+  "verdict": "own",
+  "about": "CMUCL, the CMU Common Lisp implementation"
+ },
+ "Comeau C/C++": {
+  "title": "comeau",
+  "verdict": "own",
+  "about": "Comeau C++ compiler"
+ },
+ "Small-C": {
+  "title": "small-c",
+  "verdict": "own",
+  "about": "Small-C, the small C subset compiler"
+ },
+ "THINK C": {
+  "title": "think c",
+  "verdict": "own",
+  "about": "THINK C, the classic Macintosh C compiler"
+ },
+ "Cfront": {
+  "title": "cfront",
+  "verdict": "own",
+  "about": "Cfront, the original C++ to C translator"
+ },
+ "Nvidia CUDA Compiler": {
+  "title": "nvcc",
+  "verdict": "own",
+  "about": "nvcc, Nvidia's CUDA compiler driver"
+ },
+ "Small Device C Compiler": {
+  "title": "sdcc",
+  "verdict": "own",
+  "about": "SDCC, the Small Device C Compiler"
+ }
+}

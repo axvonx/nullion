@@ -1,0 +1,42 @@
+{
+ "concatenative": {
+  "title": "concatenative programming",
+  "verdict": "own",
+  "about": "concatenative programming paradigm (Forth, Joy, Factor)"
+ },
+ "term rewriting": {
+  "title": "term rewriting",
+  "verdict": "own",
+  "about": "term rewriting systems in logic, compilers, theorem proving"
+ },
+ "relational programming": {
+  "title": "relational programming",
+  "verdict": "own",
+  "about": "relational programming paradigm (miniKanren, logic)"
+ },
+ "functional reactive programming": {
+  "title": "functional reactive programming",
+  "verdict": "own",
+  "about": "functional reactive programming paradigm (Elm, Rx-like)"
+ },
+ "language-oriented programming": {
+  "title": "language-oriented programming",
+  "verdict": "own",
+  "about": "language-oriented programming via DSLs (Racket, JetBrains MPS)"
+ },
+ "differentiable programming": {
+  "title": "differentiable programming",
+  "verdict": "own",
+  "about": "differentiable programming (autodiff, JAX, Swift for TensorFlow)"
+ },
+ "array programming": {
+  "title": "array language",
+  "verdict": "own",
+  "about": "array languages like APL, J, K"
+ },
+ "dataflow programming": {
+  "title": "dataflow programming",
+  "verdict": "own",
+  "about": "dataflow programming paradigm, node-based visual programming"
+ }
+}

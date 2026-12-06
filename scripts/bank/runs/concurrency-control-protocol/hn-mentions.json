@@ -1,0 +1,67 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "NOrec": [
+   "norec",
+   1
+  ],
+  "RingSTM": [
+   "ringstm",
+   1
+  ],
+  "Serial Safety Net": [
+   "serial safety net",
+   1
+  ],
+  "lock coupling": [
+   "lock coupling",
+   5
+  ],
+  "multiversion concurrency control": [
+   "mvcc",
+   158
+  ],
+  "optimistic concurrency control": [
+   "optimistic concurrency",
+   41
+  ],
+  "optimistic lock coupling": [
+   "optimistic lock coupling",
+   5
+  ],
+  "parallel snapshot isolation": [
+   "parallel snapshot isolation",
+   2
+  ],
+  "predicate locking": [
+   "predicate locks",
+   1
+  ],
+  "serializable snapshot isolation": [
+   "serializable snapshot isolation",
+   2
+  ],
+  "snapshot isolation": [
+   "snapshot isolation",
+   44
+  ],
+  "strict timestamp ordering": [
+   "strict timestamp ordering",
+   1
+  ],
+  "timestamp ordering": [
+   "timestamp ordering",
+   4
+  ],
+  "two-phase locking": [
+   "two-phase locking",
+   2
+  ],
+  "wound-wait": [
+   "wound-wait",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

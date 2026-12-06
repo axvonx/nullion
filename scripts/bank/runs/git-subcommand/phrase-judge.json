@@ -1,0 +1,57 @@
+{
+ "for-each-repo": {
+  "title": "for-each-repo",
+  "verdict": "own",
+  "about": "git for-each-repo command"
+ },
+ "hook": {
+  "title": "git-hook",
+  "verdict": "own",
+  "about": "git hooks, or git-hook command"
+ },
+ "cat-file": {
+  "title": "cat-file",
+  "verdict": "own",
+  "about": "git cat-file command"
+ },
+ "update-index": {
+  "title": "update-index",
+  "verdict": "own",
+  "about": "git update-index command"
+ },
+ "commit-tree": {
+  "title": "commit-tree",
+  "verdict": "own",
+  "about": "git commit-tree plumbing command"
+ },
+ "credential-store": {
+  "title": "credential-store",
+  "verdict": "own",
+  "about": "git credential-store helper"
+ },
+ "diff-files": {
+  "title": "diff-files",
+  "verdict": "own",
+  "about": "git diff-files plumbing command"
+ },
+ "merge-tree": {
+  "title": "merge-tree",
+  "verdict": "own",
+  "about": "git merge-tree command"
+ },
+ "version": {
+  "title": "git-version",
+  "verdict": "namesake",
+  "about": "embedding git version in builds"
+ },
+ "refs": {
+  "title": "git-refs",
+  "verdict": "parent",
+  "about": "git references, branches and tags"
+ },
+ "repo": {
+  "title": "git repo",
+  "verdict": "parent",
+  "about": "a git repository"
+ }
+}

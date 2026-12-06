@@ -13,7 +13,7 @@
 
 - **Andrew Barto** (Heisenbug today) — wiki Andrew_Barto: 413 readers a month in 2024-11, 1,462 now (Hacker News does not agree)
 - **Kristen Nygaard** (Heisenbug today) — hn "nygaard": 8 in the two years to 2024-12, 21 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Peter Naur** (Heisenbug today) — hn "peter naur": 29 in the two years to 2024-12, 85 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Peter Naur** (Race condition today) — hn "peter naur": 29 in the two years to 2024-12, 85 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

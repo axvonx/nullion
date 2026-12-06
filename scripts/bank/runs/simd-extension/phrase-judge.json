@@ -1,0 +1,17 @@
+{
+ "SVE": {
+  "title": "arm sve",
+  "verdict": "own",
+  "about": "Arm's Scalable Vector Extension SIMD instruction set"
+ },
+ "AVX10": {
+  "title": "avx10",
+  "verdict": "own",
+  "about": "Intel's AVX10 SIMD instruction set extension"
+ },
+ "SVE2": {
+  "title": "sve2",
+  "verdict": "own",
+  "about": "Arm's SVE2 SIMD extension"
+ }
+}

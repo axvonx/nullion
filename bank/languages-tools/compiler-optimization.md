@@ -42,6 +42,8 @@ id: compiler-optimization · domain: languages-tools · status: approved
 
 ## Race condition
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
+- superoptimization (auto)
+- partial evaluation (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -110,12 +112,10 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - trace scheduling (auto)
 - code layout | Block layout (auto)
 - compile-time function execution (auto)
-- superoptimization (auto)
 - partial redundancy elimination (auto)
 - deforestation (auto)
 - loop nest optimization (auto)
 - software pipelining (auto)
-- partial evaluation (auto)
 - flattening transformation | FlattenCFG (auto)
 - value numbering (auto)
 - local value numbering (auto)

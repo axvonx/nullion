@@ -12,6 +12,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali (auto)
+- James Mickens (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -46,7 +47,6 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Kevin Kornegay (auto)
 - Rediet Abebe (auto)
 - Christine Darden (auto)
-- James Mickens (auto)
 - Evelyn Boyd Granville (auto)
 - Melba Roy Mouton (auto)
 

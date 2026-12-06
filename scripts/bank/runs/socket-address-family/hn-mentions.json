@@ -1,0 +1,59 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "AF_ALG": [
+   "af_alg",
+   63
+  ],
+  "AF_CAN": [
+   "socketcan",
+   3
+  ],
+  "AF_INET": [
+   "af_inet",
+   17
+  ],
+  "AF_INET6": [
+   "af_inet6",
+   8
+  ],
+  "AF_KEY": [
+   "pf_key",
+   1
+  ],
+  "AF_NETLINK": [
+   "netlink socket",
+   4
+  ],
+  "AF_PACKET": [
+   "af_packet",
+   3
+  ],
+  "AF_PPPOX": [
+   "pppox",
+   1
+  ],
+  "AF_RXRPC": [
+   "af_rxrpc",
+   1
+  ],
+  "AF_SYSTEM": [
+   "af_system",
+   1
+  ],
+  "AF_UNIX": [
+   "unix domain socket",
+   39
+  ],
+  "AF_VSOCK": [
+   "vsock",
+   57
+  ],
+  "AF_XDP": [
+   "af_xdp",
+   29
+  ]
+ },
+ "since": "2024-12-01"
+}

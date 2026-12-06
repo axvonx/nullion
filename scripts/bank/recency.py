@@ -48,6 +48,8 @@ tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are lis
 (owner, 2026-12-03: people do not forget a thing as fast as they stop posting about it).
 
 Writes design/recency/<id>.md and design/recency/summary.md (every lift the scorer would make, with its signals).
+Also writes scripts/bank/runs/<id>/hn-mentions.json from the local copy: per answer, the different people who wrote
+its bare phrase since T0, which score.py takes as evidence (its MENTIONS). Not with --service.
 Caches: with --service, Hacker News counts in ~/nullion-corpora/derived/hn-counts.json and who wrote them in
 hn-people.json (the local copy needs none); the 2024-11 click totals beside the others.
 """
@@ -425,6 +427,7 @@ class LocalHackerNews(HackerNews):
         enforce(int(meta["newest"]) >= ts(NOW) - 86400, "the Hacker News index ends before " + NOW + ": run `hn-archive.py fetch`, then `index`")
         self.source = f"local copy of Hacker News, indexed {meta['built']}"
         self.cache, self.who = {}, {}
+        self.crowd: dict[str, int] = {}  # bare phrase -> different people who wrote it since T0 (score.py's MENTIONS)
         self.roots: dict[int, int] = {}
 
     def ask(self, q: Query, lo: int, hi: int, hits: int = 0) -> dict:
@@ -450,9 +453,13 @@ class LocalHackerNews(HackerNews):
         print(f"  hacker news, local copy: {len(qs)} queries to count", flush=True)
         spans = {w: (ts(lo), ts(hi)) for w, (lo, hi) in HN_WINDOWS.items()}
         for i, q in enumerate(qs):
-            times = [m[0] for m in self.archive.mentions(self.db, q)]
+            found = self.archive.mentions(self.db, q)
+            times = [m[0] for m in found]
             for w, (lo, hi) in spans.items():
                 self.cache[self.key(q, w)] = sum(lo <= x < hi for x in times)
+            if q[1] is None:
+                lo, hi = spans["now"]
+                self.crowd[q[0]] = len({m[1] for m in found if lo <= m[0] < hi})
             if i % 500 == 0:
                 job_status("hacker news", i, len(qs))
 
@@ -636,6 +643,19 @@ def write_rises(cid: str, rows: list[dict], tide: dict[str, float], source: str)
         indent=1, ensure_ascii=False) + "\n")
 
 
+def write_mentions(cid: str, qs: dict[str, list[Query]], hn: "LocalHackerNews") -> None:
+    """What score.py reads as its Hacker News evidence (MENTIONS there): per answer, the bare phrase most different
+    people wrote since T0, with how many. An answer with no bare phrase, or one nobody wrote, is left out."""
+    people = {}
+    for name, lst in qs.items():
+        bare = [(hn.crowd[q[0]], q[0]) for q in lst if q[1] is None]
+        if bare and max(bare)[0] > 0:
+            n, phrase = max(bare)
+            people[name] = [phrase, n]
+    (HERE / "runs" / cid / "hn-mentions.json").write_text(json.dumps(
+        {"measured": NOW, "since": T0, "hn": hn.source, "people": people}, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+
+
 def lifts(cid: str, ev: "S.Evidence") -> list[dict]:
     """The scorer's own answer, with the lift on: every answer whose scored tier a rise moves (score.py, RECENCY_LIFT)."""
     return [a for a in S.score(cid, ev, recency=True) if a["tier"] != a["base"]]
@@ -697,6 +717,11 @@ def main() -> int:
     with concurrent.futures.ThreadPoolExecutor(4) as pool:  # one category per worker; each writes only its own file
         qs = dict(zip(ids, pool.map(lambda cid: queries_for(cid, banks[cid], answers[cid], words), ids)))
     hn.fill({q for per in qs.values() for lst in per.values() for q in lst})
+    if isinstance(hn, LocalHackerNews):  # before the evidence is loaded: it reads these
+        for cid in ids:
+            write_mentions(cid, qs[cid], hn)
+    else:
+        print("  --service: hn-mentions.json (score.py's Hacker News evidence) is left as it was", flush=True)
     job_status("evidence")
     print("loading evidence (clickstream, Stack Exchange, Repology, stars)...", flush=True)
     ev = S.Evidence(ids)

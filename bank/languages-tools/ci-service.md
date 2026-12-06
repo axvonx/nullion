@@ -42,13 +42,15 @@ id: ci-service · domain: languages-tools · status: approved
 - buddybuild (auto)
 - QuickBuild (auto)
 - Zuul | Zuul CI (auto)
+- Gitea Actions (auto)
+- Woodpecker CI (auto)
+- Forgejo Actions (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
 - Probo (auto)
 - Vexor (auto)
 - Concourse | Concourse CI (auto)
-- Gitea Actions (auto)
 - Strider CI (auto)
 - Agola (auto)
 - Prow (auto)
@@ -62,7 +64,6 @@ id: ci-service · domain: languages-tools · status: approved
 - Brigade (auto)
 - Nevercode (auto)
 - CloudBees CI | CloudBees Core (auto)
-- Woodpecker CI (auto)
 - Laminar (auto)
 - Harness CI (auto)
 - Taskcluster (auto)
@@ -70,7 +71,6 @@ id: ci-service · domain: languages-tools · status: approved
 - Appcircle (auto)
 - Hydra (auto)
 - AnthillPro (auto)
-- Forgejo Actions (auto)
 
 ## Bit Flip
 - Tinderbox

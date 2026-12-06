@@ -56,6 +56,9 @@ id: search-engine · domain: everyday-computing · status: approved
 - Lycos | Lycos Search | Lycos.com (auto)
 - Excite | Excite (web portal) | Excite Search | Excite.com (auto)
 - MetaCrawler | MetaCrawler.com (auto)
+- Technorati (auto)
+- CiteSeerX (auto)
+- Snap.com | Snap (auto)
 
 ## Heisenbug
 - Najdi.si (auto)
@@ -91,7 +94,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Open Text Index (auto)
 - Infoseek | Infoseek Search | Infoseek.com (auto)
 - HotBot | HotBot.com (auto)
-- Technorati (auto)
 - Cuil | Cuil.com | Cuil Search (auto)
 - Bing Images (auto)
 - Kayak (auto)
@@ -108,7 +110,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Rambler | Rambler (portal) (auto)
 - Search.ch (auto)
 - Parsijoo (auto)
-- CiteSeerX (auto)
 - Microsoft Academic | Microsoft Academic Search (auto)
 - Openverse | CC Search (auto)
 - Swoogle (auto)
@@ -129,7 +130,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Yep (auto)
 - Mahalo.com | Mahalo (auto)
 - BASE | BASE (search engine) (auto)
-- Snap.com | Snap (auto)
 - Google Patents (auto)
 - W3Catalog (auto)
 - AOL Search (auto)

@@ -12,7 +12,7 @@
 
 - **RC4** (Null pointer exception today) — hn "arcfour": 20 in the two years to 2024-12, 528 since (357 of them in the last 12 months), by 2 people before and 6 since in 314 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **xorshift** (Null pointer exception today) — hn "xorshift": 12 in the two years to 2024-12, 46 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Xorshift*** (Heisenbug today) — hn "xorshift*": 12 in the two years to 2024-12, 46 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Xorshift*** (Race condition today) — hn "xorshift*": 12 in the two years to 2024-12, 46 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

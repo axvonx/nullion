@@ -1,0 +1,203 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ACCESS EXCLUSIVE lock": [
+   "accessexclusivelock",
+   5
+  ],
+  "AUTO-INC lock": [
+   "auto-inc lock",
+   1
+  ],
+  "CLH lock": [
+   "clh lock",
+   1
+  ],
+  "Dekker's algorithm": [
+   "dekkers algorithm",
+   3
+  ],
+  "Giant": [
+   "giant lock",
+   8
+  ],
+  "LWLock": [
+   "lwlock",
+   1
+  ],
+  "Peterson lock": [
+   "peterson's algorithm",
+   1
+  ],
+  "ROW SHARE lock": [
+   "rowsharelock",
+   1
+  ],
+  "Redlock": [
+   "redlock",
+   7
+  ],
+  "SHARE UPDATE EXCLUSIVE lock": [
+   "share update exclusive lock",
+   1
+  ],
+  "SRW lock": [
+   "srwlock",
+   13
+  ],
+  "adaptive mutex": [
+   "adaptive mutex",
+   1
+  ],
+  "advisory lock": [
+   "advisory lock",
+   11
+  ],
+  "bakery lock": [
+   "bakery algorithm",
+   2
+  ],
+  "binary semaphore": [
+   "binary semaphore",
+   1
+  ],
+  "counting semaphore": [
+   "counting semaphore",
+   1
+  ],
+  "critical section": [
+   "critical section",
+   86
+  ],
+  "distributed lock": [
+   "distributed locking",
+   30
+  ],
+  "exclusive lock": [
+   "write lock",
+   48
+  ],
+  "fast mutex": [
+   "fast mutex",
+   1
+  ],
+  "file lock": [
+   "file locking",
+   83
+  ],
+  "futex": [
+   "futex",
+   90
+  ],
+  "global interpreter lock": [
+   "global interpreter lock",
+   33
+  ],
+  "heavyweight lock": [
+   "heavyweight lock",
+   3
+  ],
+  "intention lock": [
+   "intention lock",
+   1
+  ],
+  "intrinsic lock": [
+   "monitor lock",
+   7
+  ],
+  "mandatory lock": [
+   "mandatory locking",
+   8
+  ],
+  "mutex": [
+   "mutex",
+   662
+  ],
+  "named mutex": [
+   "named mutex",
+   3
+  ],
+  "optimistic lock": [
+   "optimistic locking",
+   35
+  ],
+  "parking lot lock": [
+   "wtf::lock",
+   1
+  ],
+  "percpu rwsem": [
+   "percpu_rw_semaphore",
+   1
+  ],
+  "pessimistic lock": [
+   "pessimistic locking",
+   10
+  ],
+  "queue lock": [
+   "queue lock",
+   2
+  ],
+  "raw spinlock": [
+   "raw_spinlock",
+   1
+  ],
+  "read-write lock": [
+   "rwlock",
+   65
+  ],
+  "record lock": [
+   "record locking",
+   2
+  ],
+  "recursive mutex": [
+   "recursive mutex",
+   4
+  ],
+  "row-level lock": [
+   "row lock",
+   15
+  ],
+  "rt mutex": [
+   "rtmutex",
+   1
+  ],
+  "rw semaphore": [
+   "rw_semaphore",
+   1
+  ],
+  "seqlock": [
+   "seqlock",
+   4
+  ],
+  "shared lock": [
+   "shared lock",
+   16
+  ],
+  "spinlock": [
+   "spinlock",
+   65
+  ],
+  "table lock": [
+   "table lock",
+   13
+  ],
+  "thin lock": [
+   "thin locks",
+   3
+  ],
+  "ticket lock": [
+   "ticket lock",
+   1
+  ],
+  "two-phase locking": [
+   "two-phase locking",
+   2
+  ],
+  "ww mutex": [
+   "ww mutex",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

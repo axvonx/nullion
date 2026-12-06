@@ -1,0 +1,163 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "EACCES": [
+   "eacces",
+   8
+  ],
+  "EADDRINUSE": [
+   "eaddrinuse",
+   4
+  ],
+  "EAGAIN": [
+   "eagain",
+   11
+  ],
+  "EALREADY": [
+   "ealready",
+   1
+  ],
+  "EBADF": [
+   "ebadf",
+   8
+  ],
+  "EBADFD": [
+   "ebadfd",
+   1
+  ],
+  "EBUSY": [
+   "ebusy",
+   2
+  ],
+  "ECANCELED": [
+   "ecanceled",
+   3
+  ],
+  "ECHILD": [
+   "echild",
+   1
+  ],
+  "ECONNABORTED": [
+   "econnaborted",
+   1
+  ],
+  "ECONNREFUSED": [
+   "econnrefused",
+   3
+  ],
+  "ECONNRESET": [
+   "econnreset",
+   7
+  ],
+  "EDQUOT": [
+   "edquot",
+   1
+  ],
+  "EEXIST": [
+   "eexist",
+   3
+  ],
+  "EFAULT": [
+   "efault",
+   4
+  ],
+  "EHOSTUNREACH": [
+   "ehostunreach",
+   1
+  ],
+  "EILSEQ": [
+   "eilseq",
+   1
+  ],
+  "EINPROGRESS": [
+   "einprogress",
+   2
+  ],
+  "EINTR": [
+   "eintr",
+   18
+  ],
+  "EINVAL": [
+   "einval",
+   25
+  ],
+  "EISDIR": [
+   "eisdir",
+   2
+  ],
+  "EMFILE": [
+   "emfile",
+   1
+  ],
+  "ENAMETOOLONG": [
+   "enametoolong",
+   2
+  ],
+  "ENETUNREACH": [
+   "enetunreach",
+   2
+  ],
+  "ENOENT": [
+   "enoent",
+   25
+  ],
+  "ENOEXEC": [
+   "enoexec",
+   7
+  ],
+  "ENOMEM": [
+   "enomem",
+   15
+  ],
+  "ENOSPC": [
+   "enospc",
+   13
+  ],
+  "ENOSYS": [
+   "enosys",
+   13
+  ],
+  "ENOTDIR": [
+   "enotdir",
+   4
+  ],
+  "EOPNOTSUPP": [
+   "eopnotsupp",
+   2
+  ],
+  "EOVERFLOW": [
+   "eoverflow",
+   1
+  ],
+  "EPERM": [
+   "eperm",
+   9
+  ],
+  "EPIPE": [
+   "epipe",
+   4
+  ],
+  "EROFS": [
+   "erofs",
+   19
+  ],
+  "ESRCH": [
+   "esrch",
+   2
+  ],
+  "ETIMEDOUT": [
+   "etimedout",
+   2
+  ],
+  "ETXTBSY": [
+   "etxtbsy",
+   4
+  ],
+  "EXDEV": [
+   "exdev",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

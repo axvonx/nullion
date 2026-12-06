@@ -1,0 +1,52 @@
+{
+ "DEC Alpha": {
+  "title": "dec alpha",
+  "verdict": "own",
+  "about": "DEC Alpha 64-bit RISC processor architecture"
+ },
+ "PDP-10": {
+  "title": "pdp-10",
+  "verdict": "own",
+  "about": "DEC PDP-10 mainframe and its architecture"
+ },
+ "PA-RISC": {
+  "title": "pa-risc",
+  "verdict": "own",
+  "about": "HP PA-RISC processor architecture"
+ },
+ "LoongArch": {
+  "title": "loongarch",
+  "verdict": "own",
+  "about": "Loongson's LoongArch CPU architecture"
+ },
+ "Transputer": {
+  "title": "transputer",
+  "verdict": "own",
+  "about": "INMOS Transputer parallel processor"
+ },
+ "Intel iAPX 432": {
+  "title": "iapx 432",
+  "verdict": "own",
+  "about": "Intel iAPX 432 failed processor"
+ },
+ "PDP-1": {
+  "title": "pdp-1",
+  "verdict": "own",
+  "about": "DEC PDP-1 early computer, Spacewar"
+ },
+ "i860": {
+  "title": "i860",
+  "verdict": "own",
+  "about": "Intel i860 RISC processor"
+ },
+ "CDC 6000 series": {
+  "title": "cdc 6600",
+  "verdict": "parent",
+  "about": "CDC 6600 supercomputer by Seymour Cray"
+ },
+ "Intel i960": {
+  "title": "i960",
+  "verdict": "own",
+  "about": "Intel i960 embedded RISC processor"
+ }
+}

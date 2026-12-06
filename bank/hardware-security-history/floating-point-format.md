@@ -11,18 +11,18 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 ## Null pointer exception
 - binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 (auto)
 - binary16 | Half-precision floating-point format | half | half precision | IEEE half | IEEE 754 half | fp16 | IEEE 754 binary16 (auto)
+- MXFP4 (auto)
+- NVFP4 | NVIDIA FP4 (auto)
 
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 (auto)
-- MXFP4 (auto)
-- NVFP4 | NVIDIA FP4 (auto)
+- MXFP8 (auto)
 
 ## Heisenbug
 - MXFP6 (auto)
-- MXFP8 (auto)
 - Type III unum (auto)
 - R11G11B10F | R11G11B10_FLOAT (auto)
 - Radiance RGBE | RGBE (auto)

@@ -1400,6 +1400,7 @@ class NotThisTag(unittest.TestCase):
         ev = object.__new__(S.Evidence)
         ev.links, ev.found, ev.short_names, ev.dict_words, ev.families, ev.repo_of, ev.repos, ev.clicks = {}, {}, {}, set(), {}, {}, {}, {}
         ev.se, ev.denied_tags = self.se(), {}
+        ev.mentions, ev.denied_phrases, ev.judged_phrases = {}, {}, {}
         a = {"name": "Mozart", "aliases": []}
         with mock.patch.object(S, "SE_SITES", ["stackoverflow", "unix"]):
             e = ev.of("malware-family", "Name a malware family", a)
@@ -1419,7 +1420,7 @@ class NotThisTag(unittest.TestCase):
         LJ = load("link_judge_ti", "scripts/bank/link-judge.py")
         ev = mock.Mock()
         ev.se, ev.se_keys = self.se(), lambda cid, names: {n.lower() for n in names}
-        blank = {"clicks": 0, "bare": False, "families": 0, "stars": 0}
+        blank = {"clicks": 0, "bare": False, "families": 0, "stars": 0, "people": 0}
         rows = [{"name": "Mozart", "aliases": ["Oz"], "fam": 0.5, "base": "leak", "ev": {**blank, "se": 382}},      # leak on questions alone
                 {"name": "Hybris", "aliases": [], "fam": 0.5, "base": "leak", "ev": {**blank, "se": 2228, "clicks": 9000}},  # the article holds it
                 {"name": "Zeus", "aliases": [], "fam": 0.5, "base": "heisenbug", "ev": {**blank, "se": 0}},
@@ -1574,7 +1575,7 @@ class Recency(unittest.TestCase):
             {"name": n, "aliases": [], "auto": True} for n in ("Obvious", "Risen", "Quiet", "Known")]}}
         fam = {"Obvious": 5.0, "Risen": 0.5, "Quiet": 0.5, "Known": 3.0}
         ev = mock.Mock()
-        ev.of.return_value = {"clicks": 0, "wiki": None, "bare": False, "se": 0, "families": 0, "stars": 0, "repo": None}
+        ev.of.return_value = {"clicks": 0, "wiki": None, "bare": False, "se": 0, "families": 0, "stars": 0, "repo": None, "people": 0}
         with tempfile.TemporaryDirectory() as t, mock.patch.object(S, "REPO", pathlib.Path(t)), \
                 mock.patch.object(S.pipeline, "parse_bank", return_value=bank), mock.patch.object(S.pipeline, "bank_path"), \
                 mock.patch.object(S.F, "jev", return_value={n: {"score": f, "confidence": 0.9} for n, f in fam.items()}):
@@ -1800,6 +1801,100 @@ class HnArchive(unittest.TestCase):
         db.execute("UPDATE meta SET value = ? WHERE key = 'newest'", (str(RC.ts("2026-08-23")),))
         with self.assertRaisesRegex(Exception, "ends before 2026-12-01"):  # a copy that stops early would read as a fall
             RC.LocalHackerNews(db)
+
+
+
+class Mentions(unittest.TestCase):
+    """Hacker News people as a kind of evidence (owner, 2026-12-05): score.py's MENTIONS, recency.py's
+    hn-mentions.json, link-judge.py --phrases."""
+
+    BLANK = {"clicks": 0, "bare": False, "se": 0, "families": 0, "stars": 0}
+
+    def test_people_make_evidence_some_or_strong_and_never_a_lift(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        level = lambda **e: S.evidence_level({**self.BLANK, "people": 0, **e})  # noqa: E731
+        self.assertEqual([level(people=n) for n in (17, 18, 98, 99, 50000)], ["none", "some", "some", "strong", "strong"])
+        self.assertEqual(level(clicks=1500, people=99), "strong")  # some by readers, strong by people
+        self.assertEqual(level(clicks=1500, people=18), "some")
+        self.assertEqual(level(clicks=30000, people=0), "lift")    # what was a lift stays one
+        self.assertEqual(S.tier_for(0.5, level(people=50000)), "leak")  # and people never reach the head
+
+    def evidence(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        ev = object.__new__(S.Evidence)
+        ev.dict_words = {"my", "domain", "type", "confusion", "that", "depends"}
+        ev.dict_words |= {"load", "shedding", "git", "repo"}
+        ev.mentions = {"x": {"Dillo": ["dillo", 151], "my": ["my domain", 722], "Type confusion": ["type confusion", 87],
+                             "ASML": ["asml", 1237], "AVX10": ["avx10", 38], "load shedding": ["load shedding", 138],
+                             "repo": ["git repo", 1420]}}
+        ev.denied_phrases = {"x": {"ASML": {"asml"}}}
+        ev.judged_phrases = {"x": {"Type confusion": ("type confusion", "own"), "load shedding": ("load shedding", "parent"),
+                                   "repo": ("git repo", "parent")}}
+        return S, ev
+
+    def test_a_phrase_counts_unless_denied_and_everyday_words_only_once_judged_own(self):
+        S, ev = self.evidence()
+        self.assertEqual(ev.said("x", "Dillo"), ("dillo", 151, True))
+        self.assertEqual(ev.said("x", "AVX10"), ("avx10", 38, True))               # a digit: no everyday phrase
+        self.assertEqual(ev.said("x", "my"), ("my domain", 722, False))            # everyday words, never judged
+        self.assertEqual(ev.said("x", "Type confusion"), ("type confusion", 87, True))  # everyday words, judged own
+        self.assertEqual(ev.said("x", "ASML"), ("asml", 1237, False))              # on not-this-phrase.json
+        self.assertEqual(ev.said("x", "Nobody"), (None, 0, False))
+        self.assertEqual(ev.said("y", "Dillo"), (None, 0, False))                  # a category never measured
+        ev.judged_phrases["x"]["my"] = ("the .my domain", "own")                   # judged own under another phrase
+        self.assertFalse(ev.said("x", "my")[2])
+        self.assertTrue(ev.said("x", "load shedding")[2])                          # a parent's, and the entry's name
+        self.assertFalse(ev.said("x", "repo")[2])                                  # a parent's under another name,
+        self.assertFalse(S.passes("parent", "git repo", "repo"))                   # even one the game accepts
+        self.assertTrue(S.passes("parent", "Pi-KVM", "pikvm"))
+        self.assertFalse(S.passes("namesake", "asml", "ASML"))
+        self.assertTrue(S.everyday("that-depends", ev.dict_words))
+        self.assertFalse(S.everyday("dillo", ev.dict_words))
+
+    def test_every_denied_phrases_answer_is_in_its_bank(self):
+        import score as S  # pyright: ignore[reportMissingImports]
+        for cid, per in S.not_phrases().items():
+            b = P.parse_bank(P.bank_path(cid))
+            names = {a["name"] for lst in b["tiers"].values() for a in lst}
+            self.assertEqual(sorted(set(per) - names), [], f"{cid}: not-this-phrase.json names answers the bank does not have")
+
+    def test_only_phrases_that_would_hold_a_tier_are_judged(self):
+        LJ = load("link_judge_ph", "scripts/bank/link-judge.py")
+        row = lambda name, base, phrase, said, people, **e: {  # noqa: E731
+            "name": name, "aliases": [], "fam": 0.5, "base": base, "ev": {**self.BLANK, "phrase": phrase, "said": said, "people": people, **e}}
+        rows = [row("Dillo", "leak", "dillo", 151, 151),                       # counted, holds Memory leak
+                row("my", "heisenbug", "my domain", 722, 0),                   # not counted yet, would hold one
+                row("Quiet", "heisenbug", "quiet", 17, 17),                    # under the bar
+                row("Read", "leak", "widely read", 40, 40, clicks=9000),       # its article holds the tier anyway
+                row("None", "heisenbug", None, 0, 0)]
+        self.assertEqual([(it["name"], it["title"], it["people"]) for it in LJ.phrase_items(rows)],
+                         [("Dillo", "dillo", 151), ("my", "my domain", 722)])
+
+    def test_recency_writes_the_most_written_bare_phrase_and_no_context_phrase(self):
+        import sqlite3
+        RC = load("recency_mentions", "scripts/bank/recency.py")
+        HN = load("hn_archive_m", "scripts/bank/hn-archive.py")
+        db = sqlite3.connect(":memory:")
+        HN.schema(db)
+        since = RC.ts("2025-01-10")
+        post = {"title": "", "url": "", "deleted": 0, "dead": 0, "parent": 0}
+        HN.add(db, [{**post, "id": 1, "time": since, "by": "ann", "text": "dillo is small"},
+                    {**post, "id": 2, "time": since, "by": "bob", "text": "Dillo again"},
+                    {**post, "id": 3, "time": since, "by": "bob", "text": "dillo browser, twice by bob"},
+                    {**post, "id": 4, "time": RC.ts("2023-06-01"), "by": "old", "text": "dillo, before the window"},
+                    {**post, "id": 5, "time": since, "by": "cat", "text": "air is in the r room"}])
+        db.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+        db.executemany("INSERT INTO meta VALUES (?, ?)", {"since": "2022-10-01", "built": "2026-12-05", "newest": str(RC.ts(RC.NOW))}.items())
+        hn = RC.LocalHackerNews(db)
+        qs = {"Dillo": [("dillo browser", None), ("dillo", None)], "Air": [("air", "r")], "Ghost": [("nobody wrote this", None)]}
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(RC, "HERE", pathlib.Path(t)), mock.patch.object(RC, "job_status"), \
+                contextlib.redirect_stdout(io.StringIO()):
+            (pathlib.Path(t) / "runs" / "x").mkdir(parents=True)
+            hn.fill({q for lst in qs.values() for q in lst})
+            RC.write_mentions("x", qs, hn)
+            d = json.loads((pathlib.Path(t) / "runs" / "x" / "hn-mentions.json").read_text())
+        self.assertEqual(d["people"], {"Dillo": ["dillo", 2]})  # ann and bob; no context phrase, nobody for Ghost
+        self.assertEqual(d["measured"], RC.NOW)
 
 
 if __name__ == "__main__":

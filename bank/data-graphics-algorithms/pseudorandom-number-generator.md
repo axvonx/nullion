@@ -23,6 +23,9 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator (auto)
 
+## Race condition
+- Xorshift* (auto)
+
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe (auto)
 - combined multiple recursive generator | CMRG (auto)
@@ -59,7 +62,6 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - lagged Fibonacci generator | LFG | lagged Fibonacci (auto)
 - ISAAC | ISAACRandom | ISAAC64 | ISAAC RNG (auto)
 - xorshift128+ (auto)
-- Xorshift* (auto)
 - Yarrow | Yarrow algorithm (auto)
 - Wichmann-Hill (auto)
 - Threefry (auto)

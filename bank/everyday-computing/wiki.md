@@ -40,9 +40,10 @@ id: wiki · domain: everyday-computing · status: approved
 - Wikinews (auto)
 - Foswiki (auto)
 - Tiki Wiki CMS Groupware | TikiWiki | Tiki (auto)
+- PmWiki (auto)
+- Logseq (auto)
 
 ## Race condition
-- PmWiki (auto)
 - Zim | Zim Desktop Wiki (auto)
 - Fossil (auto)
 - ikiwiki (auto)
@@ -50,8 +51,11 @@ id: wiki · domain: everyday-computing · status: approved
 - Namuwiki | 나무위키 (auto)
 - Wookieepedia (auto)
 - Baidu Baike | BaiduWiki (auto)
-- Logseq (auto)
 - Liquipedia (auto)
+- Roam Research | Roam (auto)
+- Miraheze (auto)
+- Wikidot (auto)
+- Everything2 (auto)
 
 ## Heisenbug
 - Citizendium (auto)
@@ -95,7 +99,6 @@ id: wiki · domain: everyday-computing · status: approved
 - Meta-Wiki (auto)
 - Wikitravel (auto)
 - BookStack (auto)
-- Roam Research | Roam (auto)
 - Gamepedia (auto)
 - Gollum (auto)
 - UseModWiki | UseMod (auto)
@@ -108,9 +111,6 @@ id: wiki · domain: everyday-computing · status: approved
 - PhpWiki (auto)
 - Instiki (auto)
 - BlueSpice (auto)
-- Miraheze (auto)
-- Wikidot (auto)
-- Everything2 (auto)
 
 ## Bit Flip
 - Susning.nu

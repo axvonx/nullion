@@ -66,6 +66,25 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Jsonnet ([json.net]), Wolfram Language ([wolfram-mathematica]), FreeDOS ([dos]) and SunOS ([solaris]) to Memory
   leak. A parent's tag with the answer's own name still counts (owner; 280 tags, listed at the foot of the report:
   the Rust crate `numpy` on [numpy]'s Python questions is the weakest kind).
+- **Hacker News people now count as evidence (2026-12-05): pin anything you disagree with.** 18 different
+  people writing an answer's bare name in two years are some evidence, 99 strong (`docs/answer-bank.md`).
+  `score.py --recency --apply` moved 595 `(auto)` lines in 123 categories, all toward commoner:
+  495 Heisenbug to Race condition, 35 Heisenbug to Memory leak, 48 Race condition to
+  Memory leak, and 17 into Null pointer exception. Most are in operating-system (80) and
+  programming-language (48); the list by category is `design/scoring/mentions-dry-run.md`, less the 96 phrases
+  the judge rejected.
+  - **The 17 now in Null pointer exception** each have strong people evidence and a confirmed rise on top
+    (two tiers above where articles alone put them): /e/, ARC-AGI, Apple M3 Ultra, CoMaps, Codeberg, Cursor, Debian Trixie, GPQA, MXFP4, Moltbook, NVFP4, Panther Lake, RTX PRO Blackwell, Registration Data Access Protocol, Server-side request forgery, StreetComplete, ratatui.
+  - **Up two tiers, Heisenbug to Memory leak, with the most people:** Sam Altman and Peter Thiel
+    (lgbtq-person-in-computing), Syncthing, Asahi Linux, KiCad, postmarketOS, bcachefs, SourceHut, RP2350,
+    Organic Maps, Logseq, IRIX, ISDN.
+  - **96 phrases do not count** (`design/links/not-own-phrases.md`): 74 namesakes or plain speech ("asml" is
+    the lithography company, "my domain" is not .my, "msrp" is a retail price) and 22 that mostly mean a
+    parent under another name ("git repo" for the subcommand repo, "sparql" for SPARQL 1.0). 14 parents
+    still count because the phrase is the entry's name (RDNA, load shedding, Pi-KVM). The judge's doubtful
+    calls err toward not counting: "dl/i" for Data Language Interface and "a/ux" for A/UX were rejected.
+  - **It did not fix the categories that prompted it:** system-on-chip moved 15 of 445 tail lines,
+    graphics-card 12 of 193. They still rest on the decision model.
 - **The 20 categories approved 2026-12-05 are scored like the rest (2026-12-05): pin anything you disagree with.**
   `score.py --recency --apply` over all 222 approved categories moved 1,553 `(auto)` lines: 1,519 in the 20 new
   categories (16 had only the candidate scorer's first tiers) and 34 among the answers the settled sheets promoted or

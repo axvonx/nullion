@@ -1,0 +1,387 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "API gateway": [
+   "api gateway",
+   360
+  ],
+  "Active Record": [
+   "active record",
+   80
+  ],
+  "Command Query Responsibility Segregation": [
+   "cqrs",
+   148
+  ],
+  "Naked Objects": [
+   "naked objects",
+   2
+  ],
+  "Single Table Inheritance": [
+   "single table inheritance",
+   4
+  ],
+  "abstract factory": [
+   "abstract factory",
+   13
+  ],
+  "active object": [
+   "active object",
+   5
+  ],
+  "adapter": [
+   "adapter pattern",
+   21
+  ],
+  "anti-corruption layer": [
+   "anti-corruption layer",
+   2
+  ],
+  "backends for frontends": [
+   "backend for frontend",
+   37
+  ],
+  "bridge": [
+   "bridge design pattern",
+   1
+  ],
+  "builder": [
+   "builder pattern",
+   77
+  ],
+  "bulkhead": [
+   "bulkhead pattern",
+   4
+  ],
+  "chain of responsibility": [
+   "chain of responsibility",
+   36
+  ],
+  "collection pipeline": [
+   "collection pipeline",
+   7
+  ],
+  "command": [
+   "command pattern",
+   22
+  ],
+  "composite": [
+   "composite pattern",
+   2
+  ],
+  "composite entity": [
+   "composite entity",
+   1
+  ],
+  "data access object": [
+   "data access object",
+   3
+  ],
+  "data mapper": [
+   "data mapper",
+   17
+  ],
+  "data transfer object": [
+   "data transfer object",
+   5
+  ],
+  "decorator": [
+   "decorator pattern",
+   9
+  ],
+  "dependency injection": [
+   "dependency injection",
+   435
+  ],
+  "dirty flag": [
+   "dirty flag",
+   12
+  ],
+  "double buffer": [
+   "double buffering",
+   72
+  ],
+  "double dispatch": [
+   "double dispatch",
+   8
+  ],
+  "double-checked locking": [
+   "double-checked locking",
+   8
+  ],
+  "event aggregator": [
+   "event aggregator",
+   5
+  ],
+  "event queue": [
+   "event queue",
+   42
+  ],
+  "event sourcing": [
+   "event sourcing",
+   267
+  ],
+  "execute around": [
+   "execute around",
+   3
+  ],
+  "facade": [
+   "facade pattern",
+   5
+  ],
+  "factory": [
+   "factory pattern",
+   35
+  ],
+  "factory kit": [
+   "factory kit",
+   1
+  ],
+  "factory method": [
+   "factory method",
+   21
+  ],
+  "fluent interface": [
+   "method chaining",
+   78
+  ],
+  "flyweight": [
+   "flyweight pattern",
+   6
+  ],
+  "fork-join": [
+   "fork/join",
+   27
+  ],
+  "front controller": [
+   "front controller",
+   3
+  ],
+  "game loop": [
+   "game loop",
+   187
+  ],
+  "gateway": [
+   "gateway pattern",
+   4
+  ],
+  "hexagonal architecture": [
+   "hexagonal architecture",
+   64
+  ],
+  "identity map": [
+   "identity map",
+   10
+  ],
+  "interpreter": [
+   "interpreter pattern",
+   8
+  ],
+  "iterator": [
+   "iterator pattern",
+   1
+  ],
+  "lazy loading": [
+   "lazy loading",
+   284
+  ],
+  "leader election": [
+   "leader election",
+   65
+  ],
+  "leader/followers": [
+   "leader-follower",
+   17
+  ],
+  "load shedding": [
+   "load shedding",
+   138
+  ],
+  "marker interface": [
+   "marker interface",
+   2
+  ],
+  "master-worker": [
+   "master-worker",
+   2
+  ],
+  "mediator": [
+   "mediator pattern",
+   8
+  ],
+  "metadata mapping": [
+   "metadata mapping",
+   1
+  ],
+  "model-view-controller": [
+   "model-view-controller",
+   18
+  ],
+  "model-view-presenter": [
+   "model-view-presenter",
+   1
+  ],
+  "model-view-viewmodel": [
+   "mvvm",
+   105
+  ],
+  "monostate": [
+   "monostate",
+   3
+  ],
+  "multiton": [
+   "multiton",
+   5
+  ],
+  "null object": [
+   "null object",
+   15
+  ],
+  "object pool": [
+   "object pooling",
+   19
+  ],
+  "observer": [
+   "observer pattern",
+   17
+  ],
+  "page controller": [
+   "page controller",
+   2
+  ],
+  "page object": [
+   "page object",
+   28
+  ],
+  "parameter object": [
+   "parameter object",
+   6
+  ],
+  "pipeline": [
+   "pipeline pattern",
+   3
+  ],
+  "pipes and filters": [
+   "pipes and filters",
+   5
+  ],
+  "presentation model": [
+   "presentation model",
+   3
+  ],
+  "producer-consumer": [
+   "producer-consumer",
+   54
+  ],
+  "prototype": [
+   "prototype pattern",
+   2
+  ],
+  "proxy": [
+   "proxy pattern",
+   9
+  ],
+  "publish-subscribe": [
+   "pub-sub",
+   344
+  ],
+  "reactor": [
+   "reactor pattern",
+   3
+  ],
+  "repository": [
+   "repository pattern",
+   38
+  ],
+  "resource acquisition is initialization": [
+   "raii",
+   511
+  ],
+  "role object": [
+   "role object",
+   1
+  ],
+  "saga": [
+   "saga pattern",
+   10
+  ],
+  "separated interface": [
+   "separated interface",
+   1
+  ],
+  "service layer": [
+   "service layer",
+   83
+  ],
+  "service locator": [
+   "service locator",
+   4
+  ],
+  "singleton": [
+   "singleton pattern",
+   18
+  ],
+  "spatial partition": [
+   "spatial partitioning",
+   11
+  ],
+  "specification": [
+   "specification pattern",
+   2
+  ],
+  "state": [
+   "state pattern",
+   18
+  ],
+  "strategy": [
+   "strategy pattern",
+   14
+  ],
+  "template method": [
+   "template pattern",
+   11
+  ],
+  "thread pool": [
+   "thread pool",
+   183
+  ],
+  "thread-specific storage": [
+   "thread-local storage",
+   46
+  ],
+  "transaction script": [
+   "transaction script",
+   3
+  ],
+  "transactional outbox": [
+   "outbox pattern",
+   41
+  ],
+  "unit of work": [
+   "unit of work",
+   244
+  ],
+  "value object": [
+   "value object",
+   29
+  ],
+  "view helper": [
+   "view helper",
+   3
+  ],
+  "virtual proxy": [
+   "virtual proxy",
+   3
+  ],
+  "visitor": [
+   "visitor pattern",
+   75
+  ],
+  "write-ahead log": [
+   "write-ahead log",
+   92
+  ]
+ },
+ "since": "2024-12-01"
+}

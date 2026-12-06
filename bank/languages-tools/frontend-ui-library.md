@@ -76,18 +76,18 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 ## Race condition
 - Inferno | Inferno.js (auto)
 - Emotion | Emotion.js (auto)
+- Lit (auto)
+- Remix (auto)
+- Astro (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
 - Awesomplete (auto)
 - CHUI (auto)
-- Lit (auto)
 - YUI | Yahoo UI (auto)
 - Shoelace | Web Awesome (auto)
 - Preact | Preact.js (auto)
-- Remix (auto)
 - Chosen | Chosen.js (auto)
-- Astro (auto)
 - Polymer (auto)
 - ChocolateChip-JS (auto)
 

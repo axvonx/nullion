@@ -1,0 +1,42 @@
+{
+ "CMOVcc": {
+  "title": "cmov",
+  "verdict": "own",
+  "about": "x86 conditional move instruction (CMOVcc family)"
+ },
+ "CMPXCHG8B": {
+  "title": "cmpxchg8b",
+  "verdict": "own",
+  "about": "x86 8-byte compare-and-exchange instruction"
+ },
+ "FADD": {
+  "title": "fadd",
+  "verdict": "own",
+  "about": "x87 floating-point add instruction"
+ },
+ "FDIV": {
+  "title": "fdiv",
+  "verdict": "own",
+  "about": "x87 floating-point divide, Pentium FDIV bug"
+ },
+ "LZCNT": {
+  "title": "lzcnt",
+  "verdict": "own",
+  "about": "x86 leading zero count instruction"
+ },
+ "RDSEED": {
+  "title": "rdseed",
+  "verdict": "own",
+  "about": "x86 hardware random seed instruction"
+ },
+ "VMFUNC": {
+  "title": "vmfunc",
+  "verdict": "own",
+  "about": "x86 VM function invocation instruction (VMX)"
+ },
+ "POPCNT": {
+  "title": "popcount",
+  "verdict": "own",
+  "about": "x86 population count instruction, bit counting"
+ }
+}

@@ -71,6 +71,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - amazon (auto)
 - global (auto)
 - .ninja (auto)
+- sucks (auto)
 
 ## Heisenbug
 - an (auto)
@@ -315,7 +316,6 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - art (auto)
 - one (auto)
 - store (auto)
-- sucks (auto)
 - wtf (auto)
 - zip (auto)
 - рф | xn--p1ai (auto)

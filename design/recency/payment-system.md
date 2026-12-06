@@ -4,7 +4,7 @@
 
 ## 1. Lifted one tier by a confirmed rise (3; 0 would move in the bank)
 
-- **Bizum**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "bizum": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now
+- **Bizum**: scored Race condition -> Memory leak; already there in the bank: no move — hn "bizum": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now
 - **Vipps**: scored Race condition -> Memory leak; already there in the bank: no move — hn "vipps": 24 in the two years to 2024-12, 58 since (43 of them in the last 12 months), by 20 people before and 38 since in 29 threads; wiki Vipps: 1,006 readers a month in 2024-11, 3,731 now
 - **Wero**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "wero + wallet": 4 in the two years to 2024-12, 75 since (62 of them in the last 12 months), by 4 people before and 57 since in 38 threads; wiki Wero: 3,222 readers a month in 2024-11, 6,942 now
 
@@ -33,15 +33,15 @@
 - **MoneyGram** (Null pointer exception today) — hn "moneygram": 61 -> 12
 - **Samsung Pay** (Null pointer exception today) — wiki Samsung_Pay: 5,407 -> 1,095 readers a month
 - **Flattr** (Memory leak today) — hn "flattr": 92 -> 37
+- **FedNow** (Memory leak today) — hn "fednow": 664 -> 205
 - **ISO 20022** (Race condition today) — hn "iso20022": 59 -> 23
 - **Mir** (Race condition today) — wiki Mir_(payment_system): 6,473 -> 1,648 readers a month
 - **BRICS Pay** (Race condition today) — wiki BRICS_Pay: 11,557 -> 1,871 readers a month
+- **Fedwire** (Race condition today) — hn "fedwire": 51 -> 21
 - **NACH** (Heisenbug today) — wiki National_Automated_Clearing_House: 1,835 -> 295 readers a month
 - **National Financial Switch** (Heisenbug today) — wiki National_Financial_Switch: 1,374 -> 346 readers a month
 - **MEPS+** (Heisenbug today) — wiki MAS_Electronic_Payment_System: 381 -> 73 readers a month
 - **Universal Air Travel Plan** (Heisenbug today) — wiki Universal_Air_Travel_Plan: 1,797 -> 283 readers a month
-- **FedNow** (Heisenbug today) — hn "fednow": 664 -> 205
-- **Fedwire** (Heisenbug today) — hn "fedwire": 51 -> 21
 - **WebMoney** (Heisenbug today) — wiki WebMoney: 14,237 -> 529 readers a month
 - **NEFT** (Heisenbug today) — wiki National_Electronic_Funds_Transfer: 4,877 -> 1,184 readers a month
 - **Microsoft Pay** (Heisenbug today) — wiki Microsoft_Pay: 1,622 -> 265 readers a month

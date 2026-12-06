@@ -1,35 +1,35 @@
 # Scoring: proof-system (Name a proof system)
 
-82 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+82 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 4 (5%) | 4 | 0 |
 | leak | 5 (6%) | 5 | 0 |
-| race | 2 (2%) | 2 | 0 |
-| heisenbug | 69 (84%) | 69 | 0 |
+| race | 4 (5%) | 2 | 0 |
+| heisenbug | 67 (82%) | 69 | 0 |
 
-Same tier as today: 82/82 (100%).
+Same tier as today: 80/82 (98%).
 
 ## Off-by-one (2)
 
-Hoare logic 2.6 [2855c 52q 0f 0s], Natural deduction 2.6 [0c 0q 0f 0s]
+Hoare logic 2.6 [2855c 52q 0f 0s 32p], Natural deduction 2.6 [0c 0q 0f 0s 0p]
 
 ## Null pointer exception (4)
 
-resolution 2.4 [0c 0q 0f 0s], Sequent calculus 2.3 [0c 1q 0f 0s], Martin-Löf type theory 2.1 [0c 0q 0f 0s], Lean kernel 1.4 [49519c 0q 7f 0s]^
+resolution 2.4 [0c 0q 0f 0s 0p], Sequent calculus 2.3 [0c 1q 0f 0s 0p], Martin-Löf type theory 2.1 [0c 0q 0f 0s 15p], Lean kernel 1.4 [49519c 0q 7f 0s 0p]^
 
 ## Memory leak (5)
 
-Calculus of Inductive Constructions 1.9 [0c 0q 0f 5685s], Isabelle/HOL 1.8 [0c 1127q 4f 0s], Agda 1.8 [2292c 841q 9f 2983s], Principia Mathematica 1.6 [14140c 0q 0f 0s], Cubical type theory 0.8 [434c 34q 0f 0s]
+Calculus of Inductive Constructions 1.9 [0c 0q 0f 5685s 12p], Isabelle/HOL 1.8 [0c 1127q 4f 0s 40p], Agda 1.8 [2292c 841q 9f 2983s 140p], Principia Mathematica 1.6 [14140c 0q 0f 0s 69p], Cubical type theory 0.8 [434c 34q 0f 0s 0p]
 
-## Race condition (2)
+## Race condition (4)
 
-zk-SNARK 1.9 [0c 28q 0f 0s], Calculus of Constructions 1.7 [3861c 0q 0f 0s]
+zk-SNARK 1.9 [0c 28q 0f 0s 16p], Separation logic 1.7 [867c 0q 0f 0s 22p], Calculus of Constructions 1.7 [3861c 0q 0f 0s 18p], Linear logic 1.6 [0c 0q 0f 0s 42p]
 
-## Heisenbug (69)
+## Heisenbug (67)
 
-Fitch-style natural deduction 1.9 [0c 0q 0f 0s], Separation logic 1.7 [867c 0q 0f 0s], Linear logic 1.6 [0c 0q 0f 0s], Robinson resolution calculus 1.5 [0c 0q 0f 0s], Analytic tableaux 1.5 [0c 0q 0f 0s], Smullyan tableaux 1.4 [0c 0q 0f 0s], Method of analytic tableaux 1.4 [0c 0q 0f 0s], Semantic tableaux 1.4 [0c 0q 0f 0s], Logical framework 1.4 [276c 0q 0f 0s], Hilbert system 1.4 [0c 0q 0f 0s], Bulletproofs 1.4 [0c 0q 0f 0s], SLD resolution 1.3 [255c 6q 0f 0s], Pure type system 1.3 [1335c 0q 0f 0s], Prawitz's natural deduction 1.3 [0c 0q 0f 0s], Extensional type theory 1.2 [0c 0q 0f 0s], Rely-guarantee logic 1.2 [0c 0q 0f 0s], Sonic 1.2 [0c 0q 0f 0s], HOL Light 1.1 [515c 0q 2f 0s], Spartan 1.1 [0c 0q 1f 0s], Cutting planes 1.1 [0c 0q 0f 0s], Beth tableaux 1.1 [0c 0q 0f 0s], STARK 1.1 [0c 0q 0f 0s], Gentzen's NJ 1.1 [0c 0q 0f 0s], Dynamic logic 1.0 [358c 0q 0f 0s], Gentzen's NK 1.0 [0c 0q 0f 0s], KeY 1.0 [0c 0q 0f 0s], Gentzen's LJ 1.0 [0c 0q 0f 0s], Sum-of-squares proof system 1.0 [0c 0q 0f 0s], Gentzen's LK 0.9 [0c 0q 0f 0s], hyperresolution 0.9 [0c 0q 0f 0s], lambda-mu calculus 0.9 [300c 0q 0f 0s], Isabelle/Pure 0.9 [0c 0q 0f 0s], Implicational propositional calculus 0.9 [0c 0q 0f 0s], Girard's LL 0.8 [0c 0q 0f 0s], Connection calculus 0.8 [0c 0q 0f 0s], Ordered resolution 0.8 [0c 0q 0f 0s], Model elimination 0.8 [0c 0q 0f 0s], Frege's Begriffsschrift 0.8 [1043c 0q 0f 0s], Proof net 0.7 [136c 0q 0f 0s], System U 0.7 [902c 0q 0f 0s], Frege system 0.7 [239c 0q 0f 0s], Prefixed tableaux 0.7 [0c 0q 0f 0s], LK without cut 0.7 [0c 0q 0f 0s], Automath 0.6 [306c 0q 0f 0s], Lambek calculus 0.6 [0c 0q 0f 0s], Superposition calculus 0.6 [44c 0q 0f 0s], Ligero 0.6 [0c 0q 0f 0s], Deep inference 0.6 [0c 0q 0f 0s], Primitive recursive functional 0.5 [0c 0q 0f 0s], hypersequent 0.5 [0c 0q 0f 0s], calculus of structures 0.5 [0c 0q 0f 0s], Aurora 0.5 [0c 0q 0f 0s], Hilbert-Ackermann calculus 0.5 [0c 0q 0f 0s], Kleene's G3 0.5 [0c 0q 0f 0s], Incorrectness logic 0.5 [0c 0q 0f 0s], Nested sequent calculus 0.5 [0c 0q 0f 0s], Polynomial calculus 0.5 [0c 0q 0f 0s], Nullstellensatz certificates 0.5 [0c 0q 0f 0s], Hypersequent calculus 0.4 [0c 0q 0f 0s], Lovász-Schrijver proof system 0.4 [0c 0q 0f 0s] ...
+Fitch-style natural deduction 1.9 [0c 0q 0f 0s 0p], Robinson resolution calculus 1.5 [0c 0q 0f 0s 0p], Analytic tableaux 1.5 [0c 0q 0f 0s 0p], Smullyan tableaux 1.4 [0c 0q 0f 0s 0p], Method of analytic tableaux 1.4 [0c 0q 0f 0s 0p], Semantic tableaux 1.4 [0c 0q 0f 0s 0p], Logical framework 1.4 [276c 0q 0f 0s 0p], Hilbert system 1.4 [0c 0q 0f 0s 3p], Bulletproofs 1.4 [0c 0q 0f 0s 3p], SLD resolution 1.3 [255c 6q 0f 0s 8p], Pure type system 1.3 [1335c 0q 0f 0s 0p], Prawitz's natural deduction 1.3 [0c 0q 0f 0s 0p], Extensional type theory 1.2 [0c 0q 0f 0s 0p], Rely-guarantee logic 1.2 [0c 0q 0f 0s 0p], Sonic 1.2 [0c 0q 0f 0s 0p], HOL Light 1.1 [515c 0q 2f 0s 15p], Spartan 1.1 [0c 0q 1f 0s 0p], Cutting planes 1.1 [0c 0q 0f 0s 5p], Beth tableaux 1.1 [0c 0q 0f 0s 0p], STARK 1.1 [0c 0q 0f 0s 4p], Gentzen's NJ 1.1 [0c 0q 0f 0s 0p], Dynamic logic 1.0 [358c 0q 0f 0s 0p], Gentzen's NK 1.0 [0c 0q 0f 0s 0p], KeY 1.0 [0c 0q 0f 0s 0p], Gentzen's LJ 1.0 [0c 0q 0f 0s 0p], Sum-of-squares proof system 1.0 [0c 0q 0f 0s 0p], Gentzen's LK 0.9 [0c 0q 0f 0s 0p], hyperresolution 0.9 [0c 0q 0f 0s 0p], lambda-mu calculus 0.9 [300c 0q 0f 0s 0p], Isabelle/Pure 0.9 [0c 0q 0f 0s 0p], Implicational propositional calculus 0.9 [0c 0q 0f 0s 0p], Girard's LL 0.8 [0c 0q 0f 0s 1p], Connection calculus 0.8 [0c 0q 0f 0s 0p], Ordered resolution 0.8 [0c 0q 0f 0s 0p], Model elimination 0.8 [0c 0q 0f 0s 0p], Frege's Begriffsschrift 0.8 [1043c 0q 0f 0s 6p], Proof net 0.7 [136c 0q 0f 0s 3p], System U 0.7 [902c 0q 0f 0s 0p], Frege system 0.7 [239c 0q 0f 0s 0p], Prefixed tableaux 0.7 [0c 0q 0f 0s 0p], LK without cut 0.7 [0c 0q 0f 0s 0p], Automath 0.6 [306c 0q 0f 0s 6p], Lambek calculus 0.6 [0c 0q 0f 0s 1p], Superposition calculus 0.6 [44c 0q 0f 0s 0p], Ligero 0.6 [0c 0q 0f 0s 0p], Deep inference 0.6 [0c 0q 0f 0s 0p], Primitive recursive functional 0.5 [0c 0q 0f 0s 0p], hypersequent 0.5 [0c 0q 0f 0s 0p], calculus of structures 0.5 [0c 0q 0f 0s 0p], Aurora 0.5 [0c 0q 0f 0s 0p], Hilbert-Ackermann calculus 0.5 [0c 0q 0f 0s 0p], Kleene's G3 0.5 [0c 0q 0f 0s 0p], Incorrectness logic 0.5 [0c 0q 0f 0s 0p], Nested sequent calculus 0.5 [0c 0q 0f 0s 0p], Polynomial calculus 0.5 [0c 0q 0f 0s 0p], Nullstellensatz certificates 0.5 [0c 0q 0f 0s 0p], Hypersequent calculus 0.4 [0c 0q 0f 0s 0p], Lovász-Schrijver proof system 0.4 [0c 0q 0f 0s 0p], epsilon calculus 0.4 [581c 0q 0f 0s 1p], Display calculus 0.4 [0c 0q 0f 0s 0p] ...
 
-`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

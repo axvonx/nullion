@@ -45,6 +45,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - scx_layered (auto)
 - SCHED_DEADLINE (auto)
 - Token bucket | TBF | Token Bucket Filter (auto)
+- CoDel | sch_codel | Controlled Delay (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -93,7 +94,6 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Completely fair queueing | CFQ | completely fair queuing (auto)
 - ULE | ULE scheduler (auto)
 - Random early detection | RED | sch_red (auto)
-- CoDel | sch_codel | Controlled Delay (auto)
 - Fair queuing | sch_fq (auto)
 - Weighted fair queueing | WFQ | weighted fair queuing | WF2Q+ | WF2Q (auto)
 - EEVDF | Earliest eligible virtual deadline first | scx_eevdf | Earliest eligible virtual deadline first scheduling (auto)

@@ -1,0 +1,231 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Blinn-Phong": [
+   "blinn-phong",
+   5
+  ],
+  "Cook-Torrance": [
+   "cook-torrance",
+   2
+  ],
+  "Disney BRDF": [
+   "disney brdf",
+   2
+  ],
+  "Gouraud shading": [
+   "gouraud",
+   14
+  ],
+  "Half-Lambert": [
+   "half-lambert",
+   1
+  ],
+  "Lambertian shading": [
+   "lambertian",
+   2
+  ],
+  "Metropolis light transport": [
+   "metropolis light transport",
+   1
+  ],
+  "Oren-Nayar": [
+   "oren-nayar",
+   2
+  ],
+  "Phong shading": [
+   "phong shading",
+   6
+  ],
+  "ReSTIR": [
+   "reservoir resampling",
+   1
+  ],
+  "ambient cube": [
+   "ambient cube",
+   2
+  ],
+  "ambient occlusion": [
+   "ambient occlusion",
+   36
+  ],
+  "beam tracing": [
+   "beam tracing",
+   1
+  ],
+  "bump mapping": [
+   "bump mapping",
+   9
+  ],
+  "cel shading": [
+   "cel shading",
+   9
+  ],
+  "clustered shading": [
+   "clustered forward",
+   1
+  ],
+  "color bleeding": [
+   "color bleeding",
+   9
+  ],
+  "cone tracing": [
+   "cone tracing",
+   2
+  ],
+  "deferred lighting": [
+   "light pre-pass",
+   1
+  ],
+  "deferred shading": [
+   "deferred rendering",
+   29
+  ],
+  "displacement mapping": [
+   "displacement map",
+   10
+  ],
+  "distributed ray tracing": [
+   "distribution ray tracing",
+   1
+  ],
+  "environment mapping": [
+   "environment mapping",
+   8
+  ],
+  "flat shading": [
+   "flat shading",
+   13
+  ],
+  "forward shading": [
+   "forward rendering",
+   6
+  ],
+  "global illumination": [
+   "global illumination",
+   73
+  ],
+  "hemisphere lighting": [
+   "hemispherical lighting",
+   1
+  ],
+  "image-based lighting": [
+   "image-based lighting",
+   1
+  ],
+  "lightmapping": [
+   "baked lighting",
+   20
+  ],
+  "neural shading": [
+   "neural shading",
+   3
+  ],
+  "normal mapping": [
+   "normal map",
+   26
+  ],
+  "parallax mapping": [
+   "parallax mapping",
+   2
+  ],
+  "path tracing": [
+   "path tracing",
+   97
+  ],
+  "per-pixel lighting": [
+   "per-pixel lighting",
+   3
+  ],
+  "photon mapping": [
+   "photon mapping",
+   3
+  ],
+  "physically based rendering": [
+   "physically-based rendering",
+   38
+  ],
+  "radiosity": [
+   "radiosity",
+   17
+  ],
+  "ray tracing": [
+   "ray tracing",
+   383
+  ],
+  "ray-traced ambient occlusion": [
+   "raytraced ambient occlusion",
+   3
+  ],
+  "reflective shadow maps": [
+   "reflective shadow maps",
+   1
+  ],
+  "relief shading": [
+   "hillshade",
+   4
+  ],
+  "screen-space global illumination": [
+   "ssgi",
+   4
+  ],
+  "screen-space reflections": [
+   "screen-space reflections",
+   12
+  ],
+  "shadow mapping": [
+   "shadow mapping",
+   18
+  ],
+  "shadow volume": [
+   "shadow volumes",
+   4
+  ],
+  "spherical harmonic lighting": [
+   "spherical harmonic lighting",
+   4
+  ],
+  "stipple shading": [
+   "stipple shading",
+   1
+  ],
+  "subsurface scattering": [
+   "subsurface scattering",
+   18
+  ],
+  "texture-space shading": [
+   "texture-space shading",
+   1
+  ],
+  "thin-film interference": [
+   "thin-film interference",
+   2
+  ],
+  "tiled deferred shading": [
+   "tiled deferred shading",
+   1
+  ],
+  "variable rate shading": [
+   "variable rate shading",
+   5
+  ],
+  "visibility buffer": [
+   "visibility buffer",
+   3
+  ],
+  "volumetric lighting": [
+   "volumetric lighting",
+   4
+  ],
+  "volumetric path tracing": [
+   "volumetric path tracing",
+   1
+  ],
+  "voxel cone tracing": [
+   "voxel cone tracing",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

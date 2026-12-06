@@ -12,7 +12,7 @@
 
 - **Liquipedia** (Race condition today) — wiki Liquipedia: no recorded readers in 2024-11 under this or a former title, 1,741 a month now (Hacker News does not agree)
 - **LocalWiki** (Heisenbug today) — wiki LocalWiki: 441 readers a month in 2024-11, 898 now (Hacker News does not agree)
-- **Logseq** (Race condition today) — wiki Logseq: no recorded readers in 2024-11 under this or a former title, 1,755 a month now (Hacker News does not agree)
+- **Logseq** (Memory leak today) — wiki Logseq: no recorded readers in 2024-11 under this or a former title, 1,755 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 

@@ -44,6 +44,7 @@ id: software-failure · domain: everyday-computing · status: approved
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
+- Rowhammer (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -60,7 +61,6 @@ id: software-failure · domain: everyday-computing · status: approved
 - Downfall | GDS | Gather Data Sampling (auto)
 - Bitcoin value overflow incident (auto)
 - Mariner 1 (auto)
-- Rowhammer (auto)
 - Ghost glibc vulnerability (auto)
 - Ripple20 (auto)
 

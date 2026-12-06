@@ -1,0 +1,579 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "2GIS": [
+   "2gis",
+   1
+  ],
+  "3D CityDB": [
+   "3dcitydb",
+   1
+  ],
+  "3D World Atlas": [
+   "3d world atlas",
+   2
+  ],
+  "AllTrails": [
+   "alltrails",
+   46
+  ],
+  "Apache Sedona": [
+   "apache sedona",
+   9
+  ],
+  "Apple Maps": [
+   "apple maps",
+   646
+  ],
+  "ArcGIS": [
+   "arcgis",
+   185
+  ],
+  "ArcGIS Maps SDK for JavaScript": [
+   "arcgis maps sdk for javascript",
+   1
+  ],
+  "ArcGIS Online": [
+   "arcgis online",
+   8
+  ],
+  "ArcGIS Pro": [
+   "arcgis pro",
+   10
+  ],
+  "ArcGIS Server": [
+   "arcgis server",
+   1
+  ],
+  "ArcInfo": [
+   "arcinfo",
+   1
+  ],
+  "ArcMap": [
+   "arcmap",
+   7
+  ],
+  "ArcView": [
+   "arcview",
+   1
+  ],
+  "Azure Maps": [
+   "azure maps",
+   1
+  ],
+  "Baidu Maps": [
+   "baidu maps",
+   2
+  ],
+  "Baremaps": [
+   "baremaps",
+   1
+  ],
+  "Bing Maps": [
+   "bing maps",
+   37
+  ],
+  "Boost Geometry": [
+   "boost.geometry",
+   2
+  ],
+  "CARTO": [
+   "cartodb",
+   5
+  ],
+  "Cartopy": [
+   "cartopy",
+   4
+  ],
+  "Cesium": [
+   "cesiumjs",
+   9
+  ],
+  "CityEngine": [
+   "cityengine",
+   1
+  ],
+  "Citymapper": [
+   "citymapper",
+   36
+  ],
+  "CoMaps": [
+   "comaps",
+   214
+  ],
+  "ERDAS": [
+   "erdas imagine",
+   1
+  ],
+  "FalconView": [
+   "falconview",
+   3
+  ],
+  "Flitsmeister": [
+   "flitsmeister",
+   4
+  ],
+  "GDAL": [
+   "gdal",
+   77
+  ],
+  "GRASS GIS": [
+   "grass gis",
+   2
+  ],
+  "Generic Mapping Tools": [
+   "generic mapping tools",
+   1
+  ],
+  "GeoDesk": [
+   "geodesk",
+   5
+  ],
+  "GeoDjango": [
+   "geodjango",
+   3
+  ],
+  "GeoNetwork opensource": [
+   "geonetwork",
+   1
+  ],
+  "GeoNode": [
+   "geonode",
+   2
+  ],
+  "GeoPandas": [
+   "geopandas",
+   39
+  ],
+  "GeoServer": [
+   "geoserver",
+   13
+  ],
+  "GeoTools": [
+   "geotools",
+   2
+  ],
+  "GeoTrellis": [
+   "geotrellis",
+   1
+  ],
+  "GeographicLib": [
+   "geographiclib",
+   3
+  ],
+  "Geohash": [
+   "geohash",
+   18
+  ],
+  "Global Mapper": [
+   "global mapper",
+   1
+  ],
+  "Google Earth": [
+   "google earth",
+   302
+  ],
+  "Google Earth Engine": [
+   "google earth engine",
+   9
+  ],
+  "Google Maps": [
+   "google maps",
+   2948
+  ],
+  "GraphHopper": [
+   "graphhopper",
+   15
+  ],
+  "H3": [
+   "uber h3",
+   13
+  ],
+  "Here WeGo": [
+   "here wego",
+   8
+  ],
+  "JOSM": [
+   "josm",
+   38
+  ],
+  "Karta GPS": [
+   "karta gps",
+   1
+  ],
+  "KartaView": [
+   "kartaview",
+   2
+  ],
+  "Komoot": [
+   "komoot",
+   98
+  ],
+  "LAStools": [
+   "lastools",
+   1
+  ],
+  "Leaflet": [
+   "leaflet.js",
+   18
+  ],
+  "Locus Map": [
+   "locus map",
+   1
+  ],
+  "MapKit": [
+   "mapkit",
+   22
+  ],
+  "MapLibre GL": [
+   "maplibre gl",
+   34
+  ],
+  "MapQuest": [
+   "mapquest",
+   123
+  ],
+  "MapServer": [
+   "mapserver",
+   6
+  ],
+  "MapTiler": [
+   "maptiler",
+   26
+  ],
+  "Mapbox": [
+   "mapbox",
+   176
+  ],
+  "Mapbox GL JS": [
+   "mapbox-gl-js",
+   12
+  ],
+  "Mapbox Studio": [
+   "mapbox studio",
+   1
+  ],
+  "Mapillary": [
+   "mapillary",
+   31
+  ],
+  "MapmyIndia": [
+   "mapmyindia",
+   1
+  ],
+  "Mapnik": [
+   "mapnik",
+   1
+  ],
+  "Maps.me": [
+   "maps.me",
+   58
+  ],
+  "Mapshaper": [
+   "mapshaper",
+   4
+  ],
+  "Maptitude": [
+   "maptitude",
+   1
+  ],
+  "Mapy.com": [
+   "mapy.com",
+   28
+  ],
+  "Mapzen": [
+   "mapzen",
+   4
+  ],
+  "Microsoft MapPoint": [
+   "microsoft mappoint",
+   1
+  ],
+  "Microsoft Streets & Trips": [
+   "microsoft streets & trips",
+   1
+  ],
+  "MobilityDB": [
+   "mobilitydb",
+   1
+  ],
+  "Moovit": [
+   "moovit",
+   3
+  ],
+  "Multimap": [
+   "multimap",
+   12
+  ],
+  "NASA WorldWind": [
+   "nasa worldwind",
+   1
+  ],
+  "NTS Net Topology Suite": [
+   "nettopologysuite",
+   1
+  ],
+  "Natural Earth": [
+   "naturalearthdata",
+   2
+  ],
+  "NextGIS": [
+   "nextgis",
+   1
+  ],
+  "Nutiteq Maps SDK": [
+   "nutiteq",
+   1
+  ],
+  "OSRM": [
+   "osrm",
+   30
+  ],
+  "OSSIM": [
+   "ossim",
+   1
+  ],
+  "Open Location Code": [
+   "plus codes",
+   15
+  ],
+  "OpenDroneMap": [
+   "opendronemap",
+   6
+  ],
+  "OpenHistoricalMap": [
+   "openhistoricalmap",
+   8
+  ],
+  "OpenLayers": [
+   "openlayers",
+   8
+  ],
+  "OpenMapTiles": [
+   "openmaptiles",
+   8
+  ],
+  "OpenRailwayMap": [
+   "openrailwaymap",
+   19
+  ],
+  "OpenSeaMap": [
+   "openseamap",
+   2
+  ],
+  "OpenStreetMap": [
+   "openstreetmap",
+   604
+  ],
+  "Organic Maps": [
+   "organic maps",
+   253
+  ],
+  "OsmAnd": [
+   "osmand",
+   250
+  ],
+  "Osmium": [
+   "libosmium",
+   1
+  ],
+  "Overpass Turbo": [
+   "overpass-turbo",
+   14
+  ],
+  "Overture Maps": [
+   "overture maps",
+   11
+  ],
+  "PROJ": [
+   "pyproj",
+   10
+  ],
+  "Panoramax": [
+   "panoramax",
+   22
+  ],
+  "Planetiler": [
+   "planetiler",
+   6
+  ],
+  "PostGIS": [
+   "postgis",
+   219
+  ],
+  "Potree": [
+   "potree",
+   2
+  ],
+  "QGIS": [
+   "qgis",
+   197
+  ],
+  "Rasdaman": [
+   "rasdaman",
+   1
+  ],
+  "Rasterio": [
+   "rasterio",
+   10
+  ],
+  "RustGIS": [
+   "rustgis",
+   5
+  ],
+  "S2 Geometry": [
+   "s2geometry",
+   11
+  ],
+  "SpatiaLite": [
+   "spatialite",
+   10
+  ],
+  "Spatial4j": [
+   "spatial4j",
+   1
+  ],
+  "StreetComplete": [
+   "streetcomplete",
+   116
+  ],
+  "SuperMap": [
+   "supermap",
+   1
+  ],
+  "Tegola": [
+   "tegola",
+   2
+  ],
+  "TerrSet": [
+   "idrisi",
+   1
+  ],
+  "TerriaJS": [
+   "terriajs",
+   1
+  ],
+  "Tile38": [
+   "tile38",
+   4
+  ],
+  "TomTom": [
+   "tomtom",
+   90
+  ],
+  "TomTom AmiGO": [
+   "tomtom amigo",
+   2
+  ],
+  "TorchGeo": [
+   "torchgeo",
+   1
+  ],
+  "Turf.js": [
+   "turf.js",
+   3
+  ],
+  "Waze": [
+   "waze",
+   261
+  ],
+  "Wikiloc": [
+   "wikiloc",
+   4
+  ],
+  "Wikimapia": [
+   "wikimapia",
+   2
+  ],
+  "Xplanet": [
+   "xplanet",
+   2
+  ],
+  "Yahoo Maps": [
+   "yahoo maps",
+   5
+  ],
+  "Yandex Maps": [
+   "yandex maps",
+   9
+  ],
+  "deck.gl": [
+   "deck.gl",
+   27
+  ],
+  "geojson-vt": [
+   "geojson-vt",
+   1
+  ],
+  "geojson.io": [
+   "geojson.io",
+   5
+  ],
+  "geopy": [
+   "geopy",
+   4
+  ],
+  "gpsd": [
+   "gpsd",
+   6
+  ],
+  "iGO": [
+   "magic lane",
+   2
+  ],
+  "kepler.gl": [
+   "kepler.gl",
+   11
+  ],
+  "libpostal": [
+   "libpostal",
+   8
+  ],
+  "lonboard": [
+   "lonboard",
+   1
+  ],
+  "openrouteservice": [
+   "openrouteservice",
+   4
+  ],
+  "pgRouting": [
+   "pgrouting",
+   15
+  ],
+  "pg_tileserv": [
+   "pg_tileserv",
+   1
+  ],
+  "pygeoapi": [
+   "pygeoapi",
+   1
+  ],
+  "rayshader": [
+   "rayshader",
+   1
+  ],
+  "react-map-gl": [
+   "react-map-gl",
+   2
+  ],
+  "spl.js": [
+   "spl.js",
+   1
+  ],
+  "tippecanoe": [
+   "tippecanoe",
+   11
+  ],
+  "titiler": [
+   "titiler",
+   3
+  ],
+  "what3words": [
+   "what3words",
+   33
+  ]
+ },
+ "since": "2024-12-01"
+}

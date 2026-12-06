@@ -21,6 +21,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 (auto)
+- BLAKE2b | BLAKE2 (auto)
 
 ## Heisenbug
 - Streebog | streebog_generic | GOST R 34.11-2012 (auto)
@@ -58,7 +59,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA-0 (auto)
 - SHAKE128 (auto)
 - SHAKE256 (auto)
-- BLAKE2b | BLAKE2 (auto)
 - BLAKE | BLAKE-256 | BLAKE-512 | BLAKE (hash function) (auto)
 - BLAKE2s (auto)
 - Tiger | Tiger (hash function) | Tiger-192 | Tiger-160 | Tiger-128 (auto)

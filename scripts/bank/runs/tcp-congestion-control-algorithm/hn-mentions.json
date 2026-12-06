@@ -1,0 +1,71 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Agile-SD": [
+   "agile-sd",
+   1
+  ],
+  "BBR": [
+   "tcp bbr",
+   5
+  ],
+  "BBRv2": [
+   "bbrv2",
+   1
+  ],
+  "BBRv3": [
+   "bbrv3",
+   2
+  ],
+  "CUBIC": [
+   "tcp cubic",
+   1
+  ],
+  "DCTCP": [
+   "dctcp",
+   4
+  ],
+  "FAST TCP": [
+   "fast tcp",
+   2
+  ],
+  "H-TCP": [
+   "h-tcp",
+   1
+  ],
+  "Reno": [
+   "tcp reno",
+   4
+  ],
+  "Scalable TCP": [
+   "scalable tcp",
+   1
+  ],
+  "TCP Nice": [
+   "tcp nice",
+   2
+  ],
+  "TCP Tahoe": [
+   "tcp tahoe",
+   1
+  ],
+  "TCP-LP": [
+   "tcp-lp",
+   1
+  ],
+  "Veno": [
+   "tcp veno",
+   1
+  ],
+  "YeAH": [
+   "yeah-tcp",
+   1
+  ],
+  "additive increase/multiplicative decrease": [
+   "aimd",
+   5
+  ]
+ },
+ "since": "2024-12-01"
+}

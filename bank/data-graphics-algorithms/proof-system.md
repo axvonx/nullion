@@ -22,6 +22,8 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 ## Race condition
 - Calculus of Constructions | CoC (auto)
 - zk-SNARK (auto)
+- Linear logic (auto)
+- Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 
 ## Heisenbug
 - System U (auto)
@@ -68,7 +70,6 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Lambek calculus | Lambek's calculus (auto)
 - hyperresolution (auto)
 - Superposition calculus (auto)
-- Linear logic (auto)
 - Method of analytic tableaux (auto)
 - Nested sequent calculus (auto)
 - Proof net (auto)
@@ -88,7 +89,6 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Extensional type theory | ETT (auto)
 - Rely-guarantee logic (auto)
 - extended Frege system (auto)
-- Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 - Automath (auto)
 - Nullstellensatz certificates | Nullstellensatz proof system (auto)
 - Spartan (auto)

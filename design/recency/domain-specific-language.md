@@ -13,10 +13,10 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (11)
 
 - **Attempto Controlled English** (Race condition today) — wiki Attempto_Controlled_English: 652 readers a month in 2024-11, 1,587 now (Hacker News does not agree)
-- **Metamath** (Heisenbug today) — hn "metamath": 52 in the two years to 2024-12, 88 since (70 of them in the last 12 months), by 31 people before and 40 since in 55 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **Metamath** (Race condition today) — hn "metamath": 52 in the two years to 2024-12, 88 since (70 of them in the last 12 months), by 31 people before and 40 since in 55 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Modelica** (Memory leak today) — hn "modelica": 12 in the two years to 2024-12, 74 since (7 of them in the last 12 months), by 10 people before and 48 since in 17 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **OMeta** (Heisenbug today) — hn "ometa": 10 in the two years to 2024-12, 23 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Slang shading language** (Heisenbug today) — hn "slang + shader": 12 in the two years to 2024-12, 55 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Slang shading language** (Race condition today) — hn "slang + shader": 12 in the two years to 2024-12, 55 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Soufflé** (Race condition today) — hn "soufflé": 240 in the two years to 2024-12, 588 since (280 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Starlark** (Memory leak today) — wiki Starlark: no recorded readers in 2024-11 under this or a former title, 653 a month now (Hacker News does not agree)
 - **Tcl** (Memory leak today) — wiki Tcl_(programming_language): no recorded readers in 2024-11 under this or a former title, 5,151 a month now (Hacker News does not agree)

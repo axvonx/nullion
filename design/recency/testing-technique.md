@@ -14,8 +14,8 @@
 
 - **behaviour-driven development** (Null pointer exception today) — hn "behavior-driven development": 9 in the two years to 2024-12, 29 since (22 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **characterization test** (Heisenbug today) — wiki Characterization_test: 639 readers a month in 2024-11, 1,442 now (Hacker News does not agree)
-- **conformance testing** (Heisenbug today) — hn "conformance testing": 8 in the two years to 2024-12, 27 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **differential testing** (Heisenbug today) — hn "differential testing": 14 in the two years to 2024-12, 43 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **conformance testing** (Race condition today) — hn "conformance testing": 8 in the two years to 2024-12, 27 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **differential testing** (Race condition today) — hn "differential testing": 14 in the two years to 2024-12, 43 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **model-based testing** (Race condition today) — hn "model-based testing": 10 in the two years to 2024-12, 20 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **property-based testing** (Null pointer exception today) — hn "pbt + property": 17 in the two years to 2024-12, 55 since (21 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **stress testing** (Off-by-one today) — hn "stress test + load": 18 in the two years to 2024-12, 41 since (26 of them in the last 12 months) (a new name for a known thing: "stress tests" had 180 before and 112 since)

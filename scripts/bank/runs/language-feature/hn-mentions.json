@@ -1,0 +1,203 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "abstract class": [
+   "abstract classes",
+   51
+  ],
+  "algebraic effects": [
+   "algebraic effects",
+   109
+  ],
+  "async await": [
+   "async/await",
+   698
+  ],
+  "attribute macro": [
+   "attribute macros",
+   2
+  ],
+  "closure": [
+   "lexical closure",
+   1
+  ],
+  "coroutine": [
+   "coroutines",
+   531
+  ],
+  "decorators": [
+   "function decorators",
+   3
+  ],
+  "default arguments": [
+   "default parameters",
+   44
+  ],
+  "delimited continuations": [
+   "delimited continuations",
+   46
+  ],
+  "derive macro": [
+   "derive macros",
+   31
+  ],
+  "destructor": [
+   "destructors",
+   292
+  ],
+  "destructuring": [
+   "destructuring",
+   146
+  ],
+  "dictionary comprehension": [
+   "dict comprehensions",
+   8
+  ],
+  "dynamic dispatch": [
+   "dynamic dispatch",
+   234
+  ],
+  "dynamic typing": [
+   "dynamically typed",
+   490
+  ],
+  "enum": [
+   "enumerated type",
+   5
+  ],
+  "exception handling": [
+   "try catch",
+   324
+  ],
+  "first-class functions": [
+   "higher-order functions",
+   139
+  ],
+  "function overloading": [
+   "function overloading",
+   49
+  ],
+  "function-like macro": [
+   "function-like macros",
+   10
+  ],
+  "garbage collection": [
+   "garbage collection",
+   1091
+  ],
+  "generator": [
+   "generator function",
+   19
+  ],
+  "generator-based coroutine": [
+   "generator-based coroutines",
+   1
+  ],
+  "generics": [
+   "generic types",
+   90
+  ],
+  "goto": [
+   "goto statement",
+   21
+  ],
+  "implicit coercion": [
+   "type coercion",
+   71
+  ],
+  "inheritance": [
+   "subclassing",
+   62
+  ],
+  "lambda": [
+   "anonymous function",
+   50
+  ],
+  "lazy evaluation": [
+   "lazy evaluation",
+   145
+  ],
+  "list comprehension": [
+   "list comprehensions",
+   110
+  ],
+  "modules": [
+   "module system",
+   271
+  ],
+  "multiple dispatch": [
+   "multiple dispatch",
+   87
+  ],
+  "multiple inheritance": [
+   "multiple inheritance",
+   103
+  ],
+  "multithreading": [
+   "multithreading",
+   518
+  ],
+  "operator overloading": [
+   "operator overloading",
+   249
+  ],
+  "pattern matching": [
+   "pattern matching",
+   1949
+  ],
+  "pointers": [
+   "raw pointers",
+   206
+  ],
+  "polymorphism": [
+   "subtype polymorphism",
+   6
+  ],
+  "preprocessor macro": [
+   "c macros",
+   69
+  ],
+  "reflection": [
+   "runtime reflection",
+   66
+  ],
+  "set comprehension": [
+   "set comprehensions",
+   4
+  ],
+  "static polymorphism": [
+   "static polymorphism",
+   17
+  ],
+  "static typing": [
+   "statically typed",
+   771
+  ],
+  "string interpolation": [
+   "f-strings",
+   165
+  ],
+  "switch statement": [
+   "switch statement",
+   180
+  ],
+  "tail call optimization": [
+   "tail recursion",
+   124
+  ],
+  "ternary operator": [
+   "ternary operator",
+   66
+  ],
+  "type inference": [
+   "type inference",
+   534
+  ],
+  "variadic functions": [
+   "varargs",
+   35
+  ]
+ },
+ "since": "2024-12-01"
+}

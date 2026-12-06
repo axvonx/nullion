@@ -77,6 +77,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Moai (auto)
 - Horde3D (auto)
 - Spring (auto)
+- Z-machine (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -186,7 +187,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Kinetica | Kinetica (game engine) (auto)
 - Tinsel (auto)
   note: Perfect Entertainment's engine behind the Discworld adventure games, now playable in ScummVM.
-- Z-machine (auto)
 
 ## Bit Flip
 - Filmation | Filmation (game engine)

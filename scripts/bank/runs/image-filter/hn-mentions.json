@@ -1,0 +1,195 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "2xSaI": [
+   "2xsai",
+   1
+  ],
+  "Atkinson dithering": [
+   "atkinson dithering",
+   13
+  ],
+  "Bayer ordered dithering": [
+   "bayer dithering",
+   6
+  ],
+  "Butterworth filter": [
+   "butterworth filter",
+   1
+  ],
+  "CLAHE": [
+   "clahe",
+   3
+  ],
+  "CRT scanlines": [
+   "crt scanlines",
+   5
+  ],
+  "Canny edge detector": [
+   "canny edge detection",
+   3
+  ],
+  "Catmull-Rom": [
+   "catmull-rom",
+   12
+  ],
+  "Chromatic aberration": [
+   "chromatic aberration",
+   61
+  ],
+  "Floyd-Steinberg": [
+   "floyd-steinberg",
+   30
+  ],
+  "Gabor filter": [
+   "gabor filters",
+   6
+  ],
+  "Gaussian blur": [
+   "gaussian blur",
+   68
+  ],
+  "Kuwahara filter": [
+   "kuwahara filter",
+   3
+  ],
+  "Lanczos": [
+   "lanczos resampling",
+   5
+  ],
+  "Mitchell-Netravali": [
+   "mitchell-netravali",
+   4
+  ],
+  "Richardson-Lucy deconvolution": [
+   "richardson-lucy",
+   3
+  ],
+  "Riemersma dithering": [
+   "riemersma dithering",
+   1
+  ],
+  "Savitzky-Golay filter": [
+   "savitzky-golay",
+   3
+  ],
+  "Scale2x": [
+   "scale2x",
+   1
+  ],
+  "Sobel operator": [
+   "sobel edge detection",
+   4
+  ],
+  "Wiener filter": [
+   "wiener filter",
+   4
+  ],
+  "bicubic": [
+   "bicubic interpolation",
+   4
+  ],
+  "bilateral filter": [
+   "bilateral filtering",
+   1
+  ],
+  "bilinear": [
+   "bilinear filtering",
+   21
+  ],
+  "blue noise dithering": [
+   "blue-noise dithering",
+   7
+  ],
+  "box blur": [
+   "box filter",
+   15
+  ],
+  "difference of Gaussians": [
+   "difference-of-gaussians",
+   2
+  ],
+  "dilation": [
+   "morphological dilation",
+   2
+  ],
+  "erosion": [
+   "morphological erosion",
+   1
+  ],
+  "feColorMatrix": [
+   "fecolormatrix",
+   1
+  ],
+  "feGaussianBlur": [
+   "fegaussianblur",
+   2
+  ],
+  "gamma correction": [
+   "gamma correction",
+   32
+  ],
+  "guided filter": [
+   "guided filtering",
+   1
+  ],
+  "histogram equalization": [
+   "histogram equalization",
+   1
+  ],
+  "hq2x": [
+   "hq2x",
+   1
+  ],
+  "mean filter": [
+   "mean filter",
+   3
+  ],
+  "median filter": [
+   "median filter",
+   5
+  ],
+  "motion blur": [
+   "motion blur",
+   175
+  ],
+  "nearest-neighbour": [
+   "nearest neighbor interpolation",
+   4
+  ],
+  "non-local means": [
+   "nonlocal means",
+   1
+  ],
+  "oil paint": [
+   "oil painting effect",
+   2
+  ],
+  "posterise": [
+   "posterization",
+   11
+  ],
+  "sepia": [
+   "sepia filter",
+   6
+  ],
+  "solarise": [
+   "solarise",
+   2
+  ],
+  "unsharp mask": [
+   "unsharp mask",
+   5
+  ],
+  "vignette": [
+   "vignette effect",
+   4
+  ],
+  "wavelet denoising": [
+   "wavelet denoising",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

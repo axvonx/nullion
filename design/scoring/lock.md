@@ -1,6 +1,6 @@
 # Scoring: lock (Name a type of lock)
 
-115 answers (Bit Flip and Works on my machine left out); 12 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+115 answers (Bit Flip and Works on my machine left out); 12 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
@@ -14,11 +14,11 @@ Same tier as today: 68/115 (59%).
 
 ## Off-by-one (2)
 
-read-write lock 5.0* [0c 96q 0f 0s], mutex 4.8 [1271c 4734q 0f 0s]
+read-write lock 5.0* [0c 96q 0f 0s 65p], mutex 4.8 [1271c 4734q 0f 0s 662p]
 
 ## Null pointer exception (27)
 
-file lock 3.9 [0c 376q 1f 991s], exclusive lock 3.9 [0c 12q 1f 0s], spinlock 3.7 [1293c 337q 0f 0s], distributed lock 3.6 [188c 53q 0f 0s], pessimistic lock 3.5 [0c 182q 0f 0s], optimistic lock 3.4 [2406c 431q 0f 0s], semaphore 3.4 [0c 0q 0f 0s], row-level lock 3.4 [0c 0q 0f 0s], global interpreter lock 3.4 [1804c 392q 0f 0s], critical section 3.3 [659c 535q 0f 0s], futex 3.0* [1127c 109q 0f 0s], named mutex 3.0* [0c 0q 0f 0s], shared lock 3.0 [0c 4q 19f 0s], two-phase locking 2.9 [520c 0q 0f 0s], test-and-set lock 2.8 [747c 0q 0f 0s], binary semaphore 2.8 [0c 45q 0f 0s], intrinsic lock 2.7 [1120c 0q 2f 0s], heavyweight lock 2.7 [0c 0q 0f 0s], table lock 2.7 [0c 42q 0f 0s], counting semaphore 2.6 [0c 4q 0f 0s], rw semaphore 2.6 [0c 0q 0f 0s], recursive mutex 2.5 [193c 233q 0f 0s], spin mutex 2.3 [0c 0q 0f 0s], page lock 2.3 [0c 0q 0f 0s], thin lock 2.2 [0c 0q 0f 0s], key-range lock 2.1 [0c 0q 0f 0s], latch 2.0* [0c 0q 1f 0s]
+file lock 3.9 [0c 376q 1f 991s 0p], exclusive lock 3.9 [0c 12q 1f 0s 0p], spinlock 3.7 [1293c 337q 0f 0s 65p], distributed lock 3.6 [188c 53q 0f 0s 0p], pessimistic lock 3.5 [0c 182q 0f 0s 0p], optimistic lock 3.4 [2406c 431q 0f 0s 0p], semaphore 3.4 [0c 0q 0f 0s 0p], row-level lock 3.4 [0c 0q 0f 0s 0p], global interpreter lock 3.4 [1804c 392q 0f 0s 0p], critical section 3.3 [659c 535q 0f 0s 0p], futex 3.0* [1127c 109q 0f 0s 90p], named mutex 3.0* [0c 0q 0f 0s 3p], shared lock 3.0 [0c 4q 19f 0s 16p], two-phase locking 2.9 [520c 0q 0f 0s 0p], test-and-set lock 2.8 [747c 0q 0f 0s 0p], binary semaphore 2.8 [0c 45q 0f 0s 0p], intrinsic lock 2.7 [1120c 0q 2f 0s 0p], heavyweight lock 2.7 [0c 0q 0f 0s 0p], table lock 2.7 [0c 42q 0f 0s 0p], counting semaphore 2.6 [0c 4q 0f 0s 0p], rw semaphore 2.6 [0c 0q 0f 0s 1p], recursive mutex 2.5 [193c 233q 0f 0s 4p], spin mutex 2.3 [0c 0q 0f 0s 0p], page lock 2.3 [0c 0q 0f 0s 0p], thin lock 2.2 [0c 0q 0f 0s 3p], key-range lock 2.1 [0c 0q 0f 0s 0p], latch 2.0* [0c 0q 1f 0s 0p]
 
 ## Memory leak (0)
 
@@ -26,60 +26,60 @@ file lock 3.9 [0c 376q 1f 991s], exclusive lock 3.9 [0c 12q 1f 0s], spinlock 3.7
 
 ## Race condition (2)
 
-record lock 1.9 [0c 25q 0f 0s], seqlock 1.4 [577c 10q 0f 0s]
+record lock 1.9 [0c 25q 0f 0s 0p], seqlock 1.4 [577c 10q 0f 0s 4p]
 
 ## Heisenbug (84)
 
-interrupt spin lock 2.0 [0c 0q 0f 0s], bakery lock 1.9 [770c 0q 0f 0s], update lock 1.9 [0c 0q 0f 0s], big kernel lock 1.8 [158c 0q 0f 0s], queue lock 1.8 [0c 0q 0f 0s], ROW EXCLUSIVE lock 1.8 [0c 0q 0f 0s], multiple granularity locking 1.8 [0c 0q 0f 0s], Dekker's algorithm 1.8 [872c 0q 0f 0s], sleep mutex 1.8 [0c 0q 0f 0s], ticket lock 1.7 [159c 0q 0f 0s], biased lock 1.7 [0c 8q 0f 0s], Peterson lock 1.7 [1497c 0q 0f 0s], mandatory lock 1.7 [0c 0q 0f 0s], ERESOURCE 1.7 [0c 0q 0f 0s], fair lock 1.6 [0c 0q 0f 0s], intention lock 1.6 [0c 0q 0f 0s], Redlock 1.6 [0c 9q 0f 0s], LWLock 1.6 [0c 0q 0f 0s], rt mutex 1.6 [0c 0q 0f 0s], next-key lock 1.6 [0c 0q 0f 0s], ACCESS EXCLUSIVE lock 1.6 [0c 0q 0f 0s], Raymond's algorithm 1.5 [0c 0q 0f 0s], advisory lock 1.5 [0c 0q 0f 0s], SRW lock 1.5 [0c 0q 0f 0s], IX lock 1.5 [0c 0q 0f 0s], brlock 1.4 [0c 0q 0f 0s], ROW SHARE lock 1.4 [0c 0q 0f 0s], raw spinlock 1.4 [0c 0q 0f 0s], test-and-test-and-set lock 1.4 [162c 0q 0f 0s], backoff lock 1.3 [0c 0q 0f 0s], MCS lock 1.3 [0c 0q 0f 0s], executive spin lock 1.2 [0c 0q 0f 0s], adaptive mutex 1.2 [0c 0q 0f 0s], qspinlock 1.2 [0c 0q 0f 0s], insert intention lock 1.2 [0c 0q 0f 0s], schema lock 1.2 [0c 0q 0f 0s], gap lock 1.1 [0c 0q 0f 0s], ACCESS SHARE lock 1.1 [0c 0q 0f 0s], AUTO-INC lock 1.1 [0c 0q 0f 0s], Giant 1.1 [0c 0q 0f 0s], StampedLock 1.1 [0c 8q 0f 0s], Maekawa's algorithm 1.1 [0c 0q 0f 0s], parking lot lock 1.0 [0c 0q 0f 0s], bit spinlock 1.0 [0c 0q 0f 0s], IS lock 1.0 [0c 0q 0f 0s], lockmgr lock 1.0 [0c 0q 0f 0s], Szymański's algorithm 1.0 [83c 0q 0f 0s], TWA lock 1.0 [0c 0q 0f 0s], local lock 1.0* [0c 0q 0f 0s], room synchronization 1.0* [0c 0q 0f 0s], SHARE ROW EXCLUSIVE lock 1.0 [0c 0q 0f 0s], lock cohorting 0.9 [0c 0q 0f 0s], Anderson lock 0.9 [0c 0q 0f 0s], push lock 0.9 [0c 0q 0f 0s], sx lock 0.9 [0c 0q 0f 0s], shuffle lock 0.8 [0c 0q 0f 0s], fast mutex 0.8 [0c 0q 0f 0s], reciprocating lock 0.8 [0c 0q 0f 0s], fissile lock 0.8 [0c 0q 0f 0s], Naimi–Trehel algorithm 0.8 [0c 0q 0f 0s] ...
+interrupt spin lock 2.0 [0c 0q 0f 0s 0p], bakery lock 1.9 [770c 0q 0f 0s 0p], update lock 1.9 [0c 0q 0f 0s 0p], big kernel lock 1.8 [158c 0q 0f 0s 0p], queue lock 1.8 [0c 0q 0f 0s 0p], ROW EXCLUSIVE lock 1.8 [0c 0q 0f 0s 0p], multiple granularity locking 1.8 [0c 0q 0f 0s 0p], Dekker's algorithm 1.8 [872c 0q 0f 0s 3p], sleep mutex 1.8 [0c 0q 0f 0s 0p], ticket lock 1.7 [159c 0q 0f 0s 0p], biased lock 1.7 [0c 8q 0f 0s 0p], Peterson lock 1.7 [1497c 0q 0f 0s 1p], mandatory lock 1.7 [0c 0q 0f 0s 0p], ERESOURCE 1.7 [0c 0q 0f 0s 0p], fair lock 1.6 [0c 0q 0f 0s 0p], intention lock 1.6 [0c 0q 0f 0s 0p], Redlock 1.6 [0c 9q 0f 0s 7p], LWLock 1.6 [0c 0q 0f 0s 1p], rt mutex 1.6 [0c 0q 0f 0s 1p], next-key lock 1.6 [0c 0q 0f 0s 0p], ACCESS EXCLUSIVE lock 1.6 [0c 0q 0f 0s 5p], Raymond's algorithm 1.5 [0c 0q 0f 0s 0p], advisory lock 1.5 [0c 0q 0f 0s 0p], SRW lock 1.5 [0c 0q 0f 0s 13p], IX lock 1.5 [0c 0q 0f 0s 0p], brlock 1.4 [0c 0q 0f 0s 0p], ROW SHARE lock 1.4 [0c 0q 0f 0s 1p], raw spinlock 1.4 [0c 0q 0f 0s 1p], test-and-test-and-set lock 1.4 [162c 0q 0f 0s 0p], backoff lock 1.3 [0c 0q 0f 0s 0p], MCS lock 1.3 [0c 0q 0f 0s 0p], executive spin lock 1.2 [0c 0q 0f 0s 0p], adaptive mutex 1.2 [0c 0q 0f 0s 1p], qspinlock 1.2 [0c 0q 0f 0s 0p], insert intention lock 1.2 [0c 0q 0f 0s 0p], schema lock 1.2 [0c 0q 0f 0s 0p], gap lock 1.1 [0c 0q 0f 0s 0p], ACCESS SHARE lock 1.1 [0c 0q 0f 0s 0p], AUTO-INC lock 1.1 [0c 0q 0f 0s 1p], Giant 1.1 [0c 0q 0f 0s 0p], StampedLock 1.1 [0c 8q 0f 0s 0p], Maekawa's algorithm 1.1 [0c 0q 0f 0s 0p], parking lot lock 1.0 [0c 0q 0f 0s 1p], bit spinlock 1.0 [0c 0q 0f 0s 0p], IS lock 1.0 [0c 0q 0f 0s 0p], lockmgr lock 1.0 [0c 0q 0f 0s 0p], Szymański's algorithm 1.0 [83c 0q 0f 0s 0p], TWA lock 1.0 [0c 0q 0f 0s 0p], local lock 1.0* [0c 0q 0f 0s 0p], room synchronization 1.0* [0c 0q 0f 0s 0p], SHARE ROW EXCLUSIVE lock 1.0 [0c 0q 0f 0s 0p], lock cohorting 0.9 [0c 0q 0f 0s 0p], Anderson lock 0.9 [0c 0q 0f 0s 0p], push lock 0.9 [0c 0q 0f 0s 0p], sx lock 0.9 [0c 0q 0f 0s 0p], shuffle lock 0.8 [0c 0q 0f 0s 0p], fast mutex 0.8 [0c 0q 0f 0s 1p], reciprocating lock 0.8 [0c 0q 0f 0s 0p], fissile lock 0.8 [0c 0q 0f 0s 0p], Naimi–Trehel algorithm 0.8 [0c 0q 0f 0s 0p] ...
 
 ## Confirmed lines the scores disagree with (never moved)
 
-- spinlock: off-by-one in the bank, scores say npe (spinlock 3.7 [1293c 337q 0f 0s])
-- semaphore: off-by-one in the bank, scores say npe (semaphore 3.4 [0c 0q 0f 0s])
-- read-write lock: npe in the bank, scores say off-by-one (read-write lock 5.0* [0c 96q 0f 0s])
-- recursive mutex: leak in the bank, scores say npe (recursive mutex 2.5 [193c 233q 0f 0s])
-- adaptive mutex: leak in the bank, scores say heisenbug (adaptive mutex 1.2 [0c 0q 0f 0s])
-- ticket lock: leak in the bank, scores say heisenbug (ticket lock 1.7 [159c 0q 0f 0s])
-- seqlock: leak in the bank, scores say race (seqlock 1.4 [577c 10q 0f 0s])
-- futex: leak in the bank, scores say npe (futex 3.0* [1127c 109q 0f 0s])
-- test-and-test-and-set lock: leak in the bank, scores say heisenbug (test-and-test-and-set lock 1.4 [162c 0q 0f 0s])
-- backoff lock: leak in the bank, scores say heisenbug (backoff lock 1.3 [0c 0q 0f 0s])
-- Peterson lock: leak in the bank, scores say heisenbug (Peterson lock 1.7 [1497c 0q 0f 0s])
-- bakery lock: leak in the bank, scores say heisenbug (bakery lock 1.9 [770c 0q 0f 0s])
-- Dekker's algorithm: leak in the bank, scores say heisenbug (Dekker's algorithm 1.8 [872c 0q 0f 0s])
-- exclusive lock: leak in the bank, scores say npe (exclusive lock 3.9 [0c 12q 1f 0s])
-- advisory lock: leak in the bank, scores say heisenbug (advisory lock 1.5 [0c 0q 0f 0s])
-- queue lock: leak in the bank, scores say heisenbug (queue lock 1.8 [0c 0q 0f 0s])
-- critical section: leak in the bank, scores say npe (critical section 3.3 [659c 535q 0f 0s])
-- record lock: leak in the bank, scores say race (record lock 1.9 [0c 25q 0f 0s])
-- page lock: leak in the bank, scores say npe (page lock 2.3 [0c 0q 0f 0s])
-- latch: leak in the bank, scores say npe (latch 2.0* [0c 0q 1f 0s])
-- intrinsic lock: leak in the bank, scores say npe (intrinsic lock 2.7 [1120c 0q 2f 0s])
-- named mutex: leak in the bank, scores say npe (named mutex 3.0* [0c 0q 0f 0s])
-- MCS lock: race in the bank, scores say heisenbug (MCS lock 1.3 [0c 0q 0f 0s])
-- CLH lock: race in the bank, scores say heisenbug (CLH lock 0.7 [0c 0q 0f 0s])
-- qspinlock: race in the bank, scores say heisenbug (qspinlock 1.2 [0c 0q 0f 0s])
-- big kernel lock: race in the bank, scores say heisenbug (big kernel lock 1.8 [158c 0q 0f 0s])
-- Anderson lock: race in the bank, scores say heisenbug (Anderson lock 0.9 [0c 0q 0f 0s])
-- filter lock: race in the bank, scores say heisenbug (filter lock 0.0* [0c 0q 0f 0s])
-- intention lock: race in the bank, scores say heisenbug (intention lock 1.6 [0c 0q 0f 0s])
-- Redlock: race in the bank, scores say heisenbug (Redlock 1.6 [0c 9q 0f 0s])
-- biased lock: race in the bank, scores say heisenbug (biased lock 1.7 [0c 8q 0f 0s])
-- SRW lock: race in the bank, scores say heisenbug (SRW lock 1.5 [0c 0q 0f 0s])
-- IX lock: race in the bank, scores say heisenbug (IX lock 1.5 [0c 0q 0f 0s])
-- IS lock: race in the bank, scores say heisenbug (IS lock 1.0 [0c 0q 0f 0s])
-- update lock: race in the bank, scores say heisenbug (update lock 1.9 [0c 0q 0f 0s])
-- gap lock: race in the bank, scores say heisenbug (gap lock 1.1 [0c 0q 0f 0s])
-- next-key lock: race in the bank, scores say heisenbug (next-key lock 1.6 [0c 0q 0f 0s])
-- predicate lock: race in the bank, scores say heisenbug (predicate lock 0.7 [0c 0q 0f 0s])
-- executive spin lock: race in the bank, scores say heisenbug (executive spin lock 1.2 [0c 0q 0f 0s])
-- Giant: race in the bank, scores say heisenbug (Giant 1.1 [0c 0q 0f 0s])
-- mandatory lock: race in the bank, scores say heisenbug (mandatory lock 1.7 [0c 0q 0f 0s])
-- ACCESS EXCLUSIVE lock: race in the bank, scores say heisenbug (ACCESS EXCLUSIVE lock 1.6 [0c 0q 0f 0s])
-- thin lock: heisenbug in the bank, scores say npe (thin lock 2.2 [0c 0q 0f 0s])
-- rw semaphore: heisenbug in the bank, scores say npe (rw semaphore 2.6 [0c 0q 0f 0s])
-- key-range lock: heisenbug in the bank, scores say npe (key-range lock 2.1 [0c 0q 0f 0s])
-- spin mutex: heisenbug in the bank, scores say npe (spin mutex 2.3 [0c 0q 0f 0s])
-- heavyweight lock: heisenbug in the bank, scores say npe (heavyweight lock 2.7 [0c 0q 0f 0s])
+- spinlock: off-by-one in the bank, scores say npe (spinlock 3.7 [1293c 337q 0f 0s 65p])
+- semaphore: off-by-one in the bank, scores say npe (semaphore 3.4 [0c 0q 0f 0s 0p])
+- read-write lock: npe in the bank, scores say off-by-one (read-write lock 5.0* [0c 96q 0f 0s 65p])
+- recursive mutex: leak in the bank, scores say npe (recursive mutex 2.5 [193c 233q 0f 0s 4p])
+- adaptive mutex: leak in the bank, scores say heisenbug (adaptive mutex 1.2 [0c 0q 0f 0s 1p])
+- ticket lock: leak in the bank, scores say heisenbug (ticket lock 1.7 [159c 0q 0f 0s 0p])
+- seqlock: leak in the bank, scores say race (seqlock 1.4 [577c 10q 0f 0s 4p])
+- futex: leak in the bank, scores say npe (futex 3.0* [1127c 109q 0f 0s 90p])
+- test-and-test-and-set lock: leak in the bank, scores say heisenbug (test-and-test-and-set lock 1.4 [162c 0q 0f 0s 0p])
+- backoff lock: leak in the bank, scores say heisenbug (backoff lock 1.3 [0c 0q 0f 0s 0p])
+- Peterson lock: leak in the bank, scores say heisenbug (Peterson lock 1.7 [1497c 0q 0f 0s 1p])
+- bakery lock: leak in the bank, scores say heisenbug (bakery lock 1.9 [770c 0q 0f 0s 0p])
+- Dekker's algorithm: leak in the bank, scores say heisenbug (Dekker's algorithm 1.8 [872c 0q 0f 0s 3p])
+- exclusive lock: leak in the bank, scores say npe (exclusive lock 3.9 [0c 12q 1f 0s 0p])
+- advisory lock: leak in the bank, scores say heisenbug (advisory lock 1.5 [0c 0q 0f 0s 0p])
+- queue lock: leak in the bank, scores say heisenbug (queue lock 1.8 [0c 0q 0f 0s 0p])
+- critical section: leak in the bank, scores say npe (critical section 3.3 [659c 535q 0f 0s 0p])
+- record lock: leak in the bank, scores say race (record lock 1.9 [0c 25q 0f 0s 0p])
+- page lock: leak in the bank, scores say npe (page lock 2.3 [0c 0q 0f 0s 0p])
+- latch: leak in the bank, scores say npe (latch 2.0* [0c 0q 1f 0s 0p])
+- intrinsic lock: leak in the bank, scores say npe (intrinsic lock 2.7 [1120c 0q 2f 0s 0p])
+- named mutex: leak in the bank, scores say npe (named mutex 3.0* [0c 0q 0f 0s 3p])
+- MCS lock: race in the bank, scores say heisenbug (MCS lock 1.3 [0c 0q 0f 0s 0p])
+- CLH lock: race in the bank, scores say heisenbug (CLH lock 0.7 [0c 0q 0f 0s 1p])
+- qspinlock: race in the bank, scores say heisenbug (qspinlock 1.2 [0c 0q 0f 0s 0p])
+- big kernel lock: race in the bank, scores say heisenbug (big kernel lock 1.8 [158c 0q 0f 0s 0p])
+- Anderson lock: race in the bank, scores say heisenbug (Anderson lock 0.9 [0c 0q 0f 0s 0p])
+- filter lock: race in the bank, scores say heisenbug (filter lock 0.0* [0c 0q 0f 0s 0p])
+- intention lock: race in the bank, scores say heisenbug (intention lock 1.6 [0c 0q 0f 0s 0p])
+- Redlock: race in the bank, scores say heisenbug (Redlock 1.6 [0c 9q 0f 0s 7p])
+- biased lock: race in the bank, scores say heisenbug (biased lock 1.7 [0c 8q 0f 0s 0p])
+- SRW lock: race in the bank, scores say heisenbug (SRW lock 1.5 [0c 0q 0f 0s 13p])
+- IX lock: race in the bank, scores say heisenbug (IX lock 1.5 [0c 0q 0f 0s 0p])
+- IS lock: race in the bank, scores say heisenbug (IS lock 1.0 [0c 0q 0f 0s 0p])
+- update lock: race in the bank, scores say heisenbug (update lock 1.9 [0c 0q 0f 0s 0p])
+- gap lock: race in the bank, scores say heisenbug (gap lock 1.1 [0c 0q 0f 0s 0p])
+- next-key lock: race in the bank, scores say heisenbug (next-key lock 1.6 [0c 0q 0f 0s 0p])
+- predicate lock: race in the bank, scores say heisenbug (predicate lock 0.7 [0c 0q 0f 0s 0p])
+- executive spin lock: race in the bank, scores say heisenbug (executive spin lock 1.2 [0c 0q 0f 0s 0p])
+- Giant: race in the bank, scores say heisenbug (Giant 1.1 [0c 0q 0f 0s 0p])
+- mandatory lock: race in the bank, scores say heisenbug (mandatory lock 1.7 [0c 0q 0f 0s 0p])
+- ACCESS EXCLUSIVE lock: race in the bank, scores say heisenbug (ACCESS EXCLUSIVE lock 1.6 [0c 0q 0f 0s 5p])
+- thin lock: heisenbug in the bank, scores say npe (thin lock 2.2 [0c 0q 0f 0s 3p])
+- rw semaphore: heisenbug in the bank, scores say npe (rw semaphore 2.6 [0c 0q 0f 0s 1p])
+- key-range lock: heisenbug in the bank, scores say npe (key-range lock 2.1 [0c 0q 0f 0s 0p])
+- spin mutex: heisenbug in the bank, scores say npe (spin mutex 2.3 [0c 0q 0f 0s 0p])
+- heavyweight lock: heisenbug in the bank, scores say npe (heavyweight lock 2.7 [0c 0q 0f 0s 0p])
 
-`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

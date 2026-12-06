@@ -72,16 +72,21 @@ id: cms · domain: languages-tools · status: approved
 - TeamSite | Interwoven TeamSite (auto)
 - VirtueMart (auto)
 - commercetools (auto)
+- LiveJournal (auto)
+- Dreamwidth (auto)
 
 ## Race condition
 - Textpattern | Txp (auto)
 - Simple Machines Forum | SMF (auto)
-- LiveJournal (auto)
 - Discourse (auto)
 - MojoPortal (auto)
 - Omeka (auto)
 - SPIP (auto)
 - Telligent Community | Telligent (auto)
+- Micro.blog | Microblog (auto)
+- Typepad (auto)
+- Pressbooks (auto)
+- Sanity | Sanity.io (auto)
 
 ## Heisenbug
 - Ametys CMS | Ametys (auto)
@@ -123,7 +128,6 @@ id: cms · domain: languages-tools · status: approved
 - WebGUI (auto)
 - WebMaker CMS | WebMaker (auto)
 - Zesty.io | Zesty (auto)
-- Micro.blog | Microblog (auto)
 - Phorum (auto)
 - FUDforum (auto)
 - Beehive Forum | Beehive (auto)
@@ -150,14 +154,11 @@ id: cms · domain: languages-tools · status: approved
 - Armstrong (auto)
 - b2/cafelog (auto)
 - Oracle WebCenter (auto)
-- Typepad (auto)
 - Jimdo (auto)
 - Notion (auto)
 - Backdrop CMS | Backdrop (auto)
-- Dreamwidth (auto)
 - Mambo (auto)
 - PHP-Nuke (auto)
-- Pressbooks (auto)
 - Serendipity | s9y (auto)
 - Wagtail (auto)
 - Webnode (auto)
@@ -165,7 +166,6 @@ id: cms · domain: languages-tools · status: approved
 - Adobe Muse | Muse (auto)
 - Webs | Freewebs (auto)
 - NetObjects Fusion (auto)
-- Sanity | Sanity.io (auto)
 - Tripod (auto)
 
 ## Bit Flip

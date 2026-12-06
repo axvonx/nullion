@@ -204,6 +204,7 @@ id: unix-command · domain: os-systems · status: approved
 - xgettext (auto)
 - mailx (auto)
 - gettext (auto)
+- uucp (auto)
 
 ## Race condition
 - cpuset (auto)
@@ -226,9 +227,12 @@ id: unix-command · domain: os-systems · status: approved
 - blkid (auto)
 - procstat (auto)
 - msgfmt (auto)
-- uucp (auto)
 - uudecode (auto)
 - units (auto)
+- swapon (auto)
+- uuidgen (auto)
+- chattr (auto)
+- sccs (auto)
 
 ## Heisenbug
 - blkpr (auto)
@@ -278,9 +282,7 @@ id: unix-command · domain: os-systems · status: approved
 - ipcrm (auto)
 - losetup (auto)
 - swapoff (auto)
-- swapon (auto)
 - findmnt (auto)
-- uuidgen (auto)
 - rev (auto)
 - ar (auto)
 - newgrp (auto)
@@ -471,8 +473,6 @@ id: unix-command · domain: os-systems · status: approved
 - primes (auto)
 - bits (auto)
 - kdump (auto)
-- chattr (auto)
-- sccs (auto)
 - runat (auto)
 
 ## Bit Flip

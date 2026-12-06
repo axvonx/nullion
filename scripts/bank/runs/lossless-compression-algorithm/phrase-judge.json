@@ -1,0 +1,17 @@
+{
+ "delta encoding": {
+  "title": "delta compression",
+  "verdict": "own",
+  "about": "storing only differences between file versions, e.g. binary patches, updates"
+ },
+ "Dolby TrueHD": {
+  "title": "truehd",
+  "verdict": "own",
+  "about": "Dolby's lossless audio codec on Blu-ray discs"
+ },
+ "Lossless JPEG": {
+  "title": "lossless jpeg",
+  "verdict": "own",
+  "about": "lossless mode of JPEG, or lossless JPEG recompression/JPEG XL"
+ }
+}

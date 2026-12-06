@@ -1,0 +1,667 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "argparse": [
+   "argparse",
+   90
+  ],
+  "array": [
+   "import array",
+   1
+  ],
+  "ast": [
+   "import ast",
+   2
+  ],
+  "asynchat": [
+   "asynchat",
+   1
+  ],
+  "asyncio": [
+   "asyncio",
+   361
+  ],
+  "asyncore": [
+   "asyncore",
+   4
+  ],
+  "atexit": [
+   "atexit",
+   14
+  ],
+  "base64": [
+   "import base64",
+   7
+  ],
+  "binascii": [
+   "binascii",
+   1
+  ],
+  "builtins": [
+   "import builtins",
+   2
+  ],
+  "cProfile": [
+   "cprofile",
+   6
+  ],
+  "cgitb": [
+   "cgitb",
+   2
+  ],
+  "cmath": [
+   "cmath",
+   14
+  ],
+  "cmd": [
+   "import cmd",
+   1
+  ],
+  "collections": [
+   "from collections import",
+   14
+  ],
+  "collections.abc": [
+   "collections.abc",
+   12
+  ],
+  "colorsys": [
+   "colorsys",
+   1
+  ],
+  "compileall": [
+   "compileall",
+   3
+  ],
+  "compression.zstd": [
+   "compression.zstd",
+   3
+  ],
+  "concurrent.futures": [
+   "concurrent.futures",
+   16
+  ],
+  "concurrent.interpreters": [
+   "_interpreters",
+   973
+  ],
+  "configparser": [
+   "configparser",
+   7
+  ],
+  "contextlib": [
+   "contextlib",
+   7
+  ],
+  "contextvars": [
+   "contextvars",
+   13
+  ],
+  "copy": [
+   "import copy",
+   4
+  ],
+  "csv": [
+   "import csv",
+   28
+  ],
+  "ctypes": [
+   "ctypes",
+   53
+  ],
+  "dataclasses": [
+   "dataclasses",
+   145
+  ],
+  "datetime": [
+   "import datetime",
+   11
+  ],
+  "decimal": [
+   "import decimal",
+   5
+  ],
+  "difflib": [
+   "difflib",
+   8
+  ],
+  "distutils": [
+   "distutils",
+   15
+  ],
+  "doctest": [
+   "doctest",
+   28
+  ],
+  "email": [
+   "import email",
+   2
+  ],
+  "email.errors": [
+   "email.errors",
+   1
+  ],
+  "email.message": [
+   "email.message",
+   2
+  ],
+  "email.utils": [
+   "email.utils",
+   1
+  ],
+  "ensurepip": [
+   "ensurepip",
+   8
+  ],
+  "enum": [
+   "import enum",
+   1
+  ],
+  "fcntl": [
+   "fcntl",
+   34
+  ],
+  "filecmp": [
+   "filecmp",
+   1
+  ],
+  "fileinput": [
+   "fileinput",
+   2
+  ],
+  "fnmatch": [
+   "fnmatch",
+   8
+  ],
+  "functools": [
+   "functools",
+   38
+  ],
+  "gc": [
+   "gc.collect",
+   6
+  ],
+  "getopt": [
+   "getopt",
+   34
+  ],
+  "glob": [
+   "import glob",
+   1
+  ],
+  "graphlib": [
+   "graphlib",
+   12
+  ],
+  "gzip": [
+   "import gzip",
+   1
+  ],
+  "hashlib": [
+   "hashlib",
+   15
+  ],
+  "heapq": [
+   "heapq",
+   6
+  ],
+  "hmac": [
+   "import hmac",
+   1
+  ],
+  "html": [
+   "import html",
+   9
+  ],
+  "html.parser": [
+   "html.parser",
+   3
+  ],
+  "http": [
+   "import http",
+   3
+  ],
+  "http.client": [
+   "http.client",
+   16
+  ],
+  "http.cookiejar": [
+   "cookiejar",
+   6
+  ],
+  "http.server": [
+   "http.server",
+   83
+  ],
+  "importlib": [
+   "importlib",
+   24
+  ],
+  "importlib.metadata": [
+   "importlib.metadata",
+   5
+  ],
+  "importlib.resources": [
+   "importlib.resources",
+   1
+  ],
+  "importlib.util": [
+   "importlib.util",
+   3
+  ],
+  "inspect": [
+   "import inspect",
+   3
+  ],
+  "io": [
+   "import io",
+   8
+  ],
+  "ipaddress": [
+   "ipaddress",
+   27
+  ],
+  "itertools": [
+   "itertools",
+   62
+  ],
+  "json": [
+   "import json",
+   34
+  ],
+  "json.tool": [
+   "json.tool",
+   8
+  ],
+  "linecache": [
+   "linecache",
+   3
+  ],
+  "locale": [
+   "import locale",
+   1
+  ],
+  "logging": [
+   "import logging",
+   6
+  ],
+  "lzma": [
+   "lzma",
+   76
+  ],
+  "mailcap": [
+   "mailcap",
+   5
+  ],
+  "math": [
+   "import math",
+   19
+  ],
+  "math.integer": [
+   "math.integer",
+   1
+  ],
+  "mimetypes": [
+   "mimetypes",
+   8
+  ],
+  "multiprocessing.connection": [
+   "multiprocessing.connection",
+   1
+  ],
+  "multiprocessing.pool": [
+   "multiprocessing.pool",
+   2
+  ],
+  "multiprocessing.shared_memory": [
+   "multiprocessing.shared_memory",
+   5
+  ],
+  "netrc": [
+   "netrc",
+   28
+  ],
+  "numbers": [
+   "import numbers",
+   6
+  ],
+  "operator": [
+   "import operator",
+   2
+  ],
+  "optparse": [
+   "optparse",
+   8
+  ],
+  "os": [
+   "import os",
+   45
+  ],
+  "os.path": [
+   "os.path",
+   25
+  ],
+  "pathlib": [
+   "pathlib",
+   32
+  ],
+  "pdb": [
+   "import pdb",
+   3
+  ],
+  "pickle": [
+   "import pickle",
+   1
+  ],
+  "pickletools": [
+   "pickletools",
+   2
+  ],
+  "pkgutil": [
+   "pkgutil",
+   2
+  ],
+  "plistlib": [
+   "plistlib",
+   2
+  ],
+  "pprint": [
+   "pprint",
+   10
+  ],
+  "profile": [
+   "import profile",
+   1
+  ],
+  "profiling.sampling": [
+   "profiling.sampling",
+   8
+  ],
+  "profiling.tracing": [
+   "profiling.tracing",
+   1
+  ],
+  "pstats": [
+   "pstats",
+   2
+  ],
+  "py_compile": [
+   "py_compile",
+   2
+  ],
+  "pydoc": [
+   "pydoc",
+   9
+  ],
+  "queue": [
+   "import queue",
+   3
+  ],
+  "random": [
+   "import random",
+   30
+  ],
+  "re": [
+   "import re",
+   16
+  ],
+  "runpy": [
+   "runpy",
+   3
+  ],
+  "secrets": [
+   "import secrets",
+   3
+  ],
+  "shlex": [
+   "shlex",
+   15
+  ],
+  "shutil": [
+   "shutil",
+   9
+  ],
+  "signal": [
+   "import signal",
+   5
+  ],
+  "sitecustomize": [
+   "sitecustomize",
+   3
+  ],
+  "smtpd": [
+   "smtpd",
+   14
+  ],
+  "smtplib": [
+   "smtplib",
+   2
+  ],
+  "socket": [
+   "import socket",
+   4
+  ],
+  "socketserver": [
+   "socketserver",
+   1
+  ],
+  "sqlite3": [
+   "sqlite3",
+   382
+  ],
+  "statistics": [
+   "import statistics",
+   4
+  ],
+  "string": [
+   "import string",
+   8
+  ],
+  "string.templatelib": [
+   "string.templatelib",
+   6
+  ],
+  "stringprep": [
+   "stringprep",
+   2
+  ],
+  "struct": [
+   "import struct",
+   4
+  ],
+  "subprocess": [
+   "import subprocess",
+   6
+  ],
+  "sunau": [
+   "sunau",
+   1
+  ],
+  "sys": [
+   "import sys",
+   36
+  ],
+  "sys.monitoring": [
+   "sys.monitoring",
+   6
+  ],
+  "sysconfig": [
+   "sysconfig",
+   4
+  ],
+  "tarfile": [
+   "tarfile",
+   2
+  ],
+  "telnetlib": [
+   "telnetlib",
+   3
+  ],
+  "tempfile": [
+   "tempfile",
+   21
+  ],
+  "termios": [
+   "termios",
+   18
+  ],
+  "textwrap": [
+   "textwrap",
+   6
+  ],
+  "threading": [
+   "import threading",
+   4
+  ],
+  "time": [
+   "import time",
+   56
+  ],
+  "timeit": [
+   "timeit",
+   11
+  ],
+  "tkinter": [
+   "tkinter",
+   121
+  ],
+  "tokenize": [
+   "import tokenize",
+   1
+  ],
+  "tomllib": [
+   "tomllib",
+   6
+  ],
+  "traceback": [
+   "import traceback",
+   1
+  ],
+  "tracemalloc": [
+   "tracemalloc",
+   1
+  ],
+  "turtledemo": [
+   "turtledemo",
+   1
+  ],
+  "types": [
+   "import types",
+   6
+  ],
+  "typing": [
+   "from typing import",
+   36
+  ],
+  "unicodedata": [
+   "unicodedata",
+   12
+  ],
+  "unittest": [
+   "unittest",
+   59
+  ],
+  "unittest.mock": [
+   "unittest.mock",
+   8
+  ],
+  "urllib": [
+   "urllib",
+   66
+  ],
+  "urllib.error": [
+   "urllib.error",
+   1
+  ],
+  "urllib.parse": [
+   "urllib.parse",
+   5
+  ],
+  "urllib.request": [
+   "urllib.request",
+   22
+  ],
+  "urllib.robotparser": [
+   "urllib.robotparser",
+   1
+  ],
+  "uuid": [
+   "import uuid",
+   4
+  ],
+  "venv": [
+   "python -m venv",
+   26
+  ],
+  "warnings": [
+   "import warnings",
+   1
+  ],
+  "weakref": [
+   "weakref",
+   23
+  ],
+  "webbrowser": [
+   "webbrowser",
+   70
+  ],
+  "winreg": [
+   "winreg",
+   1
+  ],
+  "winsound": [
+   "winsound",
+   1
+  ],
+  "wsgiref": [
+   "wsgiref",
+   3
+  ],
+  "wsgiref.handlers": [
+   "wsgiref.handlers",
+   3
+  ],
+  "xml": [
+   "import xml",
+   1
+  ],
+  "xml.dom": [
+   "xml.dom",
+   2
+  ],
+  "xml.dom.minidom": [
+   "minidom",
+   1
+  ],
+  "xml.etree.ElementTree": [
+   "elementtree",
+   6
+  ],
+  "xmlrpc": [
+   "xmlrpc",
+   12
+  ],
+  "zipapp": [
+   "zipapp",
+   10
+  ],
+  "zipfile": [
+   "zipfile",
+   37
+  ],
+  "zipimport": [
+   "zipimport",
+   2
+  ],
+  "zlib": [
+   "import zlib",
+   2
+  ],
+  "zoneinfo": [
+   "zoneinfo",
+   15
+  ]
+ },
+ "since": "2024-12-01"
+}

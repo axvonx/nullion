@@ -1,6 +1,6 @@
 # Scoring: procedural-noise-function (Name a procedural noise function)
 
-36 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+36 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
@@ -14,11 +14,11 @@ Same tier as today: 36/36 (100%).
 
 ## Off-by-one (1)
 
-Perlin noise 4.7 [0c 429q 4f 807s]
+Perlin noise 4.7 [0c 429q 4f 807s 76p]
 
 ## Null pointer exception (8)
 
-simplex noise 3.7 [2605c 83q 2f 0s], gradient noise 2.8 [0c 0q 0f 0s], fBm 2.5 [1321c 0q 0f 0s], value noise 2.3 [652c 0q 0f 0s], Worley noise 2.3 [0c 550q 0f 0s], cellular noise 2.2 [0c 0q 0f 0s], Perlin-Worley noise 2.1 [0c 0q 0f 0s], Inigo Quilez gradient noise 2.0 [0c 0q 0f 0s]
+simplex noise 3.7 [2605c 83q 2f 0s 0p], gradient noise 2.8 [0c 0q 0f 0s 0p], fBm 2.5 [1321c 0q 0f 0s 2p], value noise 2.3 [652c 0q 0f 0s 0p], Worley noise 2.3 [0c 550q 0f 0s 3p], cellular noise 2.2 [0c 0q 0f 0s 0p], Perlin-Worley noise 2.1 [0c 0q 0f 0s 0p], Inigo Quilez gradient noise 2.0 [0c 0q 0f 0s 0p]
 
 ## Memory leak (0)
 
@@ -30,6 +30,6 @@ simplex noise 3.7 [2605c 83q 2f 0s], gradient noise 2.8 [0c 0q 0f 0s], fBm 2.5 [
 
 ## Heisenbug (27)
 
-diamond-square algorithm 1.9 [633c 0q 0f 0s], Voronoise 1.6 [0c 0q 0f 0s], OpenSimplex2 1.5 [0c 0q 0f 0s], turbulence 1.4 [0c 0q 1f 0s], domain warping 1.3 [0c 0q 0f 0s], ridged multifractal 1.2 [0c 0q 0f 0s], wavelet noise 1.2 [156c 0q 0f 0s], flow noise 1.2 [0c 0q 0f 0s], value cubic noise 1.1 [0c 0q 0f 0s], Fourier-synthesis noise 1.1 [0c 0q 0f 0s], Blender Original 1.0 [0c 0q 0f 0s], billow noise 1.0 [0c 0q 0f 0s], OpenSimplex2S 0.9 [0c 0q 0f 0s], Gaussian random field 0.9 [432c 0q 0f 0s], Gabor noise 0.9 [0c 0q 0f 0s], multifractal 0.9 [0c 0q 0f 0s], psrdnoise 0.8 [0c 0q 0f 0s], spot noise 0.8 [0c 0q 0f 0s], Lévy noise 0.7 [0c 0q 0f 0s], spectral noise synthesis 0.6 [0c 0q 0f 0s], ping-pong noise 0.6 [0c 0q 1f 0s], phasor noise 0.6 [0c 0q 0f 0s], sparse convolution noise 0.5 [0c 0q 0f 0s], Jenkins hash noise 0.5 [0c 0q 0f 0s], hybrid multifractal 0.4 [0c 0q 0f 0s], Weierstrass–Mandelbrot function 0.4 [273c 0q 0f 0s], heterogeneous multifractal 0.2 [0c 0q 0f 0s]
+diamond-square algorithm 1.9 [633c 0q 0f 0s 0p], Voronoise 1.6 [0c 0q 0f 0s 0p], OpenSimplex2 1.5 [0c 0q 0f 0s 0p], turbulence 1.4 [0c 0q 1f 0s 0p], domain warping 1.3 [0c 0q 0f 0s 0p], ridged multifractal 1.2 [0c 0q 0f 0s 0p], wavelet noise 1.2 [156c 0q 0f 0s 0p], flow noise 1.2 [0c 0q 0f 0s 0p], value cubic noise 1.1 [0c 0q 0f 0s 0p], Fourier-synthesis noise 1.1 [0c 0q 0f 0s 0p], Blender Original 1.0 [0c 0q 0f 0s 0p], billow noise 1.0 [0c 0q 0f 0s 0p], OpenSimplex2S 0.9 [0c 0q 0f 0s 0p], Gaussian random field 0.9 [432c 0q 0f 0s 0p], Gabor noise 0.9 [0c 0q 0f 0s 0p], multifractal 0.9 [0c 0q 0f 0s 0p], psrdnoise 0.8 [0c 0q 0f 0s 0p], spot noise 0.8 [0c 0q 0f 0s 0p], Lévy noise 0.7 [0c 0q 0f 0s 0p], spectral noise synthesis 0.6 [0c 0q 0f 0s 0p], ping-pong noise 0.6 [0c 0q 1f 0s 0p], phasor noise 0.6 [0c 0q 0f 0s 0p], sparse convolution noise 0.5 [0c 0q 0f 0s 0p], Jenkins hash noise 0.5 [0c 0q 0f 0s 0p], hybrid multifractal 0.4 [0c 0q 0f 0s 0p], Weierstrass–Mandelbrot function 0.4 [273c 0q 0f 0s 0p], heterogeneous multifractal 0.2 [0c 0q 0f 0s 0p]
 
-`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

@@ -14,6 +14,9 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
 
+## Race condition
+- FastLanes (auto)
+
 ## Heisenbug
 - T64 (auto)
 - Patas (auto)
@@ -55,7 +58,6 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - delta binary packed | DBP (auto)
 - delta byte array (auto)
 - PForDelta | PFD (auto)
-- FastLanes (auto)
 - Sprintz (auto)
 - FastPFOR (auto)
 - pseudodecimal encoding (auto)

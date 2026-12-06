@@ -66,6 +66,8 @@ id: media-player · domain: everyday-computing · status: approved
 - QMPlay2 | QMPlay (auto)
 - Showtime (auto)
 - TiMidity++ (auto)
+- XMMS | X Multimedia System | xmms player (auto)
+- IINA (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -113,7 +115,6 @@ id: media-player · domain: everyday-computing · status: approved
 - gmu (auto)
 - Banshee | Banshee media player | banshee player (auto)
 - Miro | Miro (video software) (auto)
-- XMMS | X Multimedia System | xmms player (auto)
 - aTunes (auto)
 - Beep Media Player | BMP (auto)
 - Zoom Player (auto)
@@ -124,7 +125,6 @@ id: media-player · domain: everyday-computing · status: approved
 - Elmedia Player (auto)
 - Front Row | Front Row (software) (auto)
 - Guayadeque Music Player | Guayadeque (auto)
-- IINA (auto)
 - JRiver Media Center | JRiver (auto)
 - JetAudio (auto)
 - JuK (auto)

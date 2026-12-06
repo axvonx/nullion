@@ -4,7 +4,7 @@
 
 ## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **ratatui**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "ratatui": 97 in the two years to 2024-12, 317 since (221 of them in the last 12 months), by 57 people before and 221 since in 204 threads
+- **ratatui**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ratatui": 97 in the two years to 2024-12, 317 since (221 of them in the last 12 months), by 57 people before and 221 since in 204 threads
 
 ## 2. Risen, but already in the head: no lift (0)
 
@@ -12,7 +12,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (24)
 
 - **aes** (Null pointer exception today) — hn "aes + rust": 11 in the two years to 2024-12, 59 since (42 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **bumpalo** (Heisenbug today) — hn "bumpalo": 16 in the two years to 2024-12, 41 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **bumpalo** (Race condition today) — hn "bumpalo": 16 in the two years to 2024-12, 41 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **cached** (Null pointer exception today) — hn "cached + rust": 40 in the two years to 2024-12, 92 since (58 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **caps** (Heisenbug today) — hn "caps + capabilities": 17 in the two years to 2024-12, 70 since (50 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **curl** (Null pointer exception today) — hn "curl + crate": 12 in the two years to 2024-12, 24 since (21 of them in the last 12 months) (a context query, and Wikipedia does not agree)
@@ -33,7 +33,7 @@
 - **wild** (Heisenbug today) — hn "wild + linker": 12 in the two years to 2024-12, 45 since (18 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **x11** (Null pointer exception today) — hn "x11 + rust": 29 in the two years to 2024-12, 69 since (51 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **zip** (Null pointer exception today) — hn "zip + crate": 8 in the two years to 2024-12, 22 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **zlib-rs** (Heisenbug today) — hn "zlib-rs": 3 in the two years to 2024-12, 37 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **zlib-rs** (Race condition today) — hn "zlib-rs": 3 in the two years to 2024-12, 37 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **zopfli** (Race condition today) — hn "zopfli": 16 in the two years to 2024-12, 53 since (15 of them in the last 12 months), by 14 people before and 37 since in 22 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)

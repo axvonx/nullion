@@ -1,0 +1,27 @@
+{
+ "free list": {
+  "title": "free list",
+  "verdict": "own",
+  "about": "allocator free list of available memory blocks"
+ },
+ "roaring bitmap": {
+  "title": "roaring bitmaps",
+  "verdict": "own",
+  "about": "Roaring bitmap compressed integer set data structure"
+ },
+ "hash array mapped trie": {
+  "title": "hamt",
+  "verdict": "own",
+  "about": "HAMT persistent hash map data structure"
+ },
+ "expression tree": {
+  "title": "expression tree",
+  "verdict": "own",
+  "about": "parsed code or query as tree of expressions"
+ },
+ "perfect hash table": {
+  "title": "perfect hashing",
+  "verdict": "own",
+  "about": "perfect hashing technique for collision-free hash tables"
+ }
+}

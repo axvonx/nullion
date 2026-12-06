@@ -1,0 +1,99 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ALL(*) parsing": [
+   "all(*) parsing",
+   17
+  ],
+  "CYK algorithm": [
+   "cyk algorithm",
+   1
+  ],
+  "Earley parser": [
+   "earley parser",
+   10
+  ],
+  "GLR parser": [
+   "glr parser",
+   6
+  ],
+  "IELR(1) parsing": [
+   "ielr(1)",
+   2
+  ],
+  "LALR parser": [
+   "lalr",
+   34
+  ],
+  "LL parser": [
+   "ll(1)",
+   13
+  ],
+  "LL(k) parsing": [
+   "ll(k)",
+   3
+  ],
+  "LR parser": [
+   "lr parser",
+   18
+  ],
+  "LR(0) parsing": [
+   "lr(0)",
+   7
+  ],
+  "LR(k) parsing": [
+   "lr(k)",
+   2
+  ],
+  "Marpa": [
+   "marpa parser",
+   1
+  ],
+  "PEG parsing": [
+   "peg parser",
+   19
+  ],
+  "canonical LR parser": [
+   "lr(1) parser",
+   2
+  ],
+  "canonical LR(1) parsing": [
+   "canonical lr(1)",
+   2
+  ],
+  "left corner parser": [
+   "left corner parser",
+   1
+  ],
+  "operator-precedence parser": [
+   "operator precedence parsing",
+   7
+  ],
+  "packrat parser": [
+   "packrat parser",
+   5
+  ],
+  "precedence climbing": [
+   "precedence climbing",
+   12
+  ],
+  "recursive ascent parser": [
+   "recursive ascent",
+   2
+  ],
+  "recursive descent parser": [
+   "recursive descent",
+   201
+  ],
+  "shunting yard algorithm": [
+   "shunting-yard",
+   23
+  ],
+  "simple LR parser": [
+   "slr(1)",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -59,6 +59,9 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Neuroph (auto)
 - OpenNN (auto)
 - ECLiPSe (auto)
+- SHRDLU | shrdlu blocks world (auto)
+- Mizar | Mizar system (auto)
+- Metamath (auto)
 
 ## Heisenbug
 - KingsRow (auto)
@@ -135,7 +138,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Chinook | chinook checkers (auto)
 - TD-Gammon (auto)
 - PARRY | parry chatbot (auto)
-- SHRDLU | shrdlu blocks world (auto)
 - STRIPS | Stanford Research Institute Problem Solver (auto)
 - CLIPS | C Language Integrated Production System (auto)
 - Deep Thought | deepthought chess (auto)
@@ -148,7 +150,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Shakey | Shakey the robot (auto)
 - XCON (auto)
 - LCF | Logic for Computable Functions (auto)
-- Mizar | Mizar system (auto)
 - ACT-R | Adaptive Control of Thought-Rational (auto)
 - Soar | State Operator And Result (auto)
 - Weka | Waikato Environment for Knowledge Analysis (auto)
@@ -166,7 +167,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Jess (auto)
 - E | E theorem prover (auto)
 - HOL Light | HOL | HOL proof assistant (auto)
-- Metamath (auto)
 - Otter (auto)
 - PVS | Prototype Verification System (auto)
 - ALF | ALF proof assistant (auto)

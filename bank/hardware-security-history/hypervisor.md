@@ -32,6 +32,9 @@ id: hypervisor · domain: hardware-security-history · status: approved
 ## Race condition
 - Firecracker | AWS Firecracker | Firecracker VMM (auto)
 - XCP-ng (auto)
+- Cloud Hypervisor (auto)
+- AWS Nitro hypervisor | AWS Nitro | Nitro | Nitro Hypervisor (auto)
+- pKVM (auto)
 
 ## Heisenbug
 - CP-67 (auto)
@@ -60,10 +63,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Jailhouse (auto)
 - NVMM | NetBSD Virtual Machine Monitor (auto)
 - Hafnium (auto)
-- Cloud Hypervisor (auto)
-- AWS Nitro hypervisor | AWS Nitro | Nitro | Nitro Hypervisor (auto)
 - PowerVM | IBM PowerVM | Advanced Power Virtualization (auto)
-- pKVM (auto)
 - Bareflank (auto)
 - VM/370 (auto)
 - PikeOS (auto)

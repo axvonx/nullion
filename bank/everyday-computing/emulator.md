@@ -53,6 +53,8 @@ id: emulator · domain: everyday-computing · status: approved
 - Dynamips (auto)
 - Mesen (auto)
 - DOSBox-X (auto)
+- WinUAE (auto)
+- SheepShaver (auto)
 
 ## Heisenbug
 - SoftPC | Insignia SoftPC (auto)
@@ -89,7 +91,6 @@ id: emulator · domain: everyday-computing · status: approved
 - Multi Emulator Super System | MESS (auto)
 - Xemu | Xemu (emulator) (auto)
 - PCSX-Reloaded (auto)
-- WinUAE (auto)
 - DOSEMU (auto)
 - SameBoy (auto)
 - ARAnyM (auto)
@@ -98,7 +99,6 @@ id: emulator · domain: everyday-computing · status: approved
 - Virtual Jaguar (auto)
 - Gens | Gens/GS (auto)
 - Kega Fusion (auto)
-- SheepShaver (auto)
 - FreeDO (auto)
 - Kronos (auto)
 

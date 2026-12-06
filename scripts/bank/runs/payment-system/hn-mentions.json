@@ -1,0 +1,623 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "1Link": [
+   "1link",
+   1
+  ],
+  "ACH": [
+   "automated clearing house",
+   6
+  ],
+  "Adyen": [
+   "adyen",
+   139
+  ],
+  "Airwallex": [
+   "airwallex",
+   17
+  ],
+  "Alipay": [
+   "alipay",
+   141
+  ],
+  "Amazon Pay": [
+   "amazon pay",
+   31
+  ],
+  "American Express": [
+   "amex",
+   415
+  ],
+  "Apple Pay": [
+   "apple pay",
+   667
+  ],
+  "Authorize.Net": [
+   "authorize.net",
+   14
+  ],
+  "BASE24": [
+   "base24",
+   2
+  ],
+  "BPAY": [
+   "bpay",
+   2
+  ],
+  "BRICS Pay": [
+   "brics pay",
+   4
+  ],
+  "BTCPay Server": [
+   "btcpay",
+   7
+  ],
+  "Bancomat": [
+   "bancomat",
+   14
+  ],
+  "Bancontact": [
+   "bancontact",
+   14
+  ],
+  "Bankgiro": [
+   "bankgiro",
+   1
+  ],
+  "Beenz.com": [
+   "beenz",
+   4
+  ],
+  "Bharat Connect": [
+   "bbps",
+   2
+  ],
+  "BillDesk": [
+   "billdesk",
+   4
+  ],
+  "Billing and Settlement Plan": [
+   "billing and settlement plan",
+   1
+  ],
+  "Bizum": [
+   "bizum",
+   52
+  ],
+  "Boleto": [
+   "boleto bancário",
+   1
+  ],
+  "BridgePay": [
+   "bridgepay",
+   3
+  ],
+  "CHIPS": [
+   "clearing house interbank payments system",
+   1
+  ],
+  "Cash App": [
+   "square cash",
+   8
+  ],
+  "CashU": [
+   "cashu",
+   10
+  ],
+  "Checkout.com": [
+   "checkout.com",
+   21
+  ],
+  "Click to Pay": [
+   "click to pay",
+   9
+  ],
+  "Conekta": [
+   "conekta",
+   1
+  ],
+  "CyberCash": [
+   "cybercash",
+   2
+  ],
+  "CyberSource": [
+   "cybersource",
+   3
+  ],
+  "Diners Club International": [
+   "diners club",
+   11
+  ],
+  "Discover": [
+   "discover card",
+   20
+  ],
+  "Dwolla": [
+   "dwolla",
+   7
+  ],
+  "E-gold": [
+   "e-gold",
+   14
+  ],
+  "EBANX": [
+   "ebanx",
+   2
+  ],
+  "EFTPOS": [
+   "eftpos",
+   19
+  ],
+  "EMV": [
+   "europay mastercard visa",
+   4
+  ],
+  "EcoCash": [
+   "ecocash",
+   1
+  ],
+  "Eurocheque": [
+   "eurocheque",
+   2
+  ],
+  "Faster Payments": [
+   "faster payments",
+   23
+  ],
+  "FedACH": [
+   "fedach",
+   3
+  ],
+  "FedNow": [
+   "fednow",
+   118
+  ],
+  "Fedwire": [
+   "fedwire",
+   18
+  ],
+  "FinTS": [
+   "fints",
+   11
+  ],
+  "Fiserv": [
+   "fiserv",
+   22
+  ],
+  "Flattr": [
+   "flattr",
+   30
+  ],
+  "Flooz.com": [
+   "flooz",
+   3
+  ],
+  "Flutterwave": [
+   "flutterwave",
+   3
+  ],
+  "GCash": [
+   "gcash",
+   6
+  ],
+  "GNU Taler": [
+   "gnu taler",
+   63
+  ],
+  "Girocard": [
+   "girocard",
+   37
+  ],
+  "Giropay": [
+   "giropay",
+   14
+  ],
+  "GoCardless": [
+   "gocardless",
+   19
+  ],
+  "Google Checkout": [
+   "google checkout",
+   3
+  ],
+  "Google Pay": [
+   "google pay",
+   430
+  ],
+  "GrabPay": [
+   "grabpay",
+   2
+  ],
+  "Heartland Payment Systems": [
+   "global payments",
+   39
+  ],
+  "Helcim": [
+   "helcim",
+   6
+  ],
+  "Hyperswitch": [
+   "hyperswitch",
+   6
+  ],
+  "Hyperwallet": [
+   "hyperwallet",
+   1
+  ],
+  "ISO 20022": [
+   "iso 20022",
+   26
+  ],
+  "ISO 8583": [
+   "iso 8583",
+   14
+  ],
+  "IXOPAY": [
+   "ixopay",
+   1
+  ],
+  "Interac": [
+   "interac",
+   77
+  ],
+  "Interledger": [
+   "interledger",
+   4
+  ],
+  "JETCO": [
+   "jetco",
+   1
+  ],
+  "Jaywan": [
+   "jaywan",
+   1
+  ],
+  "Kakao Pay": [
+   "kakao pay",
+   2
+  ],
+  "Klarna": [
+   "klarna",
+   387
+  ],
+  "Large Value Transfer System": [
+   "lvts",
+   14
+  ],
+  "Liberty Reserve": [
+   "liberty reserve",
+   14
+  ],
+  "LinkPoint": [
+   "linkpoint",
+   1
+  ],
+  "M-Pesa": [
+   "m-pesa",
+   28
+  ],
+  "Mangopay": [
+   "mangopay",
+   1
+  ],
+  "Mastercard": [
+   "mastercard",
+   1407
+  ],
+  "Mastercard Payment Gateway Services": [
+   "mpgs",
+   8
+  ],
+  "Masterpass": [
+   "masterpass",
+   3
+  ],
+  "Mercado Pago": [
+   "mercadopago",
+   12
+  ],
+  "Merchant Customer Exchange": [
+   "currentc",
+   2
+  ],
+  "Microsoft Pay": [
+   "microsoft pay",
+   19
+  ],
+  "MobilePay": [
+   "mobilepay",
+   37
+  ],
+  "Mojaloop": [
+   "mojaloop",
+   1
+  ],
+  "Moneris": [
+   "moneris",
+   2
+  ],
+  "MoneyGram": [
+   "moneygram",
+   12
+  ],
+  "Multibanco": [
+   "multibanco",
+   7
+  ],
+  "NACH": [
+   "national automated clearing house",
+   1
+  ],
+  "NEFT": [
+   "neft",
+   7
+  ],
+  "New Payments Platform": [
+   "new payments platform",
+   3
+  ],
+  "Nuvei": [
+   "nuvei",
+   2
+  ],
+  "Osaifu-Keitai": [
+   "osaifu-keitai",
+   16
+  ],
+  "PSD2": [
+   "psd2",
+   96
+  ],
+  "PagSeguro": [
+   "pagseguro",
+   1
+  ],
+  "PayPal": [
+   "paypal",
+   2069
+  ],
+  "PayPay": [
+   "paypay",
+   35
+  ],
+  "PayPoint": [
+   "paypoint",
+   2
+  ],
+  "PayU": [
+   "payu",
+   3
+  ],
+  "Payconiq": [
+   "payconiq",
+   16
+  ],
+  "Payoneer": [
+   "payoneer",
+   18
+  ],
+  "Paysafe": [
+   "paysafe",
+   7
+  ],
+  "PaysafeCard": [
+   "paysafecard",
+   7
+  ],
+  "Paystack": [
+   "paystack",
+   13
+  ],
+  "Paytm": [
+   "paytm",
+   13
+  ],
+  "Peach Payments": [
+   "peach payments",
+   2
+  ],
+  "PhonePe": [
+   "phonepe",
+   10
+  ],
+  "Pingit": [
+   "pingit",
+   1
+  ],
+  "ProPay": [
+   "propay",
+   1
+  ],
+  "QRIS": [
+   "qris",
+   8
+  ],
+  "Razorpay": [
+   "razorpay",
+   33
+  ],
+  "Redsys": [
+   "redsys",
+   2
+  ],
+  "Remitly": [
+   "remitly",
+   6
+  ],
+  "Revolution Money": [
+   "revolution money",
+   1
+  ],
+  "RuPay": [
+   "rupay",
+   29
+  ],
+  "SEPA": [
+   "sepa",
+   318
+  ],
+  "SET": [
+   "secure electronic transaction",
+   1
+  ],
+  "SFMS": [
+   "sfms",
+   2
+  ],
+  "Sage Pay": [
+   "sagepay",
+   1
+  ],
+  "Samsung Pay": [
+   "samsung pay",
+   22
+  ],
+  "Shift4": [
+   "shift4",
+   6
+  ],
+  "Shop Pay": [
+   "shop pay",
+   17
+  ],
+  "Skrill": [
+   "skrill",
+   1
+  ],
+  "Softcard": [
+   "softcard",
+   16
+  ],
+  "Spice Money": [
+   "spice money",
+   1
+  ],
+  "SumUp": [
+   "sumup",
+   21
+  ],
+  "TARGET2": [
+   "target2",
+   3
+  ],
+  "TIPS": [
+   "target instant payment settlement",
+   1
+  ],
+  "TSYS": [
+   "tsys",
+   5
+  ],
+  "TWINT": [
+   "twint",
+   30
+  ],
+  "Thai QR Payment": [
+   "thai qr",
+   1
+  ],
+  "Thunes": [
+   "thunes",
+   2
+  ],
+  "Touch 'n Go eWallet": [
+   "tng ewallet",
+   1
+  ],
+  "TrueLayer": [
+   "truelayer",
+   9
+  ],
+  "TrustPay": [
+   "trust payments",
+   2
+  ],
+  "Trustly": [
+   "trustly",
+   3
+  ],
+  "UPI": [
+   "unified payments interface",
+   10
+  ],
+  "Ukash": [
+   "ukash",
+   2
+  ],
+  "UnionPay": [
+   "unionpay",
+   34
+  ],
+  "Venmo": [
+   "venmo",
+   396
+  ],
+  "Vipps": [
+   "vipps",
+   38
+  ],
+  "Visa": [
+   "visanet",
+   4
+  ],
+  "Visa Cash": [
+   "visa cash",
+   3
+  ],
+  "Wave Money": [
+   "wave money",
+   3
+  ],
+  "WeChat Pay": [
+   "wechat pay",
+   24
+  ],
+  "WePay": [
+   "wepay",
+   6
+  ],
+  "WebMoney": [
+   "webmoney",
+   3
+  ],
+  "Wero": [
+   "european payments initiative",
+   6
+  ],
+  "Western Union": [
+   "western union",
+   81
+  ],
+  "Wirecard": [
+   "wirecard",
+   83
+  ],
+  "Wise": [
+   "transferwise",
+   40
+  ],
+  "Worldline": [
+   "worldline",
+   14
+  ],
+  "Worldpay": [
+   "worldpay",
+   14
+  ],
+  "Zelle": [
+   "zelle",
+   256
+  ],
+  "Zettle": [
+   "zettle",
+   4
+  ],
+  "hawala": [
+   "hawala",
+   35
+  ]
+ },
+ "since": "2024-12-01"
+}

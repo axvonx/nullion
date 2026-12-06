@@ -1,0 +1,32 @@
+{
+ "bcachefs": {
+  "title": "bcachefs",
+  "verdict": "own",
+  "about": "bcachefs Linux filesystem and its kernel drama"
+ },
+ "HPFS": {
+  "title": "hpfs",
+  "verdict": "own",
+  "about": "OS/2's High Performance File System"
+ },
+ "ramfs": {
+  "title": "ramfs",
+  "verdict": "own",
+  "about": "Linux RAM-based filesystem"
+ },
+ "EROFS": {
+  "title": "erofs",
+  "verdict": "own",
+  "about": "Linux read-only compressed filesystem EROFS"
+ },
+ "virtiofs": {
+  "title": "virtiofs",
+  "verdict": "own",
+  "about": "virtio-fs shared filesystem for VMs"
+ },
+ "WinFS": {
+  "title": "winfs",
+  "verdict": "own",
+  "about": "Microsoft's canceled database-like filesystem for Windows"
+ }
+}

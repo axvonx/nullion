@@ -24,6 +24,11 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Memory leak
 - AltiVec | VMX | Velocity Engine (auto)
 
+## Race condition
+- SVE | scalable vector extension | arm sve (auto)
+- AVX10 | AVX10.1 (auto)
+- SVE2 (auto)
+
 ## Heisenbug
 - SSE5 (auto)
 - AVX-VNNI-INT8 (auto)
@@ -56,14 +61,12 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - Zve64d (auto)
 - Zve32x (auto)
 - Zvbc (auto)
-- SVE | scalable vector extension | arm sve (auto)
 - MSA | MIPS MSA | MIPS SIMD Architecture (auto)
 - VIS | Visual Instruction Set | SPARC VIS (auto)
 - XOP | XOP instruction set (auto)
 - MDMX (auto)
 - RVV | RISC-V vector extension | V extension (auto)
 - Helium | MVE | M-Profile Vector Extension (auto)
-- AVX10 | AVX10.1 (auto)
 - AVX-VNNI (auto)
 - AVX512BW (auto)
 - AVX512DQ (auto)
@@ -74,7 +77,6 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - AVX512FP16 (auto)
 - MMI | Loongson MMI (auto)
 - LASX (auto)
-- SVE2 (auto)
 - AVX10.2 (auto)
 - Enhanced 3DNow! | 3DNow+ (auto)
 - SPE | Signal Processing Engine | PowerPC SPE (auto)

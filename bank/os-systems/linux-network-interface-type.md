@@ -28,6 +28,9 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - ieee802154 | mac802154 (auto)
 - atm | Asynchronous Transfer Mode (auto)
 - 6lowpan (auto)
+- Token Ring (auto)
+- geneve | Generic Network Virtualization Encapsulation (auto)
+- AX.25 (auto)
 
 ## Heisenbug
 - nlmon | netlink monitor (auto)
@@ -53,8 +56,6 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - gtp | GPRS Tunnelling Protocol (auto)
 - arcnet (auto)
 - fddi | Fiber Distributed Data Interface (auto)
-- Token Ring (auto)
-- geneve | Generic Network Virtualization Encapsulation (auto)
 - macsec | 802.1AE (auto)
 - vrf | vrf interface | virtual routing and forwarding | VRF domain (auto)
 - ipip | ipip tunnel | IP-in-IP (auto)
@@ -71,7 +72,6 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - rmnet (auto)
 - x25 (auto)
 - ERSPAN | encapsulated remote switched port analyzer (auto)
-- AX.25 (auto)
 - Frame relay (auto)
 - netdevsim (auto)
 - amt (auto)

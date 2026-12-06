@@ -1,0 +1,97 @@
+{
+ "DOCSIS": {
+  "title": "docsis",
+  "verdict": "own",
+  "about": "cable internet standard DOCSIS"
+ },
+ "ISDN": {
+  "title": "isdn",
+  "verdict": "own",
+  "about": "legacy ISDN digital telephone lines"
+ },
+ "UUCP": {
+  "title": "uucp",
+  "verdict": "own",
+  "about": "Unix-to-Unix copy protocol UUCP"
+ },
+ "Registration Data Access Protocol": {
+  "title": "rdap",
+  "verdict": "own",
+  "about": "RDAP domain registration lookup protocol"
+ },
+ "Gemini": {
+  "title": "gemini protocol",
+  "verdict": "own",
+  "about": "Gemini lightweight internet protocol, sometimes Google Gemini"
+ },
+ "AppleTalk": {
+  "title": "appletalk",
+  "verdict": "own",
+  "about": "Apple's legacy AppleTalk networking protocol"
+ },
+ "AX.25": {
+  "title": "ax.25",
+  "verdict": "own",
+  "about": "amateur radio packet protocol AX.25"
+ },
+ "EtherNet/IP": {
+  "title": "ethernet/ip",
+  "verdict": "own",
+  "about": "industrial Ethernet/IP protocol, or Ethernet and IP"
+ },
+ "X.25": {
+  "title": "x.25",
+  "verdict": "own",
+  "about": "legacy X.25 packet switching protocol"
+ },
+ "IPX/SPX": {
+  "title": "ipx/spx",
+  "verdict": "own",
+  "about": "Novell IPX/SPX legacy network protocols"
+ },
+ "DECnet": {
+  "title": "decnet",
+  "verdict": "own",
+  "about": "DEC's DECnet network protocol"
+ },
+ "Ethernet VPN": {
+  "title": "evpn",
+  "verdict": "own",
+  "about": "EVPN BGP-based Ethernet VPN"
+ },
+ "X.400": {
+  "title": "x.400",
+  "verdict": "own",
+  "about": "X.400 email messaging standard"
+ },
+ "NAT Port Mapping Protocol": {
+  "title": "nat-pmp",
+  "verdict": "own",
+  "about": "NAT-PMP port mapping protocol"
+ },
+ "IP-HTTPS": {
+  "title": "ip-https",
+  "verdict": "own",
+  "about": "Windows DirectAccess IP-HTTPS tunneling; or IP over HTTPS"
+ },
+ "AIM": {
+  "title": "aol instant messenger",
+  "verdict": "own",
+  "about": "AOL Instant Messenger chat service"
+ },
+ "APRS": {
+  "title": "aprs",
+  "verdict": "own",
+  "about": "amateur radio position reporting system APRS"
+ },
+ "ControlNet": {
+  "title": "controlnet",
+  "verdict": "own",
+  "about": "industrial ControlNet network, or generic control networks"
+ },
+ "AWDL": {
+  "title": "awdl",
+  "verdict": "own",
+  "about": "Apple Wireless Direct Link, used by AirDrop"
+ }
+}

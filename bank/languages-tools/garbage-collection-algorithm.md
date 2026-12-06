@@ -28,6 +28,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
+- conservative garbage collection | conservative GC | conservative collector (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -46,7 +47,6 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - mostly parallel GC (auto)
 - RC Immix (auto)
 - Ulterior reference counting | URC (auto)
-- conservative garbage collection | conservative GC | conservative collector (auto)
 - trial deletion | cycle collection (auto)
 - Oilpan | Blink Oilpan (auto)
 - accurate garbage collection | precise garbage collection | exact garbage collection (auto)

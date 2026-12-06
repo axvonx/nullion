@@ -33,11 +33,13 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Conroe (auto)
 - Penryn (auto)
 - i486 (auto)
+- Panther Lake (auto)
 
 ## Race condition
 - Knights Landing | KNL (auto)
 - P6 (auto)
-- Panther Lake (auto)
+- Skymont (auto)
+- Nova Lake (auto)
 
 ## Heisenbug
 - Willamette (auto)
@@ -55,7 +57,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Montecito (auto)
 - Cypress Cove (auto)
 - Crestmont (auto)
-- Skymont (auto)
 - Bonnell (auto)
 - Goldmont (auto)
 - Silvermont | SLM (auto)
@@ -64,7 +65,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Dothan (auto)
 - Cooper Lake (auto)
 - Lion Cove (auto)
-- Nova Lake (auto)
 - Sunny Cove (auto)
 - Willow Cove (auto)
 - Banias (auto)

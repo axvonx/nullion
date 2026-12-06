@@ -1,0 +1,179 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "CocoaPods": [
+   "cocoapods",
+   48
+  ],
+  "Composer": [
+   "php composer",
+   16
+  ],
+  "Conda": [
+   "conda",
+   445
+  ],
+  "Flatpak": [
+   "flatpak",
+   996
+  ],
+  "FreeBSD Ports": [
+   "freebsd ports",
+   41
+  ],
+  "FreeBSD pkg": [
+   "pkgng",
+   1
+  ],
+  "Guix": [
+   "guix",
+   401
+  ],
+  "Homebrew": [
+   "linuxbrew",
+   22
+  ],
+  "Julia Pkg": [
+   "julia pkg",
+   1
+  ],
+  "MacPorts": [
+   "macports",
+   185
+  ],
+  "NuGet": [
+   "nuget",
+   279
+  ],
+  "OpenBSD ports": [
+   "openbsd ports",
+   16
+  ],
+  "PackageKit": [
+   "packagekit",
+   5
+  ],
+  "Pipenv": [
+   "pipenv",
+   117
+  ],
+  "Poetry": [
+   "python poetry",
+   19
+  ],
+  "Portage": [
+   "gentoo portage",
+   10
+  ],
+  "Pub": [
+   "dart pub",
+   1
+  ],
+  "Quicklisp": [
+   "quicklisp",
+   38
+  ],
+  "RubyGems": [
+   "rubygems",
+   385
+  ],
+  "Snap": [
+   "snapd",
+   40
+  ],
+  "SwiftPM": [
+   "swiftpm",
+   38
+  ],
+  "Windows Installer": [
+   "windows installer",
+   104
+  ],
+  "XBPS": [
+   "xbps",
+   12
+  ],
+  "Zypper": [
+   "zypper",
+   30
+  ],
+  "apk": [
+   "alpine package keeper",
+   2
+  ],
+  "apt": [
+   "advanced package tool",
+   1
+  ],
+  "dnf": [
+   "dnf5",
+   8
+  ],
+  "dpkg": [
+   "dpkg",
+   153
+  ],
+  "nix": [
+   "nix package manager",
+   41
+  ],
+  "npm": [
+   "node package manager",
+   14
+  ],
+  "opam": [
+   "opam",
+   42
+  ],
+  "pip": [
+   "pip3",
+   26
+  ],
+  "pkg_add": [
+   "pkg_add",
+   19
+  ],
+  "pkgin": [
+   "pkgin",
+   10
+  ],
+  "pkgsrc": [
+   "pkgsrc",
+   67
+  ],
+  "pnpm": [
+   "pnpm",
+   555
+  ],
+  "rpm": [
+   "red hat package manager",
+   3
+  ],
+  "slackpkg": [
+   "slackpkg",
+   1
+  ],
+  "swupd": [
+   "swupd",
+   1
+  ],
+  "urpmi": [
+   "urpmi",
+   4
+  ],
+  "vcpkg": [
+   "vcpkg",
+   99
+  ],
+  "winget": [
+   "winget",
+   221
+  ],
+  "yum": [
+   "yellowdog updater modified",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

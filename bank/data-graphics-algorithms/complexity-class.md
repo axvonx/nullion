@@ -22,6 +22,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - BQP | bounded-error quantum polynomial time (auto)
   note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
 - EXP | EXPTIME | exponential time | EE (auto)
+- 2-EXP (auto)
 
 ## Heisenbug
 - QCMA | quantum classical MA (auto)
@@ -156,7 +157,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - DistNP (auto)
 - DP (auto)
 - EEXP (auto)
-- 2-EXP (auto)
 - AL (auto)
 - Almost-NP (auto)
 - Almost-P (auto)

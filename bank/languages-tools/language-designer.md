@@ -58,6 +58,11 @@ id: language-designer · domain: languages-tools · status: approved
 - John Warnock (auto)
 - Kathleen Booth | Kathleen Britten (auto)
 - Charles Geschke | Chuck Geschke (auto)
+- John Mauchly | John W. Mauchly (auto)
+- Philip Wadler (auto)
+- Kenneth E. Iverson | Ken Iverson | Kenneth Iverson (auto)
+- Peter Naur | Naur (auto)
+- Why the lucky stiff | _why (auto)
 
 ## Heisenbug
 - Adin Falkoff (auto)
@@ -99,7 +104,6 @@ id: language-designer · domain: languages-tools · status: approved
 - Gregor Kiczales (auto)
 - John C. Reynolds | John Reynolds (auto)
 - John Launchbury (auto)
-- John Mauchly | John W. Mauchly (auto)
 - William Wulf | Bill Wulf (auto)
 - Jim Horning | James Horning | James J. Horning (auto)
 - Hundred Rabbits (auto)
@@ -119,7 +123,6 @@ id: language-designer · domain: languages-tools · status: approved
 - Kristen Nygaard | Nygaard (auto)
 - Robert Griesemer | Griesemer (auto)
 - Thomas E. Kurtz | Thomas Kurtz | Tom Kurtz (auto)
-- Philip Wadler (auto)
 - CODASYL | Conference on Data Systems Languages (auto)
 - Alain Colmerauer | Colmerauer (auto)
 - Arthur Whitney | Arthur Whitney (computer scientist) (auto)
@@ -130,11 +133,9 @@ id: language-designer · domain: languages-tools · status: approved
 - Gerald Jay Sussman | Gerry Sussman | Gerald Sussman | Sussman (auto)
 - Jean Ichbiah | Ichbiah | Jean D. Ichbiah (auto)
 - John Chambers | John Chambers (statistician) | John M. Chambers (auto)
-- Kenneth E. Iverson | Ken Iverson | Kenneth Iverson (auto)
 - Martin Richards | Martin Richards (computer scientist) (auto)
 - Mike Cowlishaw | Michael Cowlishaw | Cowlishaw (auto)
 - Peter J. Weinberger | Peter Weinberger (auto)
-- Peter Naur | Naur (auto)
 - Ralph Griswold | Griswold | Ralph E. Griswold (auto)
 - Roberto Ierusalimschy | Ierusalimschy (auto)
 - Xavier Leroy | Leroy (auto)
@@ -147,7 +148,6 @@ id: language-designer · domain: languages-tools · status: approved
 - Matthias Felleisen (auto)
 - Robert Kowalski | Bob Kowalski (auto)
 - Lars Bak | Lars Bak (computer programmer) (auto)
-- Why the lucky stiff | _why (auto)
 - Alan Edelman (auto)
 
 ## Bit Flip

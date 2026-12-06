@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (8)
 
-- **Cloudflare D1** (Heisenbug today) — hn "d1 sqlite": 5 in the two years to 2024-12, 33 since (21 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Cloudflare D1** (Race condition today) — hn "d1 sqlite": 5 in the two years to 2024-12, 33 since (21 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **etcd** (Null pointer exception today) — wiki Etcd: no recorded readers in 2024-11 under this or a former title, 539 a month now (Hacker News does not agree)
 - **Exasol** (Memory leak today) — hn "exasol": 1 in the two years to 2024-12, 69 since (41 of them in the last 12 months), by 1 people before and 23 since in 43 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Firestore** (Null pointer exception today) — wiki Firestore: no recorded readers in 2024-11 under this or a former title, 368 a month now (Hacker News does not agree)

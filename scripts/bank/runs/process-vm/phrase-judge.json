@@ -1,0 +1,27 @@
+{
+ "Unladen Swallow": {
+  "title": "unladen swallow",
+  "verdict": "own",
+  "about": "Google's faster Python JIT/VM project, or the Monty Python joke"
+ },
+ "SCUMM": {
+  "title": "scumm",
+  "verdict": "own",
+  "about": "LucasArts adventure game scripting engine; ScummVM"
+ },
+ "CircuitPython": {
+  "title": "circuitpython",
+  "verdict": "parent",
+  "about": "Adafruit's Python for microcontrollers"
+ },
+ "Z-machine": {
+  "title": "z-machine",
+  "verdict": "own",
+  "about": "Infocom's text adventure virtual machine"
+ },
+ "p-code machine": {
+  "title": "p-code",
+  "verdict": "own",
+  "about": "Pascal compiler bytecode; p-code VM"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "AFL": [
+   "american fuzzy lop",
+   11
+  ],
+  "AFL++": [
+   "afl++",
+   15
+  ],
+  "AFLNet": [
+   "aflnet",
+   1
+  ],
+  "Defensics": [
+   "defensics",
+   2
+  ],
+  "Fuzzilli": [
+   "fuzzilli",
+   10
+  ],
+  "Fuzzware": [
+   "fuzzware",
+   1
+  ],
+  "LangFuzz": [
+   "langfuzz",
+   1
+  ],
+  "LibAFL": [
+   "libafl",
+   4
+  ],
+  "Ruzzy": [
+   "ruzzy",
+   2
+  ],
+  "SQLsmith": [
+   "sqlsmith",
+   1
+  ],
+  "WinAFL": [
+   "winafl",
+   1
+  ],
+  "YARPGen": [
+   "yarpgen",
+   1
+  ],
+  "cargo-fuzz": [
+   "cargo-fuzz",
+   6
+  ],
+  "ffuf": [
+   "ffuf",
+   4
+  ],
+  "go-fuzz": [
+   "go-fuzz",
+   1
+  ],
+  "honggfuzz": [
+   "honggfuzz",
+   3
+  ],
+  "jsfunfuzz": [
+   "jsfunfuzz",
+   1
+  ],
+  "libFuzzer": [
+   "libfuzzer",
+   13
+  ],
+  "syzkaller": [
+   "syzkaller",
+   13
+  ],
+  "wfuzz": [
+   "wfuzz",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

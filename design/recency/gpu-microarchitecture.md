@@ -13,7 +13,7 @@
 
 - **Blackwell** (Null pointer exception today) — hn "blackwell + nvidia": 119 in the two years to 2024-12, 486 since (247 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Feynman** (Memory leak today) — wiki Feynman_(microarchitecture): no recorded readers in 2024-11 under this or a former title, 5,250 a month now (Hacker News does not agree)
-- **RDNA 4** (Heisenbug today) — hn "rdna4": 19 in the two years to 2024-12, 66 since (19 of them in the last 12 months), by 10 people before and 49 since in 45 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **RDNA 4** (Race condition today) — hn "rdna4": 19 in the two years to 2024-12, 66 since (19 of them in the last 12 months), by 10 people before and 49 since in 45 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 

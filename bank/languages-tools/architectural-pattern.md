@@ -56,17 +56,17 @@ id: architectural-pattern · domain: languages-tools · status: approved
 
 ## Race condition
 - model-view-intent | MVI (auto)
+- cell-based architecture (auto)
+- supervisor tree (auto)
 
 ## Heisenbug
 - space-based architecture (auto)
 - LCHH architecture (auto)
-- cell-based architecture (auto)
 - presentation-abstraction-control (auto)
 - reflection architecture (auto)
 - batch sequential | Batch sequential architecture (auto)
 - forwarder-receiver (auto)
 - implicit invocation (auto)
-- supervisor tree (auto)
 - client-dispatcher-server (auto)
 - anti-corruption layer | ACL (auto)
 - model–view–adapter (auto)

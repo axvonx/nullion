@@ -11,7 +11,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **AX.25** (Heisenbug today) — hn "ax.25": 12 in the two years to 2024-12, 30 since (27 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **AX.25** (Race condition today) — hn "ax.25": 12 in the two years to 2024-12, 30 since (27 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **veth** (Null pointer exception today) — hn "veth": 17 in the two years to 2024-12, 34 since (15 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)

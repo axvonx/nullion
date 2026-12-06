@@ -24,7 +24,7 @@
 - **PREEMPT RT** (Null pointer exception today) — hn "preempt_rt": 57 -> 20; wiki PREEMPT_RT: 4,247 -> 1,103 readers a month
 - **ReiserFS** (Null pointer exception today) — wiki ReiserFS: 9,661 -> 2,023 readers a month
 - **bcache** (Memory leak today) — wiki Bcache: 1,253 -> 346 readers a month
-- **bcachefs** (Race condition today) — wiki Bcachefs: 7,712 -> 1,732 readers a month
+- **bcachefs** (Memory leak today) — wiki Bcachefs: 7,712 -> 1,732 readers a month
 - **Linux DM Multipath** (Heisenbug today) — wiki Multipath_I/O: 368 -> 105 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

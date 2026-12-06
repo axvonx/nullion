@@ -1,0 +1,627 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ADABAS": [
+   "adabas",
+   1
+  ],
+  "Access Database Engine": [
+   "access database engine",
+   1
+  ],
+  "Aerospike": [
+   "aerospike",
+   51
+  ],
+  "Airtable": [
+   "airtable",
+   352
+  ],
+  "Amazon Aurora": [
+   "amazon aurora",
+   42
+  ],
+  "Amazon DocumentDB": [
+   "amazon documentdb",
+   4
+  ],
+  "Amazon DynamoDB": [
+   "dynamodb",
+   666
+  ],
+  "Amazon Redshift": [
+   "amazon redshift",
+   13
+  ],
+  "Amazon SimpleDB": [
+   "simpledb",
+   10
+  ],
+  "Apache Accumulo": [
+   "accumulo",
+   7
+  ],
+  "Apache Cassandra": [
+   "apache cassandra",
+   19
+  ],
+  "Apache Derby": [
+   "apache derby",
+   2
+  ],
+  "Apache Doris": [
+   "apache doris",
+   9
+  ],
+  "Apache Druid": [
+   "apache druid",
+   5
+  ],
+  "Apache HBase": [
+   "hbase",
+   35
+  ],
+  "Apache Ignite": [
+   "apache ignite",
+   4
+  ],
+  "Apache OpenOffice Base": [
+   "openoffice base",
+   1
+  ],
+  "Apache Phoenix": [
+   "apache phoenix",
+   1
+  ],
+  "Apache Pinot": [
+   "apache pinot",
+   10
+  ],
+  "Apache Solr": [
+   "apache solr",
+   14
+  ],
+  "ArangoDB": [
+   "arangodb",
+   12
+  ],
+  "Aster Data nCluster": [
+   "aster data",
+   1
+  ],
+  "Azure Cosmos DB": [
+   "cosmos db",
+   45
+  ],
+  "Azure Data Explorer": [
+   "azure data explorer",
+   3
+  ],
+  "Azure SQL Database": [
+   "azure sql",
+   80
+  ],
+  "BaseX": [
+   "basex",
+   10
+  ],
+  "Berkeley DB": [
+   "berkeley db",
+   25
+  ],
+  "Bigtable": [
+   "bigtable",
+   79
+  ],
+  "Borland Database Engine": [
+   "borland database engine",
+   2
+  ],
+  "Britton Lee IDM": [
+   "britton lee",
+   1
+  ],
+  "Btrieve": [
+   "btrieve",
+   11
+  ],
+  "CA Datacom/DB": [
+   "datacom/db",
+   1
+  ],
+  "CUBRID": [
+   "cubrid",
+   1
+  ],
+  "ClickHouse": [
+   "clickhouse",
+   1164
+  ],
+  "Cloud Spanner": [
+   "cloud spanner",
+   9
+  ],
+  "Cloudflare D1": [
+   "cloudflare d1",
+   69
+  ],
+  "Clustrix": [
+   "clustrix",
+   1
+  ],
+  "CockroachDB": [
+   "cockroachdb",
+   166
+  ],
+  "Comdb2": [
+   "comdb2",
+   4
+  ],
+  "CouchDB": [
+   "couchdb",
+   102
+  ],
+  "Couchbase": [
+   "couchbase",
+   29
+  ],
+  "CrateDB": [
+   "cratedb",
+   4
+  ],
+  "DataEase": [
+   "dataease",
+   3
+  ],
+  "DataFlex": [
+   "dataflex",
+   3
+  ],
+  "Databend": [
+   "databend",
+   10
+  ],
+  "Dataphor": [
+   "dataphor",
+   1
+  ],
+  "Datomic": [
+   "datomic",
+   111
+  ],
+  "DuckDB": [
+   "duckdb",
+   1680
+  ],
+  "EDB Postgres Advanced Server": [
+   "enterprisedb",
+   38
+  ],
+  "Elasticsearch": [
+   "elasticsearch",
+   757
+  ],
+  "Elliptics": [
+   "elliptics",
+   1
+  ],
+  "Essbase": [
+   "essbase",
+   2
+  ],
+  "Exasol": [
+   "exasol",
+   23
+  ],
+  "Extensible Storage Engine": [
+   "extensible storage engine",
+   1
+  ],
+  "FileMaker Pro": [
+   "filemaker pro",
+   16
+  ],
+  "Firebird": [
+   "firebirdsql",
+   6
+  ],
+  "Firestore": [
+   "firestore",
+   197
+  ],
+  "FoundationDB": [
+   "foundationdb",
+   174
+  ],
+  "FoxPro": [
+   "foxpro",
+   141
+  ],
+  "FrontBase": [
+   "frontbase",
+   1
+  ],
+  "GUN": [
+   "gun.js",
+   2
+  ],
+  "GaussDB": [
+   "gaussdb",
+   1
+  ],
+  "GemStone/S": [
+   "gemstone/s",
+   3
+  ],
+  "Google BigQuery": [
+   "bigquery",
+   473
+  ],
+  "Google Cloud Datastore": [
+   "cloud datastore",
+   4
+  ],
+  "Google Fusion Tables": [
+   "fusion tables",
+   3
+  ],
+  "Greenplum": [
+   "greenplum",
+   15
+  ],
+  "H2": [
+   "h2 database",
+   8
+  ],
+  "HSQLDB": [
+   "hsqldb",
+   4
+  ],
+  "Hypertable": [
+   "hypertable",
+   7
+  ],
+  "IBM Db2": [
+   "ibm db2",
+   12
+  ],
+  "IBM Lotus Approach": [
+   "lotus approach",
+   1
+  ],
+  "IBM Netezza": [
+   "netezza",
+   1
+  ],
+  "IBM SQL/DS": [
+   "sql/ds",
+   2
+  ],
+  "IBM System R": [
+   "ibm system r",
+   2
+  ],
+  "IDMS": [
+   "idms",
+   5
+  ],
+  "IMS": [
+   "ibm ims",
+   5
+  ],
+  "InfiniDB": [
+   "infinidb",
+   1
+  ],
+  "InfinityDB": [
+   "infinitydb",
+   1
+  ],
+  "InfluxDB": [
+   "influxdb",
+   124
+  ],
+  "Infobright": [
+   "infobright",
+   1
+  ],
+  "Informix": [
+   "informix",
+   36
+  ],
+  "InterBase": [
+   "interbase",
+   12
+  ],
+  "InterSystems Caché": [
+   "intersystems caché",
+   4
+  ],
+  "LMDB": [
+   "lmdb",
+   98
+  ],
+  "LevelDB": [
+   "leveldb",
+   53
+  ],
+  "LibreOffice Base": [
+   "libreoffice base",
+   9
+  ],
+  "MariaDB": [
+   "mariadb",
+   500
+  ],
+  "MarkLogic Server": [
+   "marklogic",
+   5
+  ],
+  "Microsoft Access": [
+   "ms access",
+   142
+  ],
+  "Microsoft SQL Server": [
+   "sql server",
+   780
+  ],
+  "Microsoft Visual FoxPro": [
+   "foxpro",
+   141
+  ],
+  "Milvus": [
+   "milvus",
+   75
+  ],
+  "Mimer SQL": [
+   "mimer sql",
+   3
+  ],
+  "MonetDB": [
+   "monetdb",
+   1
+  ],
+  "MongoDB": [
+   "mongodb",
+   1877
+  ],
+  "Multics Relational Data Store": [
+   "multics relational data store",
+   1
+  ],
+  "MySQL": [
+   "mysql",
+   2664
+  ],
+  "MySQL Cluster": [
+   "mysql cluster",
+   18
+  ],
+  "Neo4j": [
+   "neo4j",
+   294
+  ],
+  "NonStop SQL": [
+   "nonstop sql",
+   1
+  ],
+  "OceanBase": [
+   "oceanbase",
+   10
+  ],
+  "Ocient": [
+   "ocient",
+   6
+  ],
+  "OpenEdge Database": [
+   "openedge",
+   5
+  ],
+  "OpenLink Virtuoso": [
+   "openlink virtuoso",
+   1
+  ],
+  "OpenSearch": [
+   "opensearch",
+   245
+  ],
+  "Oracle Database": [
+   "oracle database",
+   108
+  ],
+  "Oracle NoSQL Database": [
+   "oracle nosql",
+   3
+  ],
+  "Oracle Rdb": [
+   "oracle rdb",
+   1
+  ],
+  "OrientDB": [
+   "orientdb",
+   12
+  ],
+  "Percona Server for MySQL": [
+   "percona server",
+   7
+  ],
+  "PointBase": [
+   "pointbase",
+   1
+  ],
+  "PostgreSQL": [
+   "postgres",
+   6649
+  ],
+  "Prevayler": [
+   "prevayler",
+   2
+  ],
+  "Progress OpenEdge": [
+   "openedge",
+   5
+  ],
+  "Rasdaman": [
+   "rasdaman",
+   1
+  ],
+  "RavenDB": [
+   "ravendb",
+   13
+  ],
+  "Redis": [
+   "redis",
+   3693
+  ],
+  "RethinkDB": [
+   "rethinkdb",
+   28
+  ],
+  "Riak": [
+   "riak",
+   35
+  ],
+  "RisingWave": [
+   "risingwave",
+   33
+  ],
+  "RocksDB": [
+   "rocksdb",
+   188
+  ],
+  "SAP HANA": [
+   "sap hana",
+   25
+  ],
+  "SQL Anywhere": [
+   "sql anywhere",
+   7
+  ],
+  "SQL Server Compact": [
+   "sql server compact",
+   1
+  ],
+  "SQLBase": [
+   "sqlbase",
+   1
+  ],
+  "SQLite": [
+   "sqlite",
+   5814
+  ],
+  "SQream DB": [
+   "sqream",
+   2
+  ],
+  "SciDB": [
+   "scidb",
+   7
+  ],
+  "ScyllaDB": [
+   "scylladb",
+   111
+  ],
+  "SingleStore": [
+   "singlestore",
+   23
+  ],
+  "StarRocks": [
+   "starrocks",
+   37
+  ],
+  "Starcounter": [
+   "starcounter",
+   1
+  ],
+  "Sybase": [
+   "sybase",
+   71
+  ],
+  "TDengine": [
+   "tdengine",
+   4
+  ],
+  "Tarantool": [
+   "tarantool",
+   5
+  ],
+  "Teradata": [
+   "teradata",
+   21
+  ],
+  "TerminusDB": [
+   "terminusdb",
+   6
+  ],
+  "TiDB": [
+   "tidb",
+   91
+  ],
+  "TimescaleDB": [
+   "timescaledb",
+   123
+  ],
+  "Tkrzw": [
+   "tkrzw",
+   2
+  ],
+  "Transbase": [
+   "transbase",
+   1
+  ],
+  "Valkey": [
+   "valkey",
+   398
+  ],
+  "Vertica": [
+   "vertica",
+   15
+  ],
+  "Visual FoxPro": [
+   "foxpro",
+   141
+  ],
+  "Voldemort": [
+   "project voldemort",
+   1
+  ],
+  "VoltDB": [
+   "voltdb",
+   5
+  ],
+  "WebScaleSQL": [
+   "webscalesql",
+   2
+  ],
+  "YugabyteDB": [
+   "yugabytedb",
+   31
+  ],
+  "Zope Object Database": [
+   "zodb",
+   8
+  ],
+  "dBase": [
+   "dbase",
+   151
+  ],
+  "eXist": [
+   "exist-db",
+   3
+  ],
+  "etcd": [
+   "etcd",
+   234
+  ],
+  "mSQL": [
+   "msql",
+   8
+  ],
+  "solidDB": [
+   "soliddb",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

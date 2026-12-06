@@ -1,0 +1,115 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "CAP_BPF": [
+   "cap_bpf",
+   11
+  ],
+  "CAP_CHECKPOINT_RESTORE": [
+   "cap_checkpoint_restore",
+   1
+  ],
+  "CAP_CHOWN": [
+   "cap_chown",
+   3
+  ],
+  "CAP_DAC_OVERRIDE": [
+   "cap_dac_override",
+   2
+  ],
+  "CAP_FOWNER": [
+   "cap_fowner",
+   3
+  ],
+  "CAP_FSETID": [
+   "cap_fsetid",
+   2
+  ],
+  "CAP_IPC_LOCK": [
+   "cap_ipc_lock",
+   2
+  ],
+  "CAP_IPC_OWNER": [
+   "cap_ipc_owner",
+   2
+  ],
+  "CAP_LINUX_IMMUTABLE": [
+   "cap_linux_immutable",
+   2
+  ],
+  "CAP_MKNOD": [
+   "cap_mknod",
+   3
+  ],
+  "CAP_PERFMON": [
+   "cap_perfmon",
+   3
+  ],
+  "CAP_SETFCAP": [
+   "cap_setfcap",
+   2
+  ],
+  "CAP_SETGID": [
+   "cap_setgid",
+   3
+  ],
+  "CAP_SETPCAP": [
+   "cap_setpcap",
+   3
+  ],
+  "CAP_SETUID": [
+   "cap_setuid",
+   4
+  ],
+  "CAP_SYSLOG": [
+   "cap_syslog",
+   1
+  ],
+  "CAP_SYS_ADMIN": [
+   "cap_sys_admin",
+   23
+  ],
+  "CAP_SYS_BOOT": [
+   "cap_sys_boot",
+   2
+  ],
+  "CAP_SYS_CHROOT": [
+   "cap_sys_chroot",
+   2
+  ],
+  "CAP_SYS_MODULE": [
+   "cap_sys_module",
+   5
+  ],
+  "CAP_SYS_NICE": [
+   "cap_sys_nice",
+   3
+  ],
+  "CAP_SYS_PACCT": [
+   "cap_sys_pacct",
+   2
+  ],
+  "CAP_SYS_PTRACE": [
+   "cap_sys_ptrace",
+   9
+  ],
+  "CAP_SYS_RAWIO": [
+   "cap_sys_rawio",
+   2
+  ],
+  "CAP_SYS_RESOURCE": [
+   "cap_sys_resource",
+   4
+  ],
+  "CAP_SYS_TIME": [
+   "cap_sys_time",
+   2
+  ],
+  "CAP_SYS_TTY_CONFIG": [
+   "cap_sys_tty_config",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

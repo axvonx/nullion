@@ -12,7 +12,7 @@
 
 - **Drone** (Null pointer exception today) — hn "drone + pipeline": 35 in the two years to 2024-12, 71 since (55 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Forgejo Actions** (Race condition today) — hn "forgejo actions": 7 in the two years to 2024-12, 58 since (40 of them in the last 12 months), by 6 people before and 49 since in 45 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
-- **Woodpecker CI** (Heisenbug today) — hn "woodpecker ci": 27 in the two years to 2024-12, 61 since (42 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Woodpecker CI** (Race condition today) — hn "woodpecker ci": 27 in the two years to 2024-12, 61 since (42 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

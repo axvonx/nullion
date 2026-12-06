@@ -59,12 +59,14 @@ id: language-feature · domain: languages-tools · status: approved
 - static polymorphism (auto)
 - delimited continuations (auto)
 - multiple dispatch (auto)
+- algebraic effects (auto)
+
+## Race condition
+- derive macro | custom derive (auto)
 
 ## Heisenbug
-- derive macro | custom derive (auto)
 - attribute macro (auto)
 - concept-based polymorphism (auto)
-- algebraic effects (auto)
 - generator-based coroutine | generator coroutine (auto)
 
 ## Bit Flip

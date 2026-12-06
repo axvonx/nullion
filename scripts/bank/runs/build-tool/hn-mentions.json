@@ -1,0 +1,183 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Ant": [
+   "apache ant",
+   9
+  ],
+  "Autoconf": [
+   "autoconf",
+   121
+  ],
+  "Automake": [
+   "automake",
+   56
+  ],
+  "Buck2": [
+   "buck2",
+   62
+  ],
+  "BuildStream": [
+   "buildstream",
+   6
+  ],
+  "CMake": [
+   "cmake",
+   808
+  ],
+  "Cabal": [
+   "cabal-install",
+   3
+  ],
+  "Cargo": [
+   "rust cargo",
+   93
+  ],
+  "EasyBuild": [
+   "easybuild",
+   6
+  ],
+  "GYP": [
+   "generate your projects",
+   1
+  ],
+  "Gradle": [
+   "gradle",
+   450
+  ],
+  "Gulp": [
+   "gulp.js",
+   2
+  ],
+  "Imake": [
+   "imake",
+   4
+  ],
+  "Just": [
+   "justfile",
+   57
+  ],
+  "Kbuild": [
+   "kbuild",
+   14
+  ],
+  "Leiningen": [
+   "leiningen",
+   25
+  ],
+  "Libtool": [
+   "libtool",
+   8
+  ],
+  "MSBuild": [
+   "msbuild",
+   67
+  ],
+  "Mage": [
+   "magefile",
+   3
+  ],
+  "Maven": [
+   "apache maven",
+   5
+  ],
+  "Meson": [
+   "mesonbuild",
+   6
+  ],
+  "NMAKE": [
+   "nmake",
+   14
+  ],
+  "Ninja": [
+   "ninja-build",
+   15
+  ],
+  "Nx": [
+   "nx.dev",
+   9
+  ],
+  "OMake": [
+   "omake",
+   2
+  ],
+  "Pants": [
+   "pantsbuild",
+   7
+  ],
+  "Premake": [
+   "premake5",
+   3
+  ],
+  "Rake": [
+   "rakefile",
+   1
+  ],
+  "Rebar3": [
+   "rebar3",
+   10
+  ],
+  "Rolldown": [
+   "rolldown",
+   81
+  ],
+  "SCons": [
+   "scons",
+   20
+  ],
+  "Stack": [
+   "haskell stack",
+   2
+  ],
+  "Turborepo": [
+   "turborepo",
+   50
+  ],
+  "bmake": [
+   "bsd make",
+   13
+  ],
+  "cargo-make": [
+   "cargo-make",
+   3
+  ],
+  "esbuild": [
+   "esbuild",
+   224
+  ],
+  "make": [
+   "gnu make",
+   98
+  ],
+  "node-gyp": [
+   "node-gyp",
+   16
+  ],
+  "pdpmake": [
+   "pdpmake",
+   1
+  ],
+  "qmake": [
+   "qmake",
+   8
+  ],
+  "sbt": [
+   "scala build tool",
+   2
+  ],
+  "webpack": [
+   "webpack",
+   390
+  ],
+  "xcodebuild": [
+   "xcodebuild",
+   46
+  ],
+  "xmake": [
+   "xmake",
+   28
+  ]
+ },
+ "since": "2024-12-01"
+}

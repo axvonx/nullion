@@ -1,0 +1,991 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ADCX": [
+   "adcx",
+   3
+  ],
+  "ADDPD": [
+   "vaddpd",
+   2
+  ],
+  "ADDPS": [
+   "vaddps",
+   4
+  ],
+  "ADDSD": [
+   "vaddsd",
+   2
+  ],
+  "ADOX": [
+   "adox",
+   7
+  ],
+  "AESENC": [
+   "aesenc",
+   3
+  ],
+  "AND": [
+   "and instruction",
+   215
+  ],
+  "ANDPD": [
+   "vandpd",
+   2
+  ],
+  "ARPL": [
+   "arpl",
+   5
+  ],
+  "BEXTR": [
+   "bextr",
+   3
+  ],
+  "BLENDVPD": [
+   "vblendvpd",
+   1
+  ],
+  "BLENDVPS": [
+   "vblendvps",
+   1
+  ],
+  "BNDCU": [
+   "bndcu",
+   1
+  ],
+  "BNDLDX": [
+   "bndldx",
+   1
+  ],
+  "BNDMK": [
+   "bndmk",
+   1
+  ],
+  "BNDSTX": [
+   "bndstx",
+   1
+  ],
+  "BSWAP": [
+   "bswap",
+   7
+  ],
+  "BT": [
+   "bt instruction",
+   2
+  ],
+  "BZHI": [
+   "bzhi",
+   6
+  ],
+  "CALL": [
+   "callq",
+   1
+  ],
+  "CLFLUSH": [
+   "clflush",
+   7
+  ],
+  "CLFLUSHOPT": [
+   "clflushopt",
+   3
+  ],
+  "CLTS": [
+   "clts",
+   5
+  ],
+  "CLUI": [
+   "clui",
+   4
+  ],
+  "CLWB": [
+   "clwb",
+   1
+  ],
+  "CMOVcc": [
+   "cmov",
+   57
+  ],
+  "CMPS": [
+   "cmpsb",
+   4
+  ],
+  "CMPXCHG": [
+   "cmpxchg",
+   20
+  ],
+  "CMPXCHG8B": [
+   "cmpxchg8b",
+   29
+  ],
+  "CPUID": [
+   "cpuid",
+   90
+  ],
+  "CVTSI2SD": [
+   "vcvtsi2sd",
+   1
+  ],
+  "CVTTSS2SI": [
+   "cvttss2si",
+   2
+  ],
+  "DIVSD": [
+   "divsd",
+   3
+  ],
+  "DIVSS": [
+   "vdivss",
+   1
+  ],
+  "DPPS": [
+   "dpps",
+   5
+  ],
+  "EMMS": [
+   "emms",
+   7
+  ],
+  "ENCLV": [
+   "enclv",
+   1
+  ],
+  "ENDBR32": [
+   "endbr32",
+   1
+  ],
+  "ENDBR64": [
+   "endbr64",
+   3
+  ],
+  "FADD": [
+   "fadd",
+   19
+  ],
+  "FCOM": [
+   "fcom",
+   6
+  ],
+  "FCOS": [
+   "fcos",
+   4
+  ],
+  "FDISI": [
+   "fndisi",
+   1
+  ],
+  "FDIV": [
+   "fdiv",
+   74
+  ],
+  "FENI": [
+   "fneni",
+   1
+  ],
+  "FICOM": [
+   "ficom",
+   1
+  ],
+  "FILD": [
+   "fild",
+   2
+  ],
+  "FINIT": [
+   "finit",
+   6
+  ],
+  "FISTTP": [
+   "fisttp",
+   1
+  ],
+  "FLD1": [
+   "fldz",
+   2
+  ],
+  "FMUL": [
+   "fmul",
+   9
+  ],
+  "FNDISI": [
+   "fndisi",
+   1
+  ],
+  "FNENI": [
+   "fneni",
+   1
+  ],
+  "FNOP": [
+   "fnop",
+   3
+  ],
+  "FPATAN": [
+   "fpatan",
+   1
+  ],
+  "FPTAN": [
+   "fptan",
+   1
+  ],
+  "FSETPM": [
+   "fsetpm",
+   1
+  ],
+  "FSIN": [
+   "fsin",
+   3
+  ],
+  "FSINCOS": [
+   "fsincos",
+   1
+  ],
+  "FSQRT": [
+   "fsqrt",
+   4
+  ],
+  "FST": [
+   "fstp",
+   3
+  ],
+  "FSTSW": [
+   "fstsw",
+   2
+  ],
+  "FSUB": [
+   "fsub",
+   3
+  ],
+  "FSUBR": [
+   "fsubr",
+   1
+  ],
+  "FXCH": [
+   "fxch",
+   4
+  ],
+  "FXRSTOR": [
+   "fxrstor64",
+   1
+  ],
+  "FXSAVE": [
+   "fxsave",
+   1
+  ],
+  "GETSEC": [
+   "getsec",
+   1
+  ],
+  "GF2P8AFFINEINVQB": [
+   "gf2p8affineinvqb",
+   3
+  ],
+  "GF2P8AFFINEQB": [
+   "gf2p8affineqb",
+   7
+  ],
+  "GF2P8MULB": [
+   "gf2p8mulb",
+   1
+  ],
+  "HADDPS": [
+   "haddps",
+   1
+  ],
+  "IDIV": [
+   "idiv",
+   13
+  ],
+  "IMUL": [
+   "imul",
+   18
+  ],
+  "INS": [
+   "insw",
+   1
+  ],
+  "INT n": [
+   "int3",
+   21
+  ],
+  "INT03": [
+   "int03",
+   1
+  ],
+  "INVD": [
+   "invd",
+   3
+  ],
+  "INVLPG": [
+   "invlpg",
+   6
+  ],
+  "INVPCID": [
+   "invpcid",
+   1
+  ],
+  "IRET": [
+   "iretq",
+   2
+  ],
+  "KMOVW": [
+   "kmovq",
+   1
+  ],
+  "KORW": [
+   "korb",
+   4
+  ],
+  "LAHF": [
+   "lahf",
+   5
+  ],
+  "LDMXCSR": [
+   "ldmxcsr",
+   1
+  ],
+  "LEA": [
+   "load effective address",
+   3
+  ],
+  "LFENCE": [
+   "lfence",
+   10
+  ],
+  "LGDT": [
+   "lidt",
+   2
+  ],
+  "LMSW": [
+   "lmsw",
+   2
+  ],
+  "LOCK": [
+   "lock prefix",
+   9
+  ],
+  "LODS": [
+   "lodsb",
+   7
+  ],
+  "LZCNT": [
+   "lzcnt",
+   19
+  ],
+  "MAXSS": [
+   "maxss",
+   1
+  ],
+  "MFENCE": [
+   "mfence",
+   4
+  ],
+  "MINPD": [
+   "vminpd",
+   1
+  ],
+  "MINPS": [
+   "vminps",
+   1
+  ],
+  "MOVAPS": [
+   "vmovaps",
+   1
+  ],
+  "MOVBE": [
+   "movbe",
+   4
+  ],
+  "MOVD": [
+   "movd",
+   3
+  ],
+  "MOVDQA": [
+   "vmovdqa",
+   3
+  ],
+  "MOVDQU": [
+   "vmovdqu",
+   4
+  ],
+  "MOVLPD": [
+   "movlpd",
+   1
+  ],
+  "MOVMSKPD": [
+   "vmovmskpd",
+   1
+  ],
+  "MOVNTDQ": [
+   "vmovntdq",
+   2
+  ],
+  "MOVNTI": [
+   "movnti",
+   1
+  ],
+  "MOVNTPD": [
+   "movntpd",
+   1
+  ],
+  "MOVNTPS": [
+   "movntps",
+   1
+  ],
+  "MOVNTQ": [
+   "movntq",
+   2
+  ],
+  "MOVS": [
+   "movsb",
+   17
+  ],
+  "MOVSS": [
+   "vmovss",
+   1
+  ],
+  "MOVSX": [
+   "movsxd",
+   1
+  ],
+  "MOVUPS": [
+   "vmovups",
+   4
+  ],
+  "MOVZX": [
+   "movzx",
+   7
+  ],
+  "MPSADBW": [
+   "mpsadbw",
+   1
+  ],
+  "MULPS": [
+   "vmulps",
+   4
+  ],
+  "MULSS": [
+   "mulss",
+   1
+  ],
+  "MWAIT": [
+   "mwait",
+   4
+  ],
+  "OR": [
+   "or instruction",
+   62
+  ],
+  "ORPD": [
+   "vorpd",
+   1
+  ],
+  "ORPS": [
+   "vorps",
+   3
+  ],
+  "PABSB": [
+   "pabsw",
+   1
+  ],
+  "PADDB": [
+   "paddw",
+   1
+  ],
+  "PADDSB": [
+   "paddsw",
+   1
+  ],
+  "PADDUSB": [
+   "paddusb",
+   2
+  ],
+  "PALIGNR": [
+   "vpalignr",
+   1
+  ],
+  "PANDN": [
+   "vpandn",
+   1
+  ],
+  "PAUSE": [
+   "pause instruction",
+   6
+  ],
+  "PBLENDVB": [
+   "vpblendvb",
+   1
+  ],
+  "PCLMULQDQ": [
+   "pclmulqdq",
+   9
+  ],
+  "PCMPEQB": [
+   "pcmpeqd",
+   1
+  ],
+  "PCMPEQQ": [
+   "vpcmpeqq",
+   1
+  ],
+  "PCMPESTRI": [
+   "pcmpestri",
+   2
+  ],
+  "PCMPESTRM": [
+   "pcmpestrm",
+   1
+  ],
+  "PCOMMIT": [
+   "pcommit",
+   1
+  ],
+  "PHADDSW": [
+   "phaddsw",
+   1
+  ],
+  "PHMINPOSUW": [
+   "phminposuw",
+   1
+  ],
+  "PHSUBSW": [
+   "phsubsw",
+   1
+  ],
+  "PMADDUBSW": [
+   "vpmaddubsw",
+   2
+  ],
+  "PMADDWD": [
+   "pmaddwd",
+   1
+  ],
+  "PMOVMSKB": [
+   "pmovmskb",
+   6
+  ],
+  "PMULHRSW": [
+   "pmulhrsw",
+   1
+  ],
+  "PMULHW": [
+   "pmulhw",
+   1
+  ],
+  "POPCNT": [
+   "popcount",
+   64
+  ],
+  "POPF": [
+   "popf",
+   1
+  ],
+  "POR": [
+   "vpor",
+   2
+  ],
+  "PREFETCHW": [
+   "prefetchw",
+   2
+  ],
+  "PSADBW": [
+   "psadbw",
+   3
+  ],
+  "PSHUFB": [
+   "pshufb",
+   13
+  ],
+  "PSUBB": [
+   "psubd",
+   3
+  ],
+  "PSUBQ": [
+   "psubq",
+   1
+  ],
+  "PTWRITE": [
+   "ptwrite",
+   3
+  ],
+  "PUSHA": [
+   "pusha",
+   5
+  ],
+  "PXOR": [
+   "pxor",
+   2
+  ],
+  "RCPPS": [
+   "vrcpps",
+   1
+  ],
+  "RCPSS": [
+   "rcpss",
+   1
+  ],
+  "RDFSBASE": [
+   "rdfsbase",
+   2
+  ],
+  "RDMSR": [
+   "rdmsr",
+   4
+  ],
+  "RDPID": [
+   "rdpid",
+   1
+  ],
+  "RDPMC": [
+   "rdpmc",
+   2
+  ],
+  "RDRAND": [
+   "rdrand",
+   67
+  ],
+  "RDSEED": [
+   "rdseed",
+   21
+  ],
+  "RDTSC": [
+   "rdtsc",
+   49
+  ],
+  "RDTSCP": [
+   "rdtscp",
+   10
+  ],
+  "REP": [
+   "rep movsb",
+   15
+  ],
+  "RORX": [
+   "rorx",
+   1
+  ],
+  "ROUNDSD": [
+   "roundsd",
+   1
+  ],
+  "RSQRTPS": [
+   "rsqrtps",
+   2
+  ],
+  "RSQRTSS": [
+   "rsqrtss",
+   1
+  ],
+  "SAHF": [
+   "sahf",
+   4
+  ],
+  "SARX": [
+   "shlx",
+   16
+  ],
+  "SCAS": [
+   "scasb",
+   4
+  ],
+  "SENTER": [
+   "getsec[senter]",
+   1
+  ],
+  "SETcc": [
+   "setz",
+   4
+  ],
+  "SFENCE": [
+   "sfence",
+   4
+  ],
+  "SGDT": [
+   "sgdt",
+   2
+  ],
+  "SHUFPD": [
+   "vshufpd",
+   1
+  ],
+  "SIDT": [
+   "sidt",
+   1
+  ],
+  "SQRTPS": [
+   "vsqrtps",
+   1
+  ],
+  "SQRTSD": [
+   "sqrtsd",
+   1
+  ],
+  "SQRTSS": [
+   "sqrtss",
+   1
+  ],
+  "STOS": [
+   "stosb",
+   6
+  ],
+  "STUI": [
+   "stui",
+   1
+  ],
+  "SUBPD": [
+   "vsubpd",
+   1
+  ],
+  "SYSCALL": [
+   "syscall instruction",
+   25
+  ],
+  "SYSENTER": [
+   "sysenter",
+   9
+  ],
+  "SYSEXIT": [
+   "sysexit",
+   4
+  ],
+  "SYSRET": [
+   "sysret",
+   3
+  ],
+  "TPAUSE": [
+   "tpause",
+   1
+  ],
+  "TZCNT": [
+   "tzcnt",
+   6
+  ],
+  "UMONITOR": [
+   "umonitor",
+   1
+  ],
+  "UMWAIT": [
+   "umwait",
+   2
+  ],
+  "VBMACXOR16X16X16": [
+   "vbmacxor16x16x16",
+   1
+  ],
+  "VBROADCAST": [
+   "vbroadcastss",
+   1
+  ],
+  "VDPBF16PS": [
+   "vdpbf16ps",
+   1
+  ],
+  "VEXTRACTF128": [
+   "vextractf128",
+   1
+  ],
+  "VFIXUPIMMSD": [
+   "vfixupimmsd",
+   1
+  ],
+  "VFMADD132PD": [
+   "vfmadd132pd",
+   1
+  ],
+  "VFMADD132PH": [
+   "vfmadd213ph",
+   1
+  ],
+  "VFMADD132PS": [
+   "vfmadd132ps",
+   2
+  ],
+  "VFMADD132SS": [
+   "vfmadd213ss",
+   1
+  ],
+  "VFMADDRND231PD": [
+   "vfmaddrnd231pd",
+   2
+  ],
+  "VFMSUB132PS": [
+   "vfmsub231ps",
+   1
+  ],
+  "VFMSUBADD132PS": [
+   "vfmsubadd213ps",
+   1
+  ],
+  "VINSERTF128": [
+   "vinsertf128",
+   1
+  ],
+  "VMFUNC": [
+   "vmfunc",
+   19
+  ],
+  "VMLAUNCH": [
+   "vmlaunch",
+   1
+  ],
+  "VMREAD": [
+   "vmread",
+   1
+  ],
+  "VMWRITE": [
+   "vmwrite",
+   1
+  ],
+  "VMXOFF": [
+   "vmxoff",
+   1
+  ],
+  "VMXON": [
+   "vmxon",
+   1
+  ],
+  "VP2INTERSECTD": [
+   "vp2intersectq",
+   2
+  ],
+  "VPBROADCASTB": [
+   "vpbroadcastq",
+   1
+  ],
+  "VPCOMPRESSB": [
+   "vpcompressb",
+   2
+  ],
+  "VPCONFLICTD": [
+   "vpconflictd",
+   1
+  ],
+  "VPDPBUSD": [
+   "vpdpbusd",
+   1
+  ],
+  "VPERMB": [
+   "vpermb",
+   1
+  ],
+  "VPERMD": [
+   "vpermd",
+   1
+  ],
+  "VPERMI2B": [
+   "vpermi2b",
+   1
+  ],
+  "VPERMILPD": [
+   "vpermilpd",
+   1
+  ],
+  "VPERMQ": [
+   "vpermq",
+   2
+  ],
+  "VPEXPANDB": [
+   "vpexpandb",
+   1
+  ],
+  "VPGATHERDD": [
+   "vpgatherdd",
+   1
+  ],
+  "VPMADD52HUQ": [
+   "vpmadd52huq",
+   1
+  ],
+  "VPMOVB2M": [
+   "vpmovb2m",
+   1
+  ],
+  "VPTERNLOGD": [
+   "vpternlogd",
+   4
+  ],
+  "VRCP14SS": [
+   "vrcp14ss",
+   1
+  ],
+  "VRCPPH": [
+   "vrcpph",
+   1
+  ],
+  "VSUBPH": [
+   "vsubph",
+   1
+  ],
+  "VZEROALL": [
+   "vzeroall",
+   1
+  ],
+  "VZEROUPPER": [
+   "vzeroupper",
+   3
+  ],
+  "WAIT": [
+   "fwait",
+   2
+  ],
+  "WBINVD": [
+   "wbinvd",
+   1
+  ],
+  "WRMSR": [
+   "wrmsr",
+   3
+  ],
+  "XACQUIRE": [
+   "xrelease",
+   1
+  ],
+  "XADD": [
+   "xadd",
+   8
+  ],
+  "XBEGIN": [
+   "xbegin",
+   1
+  ],
+  "XCHG": [
+   "xchg",
+   26
+  ],
+  "XLAT": [
+   "xlatb",
+   2
+  ],
+  "XORPD": [
+   "xorpd",
+   1
+  ],
+  "XORPS": [
+   "xorps",
+   2
+  ],
+  "XRSTOR": [
+   "xrstor",
+   1
+  ],
+  "XRSTORS": [
+   "xrstors",
+   1
+  ],
+  "XSAVE": [
+   "xsave",
+   5
+  ],
+  "XSAVEC": [
+   "xsavec",
+   2
+  ],
+  "XSAVEOPT": [
+   "xsaveopt",
+   3
+  ],
+  "XSAVES": [
+   "xsaves",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -1,0 +1,42 @@
+{
+ "userfaultfd": {
+  "title": "userfaultfd",
+  "verdict": "own",
+  "about": "Linux syscall for userspace page fault handling"
+ },
+ "madvise1": {
+  "title": "madvise",
+  "verdict": "own",
+  "about": "madvise syscall for memory usage hints"
+ },
+ "eventfd": {
+  "title": "eventfd",
+  "verdict": "own",
+  "about": "Linux eventfd event notification file descriptor syscall"
+ },
+ "fdatasync": {
+  "title": "fdatasync",
+  "verdict": "own",
+  "about": "fdatasync syscall flushing file data to disk"
+ },
+ "mlock": {
+  "title": "mlock",
+  "verdict": "own",
+  "about": "mlock syscall locking memory pages in RAM"
+ },
+ "signalfd": {
+  "title": "signalfd",
+  "verdict": "own",
+  "about": "Linux signalfd syscall for signals via file descriptors"
+ },
+ "swapon": {
+  "title": "swapon",
+  "verdict": "own",
+  "about": "swapon command/syscall enabling swap space"
+ },
+ "rseq": {
+  "title": "rseq",
+  "verdict": "own",
+  "about": "Linux restartable sequences syscall and kernel feature"
+ }
+}

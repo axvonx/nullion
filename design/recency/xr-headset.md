@@ -13,7 +13,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **Bigscreen Beyond** (Heisenbug today) — wiki Bigscreen_Beyond: no recorded readers in 2024-11 under this or a former title, 424 a month now (Hacker News does not agree)
+- **Bigscreen Beyond** (Race condition today) — wiki Bigscreen_Beyond: no recorded readers in 2024-11 under this or a former title, 424 a month now (Hacker News does not agree)
 - **Samsung Galaxy Glasses** (Heisenbug today) — wiki Samsung_Galaxy_Glasses: no recorded readers in 2024-11 under this or a former title, 924 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (9)

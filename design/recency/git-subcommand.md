@@ -11,13 +11,13 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (11)
 
-- **commit-tree** (Heisenbug today) — hn "commit-tree": 20 in the two years to 2024-12, 43 since (22 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **commit-tree** (Race condition today) — hn "commit-tree": 20 in the two years to 2024-12, 43 since (22 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **credential** (Heisenbug today) — hn "credential + git": 139 in the two years to 2024-12, 413 since (337 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **credential-store** (Heisenbug today) — hn "credential-store": 11 in the two years to 2024-12, 27 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **credential-store** (Race condition today) — hn "credential-store": 11 in the two years to 2024-12, 27 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **diagnose** (Heisenbug today) — hn "diagnose + git": 42 in the two years to 2024-12, 134 since (93 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **diff-files** (Heisenbug today) — hn "diff-files": 11 in the two years to 2024-12, 25 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **diff-files** (Race condition today) — hn "diff-files": 11 in the two years to 2024-12, 25 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **difftool** (Memory leak today) — hn "difftool + git": 11 in the two years to 2024-12, 25 since (20 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **hook** (Heisenbug today) — hn "git hook": 49 in the two years to 2024-12, 98 since (60 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **hook** (Race condition today) — hn "git hook": 49 in the two years to 2024-12, 98 since (60 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **ls-files** (Memory leak today) — hn "ls-files": 25 in the two years to 2024-12, 52 since (28 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **notes** (Memory leak today) — hn "git notes": 35 in the two years to 2024-12, 110 since (63 of them in the last 12 months), by 31 people before and 85 since in 66 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **replay** (Heisenbug today) — hn "replay + git": 188 in the two years to 2024-12, 507 since (381 of them in the last 12 months) (a context query, and Wikipedia does not agree)

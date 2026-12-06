@@ -51,6 +51,7 @@ id: bug · domain: languages-tools · status: approved
 - Stale pointer bug (auto)
 - Y2K | y2k bug | millennium bug | Year 2000 problem (auto)
 - wild pointer (auto)
+- Server-side request forgery | SSRF | XSPA (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -61,7 +62,8 @@ id: bug · domain: languages-tools · status: approved
 - Double-checked locking (auto)
 - Mass assignment | AutoBinding (auto)
 - Scunthorpe problem (auto)
-- Server-side request forgery | SSRF | XSPA (auto)
+- Insecure direct object reference | IDOR (auto)
+- bit flip | cosmic ray | cosmic ray bit flip (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -76,7 +78,15 @@ id: bug · domain: languages-tools · status: approved
 - Log forging (auto)
 - Confused deputy (auto)
 - GPS week number rollover (auto)
-- Insecure direct object reference | IDOR (auto)
+- Out-of-bounds read | OOB read (auto)
+- Prototype pollution (auto)
+- ReDoS | catastrophic backtracking | inefficient regular expression complexity (auto)
+- Information disclosure | information leak (auto)
+- Resource exhaustion | uncontrolled resource consumption (auto)
+- Dependency confusion (auto)
+- Algorithm downgrade (auto)
+- Type confusion | object type confusion (auto)
+- silent data corruption (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -85,14 +95,9 @@ id: bug · domain: languages-tools · status: approved
 - false sharing
 - torn write | torn read
 - Loch Ness monster bug (auto)
-- Out-of-bounds read | OOB read (auto)
-- Prototype pollution (auto)
-- ReDoS | catastrophic backtracking | inefficient regular expression complexity (auto)
 - Improper null termination (auto)
 - Numeric truncation error (auto)
-- Information disclosure | information leak (auto)
 - Unchecked return value (auto)
-- Resource exhaustion | uncontrolled resource consumption (auto)
 - Tabnabbing (auto)
 - HTTP request splitting | HTTP response splitting (auto)
 - Write-what-where condition | write-what-where (auto)
@@ -105,15 +110,12 @@ id: bug · domain: languages-tools · status: approved
 - Zip Slip (auto)
 - Signal handler race condition (auto)
 - DLL preloading | binary planting (auto)
-- Dependency confusion (auto)
 - HTTP request smuggling | HTTP response smuggling | HTTP smuggling (auto)
 - Reflection injection | unsafe reflection (auto)
 - HQL injection (auto)
 - XPath injection (auto)
 - XQuery injection (auto)
-- Algorithm downgrade (auto)
 - Mismatched memory management routines (auto)
-- Type confusion | object type confusion (auto)
 - Argument injection (auto)
 - LDAP injection (auto)
 - XML injection (auto)
@@ -130,9 +132,7 @@ id: bug · domain: languages-tools · status: approved
 - Fragile binary interface problem (auto)
 - Sorcerer's Apprentice syndrome (auto)
 - Japanese calendar era bug (auto)
-- bit flip | cosmic ray | cosmic ray bit flip (auto)
 - catastrophic cancellation (auto)
-- silent data corruption (auto)
 
 ## Bit Flip
 - moth | the moth

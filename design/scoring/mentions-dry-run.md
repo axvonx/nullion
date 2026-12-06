@@ -1,6 +1,7 @@
 # Hacker News mentions as a fourth kind of evidence: dry run (2026-12-05)
 
-Nothing here is applied. The question was whether mention counts from the local copy of Hacker News
+Applied the same day (owner): 595 of the 691 lines below moved, the rest rest on one of the 96 phrases the judge
+rejected (`design/links/not-own-phrases.md`). The lists below are the dry run as it was. The question was whether mention counts from the local copy of Hacker News
 (`scripts/bank/hn-archive.py`) could stand in as evidence where an answer has no Wikipedia article of its own.
 
 ## What was measured

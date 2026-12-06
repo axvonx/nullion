@@ -33,6 +33,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Boyer–Moore majority vote algorithm | Boyer-Moore voting algorithm (auto)
 - Faust (auto)
 - IBM InfoSphere Streams | InfoSphere Streams | IBM Streams (auto)
+- Differential Dataflow (auto)
+- RisingWave (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
@@ -65,8 +67,6 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Misra–Gries heavy hitters algorithm | Misra–Gries summary (auto)
 - Materialize (auto)
 - Amazon Managed Service for Apache Flink | Kinesis Data Analytics | Amazon Kinesis Data Analytics | KDA (auto)
-- Differential Dataflow (auto)
-- RisingWave (auto)
 - S4 | Simple Scalable Streaming System (auto)
 - Discretized Streams | D-Streams (auto)
 - Apache Flink Stateful Functions | StateFun | Stateful Functions (auto)

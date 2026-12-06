@@ -1,0 +1,275 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "1 GB pages": [
+   "1gb pages",
+   5
+  ],
+  "3DNow!": [
+   "3dnow!",
+   20
+  ],
+  "ADX": [
+   "adcx",
+   3
+  ],
+  "AES-NI": [
+   "aes-ni",
+   42
+  ],
+  "AMX": [
+   "intel amx",
+   7
+  ],
+  "AVX": [
+   "advanced vector extensions",
+   4
+  ],
+  "AVX-512": [
+   "avx-512",
+   270
+  ],
+  "AVX2": [
+   "avx2",
+   258
+  ],
+  "AVX512F": [
+   "avx512f",
+   8
+  ],
+  "AVX512VL": [
+   "avx512vl",
+   3
+  ],
+  "AVX512VNNI": [
+   "avx-512 vnni",
+   2
+  ],
+  "BMI1": [
+   "bmi1",
+   6
+  ],
+  "BMI2": [
+   "bmi2",
+   12
+  ],
+  "CLFLUSHOPT": [
+   "clflushopt",
+   3
+  ],
+  "CLWB": [
+   "clwb",
+   1
+  ],
+  "EPT": [
+   "extended page tables",
+   1
+  ],
+  "Extended MMX": [
+   "mmxext",
+   1
+  ],
+  "F16C": [
+   "f16c",
+   7
+  ],
+  "FMA": [
+   "fma3",
+   4
+  ],
+  "HLE": [
+   "hardware lock elision",
+   1
+  ],
+  "Hyper-threading": [
+   "hyperthreading",
+   115
+  ],
+  "IBPB": [
+   "ibpb",
+   5
+  ],
+  "IBRS": [
+   "ibrs",
+   2
+  ],
+  "LA57": [
+   "5-level paging",
+   6
+  ],
+  "MMX": [
+   "multimedia extensions",
+   3
+  ],
+  "NPT": [
+   "nested page tables",
+   4
+  ],
+  "NX bit": [
+   "nx bit",
+   24
+  ],
+  "PAE": [
+   "physical address extension",
+   1
+  ],
+  "PAT": [
+   "page attribute table",
+   1
+  ],
+  "PCLMULQDQ": [
+   "clmul",
+   12
+  ],
+  "POPCNT": [
+   "popcnt",
+   49
+  ],
+  "PSE-36": [
+   "pse36",
+   2
+  ],
+  "PadLock": [
+   "via padlock",
+   2
+  ],
+  "RDPID": [
+   "rdpid",
+   1
+  ],
+  "RDRAND": [
+   "rdrand",
+   67
+  ],
+  "RDSEED": [
+   "rdseed",
+   21
+  ],
+  "SGX": [
+   "intel sgx",
+   59
+  ],
+  "SHA extensions": [
+   "sha-ni",
+   2
+  ],
+  "SMEP": [
+   "smep",
+   6
+  ],
+  "SSBD": [
+   "ssbd",
+   3
+  ],
+  "SSE": [
+   "streaming simd extensions",
+   5
+  ],
+  "SSE2": [
+   "sse2",
+   83
+  ],
+  "SSE3": [
+   "sse3",
+   15
+  ],
+  "SSE4": [
+   "sse4",
+   68
+  ],
+  "SSE4.1": [
+   "sse4.1",
+   22
+  ],
+  "SSE4.2": [
+   "sse4.2",
+   25
+  ],
+  "SSSE3": [
+   "ssse3",
+   18
+  ],
+  "STIBP": [
+   "stibp",
+   2
+  ],
+  "SVM": [
+   "amd-v",
+   12
+  ],
+  "TDX": [
+   "intel tdx",
+   24
+  ],
+  "TME": [
+   "total memory encryption",
+   5
+  ],
+  "TSX": [
+   "intel tsx",
+   2
+  ],
+  "TXT": [
+   "intel txt",
+   4
+  ],
+  "VMX": [
+   "vt-x",
+   25
+  ],
+  "WAITPKG": [
+   "umwait",
+   2
+  ],
+  "XOP": [
+   "xop instruction set",
+   1
+  ],
+  "XSAVEOPT": [
+   "xsaveopt",
+   3
+  ],
+  "avx512_bf16": [
+   "avx512_bf16",
+   3
+  ],
+  "avx_vnni": [
+   "avx vnni",
+   1
+  ],
+  "constant_tsc": [
+   "constant_tsc",
+   1
+  ],
+  "cx16": [
+   "cmpxchg16b",
+   12
+  ],
+  "fma4": [
+   "fma4",
+   1
+  ],
+  "gfni": [
+   "gfni",
+   5
+  ],
+  "invariant TSC": [
+   "invariant tsc",
+   7
+  ],
+  "pcid": [
+   "pcid",
+   3
+  ],
+  "sse4a": [
+   "sse4a",
+   3
+  ],
+  "x2APIC": [
+   "x2apic",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

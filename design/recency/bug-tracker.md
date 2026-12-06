@@ -12,8 +12,8 @@
 
 - **Forgejo issues** (Heisenbug today) — hn "forgejo + issue": 44 in the two years to 2024-12, 227 since (168 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **git-bug** (Memory leak today) — hn "git-bug": 39 in the two years to 2024-12, 116 since (64 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Google Issue Tracker** (Heisenbug today) — hn "buganizer": 9 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Linear** (Heisenbug today) — hn "linear + tracker": 43 in the two years to 2024-12, 90 since (58 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Google Issue Tracker** (Race condition today) — hn "buganizer": 9 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Linear** (Memory leak today) — hn "linear + tracker": 43 in the two years to 2024-12, 90 since (58 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

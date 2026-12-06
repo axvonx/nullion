@@ -1,0 +1,151 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "6lowpan": [
+   "6lowpan",
+   5
+  ],
+  "AX.25": [
+   "ax.25",
+   23
+  ],
+  "CAN": [
+   "socketcan",
+   3
+  ],
+  "Ethernet": [
+   "eth0",
+   62
+  ],
+  "Frame relay": [
+   "frame relay",
+   17
+  ],
+  "IPoIB": [
+   "ipoib",
+   3
+  ],
+  "Token Ring": [
+   "token ring",
+   98
+  ],
+  "VLAN": [
+   "vlan interface",
+   3
+  ],
+  "arcnet": [
+   "arcnet",
+   9
+  ],
+  "batadv": [
+   "batman-adv",
+   2
+  ],
+  "bond": [
+   "bond0",
+   1
+  ],
+  "bridge": [
+   "linux bridge",
+   8
+  ],
+  "dummy": [
+   "dummy interface",
+   2
+  ],
+  "geneve": [
+   "geneve",
+   31
+  ],
+  "gre": [
+   "gre tunnel",
+   6
+  ],
+  "gretap": [
+   "gretap",
+   1
+  ],
+  "gtp": [
+   "gtp tunnel",
+   1
+  ],
+  "ifb": [
+   "ifb0",
+   1
+  ],
+  "ipip": [
+   "ipip",
+   10
+  ],
+  "ipvlan": [
+   "ipvlan",
+   4
+  ],
+  "loopback": [
+   "loopback interface",
+   20
+  ],
+  "macsec": [
+   "macsec",
+   16
+  ],
+  "macvlan": [
+   "macvlan",
+   11
+  ],
+  "macvtap": [
+   "macvtap",
+   1
+  ],
+  "ovpn": [
+   "openvpn dco",
+   1
+  ],
+  "plip": [
+   "parallel line ip",
+   1
+  ],
+  "ppp": [
+   "ppp0",
+   1
+  ],
+  "rmnet": [
+   "rmnet",
+   1
+  ],
+  "sit": [
+   "sit0",
+   1
+  ],
+  "tap": [
+   "tap device",
+   10
+  ],
+  "tun": [
+   "tun device",
+   13
+  ],
+  "vcan": [
+   "vcan",
+   3
+  ],
+  "veth": [
+   "veth",
+   28
+  ],
+  "vxlan": [
+   "vxlan",
+   58
+  ],
+  "wireguard": [
+   "wireguard",
+   1709
+  ],
+  "wlan": [
+   "wlan0",
+   19
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -1,0 +1,17 @@
+{
+ "AF_VSOCK": {
+  "title": "vsock",
+  "verdict": "own",
+  "about": "Linux VM-host socket address family (virtio vsock)"
+ },
+ "AF_ALG": {
+  "title": "af_alg",
+  "verdict": "own",
+  "about": "Linux kernel crypto API socket family"
+ },
+ "AF_XDP": {
+  "title": "af_xdp",
+  "verdict": "own",
+  "about": "Linux fast packet socket family for XDP"
+ }
+}

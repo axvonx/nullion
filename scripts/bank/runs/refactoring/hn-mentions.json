@@ -1,0 +1,79 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "branch by abstraction": [
+   "branch by abstraction",
+   2
+  ],
+  "combine functions into transform": [
+   "combine functions into transform",
+   1
+  ],
+  "extract class": [
+   "extract class",
+   4
+  ],
+  "extract interface": [
+   "extract interface",
+   1
+  ],
+  "extract method": [
+   "extract method",
+   18
+  ],
+  "extract variable": [
+   "extract variable",
+   2
+  ],
+  "inline method": [
+   "inline method",
+   2
+  ],
+  "inline variable": [
+   "inline variable",
+   4
+  ],
+  "introduce null object": [
+   "null object pattern",
+   1
+  ],
+  "move method": [
+   "move method",
+   2
+  ],
+  "pull up field": [
+   "pull up field",
+   1
+  ],
+  "remove dead code": [
+   "remove dead code",
+   19
+  ],
+  "remove middle man": [
+   "remove middle man",
+   1
+  ],
+  "rename method": [
+   "rename method",
+   2
+  ],
+  "rename variable": [
+   "rename a variable",
+   20
+  ],
+  "replace magic literal": [
+   "replace magic literal",
+   1
+  ],
+  "split variable": [
+   "split variable",
+   1
+  ],
+  "strangler fig": [
+   "strangler fig",
+   35
+  ]
+ },
+ "since": "2024-12-01"
+}

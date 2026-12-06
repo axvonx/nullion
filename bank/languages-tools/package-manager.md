@@ -59,6 +59,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Julia Pkg | Pkg (auto)
 - PackageKit (auto)
 - Portage | Gentoo Portage (auto)
+- pkg_add (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -74,7 +75,6 @@ id: package-manager · domain: languages-tools · status: approved
 - urpmi (auto)
 - Entropy | Sabayon Entropy (auto)
 - FreeBSD pkg | pkgng (auto)
-- pkg_add (auto)
 - OpenBSD ports (auto)
 - DUB (auto)
 - Scoop (auto)

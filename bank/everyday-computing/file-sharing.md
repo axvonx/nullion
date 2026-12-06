@@ -39,6 +39,8 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Warpinator (auto)
 - NitroShare (auto)
 - Nicotine+ (auto)
+- DC++ (auto)
+- Resilio Sync (auto)
 
 ## Heisenbug
 - GnucDNA (auto)
@@ -64,13 +66,11 @@ id: file-sharing · domain: everyday-computing · status: approved
 - FastTrack | FastTrack network (auto)
 - Morpheus | Morpheus client | Morpheus P2P (auto)
 - OpenNap (auto)
-- DC++ (auto)
 - Gnutella2 (auto)
 - GiFT | GIFT Internet File Transfer (auto)
 - Winny (auto)
 - Shareaza (auto)
 - EarthStation 5 (auto)
-- Resilio Sync (auto)
 - Blubster (auto)
 - Grokster (auto)
 - gtk-gnutella (auto)

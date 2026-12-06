@@ -18,22 +18,26 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - OpenSCAD (auto)
 - CATIA | Catia V5 | Computer Aided Three-dimensional Interactive Application (auto)
 - OpenCASCADE | Open Cascade Technology | OCCT (auto)
+- KiCad (auto)
+- Altium Designer | Altium (auto)
+- Onshape (auto)
 
 ## Race condition
 - LeoCAD (auto)
 - MicroStation | Bentley MicroStation (auto)
 - SolveSpace (auto)
-- KiCad (auto)
 - Revit | Autodesk Revit (auto)
 - NX | Siemens NX | Unigraphics (auto)
-- Altium Designer | Altium (auto)
 - BricsCAD | Bricsys BricsCAD (auto)
 - Fritzing (auto)
-- Onshape (auto)
 - QCAD (auto)
 - Rhino | Rhinoceros 3D | Rhinoceros (auto)
 - LTspice (auto)
 - Sketchpad | Sketchpad I (auto)
+- Pro/DESKTOP | Pro/Desktop Express (auto)
+- EasyEDA (auto)
+- Shapr3D (auto)
+- Parasolid (auto)
 
 ## Heisenbug
 - Archimedes (auto)
@@ -60,7 +64,6 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - P-CAD | Personal CAD (auto)
 - pcb-rnd (auto)
 - PowerCADD (auto)
-- Pro/DESKTOP | Pro/Desktop Express (auto)
 - Romulus (auto)
 - Russian Geometric Kernel | RGK (auto)
 - ShapeManager | Autodesk ShapeManager (auto)
@@ -93,10 +96,8 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - Creo | Creo Parametric | PTC Creo | Pro/ENGINEER | Pro/E (auto)
 - ArchiCAD | Graphisoft ArchiCAD (auto)
 - Eagle | Autodesk Eagle | Easily Applicable Graphical Layout Editor | CadSoft Eagle (auto)
-- EasyEDA (auto)
 - Grasshopper 3D | Grasshopper (auto)
 - OrCAD | Cadence OrCAD (auto)
-- Shapr3D (auto)
 - Solid Edge | Siemens Solid Edge (auto)
 - TurboCAD (auto)
 - Vectorworks | MiniCAD | Nemetschek Vectorworks (auto)
@@ -138,7 +139,6 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 - Allplan (auto)
 - FastCAD (auto)
 - NI Multisim | Multisim (auto)
-- Parasolid (auto)
 
 ## Bit Flip
 - UNISURF

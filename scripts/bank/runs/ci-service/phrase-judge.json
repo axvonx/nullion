@@ -1,0 +1,17 @@
+{
+ "Gitea Actions": {
+  "title": "gitea actions",
+  "verdict": "own",
+  "about": "Gitea's built-in GitHub-Actions-compatible CI feature"
+ },
+ "Woodpecker CI": {
+  "title": "woodpecker ci",
+  "verdict": "own",
+  "about": "Woodpecker CI, the self-hosted CI server"
+ },
+ "Forgejo Actions": {
+  "title": "forgejo actions",
+  "verdict": "own",
+  "about": "Forgejo's built-in GitHub-Actions-compatible CI feature"
+ }
+}

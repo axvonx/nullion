@@ -1,0 +1,22 @@
+{
+ "register machine": {
+  "title": "register machine",
+  "verdict": "parent",
+  "about": "register machine as abstract/VM architecture (e.g., Lua, Dalvik) vs stack machine"
+ },
+ "rewriting system": {
+  "title": "term rewriting",
+  "verdict": "own",
+  "about": "term rewriting in logic, compilers, and proof systems"
+ },
+ "interaction nets": {
+  "title": "interaction nets",
+  "verdict": "own",
+  "about": "interaction nets as a graph-rewriting computation model (HVM, Lafont)"
+ },
+ "quantum circuit model": {
+  "title": "quantum circuit",
+  "verdict": "own",
+  "about": "quantum circuits in quantum computing"
+ }
+}

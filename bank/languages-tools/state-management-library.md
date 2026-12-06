@@ -40,6 +40,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Alt.js (auto)
 - Overmind (auto)
 - Baobab (auto)
+- Preact Signals (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -61,7 +62,6 @@ id: state-management-library · domain: languages-tools · status: approved
 - Hookstate (auto)
 - Unstated (auto)
 - Rematch (auto)
-- Preact Signals (auto)
 - Robot (auto)
 - Cerebral (auto)
 - Redux-zero (auto)

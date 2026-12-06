@@ -1,0 +1,47 @@
+{
+ "Server Side Public License": {
+  "title": "sspl",
+  "verdict": "own",
+  "about": "SSPL license by MongoDB"
+ },
+ "Business Source License": {
+  "title": "business source license",
+  "verdict": "own",
+  "about": "BSL license by MariaDB, used by HashiCorp"
+ },
+ "CDDL": {
+  "title": "cddl",
+  "verdict": "own",
+  "about": "Sun's CDDL license, as used by ZFS"
+ },
+ "EUPL": {
+  "title": "eupl",
+  "verdict": "own",
+  "about": "European Union Public Licence"
+ },
+ "Elastic License": {
+  "title": "elastic license",
+  "verdict": "own",
+  "about": "Elastic's source-available license"
+ },
+ "Artistic License": {
+  "title": "artistic license",
+  "verdict": "parent",
+  "about": "Perl's Artistic License (generally 2.0)"
+ },
+ "Artistic License 1.0": {
+  "title": "artistic license",
+  "verdict": "parent",
+  "about": "Artistic License in general, not version 1.0"
+ },
+ "Affero General Public License v1.0 only": {
+  "title": "affero general public license",
+  "verdict": "parent",
+  "about": "AGPL, usually v3, not v1.0"
+ },
+ "Commons Clause": {
+  "title": "commons clause",
+  "verdict": "own",
+  "about": "Commons Clause license restriction added to open source"
+ }
+}

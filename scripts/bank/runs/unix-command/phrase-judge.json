@@ -1,0 +1,27 @@
+{
+ "uucp": {
+  "title": "uucp",
+  "verdict": "own",
+  "about": "Unix-to-Unix Copy protocol and command"
+ },
+ "swapon": {
+  "title": "swapon",
+  "verdict": "own",
+  "about": "Linux command enabling swap space"
+ },
+ "uuidgen": {
+  "title": "uuidgen",
+  "verdict": "own",
+  "about": "command generating UUIDs"
+ },
+ "chattr": {
+  "title": "chattr",
+  "verdict": "own",
+  "about": "Linux command changing file attributes"
+ },
+ "sccs": {
+  "title": "sccs",
+  "verdict": "own",
+  "about": "Source Code Control System, early version control"
+ }
+}

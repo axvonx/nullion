@@ -16,8 +16,8 @@
 
 - **µTorrent** (Off-by-one today) — wiki ΜTorrent: 23,089 -> 5,565 readers a month
 - **Vuze** (Memory leak today) — wiki Vuze: 4,197 -> 1,225 readers a month
+- **Resilio Sync** (Race condition today) — hn "resilio": 75 -> 25
 - **Tribler** (Heisenbug today) — hn "tribler": 54 -> 8
-- **Resilio Sync** (Heisenbug today) — hn "resilio": 75 -> 25
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

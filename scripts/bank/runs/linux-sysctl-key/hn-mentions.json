@@ -1,0 +1,139 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "debug.exception-trace": [
+   "exception-trace",
+   1
+  ],
+  "fs.file-max": [
+   "file-max",
+   2
+  ],
+  "fs.inotify.max_user_watches": [
+   "max_user_watches",
+   4
+  ],
+  "fs.pipe-max-size": [
+   "pipe-max-size",
+   1
+  ],
+  "kernel.io_uring_disabled": [
+   "kernel.io_uring_disabled",
+   3
+  ],
+  "kernel.modules_disabled": [
+   "modules_disabled",
+   3
+  ],
+  "kernel.nmi_watchdog": [
+   "nmi_watchdog",
+   1
+  ],
+  "kernel.panic": [
+   "/proc/sys/kernel/panic",
+   2
+  ],
+  "kernel.randomize_va_space": [
+   "randomize_va_space",
+   2
+  ],
+  "kernel.yama.ptrace_scope": [
+   "ptrace_scope",
+   8
+  ],
+  "net.core.default_qdisc": [
+   "net.core.default_qdisc",
+   1
+  ],
+  "net.core.rmem_max": [
+   "rmem_max",
+   2
+  ],
+  "net.core.wmem_max": [
+   "wmem_max",
+   2
+  ],
+  "net.ipv4.ip_forward": [
+   "ip_forward",
+   13
+  ],
+  "net.ipv4.tcp_keepalive_time": [
+   "tcp_keepalive_time",
+   2
+  ],
+  "net.ipv4.tcp_mtu_probing": [
+   "tcp_mtu_probing",
+   1
+  ],
+  "net.ipv4.tcp_tw_reuse": [
+   "tcp_tw_reuse",
+   1
+  ],
+  "net.netfilter.nf_conntrack_max": [
+   "nf_conntrack_max",
+   1
+  ],
+  "user.max_user_namespaces": [
+   "user.max_user_namespaces",
+   2
+  ],
+  "vm.dirty_background_ratio": [
+   "vm.dirty_background_ratio",
+   3
+  ],
+  "vm.dirty_ratio": [
+   "vm.dirty_ratio",
+   3
+  ],
+  "vm.max_map_count": [
+   "vm.max_map_count",
+   2
+  ],
+  "vm.min_free_kbytes": [
+   "min_free_kbytes",
+   5
+  ],
+  "vm.mmap_min_addr": [
+   "mmap_min_addr",
+   2
+  ],
+  "vm.nr_hugepages": [
+   "nr_hugepages",
+   3
+  ],
+  "vm.oom_kill_allocating_task": [
+   "oom_kill_allocating_task",
+   4
+  ],
+  "vm.overcommit_memory": [
+   "overcommit_memory",
+   15
+  ],
+  "vm.overcommit_ratio": [
+   "overcommit_ratio",
+   9
+  ],
+  "vm.page-cluster": [
+   "vm.page-cluster",
+   6
+  ],
+  "vm.panic_on_oom": [
+   "panic_on_oom",
+   2
+  ],
+  "vm.swappiness": [
+   "swappiness",
+   43
+  ],
+  "vm.vfs_cache_pressure": [
+   "vm.vfs_cache_pressure",
+   3
+  ],
+  "vm.watermark_scale_factor": [
+   "vm.watermark_scale_factor",
+   3
+  ]
+ },
+ "since": "2024-12-01"
+}

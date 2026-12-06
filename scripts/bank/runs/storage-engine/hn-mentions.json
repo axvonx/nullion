@@ -1,0 +1,135 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Badger": [
+   "badgerdb",
+   7
+  ],
+  "Berkeley DB": [
+   "berkeley db",
+   25
+  ],
+  "Berkeley DB Java Edition": [
+   "berkeley db java edition",
+   2
+  ],
+  "Bitcask": [
+   "bitcask",
+   13
+  ],
+  "BoltDB": [
+   "boltdb",
+   12
+  ],
+  "Btrieve": [
+   "btrieve",
+   11
+  ],
+  "Citus columnar": [
+   "citus columnar",
+   1
+  ],
+  "ColumnStore": [
+   "mariadb columnstore",
+   3
+  ],
+  "ESENT": [
+   "extensible storage engine",
+   1
+  ],
+  "Fjall": [
+   "fjall",
+   14
+  ],
+  "ForestDB": [
+   "forestdb",
+   1
+  ],
+  "GDBM": [
+   "gdbm",
+   4
+  ],
+  "HaloDB": [
+   "halodb",
+   1
+  ],
+  "InnoDB": [
+   "innodb",
+   89
+  ],
+  "Jet": [
+   "microsoft jet",
+   2
+  ],
+  "Kyoto Cabinet": [
+   "kyoto cabinet",
+   2
+  ],
+  "LMDB": [
+   "lmdb",
+   98
+  ],
+  "LevelDB": [
+   "leveldb",
+   53
+  ],
+  "MergeTree": [
+   "mergetree",
+   16
+  ],
+  "MyISAM": [
+   "myisam",
+   28
+  ],
+  "MyRocks": [
+   "myrocks",
+   20
+  ],
+  "NDB Cluster": [
+   "ndb cluster",
+   3
+  ],
+  "PostgreSQL heap": [
+   "postgres heap",
+   3
+  ],
+  "RocksDB": [
+   "rocksdb",
+   188
+  ],
+  "SQLite": [
+   "sqlite",
+   5814
+  ],
+  "Sanakirja": [
+   "sanakirja",
+   5
+  ],
+  "Tkrzw": [
+   "tkrzw",
+   2
+  ],
+  "TokuDB": [
+   "tokudb",
+   2
+  ],
+  "Tokyo Cabinet": [
+   "tokyo cabinet",
+   4
+  ],
+  "WiredTiger": [
+   "wiredtiger",
+   14
+  ],
+  "XtraDB": [
+   "xtradb",
+   5
+  ],
+  "zheap": [
+   "zheap",
+   3
+  ]
+ },
+ "since": "2024-12-01"
+}

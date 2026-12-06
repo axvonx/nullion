@@ -54,6 +54,7 @@ id: integer-sequence · domain: data-graphics-algorithms · status: approved
 - Stirling numbers | Stirling number (auto)
 - superfactorials | Superfactorial (auto)
 - superior highly composite numbers | superior highly composite number (auto)
+- twin primes | twin prime | twin prime sequence (auto)
 
 ## Heisenbug
 - Alcuin's sequence (auto)
@@ -181,7 +182,6 @@ id: integer-sequence · domain: data-graphics-algorithms · status: approved
 - pentagonal numbers | pentagonal number | pentagonal | pentagonal sequence (auto)
 - tribonacci numbers | Tribonacci | Tribonacci sequence (auto)
 - Mersenne numbers | Mersenne sequence (auto)
-- twin primes | twin prime | twin prime sequence (auto)
 - Euler's totient function sequence | totient | Euler totient | phi function | totient sequence (auto)
 - amicable numbers | amicable pairs (auto)
 - deficient numbers | deficient number (auto)

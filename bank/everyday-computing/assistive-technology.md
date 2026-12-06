@@ -39,6 +39,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - BRLTTY | Braille TTY (auto)
 - Switch Control | macOS Switch Control (auto)
 - Orca | Orca (assistive technology) | GNOME Orca | Orca screen reader (auto)
+- DECtalk (auto)
 
 ## Heisenbug
 - Window-Eyes (auto)
@@ -94,7 +95,6 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Tobii Dynavox | Tobii | Tobii Eye Tracker (auto)
 - Braille Sense (auto)
 - DotPad (auto)
-- DECtalk (auto)
 - sip-and-puff | Sip n puff (auto)
 - Kurzweil 3000 | K3000 (auto)
 - System Access (auto)

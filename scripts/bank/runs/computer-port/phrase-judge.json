@@ -1,0 +1,22 @@
+{
+ "GPIB (IEEE-488)": {
+  "title": "gpib",
+  "verdict": "own",
+  "about": "GPIB instrument bus/interface (IEEE-488)"
+ },
+ "Centronics": {
+  "title": "centronics",
+  "verdict": "own",
+  "about": "Centronics parallel printer interface/connector"
+ },
+ "game port": {
+  "title": "game port",
+  "verdict": "own",
+  "about": "vintage PC joystick/game port connector"
+ },
+ "edge connector": {
+  "title": "edge connector",
+  "verdict": "own",
+  "about": "card-edge connector on PCBs, expansion cards, cartridges"
+ }
+}

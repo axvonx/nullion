@@ -28,12 +28,15 @@ id: css-framework · domain: languages-tools · status: approved
 - Susy (auto)
 - Gumby Framework (auto)
 - Blueprint CSS (auto)
+- UIkit | UIkit 3 | UIkit CSS (auto)
 
 ## Race condition
 - PatternFly (auto)
 - Windi CSS (auto)
 - Sakura | Sakura CSS (auto)
 - Phonon | PhononJs (auto)
+- Tachyons (auto)
+- Pico CSS (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -65,7 +68,6 @@ id: css-framework · domain: languages-tools · status: approved
 - Basscss (auto)
 - Halfmoon (auto)
 - Primer CSS | Primer (auto)
-- Tachyons (auto)
 - Lightning Design System | SLDS | Salesforce Lightning Design System (auto)
 - Spectrum CSS | Adobe Spectrum CSS (auto)
 - GOV.UK Frontend (auto)
@@ -76,10 +78,8 @@ id: css-framework · domain: languages-tools · status: approved
 - Compass (auto)
 - YUI CSS | Yahoo UI CSS (auto)
 - Vanilla Framework (auto)
-- Pico CSS (auto)
 - Siimple (auto)
 - Golden Grid System (auto)
-- UIkit | UIkit 3 | UIkit CSS (auto)
 - Spectre.css | Spectre (auto)
 
 ## Bit Flip

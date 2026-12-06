@@ -1,0 +1,22 @@
+{
+ "conformance testing": {
+  "title": "conformance testing",
+  "verdict": "own",
+  "about": "testing that implementations conform to a specification or standard"
+ },
+ "documentation testing": {
+  "title": "documentation testing",
+  "verdict": "own",
+  "about": "testing that documentation is accurate, e.g. doctests"
+ },
+ "contract testing": {
+  "title": "contract testing",
+  "verdict": "own",
+  "about": "consumer-driven API contract testing between services"
+ },
+ "differential testing": {
+  "title": "differential testing",
+  "verdict": "own",
+  "about": "comparing outputs of implementations on same inputs to find bugs"
+ }
+}

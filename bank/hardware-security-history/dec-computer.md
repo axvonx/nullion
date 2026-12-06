@@ -31,6 +31,9 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - PDP-11/44 (auto)
 - VAX-11/785 (auto)
 
+## Race condition
+- PDP-6 (auto)
+
 ## Heisenbug
 - MicroVAX 3100 | uvax3100 (auto)
 - PDP-4 (auto)
@@ -48,7 +51,6 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - AlphaStation (auto)
 - LSI-11 (auto)
 - PDP-15 (auto)
-- PDP-6 (auto)
 - PDP-11/03 | 11/03 (auto)
 - VAX 8600 (auto)
 - PDP-11/45 | 11/45 (auto)

@@ -31,16 +31,19 @@ id: xr-headset · domain: everyday-computing · status: approved
 ## Memory leak
 - Samsung Galaxy XR | Galaxy XR (auto)
 - Vuzix | Vuzix Blade | Vuzix M400 (auto)
+- Xreal | Nreal | Xreal Air | Nreal Light (auto)
 
 ## Race condition
 - Nintendo Labo VR | Nintendo Labo | Labo VR (auto)
 - IVAS | Integrated Visual Augmentation System (auto)
 - Lynx | Lynx R-1 (auto)
+- Golden-i | Kopin Golden-i (auto)
+- Pimax | Pimax 5K | Pimax Crystal | Pimax Vision 8K (auto)
+- Bigscreen Beyond | Beyond (auto)
 
 ## Heisenbug
 - AntVR (auto)
 - VFX1 Headgear | Forte VFX1 | VFX1 (auto)
-- Golden-i | Kopin Golden-i (auto)
 - Daqri Smart Helmet | Daqri (auto)
 - Sensorama | Sensorama Simulator (auto)
 - 3Glasses | drv_3glasses (auto)
@@ -50,9 +53,6 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Lenovo Mirage | Mirage Solo | Lenovo Mirage Solo (auto)
 - Q-Warrior | BAE Q-Warrior (auto)
 - Varjo | Varjo XR | Varjo XR-3 | Varjo XR-4 | Varjo VR-3 (auto)
-- Pimax | Pimax 5K | Pimax Crystal | Pimax Vision 8K (auto)
-- Xreal | Nreal | Xreal Air | Nreal Light (auto)
-- Bigscreen Beyond | Beyond (auto)
 - Huawei VR Glass (auto)
 - Virtuality | Virtuality (product) | Virtuality VR (auto)
 - Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)

@@ -1,0 +1,12 @@
+{
+ "transactional outbox": {
+  "title": "outbox pattern",
+  "verdict": "own",
+  "about": "transactional outbox pattern for reliable event publishing"
+ },
+ "load shedding": {
+  "title": "load shedding",
+  "verdict": "parent",
+  "about": "dropping excess requests under overload; also power-grid rolling blackouts"
+ }
+}

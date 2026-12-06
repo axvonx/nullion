@@ -1,0 +1,827 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "AAAI Conference on Artificial Intelligence": [
+   "aaai",
+   63
+  ],
+  "ACL": [
+   "association for computational linguistics",
+   5
+  ],
+  "ACM Conference on Fairness, Accountability, and Transparency": [
+   "facct",
+   3
+  ],
+  "ACM Conference on Recommender Systems": [
+   "recsys",
+   38
+  ],
+  "ACM International Conference on the Foundations of Software Engineering": [
+   "foundations of software engineering",
+   2
+  ],
+  "ACM Symposium on User Interface Software and Technology": [
+   "uist",
+   9
+  ],
+  "ACSAC": [
+   "acsac",
+   5
+  ],
+  "AFIPS National Computer Conference": [
+   "national computer conference",
+   1
+  ],
+  "AISTATS": [
+   "aistats",
+   2
+  ],
+  "BlizzCon": [
+   "blizzcon",
+   16
+  ],
+  "CASCON": [
+   "cascon",
+   1
+  ],
+  "CES": [
+   "consumer electronics show",
+   9
+  ],
+  "CHI PLAY": [
+   "annual symposium on computer-human interaction in play",
+   1
+  ],
+  "COMDEX": [
+   "comdex",
+   14
+  ],
+  "COSCUP": [
+   "coscup",
+   2
+  ],
+  "CSCW": [
+   "cscw",
+   4
+  ],
+  "Campus Party": [
+   "campus party",
+   1
+  ],
+  "CeBIT": [
+   "cebit",
+   7
+  ],
+  "Chaos Communication Camp": [
+   "cccamp",
+   3
+  ],
+  "Chaos Communication Congress": [
+   "chaos communication congress",
+   32
+  ],
+  "Chemnitz Linux Days": [
+   "chemnitz linux days",
+   1
+  ],
+  "ChinaJoy": [
+   "chinajoy",
+   1
+  ],
+  "Cisco Live": [
+   "cisco live",
+   3
+  ],
+  "Classic Gaming Expo": [
+   "classic gaming expo",
+   1
+  ],
+  "Code Camp": [
+   "code camp",
+   26
+  ],
+  "CogX Festival": [
+   "cogx",
+   2
+  ],
+  "Community Over Code": [
+   "community over code",
+   1
+  ],
+  "Computer and Communications Security": [
+   "acm ccs",
+   6
+  ],
+  "Computex": [
+   "computex",
+   41
+  ],
+  "Conference on Artificial General Intelligence": [
+   "agi conference",
+   6
+  ],
+  "Conference on Computer Vision and Pattern Recognition": [
+   "cvpr",
+   46
+  ],
+  "Conference on Human Factors in Computing Systems": [
+   "conference on human factors in computing systems",
+   4
+  ],
+  "Conference on Neural Information Processing Systems": [
+   "neurips",
+   282
+  ],
+  "DEF CON": [
+   "defcon",
+   329
+  ],
+  "DebConf": [
+   "debconf",
+   23
+  ],
+  "DerbyCon": [
+   "derbycon",
+   2
+  ],
+  "DevConf.cz": [
+   "devconf.cz",
+   2
+  ],
+  "Developer! Developer! Developer!": [
+   "developer developer developer",
+   2
+  ],
+  "Devoxx": [
+   "devoxx",
+   10
+  ],
+  "DreamHack": [
+   "dreamhack",
+   3
+  ],
+  "Dreamforce": [
+   "dreamforce",
+   27
+  ],
+  "Droidcon": [
+   "droidcon",
+   2
+  ],
+  "EACL": [
+   "eacl",
+   4
+  ],
+  "ECOOP": [
+   "ecoop",
+   11
+  ],
+  "ETAPS": [
+   "etaps",
+   2
+  ],
+  "EUROCRYPT": [
+   "eurocrypt",
+   7
+  ],
+  "Empirical Methods in Natural Language Processing": [
+   "emnlp",
+   48
+  ],
+  "EuroSys": [
+   "eurosys",
+   8
+  ],
+  "EuroVis": [
+   "eurovis",
+   1
+  ],
+  "European Conference on Artificial Intelligence": [
+   "ecai",
+   1
+  ],
+  "European Conference on Computer Vision": [
+   "eccv",
+   6
+  ],
+  "European Conference on Information Retrieval": [
+   "ecir",
+   1
+  ],
+  "European Conference on Wireless Sensor Networks": [
+   "ewsn",
+   1
+  ],
+  "European Symposium on Programming": [
+   "esop",
+   35
+  ],
+  "FAST": [
+   "usenix fast",
+   2
+  ],
+  "FOSDEM": [
+   "fosdem",
+   372
+  ],
+  "Facebook F8": [
+   "facebook f8",
+   3
+  ],
+  "Financial Cryptography": [
+   "financial cryptography",
+   1
+  ],
+  "FrOSCon": [
+   "froscon",
+   3
+  ],
+  "GITEX": [
+   "gitex",
+   6
+  ],
+  "GUADEC": [
+   "guadec",
+   7
+  ],
+  "Game Developers Conference": [
+   "game developers conference",
+   6
+  ],
+  "GameSoundCon": [
+   "gamesoundcon",
+   1
+  ],
+  "Gamescom": [
+   "gamescom",
+   8
+  ],
+  "Genetic and Evolutionary Computation Conference": [
+   "gecco",
+   3
+  ],
+  "Google I/O": [
+   "google i/o",
+   69
+  ],
+  "Grace Hopper Celebration of Women in Computing": [
+   "grace hopper celebration",
+   10
+  ],
+  "Hack.lu": [
+   "hack.lu",
+   1
+  ],
+  "HackMIT": [
+   "hackmit",
+   6
+  ],
+  "Hackers on Planet Earth": [
+   "hackers on planet earth",
+   4
+  ],
+  "Hawaii International Conference on System Sciences": [
+   "hicss",
+   2
+  ],
+  "History of Programming Languages Conference": [
+   "hopl",
+   41
+  ],
+  "HotCloud": [
+   "hotcloud",
+   1
+  ],
+  "HotNets": [
+   "hotnets",
+   2
+  ],
+  "HotOS": [
+   "hotos",
+   20
+  ],
+  "ICWSM": [
+   "icwsm",
+   3
+  ],
+  "IEEE Global Communications Conference": [
+   "globecom",
+   1
+  ],
+  "IEEE Symposium on Security and Privacy": [
+   "ieee s&p",
+   4
+  ],
+  "IEEE Visualization": [
+   "ieee vis",
+   1
+  ],
+  "INFOCOM": [
+   "infocom",
+   122
+  ],
+  "INTERSPEECH": [
+   "interspeech",
+   4
+  ],
+  "ISMAR": [
+   "ismar",
+   1
+  ],
+  "ISSRE": [
+   "issre",
+   1
+  ],
+  "ISSTA": [
+   "issta",
+   2
+  ],
+  "ITU AI for Good": [
+   "ai for good summit",
+   1
+  ],
+  "IWOCL": [
+   "iwocl",
+   1
+  ],
+  "Intel Developer Forum": [
+   "intel developer forum",
+   1
+  ],
+  "Intelligent Systems for Molecular Biology": [
+   "ismb",
+   1
+  ],
+  "International Colloquium on Automata, Languages and Programming": [
+   "icalp",
+   1
+  ],
+  "International Computer Music Conference": [
+   "international computer music conference",
+   2
+  ],
+  "International Conference on Architectural Support for Programming Languages and Operating Systems": [
+   "asplos",
+   10
+  ],
+  "International Conference on Automated Planning and Scheduling": [
+   "icaps",
+   4
+  ],
+  "International Conference on Autonomous Agents and Multiagent Systems": [
+   "aamas",
+   2
+  ],
+  "International Conference on Communications": [
+   "international conference on communications",
+   1
+  ],
+  "International Conference on Compiler Construction": [
+   "international conference on compiler construction",
+   1
+  ],
+  "International Conference on Computer Vision": [
+   "iccv",
+   8
+  ],
+  "International Conference on Functional Programming": [
+   "icfp",
+   38
+  ],
+  "International Conference on High Performance Computing": [
+   "hipc",
+   2
+  ],
+  "International Conference on Language Resources and Evaluation": [
+   "lrec",
+   3
+  ],
+  "International Conference on Learning Representations": [
+   "iclr",
+   146
+  ],
+  "International Conference on Logic Programming": [
+   "iclp",
+   3
+  ],
+  "International Conference on Machine Learning": [
+   "icml",
+   105
+  ],
+  "International Conference on Mobile Computing and Networking": [
+   "mobicom",
+   2
+  ],
+  "International Conference on Software Engineering": [
+   "icse",
+   11
+  ],
+  "International Electron Devices Meeting": [
+   "iedm",
+   13
+  ],
+  "International Joint Conference on Artificial Intelligence": [
+   "ijcai",
+   9
+  ],
+  "International Society for Music Information Retrieval": [
+   "ismir",
+   2
+  ],
+  "International Solid-State Circuits Conference": [
+   "isscc",
+   3
+  ],
+  "International Symposium on Computer Architecture": [
+   "international symposium on computer architecture",
+   2
+  ],
+  "International Symposium on Physical Design": [
+   "international symposium on physical design",
+   1
+  ],
+  "Internet Identity Workshop": [
+   "internet identity workshop",
+   1
+  ],
+  "JavaOne": [
+   "javaone",
+   15
+  ],
+  "Joint Computer Conference": [
+   "joint computer conference",
+   2
+  ],
+  "Kawaiicon": [
+   "kawaiicon",
+   3
+  ],
+  "KubeCon": [
+   "kubecon",
+   67
+  ],
+  "Linux Kernel Developers Summit": [
+   "maintainers summit",
+   10
+  ],
+  "Linux Kongress": [
+   "linux kongress",
+   1
+  ],
+  "Linux Plumbers Conference": [
+   "linux plumbers conference",
+   9
+  ],
+  "Linux Symposium": [
+   "ottawa linux symposium",
+   1
+  ],
+  "LinuxCon": [
+   "linuxcon",
+   2
+  ],
+  "LinuxFest Northwest": [
+   "linuxfest northwest",
+   2
+  ],
+  "LinuxTag": [
+   "linuxtag",
+   2
+  ],
+  "LinuxWorld Conference and Expo": [
+   "linuxworld",
+   1
+  ],
+  "Lotusphere": [
+   "lotusphere",
+   1
+  ],
+  "MICCAI": [
+   "miccai",
+   2
+  ],
+  "MIX": [
+   "microsoft mix",
+   1
+  ],
+  "MWC": [
+   "mobile world congress",
+   3
+  ],
+  "MacHack": [
+   "machack",
+   5
+  ],
+  "Macoun Developers Conference": [
+   "macoun",
+   3
+  ],
+  "Macworld Expo": [
+   "macworld",
+   119
+  ],
+  "Maker Faire": [
+   "maker faire",
+   14
+  ],
+  "Microsoft Build": [
+   "microsoft build",
+   35
+  ],
+  "Microsoft Ignite": [
+   "microsoft ignite",
+   9
+  ],
+  "Midwest Gaming Classic": [
+   "midwest gaming classic",
+   2
+  ],
+  "MobiSys": [
+   "mobisys",
+   1
+  ],
+  "Network and Distributed System Security": [
+   "ndss",
+   38
+  ],
+  "New Interfaces for Musical Expression": [
+   "nime",
+   5
+  ],
+  "Nvidia GTC": [
+   "gpu technology conference",
+   1
+  ],
+  "O'Reilly Open Source Convention": [
+   "oscon",
+   9
+  ],
+  "OOPSLA": [
+   "oopsla",
+   36
+  ],
+  "OPODIS": [
+   "opodis",
+   2
+  ],
+  "OZCHI": [
+   "ozchi",
+   1
+  ],
+  "Open Source Summit": [
+   "open source summit",
+   11
+  ],
+  "Operating Systems Design and Implementation": [
+   "osdi",
+   20
+  ],
+  "PPoPP": [
+   "ppopp",
+   4
+  ],
+  "Pacific Symposium on Biocomputing": [
+   "pacific symposium on biocomputing",
+   1
+  ],
+  "PerCom": [
+   "percom",
+   2
+  ],
+  "PlayStation Experience": [
+   "playstation experience",
+   1
+  ],
+  "Portland Retro Gaming Expo": [
+   "portland retro gaming expo",
+   5
+  ],
+  "Professional Developers Conference": [
+   "professional developers conference",
+   2
+  ],
+  "Programming Language Design and Implementation": [
+   "pldi",
+   32
+  ],
+  "PyCon": [
+   "pycon",
+   133
+  ],
+  "QCE": [
+   "ieee quantum week",
+   1
+  ],
+  "QuakeCon": [
+   "quakecon",
+   8
+  ],
+  "RSA Conference": [
+   "rsac",
+   15
+  ],
+  "Re:publica": [
+   "re:publica",
+   1
+  ],
+  "RootedCON": [
+   "rootedcon",
+   6
+  ],
+  "SIBGRAPI": [
+   "sibgrapi",
+   1
+  ],
+  "SIGCOMM": [
+   "sigcomm",
+   12
+  ],
+  "SIGDOC": [
+   "sigdoc",
+   1
+  ],
+  "SIGGRAPH": [
+   "siggraph",
+   117
+  ],
+  "SIGGRAPH Asia": [
+   "siggraph asia",
+   7
+  ],
+  "SIGIR": [
+   "sigir",
+   6
+  ],
+  "SIGMOD": [
+   "sigmod",
+   20
+  ],
+  "Search Engine Strategies": [
+   "search engine strategies",
+   1
+  ],
+  "Security BSides": [
+   "bsides",
+   30
+  ],
+  "SenSys": [
+   "sensys",
+   1
+  ],
+  "ShmooCon": [
+   "shmoocon",
+   5
+  ],
+  "South by Southwest": [
+   "sxsw",
+   46
+  ],
+  "Storage Decisions": [
+   "storage decisions",
+   2
+  ],
+  "Summer Game Fest": [
+   "summer game fest",
+   2
+  ],
+  "Summercon": [
+   "summercon",
+   2
+  ],
+  "Symposium on Experimental Algorithms": [
+   "symposium on experimental algorithms",
+   1
+  ],
+  "Symposium on Logic in Computer Science": [
+   "logic in computer science",
+   3
+  ],
+  "Symposium on Networked Systems Design and Implementation": [
+   "nsdi",
+   10
+  ],
+  "Symposium on Operating Systems Principles": [
+   "sosp",
+   23
+  ],
+  "Symposium on Parallelism in Algorithms and Architectures": [
+   "spaa",
+   2
+  ],
+  "Symposium on Principles of Distributed Computing": [
+   "podc",
+   6
+  ],
+  "Symposium on Principles of Programming Languages": [
+   "popl",
+   22
+  ],
+  "Symposium on Theory of Computing": [
+   "symposium on theory of computing",
+   2
+  ],
+  "THOTCON": [
+   "thotcon",
+   6
+  ],
+  "The Web Conference": [
+   "world wide web conference",
+   3
+  ],
+  "Tokyo Game Show": [
+   "tokyo game show",
+   3
+  ],
+  "USENIX Annual Technical Conference": [
+   "usenix atc",
+   19
+  ],
+  "USENIX Security Symposium": [
+   "usenix security",
+   14
+  ],
+  "UbiComp": [
+   "ubicomp",
+   4
+  ],
+  "Unix Expo": [
+   "unix expo",
+   2
+  ],
+  "VL/HCC": [
+   "vl/hcc",
+   2
+  ],
+  "VLDB": [
+   "vldb",
+   74
+  ],
+  "VMworld": [
+   "vmware explore",
+   2
+  ],
+  "WACV": [
+   "wacv",
+   3
+  ],
+  "WCNC": [
+   "wcnc",
+   2
+  ],
+  "WISEC": [
+   "wisec",
+   1
+  ],
+  "WSDM": [
+   "wsdm",
+   1
+  ],
+  "Web Summit": [
+   "web summit",
+   8
+  ],
+  "West Coast Computer Faire": [
+   "west coast computer faire",
+   2
+  ],
+  "What Hackers Yearn": [
+   "what hackers yearn",
+   2
+  ],
+  "WikiConference North America": [
+   "wikiconference north america",
+   1
+  ],
+  "Wikimania": [
+   "wikimania",
+   4
+  ],
+  "Windows Hardware Engineering Conference": [
+   "winhec",
+   2
+  ],
+  "Wizards of OS": [
+   "wizards of os",
+   2
+  ],
+  "World Artificial Intelligence Conference": [
+   "world artificial intelligence conference",
+   2
+  ],
+  "World of Commodore": [
+   "world of commodore",
+   2
+  ],
+  "Worldwide Developers Conference": [
+   "wwdc",
+   442
+  ],
+  "linux.conf.au": [
+   "linux.conf.au",
+   9
+  ]
+ },
+ "since": "2024-12-01"
+}

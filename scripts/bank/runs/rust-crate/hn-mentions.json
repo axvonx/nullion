@@ -1,0 +1,1291 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "actix-web": [
+   "actix-web",
+   47
+  ],
+  "ahash": [
+   "ahash",
+   5
+  ],
+  "aho-corasick": [
+   "aho-corasick",
+   20
+  ],
+  "anyhow": [
+   "anyhow crate",
+   10
+  ],
+  "arc-swap": [
+   "arcswap",
+   11
+  ],
+  "arrayvec": [
+   "arrayvec",
+   3
+  ],
+  "ashpd": [
+   "ashpd",
+   2
+  ],
+  "askalono": [
+   "askalono",
+   1
+  ],
+  "askama": [
+   "askama",
+   23
+  ],
+  "async-channel": [
+   "async-channel",
+   8
+  ],
+  "async-executor": [
+   "async-executor",
+   19
+  ],
+  "async-io": [
+   "async-io",
+   143
+  ],
+  "async-lock": [
+   "async-lock",
+   5
+  ],
+  "async-std": [
+   "async-std",
+   10
+  ],
+  "async-task": [
+   "async-task",
+   63
+  ],
+  "async-trait": [
+   "async-trait",
+   14
+  ],
+  "aws-lc-rs": [
+   "aws-lc-rs",
+   13
+  ],
+  "axum": [
+   "axum",
+   279
+  ],
+  "bevy": [
+   "bevy engine",
+   14
+  ],
+  "bincode": [
+   "bincode",
+   9
+  ],
+  "bindgen": [
+   "bindgen",
+   108
+  ],
+  "bitflags": [
+   "bitflags",
+   10
+  ],
+  "bk-tree": [
+   "bk-tree",
+   1
+  ],
+  "blake3": [
+   "blake3",
+   94
+  ],
+  "bpaf": [
+   "bpaf",
+   1
+  ],
+  "bstr": [
+   "bstr",
+   18
+  ],
+  "bumpalo": [
+   "bumpalo",
+   28
+  ],
+  "bytemuck": [
+   "bytemuck",
+   15
+  ],
+  "cbindgen": [
+   "cbindgen",
+   11
+  ],
+  "cfg-if": [
+   "cfg-if",
+   12
+  ],
+  "cgmath": [
+   "cgmath",
+   2
+  ],
+  "chrono-tz": [
+   "chrono-tz",
+   1
+  ],
+  "chumsky": [
+   "chumsky",
+   10
+  ],
+  "clap_derive": [
+   "clap-derive",
+   5
+  ],
+  "clap_lex": [
+   "clap_lex",
+   1
+  ],
+  "color-eyre": [
+   "color-eyre",
+   2
+  ],
+  "comrak": [
+   "comrak",
+   10
+  ],
+  "concurrent-queue": [
+   "concurrent-queue",
+   10
+  ],
+  "cpal": [
+   "cpal",
+   10
+  ],
+  "crossbeam-channel": [
+   "crossbeam-channel",
+   1
+  ],
+  "crossbeam-deque": [
+   "crossbeam-deque",
+   3
+  ],
+  "crossbeam-epoch": [
+   "crossbeam-epoch",
+   6
+  ],
+  "crossbeam-utils": [
+   "crossbeam_utils",
+   3
+  ],
+  "crossterm": [
+   "crossterm",
+   15
+  ],
+  "cssparser": [
+   "cssparser",
+   4
+  ],
+  "csv": [
+   "csv crate",
+   3
+  ],
+  "curve25519-dalek": [
+   "curve25519-dalek",
+   2
+  ],
+  "custom-error": [
+   "custom-error",
+   56
+  ],
+  "dashmap": [
+   "dashmap",
+   10
+  ],
+  "data-encoding": [
+   "data-encoding",
+   43
+  ],
+  "derive-more": [
+   "derive-more",
+   32
+  ],
+  "diesel": [
+   "diesel orm",
+   4
+  ],
+  "displaydoc": [
+   "displaydoc",
+   1
+  ],
+  "ed25519-dalek": [
+   "ed25519-dalek",
+   1
+  ],
+  "elliptic-curve": [
+   "elliptic-curve",
+   234
+  ],
+  "enum-dispatch": [
+   "enum-dispatch",
+   2
+  ],
+  "enumflags2": [
+   "enumflags2",
+   1
+  ],
+  "enumset": [
+   "enumset",
+   1
+  ],
+  "env-logger": [
+   "env_logger",
+   3
+  ],
+  "error-chain": [
+   "error-chain",
+   6
+  ],
+  "event-listener": [
+   "event-listener",
+   45
+  ],
+  "expect-test": [
+   "expect-test",
+   5
+  ],
+  "fancy-regex": [
+   "fancy-regex",
+   15
+  ],
+  "fastrand": [
+   "fastrand",
+   3
+  ],
+  "fd-lock": [
+   "fd-lock",
+   1
+  ],
+  "flate2": [
+   "flate2",
+   6
+  ],
+  "futures": [
+   "futures crate",
+   6
+  ],
+  "futures-lite": [
+   "futures_lite",
+   1
+  ],
+  "fuzzy-matcher": [
+   "fuzzy-matcher",
+   5
+  ],
+  "generic-array": [
+   "generic-array",
+   9
+  ],
+  "geo-types": [
+   "geo-types",
+   3
+  ],
+  "getrandom": [
+   "getrandom",
+   39
+  ],
+  "git2": [
+   "git2-rs",
+   1
+  ],
+  "gix": [
+   "gitoxide",
+   37
+  ],
+  "globset": [
+   "globset",
+   3
+  ],
+  "gtk4": [
+   "gtk4-rs",
+   7
+  ],
+  "h2": [
+   "hyper h2",
+   1
+  ],
+  "hashbrown": [
+   "hashbrown",
+   26
+  ],
+  "hickory-resolver": [
+   "hickory-resolver",
+   1
+  ],
+  "html2text": [
+   "html2text",
+   5
+  ],
+  "html5ever": [
+   "html5ever",
+   16
+  ],
+  "http-body": [
+   "http-body",
+   14
+  ],
+  "httparse": [
+   "httparse",
+   2
+  ],
+  "human-panic": [
+   "human-panic",
+   1
+  ],
+  "hyper": [
+   "hyper crate",
+   1
+  ],
+  "hyper-util": [
+   "hyper-util",
+   1
+  ],
+  "icu": [
+   "icu4x",
+   9
+  ],
+  "indexmap": [
+   "indexmap",
+   1
+  ],
+  "indicatif": [
+   "indicatif",
+   1
+  ],
+  "input-linux": [
+   "input-linux",
+   3
+  ],
+  "insta": [
+   "cargo-insta",
+   1
+  ],
+  "intrusive-collections": [
+   "intrusive-collections",
+   3
+  ],
+  "io-uring": [
+   "io-uring",
+   72
+  ],
+  "ipnet": [
+   "ipnet",
+   3
+  ],
+  "isahc": [
+   "isahc",
+   1
+  ],
+  "kurbo": [
+   "kurbo",
+   5
+  ],
+  "lalrpop": [
+   "lalrpop",
+   7
+  ],
+  "lazy-static": [
+   "lazy-static",
+   2
+  ],
+  "lexopt": [
+   "lexopt",
+   4
+  ],
+  "libgit2-sys": [
+   "libgit2-sys",
+   1
+  ],
+  "libheif-rs": [
+   "libheif-rs",
+   1
+  ],
+  "libloading": [
+   "libloading",
+   3
+  ],
+  "libz-sys": [
+   "libz-sys",
+   1
+  ],
+  "lock_api": [
+   "lock_api",
+   3
+  ],
+  "log4rs": [
+   "log4rs",
+   1
+  ],
+  "lol-html": [
+   "lol_html",
+   1
+  ],
+  "lz4-flex": [
+   "lz4_flex",
+   1
+  ],
+  "markup5ever": [
+   "markup5ever",
+   1
+  ],
+  "matchit": [
+   "matchit",
+   2
+  ],
+  "matrixmultiply": [
+   "matrixmultiply",
+   2
+  ],
+  "maxminddb": [
+   "maxminddb",
+   1
+  ],
+  "mdbook": [
+   "mdbook",
+   35
+  ],
+  "memmap2": [
+   "memmap2",
+   5
+  ],
+  "miette": [
+   "miette",
+   7
+  ],
+  "minijinja": [
+   "minijinja",
+   15
+  ],
+  "mmap-io": [
+   "mmap-io",
+   2
+  ],
+  "mp4parse": [
+   "mp4parse",
+   1
+  ],
+  "nalgebra": [
+   "nalgebra",
+   9
+  ],
+  "nanorand": [
+   "nanorand",
+   1
+  ],
+  "native-tls": [
+   "native-tls",
+   15
+  ],
+  "nom": [
+   "nom parser",
+   2
+  ],
+  "notify": [
+   "notify crate",
+   3
+  ],
+  "num-cpus": [
+   "num_cpus",
+   1
+  ],
+  "num-traits": [
+   "num_traits",
+   5
+  ],
+  "nutype": [
+   "nutype",
+   2
+  ],
+  "once_cell": [
+   "oncecell",
+   9
+  ],
+  "oorandom": [
+   "oorandom",
+   1
+  ],
+  "openssl-probe": [
+   "openssl-probe",
+   2
+  ],
+  "openssl-sys": [
+   "openssl-sys",
+   2
+  ],
+  "ordered-float": [
+   "ordered-float",
+   4
+  ],
+  "oxigraph": [
+   "oxigraph",
+   9
+  ],
+  "oxipng": [
+   "oxipng",
+   15
+  ],
+  "pest": [
+   "pest.rs",
+   2
+  ],
+  "petgraph": [
+   "petgraph",
+   10
+  ],
+  "pin-project": [
+   "pin-project",
+   2
+  ],
+  "pin-project-lite": [
+   "pin-project-lite",
+   1
+  ],
+  "portable-pty": [
+   "portable-pty",
+   3
+  ],
+  "prefix-trie": [
+   "prefix-trie",
+   6
+  ],
+  "proc-macro2": [
+   "proc-macro2",
+   12
+  ],
+  "proptest": [
+   "proptest",
+   26
+  ],
+  "prost": [
+   "prost",
+   26
+  ],
+  "quick-xml": [
+   "quick-xml",
+   2
+  ],
+  "rand_chacha": [
+   "rand_chacha",
+   2
+  ],
+  "rand_distr": [
+   "rand_distr",
+   4
+  ],
+  "ratatui": [
+   "ratatui",
+   221
+  ],
+  "ratatui-widgets": [
+   "ratatui-widgets",
+   3
+  ],
+  "regex-automata": [
+   "regex-automata",
+   9
+  ],
+  "reqwest": [
+   "reqwest",
+   54
+  ],
+  "resvg": [
+   "resvg",
+   17
+  ],
+  "rocket": [
+   "rocket.rs",
+   4
+  ],
+  "rusqlite": [
+   "rust sqlite",
+   20
+  ],
+  "russh": [
+   "russh",
+   8
+  ],
+  "rust-i18n": [
+   "rust-i18n",
+   1
+  ],
+  "rustfix": [
+   "rustfix",
+   1
+  ],
+  "rustix": [
+   "rustix",
+   12
+  ],
+  "rustls": [
+   "rustls",
+   84
+  ],
+  "rustls-native-certs": [
+   "rustls-native-certs",
+   1
+  ],
+  "rustls-pki-types": [
+   "rustls-pki-types",
+   1
+  ],
+  "rustls-platform-verifier": [
+   "rustls-platform-verifier",
+   1
+  ],
+  "rustls-webpki": [
+   "rustls-webpki",
+   5
+  ],
+  "safe-transmute": [
+   "safe-transmute",
+   4
+  ],
+  "same-file": [
+   "same-file",
+   596
+  ],
+  "schemars": [
+   "schemars",
+   3
+  ],
+  "scopeguard": [
+   "scopeguard",
+   11
+  ],
+  "sequoia-openpgp": [
+   "sequoia-openpgp",
+   2
+  ],
+  "serde": [
+   "serde",
+   265
+  ],
+  "serde-json-path": [
+   "serde_json_path",
+   1
+  ],
+  "serde-value": [
+   "serde-value",
+   1
+  ],
+  "serde-wasm-bindgen": [
+   "serde-wasm-bindgen",
+   4
+  ],
+  "serde-with": [
+   "serde_with",
+   1
+  ],
+  "serde-xml-rs": [
+   "serde_xml_rs",
+   1
+  ],
+  "serde-yaml": [
+   "serde_yaml",
+   3
+  ],
+  "serde_core": [
+   "serde_core",
+   2
+  ],
+  "serde_derive": [
+   "serde_derive",
+   6
+  ],
+  "serde_json": [
+   "serde_json",
+   37
+  ],
+  "serde_spanned": [
+   "serde_spanned",
+   1
+  ],
+  "sha1_smol": [
+   "sha1-smol",
+   2
+  ],
+  "sha1collisiondetection": [
+   "sha1collisiondetection",
+   2
+  ],
+  "signal-hook": [
+   "signal-hook",
+   1
+  ],
+  "signal-hook-registry": [
+   "signal-hook-registry",
+   1
+  ],
+  "simd-json": [
+   "simd-json",
+   5
+  ],
+  "simplelog": [
+   "simplelog",
+   1
+  ],
+  "siphasher": [
+   "siphasher",
+   1
+  ],
+  "sized-chunks": [
+   "sized-chunks",
+   79
+  ],
+  "slotmap": [
+   "slotmap",
+   9
+  ],
+  "smallvec": [
+   "smallvec",
+   9
+  ],
+  "smartstring": [
+   "smartstring",
+   1
+  ],
+  "smol": [
+   "smol crate",
+   1
+  ],
+  "socket2": [
+   "socket2",
+   8
+  ],
+  "sqlparser": [
+   "sqlparser",
+   9
+  ],
+  "sqlx": [
+   "sqlx",
+   155
+  ],
+  "static_assertions": [
+   "static-assertions",
+   6
+  ],
+  "string-interner": [
+   "string-interner",
+   1
+  ],
+  "strip-ansi-escapes": [
+   "strip-ansi-escapes",
+   2
+  ],
+  "strsim": [
+   "strsim",
+   1
+  ],
+  "structopt": [
+   "structopt",
+   4
+  ],
+  "supports-hyperlinks": [
+   "supports-hyperlinks",
+   4
+  ],
+  "supports-unicode": [
+   "supports-unicode",
+   19
+  ],
+  "syn": [
+   "syn crate",
+   3
+  ],
+  "sync_wrapper": [
+   "sync-wrapper",
+   2
+  ],
+  "synstructure": [
+   "synstructure",
+   1
+  ],
+  "system-deps": [
+   "system-deps",
+   7
+  ],
+  "target-lexicon": [
+   "target-lexicon",
+   2
+  ],
+  "temp-env": [
+   "temp-env",
+   2
+  ],
+  "term_size": [
+   "term-size",
+   3
+  ],
+  "termcolor": [
+   "termcolor",
+   1
+  ],
+  "termtree": [
+   "termtree",
+   1
+  ],
+  "textwrap": [
+   "textwrap",
+   6
+  ],
+  "thin-vec": [
+   "thin-vec",
+   1
+  ],
+  "thiserror": [
+   "thiserror",
+   90
+  ],
+  "thread-local": [
+   "thread-local",
+   169
+  ],
+  "thread-priority": [
+   "thread-priority",
+   6
+  ],
+  "tiny-http": [
+   "tiny-http",
+   14
+  ],
+  "tinyjson": [
+   "tinyjson",
+   1
+  ],
+  "tinystr": [
+   "tinystr",
+   1
+  ],
+  "tinyvec": [
+   "tinyvec",
+   2
+  ],
+  "tokio": [
+   "tokio",
+   577
+  ],
+  "tokio-macros": [
+   "tokio-macros",
+   2
+  ],
+  "tokio-postgres": [
+   "tokio-postgres",
+   4
+  ],
+  "tokio-rustls": [
+   "tokio-rustls",
+   1
+  ],
+  "tokio-stream": [
+   "tokio-stream",
+   1
+  ],
+  "tokio-test": [
+   "tokio-test",
+   1
+  ],
+  "tokio-tungstenite": [
+   "tokio-tungstenite",
+   2
+  ],
+  "tokio-uring": [
+   "tokio-uring",
+   3
+  ],
+  "tokio-util": [
+   "tokio-util",
+   1
+  ],
+  "toml_datetime": [
+   "toml_datetime",
+   1
+  ],
+  "toml_edit": [
+   "toml_edit",
+   2
+  ],
+  "tonic": [
+   "tonic grpc",
+   1
+  ],
+  "tower-http": [
+   "tower_http",
+   1
+  ],
+  "tower-service": [
+   "tower-service",
+   4
+  ],
+  "tower-test": [
+   "tower-test",
+   1
+  ],
+  "tracing": [
+   "tracing crate",
+   5
+  ],
+  "tracing-error": [
+   "tracing-error",
+   3
+  ],
+  "tracing-subscriber": [
+   "tracing-subscriber",
+   4
+  ],
+  "tree-sitter": [
+   "tree-sitter",
+   535
+  ],
+  "tree-sitter-bash": [
+   "tree-sitter-bash",
+   3
+  ],
+  "tree-sitter-c": [
+   "tree-sitter-c",
+   6
+  ],
+  "tree-sitter-go": [
+   "tree-sitter-go",
+   2
+  ],
+  "tree-sitter-java": [
+   "tree-sitter-java",
+   1
+  ],
+  "tree-sitter-lua": [
+   "tree-sitter-lua",
+   1
+  ],
+  "tree-sitter-markdown": [
+   "tree-sitter-markdown",
+   2
+  ],
+  "tree-sitter-query": [
+   "tree-sitter-query",
+   4
+  ],
+  "tree-sitter-vim": [
+   "tree-sitter-vim",
+   1
+  ],
+  "tree-sitter-vimdoc": [
+   "tree-sitter-vimdoc",
+   1
+  ],
+  "tree-sitter-yaml": [
+   "tree-sitter-yaml",
+   2
+  ],
+  "triomphe": [
+   "triomphe",
+   12
+  ],
+  "ttf-parser": [
+   "ttf-parser",
+   3
+  ],
+  "tui-react": [
+   "tui-react",
+   5
+  ],
+  "typed-arena": [
+   "typed_arena",
+   1
+  ],
+  "typenum": [
+   "typenum",
+   2
+  ],
+  "uluru": [
+   "uluru",
+   2
+  ],
+  "unicase": [
+   "unicase",
+   1
+  ],
+  "unicode-bidi": [
+   "unicode-bidi",
+   2
+  ],
+  "unicode-bom": [
+   "unicode-bom",
+   3
+  ],
+  "unicode-display-width": [
+   "unicode-display-width",
+   1
+  ],
+  "unicode-ident": [
+   "unicode-ident",
+   5
+  ],
+  "unicode-normalization": [
+   "unicode-normalization",
+   37
+  ],
+  "unicode-properties": [
+   "unicode-properties",
+   6
+  ],
+  "unicode-segmentation": [
+   "unicode-segmentation",
+   5
+  ],
+  "unicode-width": [
+   "unicode-width",
+   3
+  ],
+  "unicode-xid": [
+   "unicode-xid",
+   1
+  ],
+  "unit-prefix": [
+   "unit-prefix",
+   3
+  ],
+  "universal-hash": [
+   "universal-hash",
+   5
+  ],
+  "unsafe-libyaml": [
+   "unsafe-libyaml",
+   1
+  ],
+  "unscanny": [
+   "unscanny",
+   1
+  ],
+  "urlencoding": [
+   "urlencoding",
+   2
+  ],
+  "utf16_iter": [
+   "utf16_iter",
+   1
+  ],
+  "utf8_iter": [
+   "utf8_iter",
+   1
+  ],
+  "utoipa": [
+   "utoipa",
+   4
+  ],
+  "uzers": [
+   "uzers",
+   1
+  ],
+  "vec-map": [
+   "vec-map",
+   2
+  ],
+  "version-compare": [
+   "version-compare",
+   8
+  ],
+  "version-ranges": [
+   "version-ranges",
+   53
+  ],
+  "version-sync": [
+   "version-sync",
+   2
+  ],
+  "virtio-vsock": [
+   "virtio-vsock",
+   2
+  ],
+  "vm-memory": [
+   "vm-memory",
+   20
+  ],
+  "vodozemac": [
+   "vodozemac",
+   11
+  ],
+  "vtparse": [
+   "vtparse",
+   1
+  ],
+  "wait-timeout": [
+   "wait-timeout",
+   4
+  ],
+  "walkdir": [
+   "walkdir",
+   5
+  ],
+  "wasm-bindgen": [
+   "wasm-bindgen",
+   46
+  ],
+  "wasm-bindgen-test": [
+   "wasm-bindgen-test",
+   1
+  ],
+  "wasm-encoder": [
+   "wasm-encoder",
+   3
+  ],
+  "wasm-mutate": [
+   "wasm-mutate",
+   2
+  ],
+  "wasmi": [
+   "wasmi",
+   16
+  ],
+  "wasmprinter": [
+   "wasmprinter",
+   1
+  ],
+  "wasmtime": [
+   "wasmtime",
+   138
+  ],
+  "wayland-backend": [
+   "wayland-backend",
+   16
+  ],
+  "wayland-client": [
+   "wayland-client",
+   25
+  ],
+  "wayland-cursor": [
+   "wayland-cursor",
+   2
+  ],
+  "wayland-egl": [
+   "wayland_egl",
+   2
+  ],
+  "wayland-protocols": [
+   "wayland-protocols",
+   42
+  ],
+  "wayland-protocols-wlr": [
+   "wayland-protocols-wlr",
+   1
+  ],
+  "wayland-scanner": [
+   "wayland-scanner",
+   1
+  ],
+  "wayland-server": [
+   "wayland-server",
+   22
+  ],
+  "web-sys": [
+   "web-sys",
+   13
+  ],
+  "web-time": [
+   "web-time",
+   7
+  ],
+  "webpki-roots": [
+   "webpki-roots",
+   4
+  ],
+  "winapi": [
+   "winapi",
+   98
+  ],
+  "winit": [
+   "winit",
+   39
+  ],
+  "winreg": [
+   "winreg",
+   1
+  ],
+  "wit-component": [
+   "wit-component",
+   1
+  ],
+  "wit-parser": [
+   "wit-parser",
+   1
+  ],
+  "write-json": [
+   "write-json",
+   44
+  ],
+  "write16": [
+   "write16",
+   1
+  ],
+  "x11-clipboard": [
+   "x11-clipboard",
+   6
+  ],
+  "x509-cert": [
+   "x509-cert",
+   4
+  ],
+  "x509-parser": [
+   "x509-parser",
+   1
+  ],
+  "xdg-home": [
+   "xdg_home",
+   2
+  ],
+  "xml-rs": [
+   "xml-rs",
+   7
+  ],
+  "xmlparser": [
+   "xmlparser",
+   1
+  ],
+  "xshell": [
+   "xshell",
+   5
+  ],
+  "yamux": [
+   "yamux",
+   6
+  ],
+  "yasna": [
+   "yasna",
+   1
+  ],
+  "zbus": [
+   "zbus",
+   3
+  ],
+  "zerocopy-derive": [
+   "zerocopy-derive",
+   3
+  ],
+  "zerofrom": [
+   "zerofrom",
+   1
+  ],
+  "zlib-rs": [
+   "zlib-rs",
+   31
+  ],
+  "zopfli": [
+   "zopfli",
+   37
+  ],
+  "zstd-sys": [
+   "zstd-sys",
+   2
+  ],
+  "zune-jpeg": [
+   "zune-jpeg",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

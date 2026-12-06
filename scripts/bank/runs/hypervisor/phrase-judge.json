@@ -1,0 +1,17 @@
+{
+ "Cloud Hypervisor": {
+  "title": "cloud-hypervisor",
+  "verdict": "own",
+  "about": "Cloud Hypervisor, the Rust VMM project"
+ },
+ "AWS Nitro hypervisor": {
+  "title": "aws nitro",
+  "verdict": "own",
+  "about": "AWS Nitro system, enclaves, and Nitro hypervisor"
+ },
+ "pKVM": {
+  "title": "pkvm",
+  "verdict": "own",
+  "about": "Android's protected KVM hypervisor on ARM"
+ }
+}

@@ -1,0 +1,763 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ABC notation": [
+   "abc notation",
+   13
+  ],
+  "AHDL": [
+   "ahdl",
+   1
+  ],
+  "ANTLR": [
+   "antlr",
+   70
+  ],
+  "Abaqus": [
+   "abaqus",
+   6
+  ],
+  "Ansible": [
+   "ansible",
+   1240
+  ],
+  "AppleScript": [
+   "applescript",
+   301
+  ],
+  "Architecture Analysis & Design Language": [
+   "aadl",
+   2
+  ],
+  "AsciiDoc": [
+   "asciidoc",
+   151
+  ],
+  "Attempto Controlled English": [
+   "attempto controlled english",
+   4
+  ],
+  "Augmented Backus-Naur Form": [
+   "abnf",
+   18
+  ],
+  "AutoIt": [
+   "autoit",
+   15
+  ],
+  "BEFLIX": [
+   "beflix",
+   1
+  ],
+  "BNF": [
+   "backus-naur form",
+   8
+  ],
+  "BitBake": [
+   "bitbake",
+   23
+  ],
+  "Blueprint": [
+   "blueprint-compiler",
+   3
+  ],
+  "Bluespec": [
+   "bluespec",
+   12
+  ],
+  "Boundary Scan Description Language": [
+   "bsdl",
+   5
+  ],
+  "Business Process Model and Notation": [
+   "bpmn",
+   31
+  ],
+  "CMake": [
+   "cmake",
+   808
+  ],
+  "CSS": [
+   "css3",
+   111
+  ],
+  "CUPL": [
+   "cupl",
+   2
+  ],
+  "Cadence SKILL": [
+   "cadence skill",
+   1
+  ],
+  "Cg": [
+   "nvidia cg",
+   2
+  ],
+  "ChatScript": [
+   "chatscript",
+   1
+  ],
+  "ChordPro": [
+   "chordpro",
+   2
+  ],
+  "Citation Style Language": [
+   "citation style language",
+   2
+  ],
+  "Coco/R": [
+   "coco/r",
+   1
+  ],
+  "CodeQL": [
+   "codeql",
+   79
+  ],
+  "ColdFusion Markup Language": [
+   "cfml",
+   6
+  ],
+  "Common Expression Language": [
+   "common expression language",
+   10
+  ],
+  "Cryptol": [
+   "cryptol",
+   3
+  ],
+  "Csound": [
+   "csound",
+   35
+  ],
+  "CycL": [
+   "cycl",
+   13
+  ],
+  "DATR": [
+   "datr",
+   1
+  ],
+  "DOORS Extension Language": [
+   "doors extension language",
+   1
+  ],
+  "DOT": [
+   "graphviz dot",
+   30
+  ],
+  "DTrace": [
+   "dtrace",
+   166
+  ],
+  "Data Format Description Language": [
+   "dfdl",
+   2
+  ],
+  "DataFlex": [
+   "dataflex",
+   3
+  ],
+  "Datalog": [
+   "datalog",
+   238
+  ],
+  "Design By Numbers": [
+   "design by numbers",
+   1
+  ],
+  "Device Tree Source": [
+   "devicetree",
+   44
+  ],
+  "Dhall": [
+   "dhall",
+   58
+  ],
+  "DocBook": [
+   "docbook",
+   53
+  ],
+  "EBNF": [
+   "ebnf",
+   67
+  ],
+  "ESC/P": [
+   "esc/p",
+   5
+  ],
+  "Edge Side Includes": [
+   "edge side includes",
+   3
+  ],
+  "Esterel": [
+   "esterel",
+   6
+  ],
+  "Extensible Forms Description Language": [
+   "xfdl",
+   1
+  ],
+  "F-logic": [
+   "frame logic",
+   2
+  ],
+  "G-code": [
+   "g-code",
+   196
+  ],
+  "GDScript": [
+   "gdscript",
+   153
+  ],
+  "GLSL": [
+   "glsl",
+   268
+  ],
+  "GNU poke": [
+   "gnu poke",
+   4
+  ],
+  "GPSS": [
+   "gpss",
+   19
+  ],
+  "GSQL": [
+   "gsql",
+   3
+  ],
+  "Glade XML": [
+   "glade xml",
+   1
+  ],
+  "Gnuplot": [
+   "gnuplot",
+   49
+  ],
+  "Godot shading language": [
+   "gdshader",
+   2
+  ],
+  "Graph Query Language": [
+   "graph query language",
+   16
+  ],
+  "GraphQL": [
+   "graphql",
+   1444
+  ],
+  "HAL/S": [
+   "hal/s",
+   5
+  ],
+  "HCL": [
+   "terraform",
+   2522
+  ],
+  "HLSL": [
+   "hlsl",
+   77
+  ],
+  "HP-GL": [
+   "hpgl",
+   6
+  ],
+  "HTML": [
+   "html",
+   29205
+  ],
+  "Hierarchical Music Specification Language": [
+   "hmsl",
+   1
+  ],
+  "HyperTalk": [
+   "hypertalk",
+   29
+  ],
+  "Inform": [
+   "inform 7",
+   45
+  ],
+  "Informix-4GL": [
+   "informix-4gl",
+   4
+  ],
+  "Interpress": [
+   "interpress",
+   4
+  ],
+  "JMESPath": [
+   "jmespath",
+   12
+  ],
+  "JSLT": [
+   "jslt",
+   4
+  ],
+  "JSONPath": [
+   "jsonpath",
+   59
+  ],
+  "Jakarta Persistence Query Language": [
+   "jpql",
+   3
+  ],
+  "Job Control Language": [
+   "job control language",
+   5
+  ],
+  "Jsonnet": [
+   "jsonnet",
+   79
+  ],
+  "Kconfig": [
+   "kconfig",
+   37
+  ],
+  "Kusto Query Language": [
+   "kusto",
+   22
+  ],
+  "LINQ": [
+   "linq",
+   322
+  ],
+  "LOTOS": [
+   "lotos",
+   1
+  ],
+  "LilyPond": [
+   "lilypond",
+   45
+  ],
+  "Linden Scripting Language": [
+   "linden scripting language",
+   1
+  ],
+  "META II": [
+   "meta-ii",
+   9
+  ],
+  "METAFONT": [
+   "metafont",
+   38
+  ],
+  "MUSIC-N": [
+   "music-n",
+   4
+  ],
+  "Macaulay2": [
+   "macaulay2",
+   1
+  ],
+  "Make": [
+   "makefile",
+   683
+  ],
+  "Markdown": [
+   "commonmark",
+   129
+  ],
+  "MediaWiki": [
+   "mediawiki",
+   206
+  ],
+  "Mermaid": [
+   "mermaid diagrams",
+   193
+  ],
+  "MetaPost": [
+   "metapost",
+   16
+  ],
+  "Metal Shading Language": [
+   "metal shading language",
+   10
+  ],
+  "Metamath": [
+   "metamath",
+   40
+  ],
+  "MiniZinc": [
+   "minizinc",
+   35
+  ],
+  "Modelica": [
+   "modelica",
+   48
+  ],
+  "MuPAD": [
+   "mupad",
+   2
+  ],
+  "MultiDimensional eXpressions": [
+   "multidimensional expressions",
+   1
+  ],
+  "Murphi": [
+   "murphi",
+   1
+  ],
+  "Music Macro Language": [
+   "music macro language",
+   2
+  ],
+  "NASTRAN": [
+   "nastran",
+   5
+  ],
+  "NGINX configuration": [
+   "nginx config",
+   80
+  ],
+  "NSIS": [
+   "nsis",
+   30
+  ],
+  "NetLogo": [
+   "netlogo",
+   12
+  ],
+  "Nix": [
+   "nix language",
+   90
+  ],
+  "Not Quite C": [
+   "not quite c",
+   6
+  ],
+  "OGNL": [
+   "ognl",
+   1
+  ],
+  "OMeta": [
+   "ometa",
+   16
+  ],
+  "Object-Z": [
+   "object-z",
+   1
+  ],
+  "OpenEdge ABL": [
+   "openedge abl",
+   2
+  ],
+  "OpenSCAD": [
+   "openscad",
+   517
+  ],
+  "Org mode": [
+   "org-mode",
+   638
+  ],
+  "PARI/GP": [
+   "pari/gp",
+   9
+  ],
+  "PDDL": [
+   "pddl",
+   8
+  ],
+  "PEG": [
+   "parsing expression grammar",
+   5
+  ],
+  "POV-Ray": [
+   "povray",
+   33
+  ],
+  "PRQL": [
+   "prql",
+   68
+  ],
+  "Perfect Developer": [
+   "perfect developer",
+   5
+  ],
+  "Pig Latin": [
+   "apache pig",
+   1
+  ],
+  "PlantUML": [
+   "plantuml",
+   105
+  ],
+  "PlusCal": [
+   "pluscal",
+   30
+  ],
+  "Praat": [
+   "praat",
+   3
+  ],
+  "PromQL": [
+   "promql",
+   42
+  ],
+  "Promela": [
+   "promela",
+   8
+  ],
+  "Puppet": [
+   "puppet manifests",
+   1
+  ],
+  "QuakeC": [
+   "quakec",
+   21
+  ],
+  "Query by Example": [
+   "query by example",
+   1
+  ],
+  "Ragel": [
+   "ragel",
+   16
+  ],
+  "RenderMan Shading Language": [
+   "renderman shading language",
+   3
+  ],
+  "Robot Framework": [
+   "robot framework",
+   17
+  ],
+  "SAS language": [
+   "sas language",
+   2
+  ],
+  "SCons": [
+   "scons",
+   20
+  ],
+  "SPARQL": [
+   "sparql",
+   83
+  ],
+  "SPICE": [
+   "simulation program with integrated circuit emphasis",
+   3
+  ],
+  "SQL": [
+   "postgresql",
+   4934
+  ],
+  "SVG path syntax": [
+   "svg path",
+   33
+  ],
+  "Sawzall": [
+   "sawzall",
+   36
+  ],
+  "ShEx": [
+   "shex",
+   3
+  ],
+  "SheerPower4GL": [
+   "sheerpower",
+   1
+  ],
+  "Slang shading language": [
+   "shader slang",
+   20
+  ],
+  "Soufflé": [
+   "soufflé",
+   52
+  ],
+  "SpecC": [
+   "specc",
+   1
+  ],
+  "Standard Generalized Markup Language": [
+   "sgml",
+   128
+  ],
+  "StarLogo": [
+   "starlogo",
+   2
+  ],
+  "Starlark": [
+   "starlark",
+   136
+  ],
+  "Stata": [
+   "stata",
+   39
+  ],
+  "Stateflow": [
+   "stateflow",
+   7
+  ],
+  "Structured Audio Orchestra Language": [
+   "saol",
+   2
+  ],
+  "Structurizr DSL": [
+   "structurizr",
+   7
+  ],
+  "SystemC": [
+   "systemc",
+   10
+  ],
+  "SystemVerilog": [
+   "systemverilog",
+   97
+  ],
+  "TADS": [
+   "tads",
+   15
+  ],
+  "TLA+": [
+   "tla+",
+   405
+  ],
+  "TREE-META": [
+   "tree-meta",
+   4
+  ],
+  "TableGen": [
+   "tablegen",
+   8
+  ],
+  "Tcl": [
+   "tool command language",
+   4
+  ],
+  "TeX": [
+   "plain tex",
+   23
+  ],
+  "Texinfo": [
+   "texinfo",
+   29
+  ],
+  "Typst": [
+   "typst",
+   760
+  ],
+  "VCL": [
+   "varnish configuration language",
+   2
+  ],
+  "VHDL": [
+   "vhdl",
+   228
+  ],
+  "Verifpal": [
+   "verifpal",
+   3
+  ],
+  "Verilog": [
+   "verilog",
+   437
+  ],
+  "Vimscript": [
+   "vimscript",
+   92
+  ],
+  "WGSL": [
+   "wgsl",
+   106
+  ],
+  "WML": [
+   "wireless markup language",
+   2
+  ],
+  "Web IDL": [
+   "webidl",
+   21
+  ],
+  "Wolfram Language": [
+   "mathematica",
+   509
+  ],
+  "XAML": [
+   "xaml",
+   179
+  ],
+  "XPath": [
+   "xpath",
+   240
+  ],
+  "XPointer": [
+   "xpointer",
+   2
+  ],
+  "XProc": [
+   "xproc",
+   1
+  ],
+  "XQuery": [
+   "xquery",
+   35
+  ],
+  "XSL Formatting Objects": [
+   "xsl-fo",
+   13
+  ],
+  "XSLT": [
+   "xslt",
+   843
+  ],
+  "XUL": [
+   "xml user interface language",
+   2
+  ],
+  "YARA": [
+   "yara rules",
+   17
+  ],
+  "Yacc": [
+   "yacc",
+   132
+  ],
+  "Z notation": [
+   "z notation",
+   12
+  ],
+  "bpftrace": [
+   "bpftrace",
+   38
+  ],
+  "iMacros": [
+   "imacros",
+   1
+  ],
+  "jq": [
+   "using jq",
+   31
+  ],
+  "mIRC scripting language": [
+   "mirc script",
+   4
+  ],
+  "reStructuredText": [
+   "restructuredtext",
+   48
+  ],
+  "regular expressions": [
+   "regex",
+   2667
+  ],
+  "scdoc": [
+   "scdoc",
+   4
+  ],
+  "sed": [
+   "sed script",
+   9
+  ],
+  "troff": [
+   "troff",
+   61
+  ],
+  "xBase": [
+   "xbase",
+   21
+  ]
+ },
+ "since": "2024-12-01"
+}

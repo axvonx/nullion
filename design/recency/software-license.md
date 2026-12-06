@@ -21,8 +21,8 @@
 ## 4. Fallen (report only, by the owner's rule) (3)
 
 - **NUnit** (Memory leak today) — wiki NUnit: 378 -> 93 readers a month
+- **Business Source License** (Race condition today) — hn "busl + license": 124 -> 47
 - **Python Software Foundation License** (Heisenbug today) — wiki Python_Software_Foundation_License: 1,601 -> 425 readers a month
-- **Business Source License** (Heisenbug today) — hn "busl + license": 124 -> 47
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

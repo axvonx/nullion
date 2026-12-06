@@ -12,7 +12,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (5)
 
 - **AI Director** (Null pointer exception today) — hn "ai director": 5 in the two years to 2024-12, 24 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **evolution strategies** (Heisenbug today) — hn "evolution strategies": 3 in the two years to 2024-12, 23 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **evolution strategies** (Race condition today) — hn "evolution strategies": 3 in the two years to 2024-12, 23 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **flocking** (Null pointer exception today) — hn "boids": 32 in the two years to 2024-12, 71 since (40 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Radiant AI** (Heisenbug today) — hn "radiant ai": 2 in the two years to 2024-12, 20 since (4 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **self-play** (Null pointer exception today) — hn "self play + agent": 14 in the two years to 2024-12, 29 since (25 of them in the last 12 months) (a context query, and Wikipedia does not agree)

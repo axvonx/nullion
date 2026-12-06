@@ -1,0 +1,32 @@
+{
+ "imitation learning": {
+  "title": "imitation learning",
+  "verdict": "own",
+  "about": "training agents/robots by copying expert demonstrations"
+ },
+ "neuroevolution": {
+  "title": "neuroevolution",
+  "verdict": "own",
+  "about": "evolving neural network weights/topologies with evolutionary algorithms"
+ },
+ "NNUE": {
+  "title": "nnue",
+  "verdict": "own",
+  "about": "fast neural evaluation in Stockfish chess engine"
+ },
+ "evolution strategies": {
+  "title": "evolution strategies",
+  "verdict": "own",
+  "about": "black-box optimization via population-based gradient estimation (OpenAI ES)"
+ },
+ "OpenAI Gym-style environments": {
+  "title": "openai gym",
+  "verdict": "parent",
+  "about": "OpenAI's RL environment library Gym"
+ },
+ "MuZero": {
+  "title": "muzero",
+  "verdict": "own",
+  "about": "DeepMind's model-based RL agent, successor to AlphaZero"
+ }
+}

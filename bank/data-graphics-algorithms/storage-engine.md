@@ -36,6 +36,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 ## Race condition
 - ForestDB (auto)
 - Badger | BadgerDB (auto)
+- MyRocks (auto)
 
 ## Heisenbug
 - TempTable (auto)
@@ -63,7 +64,6 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Mroonga (auto)
 - Sophia (auto)
 - MergeTree | ClickHouse MergeTree (auto)
-- MyRocks (auto)
 - Archive (auto)
 - TSM (auto)
 - Neo4j native store (auto)

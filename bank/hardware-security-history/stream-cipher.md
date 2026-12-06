@@ -18,6 +18,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Race condition
 - FISH (auto)
+- XChaCha20 (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -66,7 +67,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - XSalsa20 (auto)
 - ChaCha8 (auto)
 - ChaCha12 (auto)
-- XChaCha20 (auto)
 - Py | Py (cipher) (auto)
 - LEX | LEX (cipher) (auto)
 - NLS (auto)

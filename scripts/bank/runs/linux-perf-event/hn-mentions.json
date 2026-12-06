@@ -1,0 +1,75 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "alignment-faults": [
+   "alignment-faults",
+   1
+  ],
+  "branch-instructions": [
+   "branch-instructions",
+   29
+  ],
+  "branch-misses": [
+   "branch-misses",
+   6
+  ],
+  "bus-cycles": [
+   "bus-cycles",
+   10
+  ],
+  "context-switches": [
+   "context-switches",
+   220
+  ],
+  "cpu-clock": [
+   "cpu-clock",
+   76
+  ],
+  "cycles": [
+   "cpu-cycles",
+   505
+  ],
+  "major-faults": [
+   "major-faults",
+   4
+  ],
+  "minor-faults": [
+   "minor-faults",
+   10
+  ],
+  "node-loads": [
+   "node-loads",
+   1
+  ],
+  "page-faults": [
+   "page-faults",
+   99
+  ],
+  "power/energy-cores/": [
+   "energy-cores",
+   2
+  ],
+  "power/energy-ram/": [
+   "energy-ram",
+   2
+  ],
+  "ref-cycles": [
+   "ref-cycles",
+   1
+  ],
+  "sched:sched_switch": [
+   "sched_switch",
+   1
+  ],
+  "sched:sched_wakeup": [
+   "sched_wakeup",
+   1
+  ],
+  "syscalls:sys_enter_openat": [
+   "syscalls:sys_enter_openat",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

@@ -1,0 +1,147 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "BumpPtrAllocator": [
+   "bump allocator",
+   58
+  ],
+  "Contiguous Memory Allocator": [
+   "contiguous memory allocator",
+   2
+  ],
+  "LFMalloc": [
+   "lfmalloc",
+   1
+  ],
+  "Low Fragmentation Heap": [
+   "low fragmentation heap",
+   1
+  ],
+  "PartitionAlloc": [
+   "partitionalloc",
+   4
+  ],
+  "SLOB allocator": [
+   "slob allocator",
+   1
+  ],
+  "Scudo": [
+   "scudo hardened allocator",
+   1
+  ],
+  "TLSF": [
+   "tlsf",
+   4
+  ],
+  "arena allocator": [
+   "arena allocator",
+   118
+  ],
+  "best-fit allocator": [
+   "best-fit",
+   467
+  ],
+  "bitmap allocator": [
+   "bitmap allocator",
+   1
+  ],
+  "buddy allocator": [
+   "buddy allocator",
+   7
+  ],
+  "dlmalloc": [
+   "dlmalloc",
+   18
+  ],
+  "first-fit allocator": [
+   "first-fit",
+   6
+  ],
+  "free list allocator": [
+   "free-list allocator",
+   2
+  ],
+  "hardened_malloc": [
+   "hardened_malloc",
+   16
+  ],
+  "jemalloc": [
+   "jemalloc",
+   202
+  ],
+  "kmalloc": [
+   "kmalloc",
+   7
+  ],
+  "libumem": [
+   "libumem",
+   1
+  ],
+  "mallocng": [
+   "mallocng",
+   12
+  ],
+  "memblock": [
+   "memblock",
+   1
+  ],
+  "mimalloc": [
+   "mimalloc",
+   99
+  ],
+  "omalloc": [
+   "openbsd malloc",
+   1
+  ],
+  "phkmalloc": [
+   "phkmalloc",
+   7
+  ],
+  "pool allocator": [
+   "memory pool",
+   90
+  ],
+  "ptmalloc": [
+   "glibc malloc",
+   29
+  ],
+  "pymalloc": [
+   "pymalloc",
+   1
+  ],
+  "rpmalloc": [
+   "rpmalloc",
+   2
+  ],
+  "slab allocator": [
+   "slab allocator",
+   16
+  ],
+  "snmalloc": [
+   "snmalloc",
+   5
+  ],
+  "stack allocator": [
+   "stack allocator",
+   13
+  ],
+  "talloc": [
+   "talloc",
+   2
+  ],
+  "tcmalloc": [
+   "tcmalloc",
+   61
+  ],
+  "vmalloc": [
+   "vmalloc",
+   2
+  ],
+  "zsmalloc": [
+   "zsmalloc",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

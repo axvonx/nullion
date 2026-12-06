@@ -1,0 +1,795 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "_sysctl": [
+   "_sysctl",
+   161
+  ],
+  "accept4": [
+   "accept4",
+   1
+  ],
+  "adjtimex": [
+   "adjtimex",
+   1
+  ],
+  "arch_prctl": [
+   "arch_prctl",
+   1
+  ],
+  "capget": [
+   "capget",
+   2
+  ],
+  "capset": [
+   "capset",
+   3
+  ],
+  "chdir": [
+   "chdir",
+   30
+  ],
+  "chmod": [
+   "chmod",
+   280
+  ],
+  "chown": [
+   "chown",
+   78
+  ],
+  "chroot": [
+   "chroot",
+   395
+  ],
+  "clock_adjtime": [
+   "clock_adjtime",
+   1
+  ],
+  "clock_getres": [
+   "clock_getres",
+   2
+  ],
+  "clock_gettime": [
+   "clock_gettime",
+   32
+  ],
+  "clock_gettime64": [
+   "clock_gettime64",
+   1
+  ],
+  "clock_nanosleep": [
+   "clock_nanosleep",
+   3
+  ],
+  "clone3": [
+   "clone3",
+   16
+  ],
+  "dup2": [
+   "dup2",
+   16
+  ],
+  "dup3": [
+   "dup3",
+   2
+  ],
+  "epoll_create": [
+   "epoll_create",
+   2
+  ],
+  "epoll_create1": [
+   "epoll_create1",
+   1
+  ],
+  "epoll_pwait": [
+   "epoll_pwait",
+   1
+  ],
+  "epoll_wait": [
+   "epoll",
+   207
+  ],
+  "eventfd": [
+   "eventfd",
+   27
+  ],
+  "execve": [
+   "execve",
+   112
+  ],
+  "execveat": [
+   "execveat",
+   3
+  ],
+  "faccessat": [
+   "faccessat",
+   2
+  ],
+  "faccessat2": [
+   "faccessat2",
+   3
+  ],
+  "fadvise64": [
+   "posix_fadvise",
+   6
+  ],
+  "fallocate": [
+   "fallocate",
+   15
+  ],
+  "fchmodat": [
+   "fchmodat",
+   1
+  ],
+  "fchown": [
+   "fchown",
+   1
+  ],
+  "fchownat": [
+   "fchownat",
+   1
+  ],
+  "fcntl": [
+   "fcntl",
+   34
+  ],
+  "fdatasync": [
+   "fdatasync",
+   19
+  ],
+  "fgetxattr": [
+   "fgetxattr",
+   2
+  ],
+  "finit_module": [
+   "finit_module",
+   3
+  ],
+  "fsconfig": [
+   "fsconfig",
+   1
+  ],
+  "fsopen": [
+   "fsopen",
+   3
+  ],
+  "fstat": [
+   "fstat",
+   14
+  ],
+  "fstatat": [
+   "newfstatat",
+   4
+  ],
+  "fsync": [
+   "fsync",
+   326
+  ],
+  "ftruncate": [
+   "ftruncate",
+   8
+  ],
+  "futex_waitv": [
+   "futex_waitv",
+   5
+  ],
+  "futimesat": [
+   "futimesat",
+   1
+  ],
+  "getcpu": [
+   "getcpu",
+   1
+  ],
+  "getcwd": [
+   "getcwd",
+   6
+  ],
+  "getdents": [
+   "getdents",
+   6
+  ],
+  "getdents64": [
+   "getdents64",
+   5
+  ],
+  "gethostname": [
+   "gethostname",
+   1
+  ],
+  "getpagesize": [
+   "getpagesize",
+   1
+  ],
+  "getpgid": [
+   "getpgid",
+   1
+  ],
+  "getpgrp": [
+   "getpgrp",
+   1
+  ],
+  "getpid": [
+   "getpid",
+   13
+  ],
+  "getppid": [
+   "getppid",
+   3
+  ],
+  "getpriority": [
+   "getpriority",
+   1
+  ],
+  "getrandom": [
+   "getrandom",
+   39
+  ],
+  "getrlimit": [
+   "getrlimit",
+   3
+  ],
+  "getrusage": [
+   "getrusage",
+   1
+  ],
+  "getsid": [
+   "getsid",
+   1
+  ],
+  "getsockname": [
+   "getsockname",
+   4
+  ],
+  "getsockopt": [
+   "getsockopt",
+   4
+  ],
+  "gettid": [
+   "gettid",
+   4
+  ],
+  "gettimeofday": [
+   "gettimeofday",
+   15
+  ],
+  "getuid": [
+   "getuid",
+   4
+  ],
+  "getxattr": [
+   "getxattr",
+   2
+  ],
+  "init_module": [
+   "init_module",
+   3
+  ],
+  "inotify_add_watch": [
+   "inotify_add_watch",
+   1
+  ],
+  "io_uring_enter": [
+   "io_uring_enter",
+   6
+  ],
+  "io_uring_register": [
+   "io_uring_register",
+   2
+  ],
+  "io_uring_setup": [
+   "io_uring_setup",
+   3
+  ],
+  "ioctl": [
+   "ioctl",
+   107
+  ],
+  "ioperm": [
+   "ioperm",
+   2
+  ],
+  "iopl": [
+   "iopl",
+   1
+  ],
+  "kexec_load": [
+   "kexec_load",
+   2
+  ],
+  "keyctl": [
+   "keyctl",
+   6
+  ],
+  "listxattr": [
+   "listxattr",
+   1
+  ],
+  "lseek": [
+   "lseek",
+   5
+  ],
+  "lstat": [
+   "lstat",
+   8
+  ],
+  "madvise1": [
+   "madvise",
+   46
+  ],
+  "mbind": [
+   "mbind",
+   1
+  ],
+  "membarrier": [
+   "membarrier",
+   11
+  ],
+  "memfd_create": [
+   "memfd_create",
+   9
+  ],
+  "memfd_secret": [
+   "memfd_secret",
+   4
+  ],
+  "mincore": [
+   "mincore",
+   6
+  ],
+  "mkdir": [
+   "mkdir",
+   239
+  ],
+  "mkdirat": [
+   "mkdirat",
+   2
+  ],
+  "mknod": [
+   "mknod",
+   18
+  ],
+  "mknodat": [
+   "mknodat",
+   1
+  ],
+  "mlock": [
+   "mlock",
+   47
+  ],
+  "mlock2": [
+   "mlock2",
+   1
+  ],
+  "mlockall": [
+   "mlockall",
+   14
+  ],
+  "mmap": [
+   "mmap",
+   592
+  ],
+  "modify_ldt": [
+   "modify_ldt",
+   1
+  ],
+  "move_pages": [
+   "move_pages",
+   2
+  ],
+  "mprotect": [
+   "mprotect",
+   39
+  ],
+  "mremap": [
+   "mremap",
+   15
+  ],
+  "msgrcv": [
+   "msgrcv",
+   2
+  ],
+  "msync": [
+   "msync",
+   12
+  ],
+  "munmap": [
+   "munmap",
+   30
+  ],
+  "nanosleep": [
+   "nanosleep",
+   8
+  ],
+  "openat": [
+   "openat",
+   52
+  ],
+  "openat2": [
+   "openat2",
+   11
+  ],
+  "perf_event_open": [
+   "perf_event_open",
+   3
+  ],
+  "pidfd_getfd": [
+   "pidfd_getfd",
+   3
+  ],
+  "pidfd_open": [
+   "pidfd_open",
+   3
+  ],
+  "pidfd_send_signal": [
+   "pidfd_send_signal",
+   1
+  ],
+  "pipe2": [
+   "pipe2",
+   8
+  ],
+  "ppoll": [
+   "ppoll",
+   3
+  ],
+  "prctl": [
+   "prctl",
+   17
+  ],
+  "pread": [
+   "pread",
+   17
+  ],
+  "preadv": [
+   "preadv",
+   8
+  ],
+  "preadv2": [
+   "preadv2",
+   5
+  ],
+  "prlimit64": [
+   "prlimit64",
+   1
+  ],
+  "process_madvise": [
+   "process_madvise",
+   1
+  ],
+  "process_vm_readv": [
+   "process_vm_readv",
+   3
+  ],
+  "process_vm_writev": [
+   "process_vm_writev",
+   3
+  ],
+  "pselect6": [
+   "pselect",
+   2
+  ],
+  "ptrace": [
+   "ptrace",
+   112
+  ],
+  "pwrite": [
+   "pwrite",
+   9
+  ],
+  "pwritev": [
+   "pwritev",
+   1
+  ],
+  "pwritev2": [
+   "pwritev2",
+   2
+  ],
+  "readdir": [
+   "readdir",
+   29
+  ],
+  "readlink": [
+   "readlink",
+   18
+  ],
+  "readlinkat": [
+   "readlinkat",
+   1
+  ],
+  "readv": [
+   "readv",
+   16
+  ],
+  "recvfrom": [
+   "recvfrom",
+   6
+  ],
+  "recvmmsg": [
+   "recvmmsg",
+   8
+  ],
+  "recvmsg": [
+   "recvmsg",
+   11
+  ],
+  "remap_file_pages": [
+   "remap_file_pages",
+   1
+  ],
+  "renameat": [
+   "renameat",
+   4
+  ],
+  "renameat2": [
+   "renameat2",
+   9
+  ],
+  "rmdir": [
+   "rmdir",
+   35
+  ],
+  "rseq": [
+   "rseq",
+   36
+  ],
+  "rt_sigpending": [
+   "sigpending",
+   1
+  ],
+  "rt_sigqueueinfo": [
+   "rt_sigqueueinfo",
+   1
+  ],
+  "sched_getaffinity": [
+   "sched_getaffinity",
+   1
+  ],
+  "sched_setaffinity": [
+   "sched_setaffinity",
+   1
+  ],
+  "sched_yield": [
+   "sched_yield",
+   6
+  ],
+  "seccomp": [
+   "seccomp",
+   286
+  ],
+  "semget": [
+   "semget",
+   1
+  ],
+  "semop": [
+   "semop",
+   1
+  ],
+  "sendfile": [
+   "sendfile",
+   66
+  ],
+  "sendfile64": [
+   "sendfile64",
+   1
+  ],
+  "sendmmsg": [
+   "sendmmsg",
+   6
+  ],
+  "sendmsg": [
+   "sendmsg",
+   24
+  ],
+  "sendto": [
+   "sendto",
+   10
+  ],
+  "set_mempolicy": [
+   "set_mempolicy",
+   1
+  ],
+  "setgid": [
+   "setgid",
+   27
+  ],
+  "setgroups": [
+   "setgroups",
+   1
+  ],
+  "setitimer": [
+   "setitimer",
+   1
+  ],
+  "setns": [
+   "setns",
+   3
+  ],
+  "setpgid": [
+   "setpgid",
+   4
+  ],
+  "setpgrp": [
+   "setpgrp",
+   1
+  ],
+  "setrlimit": [
+   "setrlimit",
+   6
+  ],
+  "setsid": [
+   "setsid",
+   13
+  ],
+  "setsockopt": [
+   "setsockopt",
+   24
+  ],
+  "setuid": [
+   "setuid",
+   194
+  ],
+  "shmat": [
+   "shmat",
+   8
+  ],
+  "shmget": [
+   "shmget",
+   2
+  ],
+  "sigaction": [
+   "sigaction",
+   11
+  ],
+  "sigaltstack": [
+   "sigaltstack",
+   3
+  ],
+  "signalfd": [
+   "signalfd",
+   26
+  ],
+  "sigprocmask": [
+   "sigprocmask",
+   5
+  ],
+  "sigreturn": [
+   "sigreturn",
+   7
+  ],
+  "sigwaitinfo": [
+   "sigwaitinfo",
+   2
+  ],
+  "socketcall": [
+   "socketcall",
+   2
+  ],
+  "socketpair": [
+   "socketpair",
+   5
+  ],
+  "stat64": [
+   "stat64",
+   1
+  ],
+  "statfs": [
+   "statfs",
+   4
+  ],
+  "statfs64": [
+   "statfs64",
+   1
+  ],
+  "statx": [
+   "statx",
+   9
+  ],
+  "subpage_prot": [
+   "subpage_prot",
+   1
+  ],
+  "swapoff": [
+   "swapoff",
+   13
+  ],
+  "swapon": [
+   "swapon",
+   19
+  ],
+  "switch_endian": [
+   "switch_endian",
+   1
+  ],
+  "symlink": [
+   "symlink",
+   470
+  ],
+  "syncfs": [
+   "syncfs",
+   3
+  ],
+  "sysinfo": [
+   "sysinfo",
+   15
+  ],
+  "tgkill": [
+   "tgkill",
+   3
+  ],
+  "timer_settime": [
+   "timer_settime",
+   1
+  ],
+  "umask": [
+   "umask",
+   25
+  ],
+  "umount": [
+   "umount",
+   28
+  ],
+  "uname": [
+   "uname",
+   97
+  ],
+  "unlinkat": [
+   "unlinkat",
+   2
+  ],
+  "unshare": [
+   "unshare",
+   83
+  ],
+  "uretprobe": [
+   "uretprobe",
+   3
+  ],
+  "uselib": [
+   "uselib",
+   1
+  ],
+  "userfaultfd": [
+   "userfaultfd",
+   23
+  ],
+  "utime": [
+   "utime(2)",
+   1
+  ],
+  "utimensat": [
+   "utimensat",
+   2
+  ],
+  "utimensat_time64": [
+   "utimensat_time64",
+   1
+  ],
+  "utimes": [
+   "utimes",
+   2
+  ],
+  "vfork": [
+   "vfork",
+   36
+  ],
+  "vmsplice": [
+   "vmsplice",
+   9
+  ],
+  "waitid": [
+   "waitid",
+   3
+  ],
+  "waitpid": [
+   "waitpid",
+   9
+  ],
+  "writev": [
+   "writev",
+   15
+  ]
+ },
+ "since": "2024-12-01"
+}

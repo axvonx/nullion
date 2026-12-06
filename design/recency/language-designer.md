@@ -14,7 +14,7 @@
 - **Dennis Ritchie** (Off-by-one today) — hn "dennis m. ritchie": 4 in the two years to 2024-12, 30 since (18 of them in the last 12 months) (a new name for a known thing: "dennis ritchie" had 186 before and 123 since)
 - **Hundred Rabbits** (Heisenbug today) — wiki Hundred_Rabbits: no recorded readers in 2024-11 under this or a former title, 763 a month now (Hacker News does not agree)
 - **Kristen Nygaard** (Heisenbug today) — hn "nygaard": 8 in the two years to 2024-12, 21 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Peter Naur** (Heisenbug today) — hn "peter naur": 29 in the two years to 2024-12, 85 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Peter Naur** (Race condition today) — hn "peter naur": 29 in the two years to 2024-12, 85 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Rasmus Lerdorf** (Null pointer exception today) — wiki Rasmus_Lerdorf: 2,334 readers a month in 2024-11, 18,668 now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (3)

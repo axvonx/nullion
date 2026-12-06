@@ -39,6 +39,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - stipple shading (auto)
 - Phong reflection model (auto)
 - shadow volume (auto)
+- global illumination (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -97,7 +98,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - screen-space reflections | SSR (auto)
 - reflective shadow maps | RSM (auto)
 - per-pixel lighting (auto)
-- global illumination (auto)
 - ray-traced ambient occlusion (auto)
 - polynomial texture mapping (auto)
 - horizon mapping (auto)

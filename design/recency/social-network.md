@@ -4,7 +4,7 @@
 
 ## 1. Lifted one tier by a confirmed rise (2; 0 would move in the bank)
 
-- **Moltbook**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "moltbook": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads
+- **Moltbook**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "moltbook": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads
 - **Xiaohongshu**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "xiaohongshu": 26 in the two years to 2024-12, 123 since (25 of them in the last 12 months), by 24 people before and 107 since in 74 threads
 
 ## 2. Risen, but already in the head: no lift (2)
@@ -33,8 +33,8 @@
 - **Odnoklassniki** (Memory leak today) — wiki Odnoklassniki: 26,270 -> 6,532 readers a month
 - **Gab** (Memory leak today) — hn "gab + social": 108 -> 45
 - **Pump.io** (Race condition today) — wiki Pump.io: 583 -> 162 readers a month
+- **Misskey** (Race condition today) — hn "misskey": 104 -> 31; wiki Misskey: 4,503 -> 1,122 readers a month
 - **Ryze** (Heisenbug today) — wiki Ryze: 396 -> 101 readers a month
-- **Misskey** (Heisenbug today) — hn "misskey": 104 -> 31; wiki Misskey: 4,503 -> 1,122 readers a month
 - **Wanelo** (Heisenbug today) — wiki Wanelo: 370 -> 92 readers a month
 - **Shapr** (Heisenbug today) — wiki Shapr: 511 -> 147 readers a month
 - **Hive Social** (Heisenbug today) — wiki Hive_Social: 1,062 -> 174 readers a month

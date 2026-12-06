@@ -10,14 +10,18 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Tim Cook | Timothy Cook | Timothy Donald Cook (auto)
 - Lynn Conway | Conway (auto)
 
+## Memory leak
+- Peter Thiel | Thiel | Peter Andreas Thiel (auto)
+- Sam Altman (auto)
+
+## Race condition
+- Sophie Wilson | Roger Wilson | Wilson (auto)
+
 ## Heisenbug
 - Luca Trevisan (auto)
 - Meredith L. Patterson | Meredith Patterson (auto)
 - Tom Jennings (auto)
 - Sage Sharp (auto)
-- Peter Thiel | Thiel | Peter Andreas Thiel (auto)
-- Sam Altman (auto)
-- Sophie Wilson | Roger Wilson | Wilson (auto)
 - Liz Fong-Jones | Elizabeth Fong-Jones (auto)
 - Ian Coldwater (auto)
 - Mary Ann Horton (auto)

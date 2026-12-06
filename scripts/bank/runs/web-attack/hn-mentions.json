@@ -1,0 +1,231 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Blind SQL injection": [
+   "blind sql injection",
+   6
+  ],
+  "Blind SSRF": [
+   "blind ssrf",
+   1
+  ],
+  "Blind XSS": [
+   "blind xss",
+   1
+  ],
+  "CRLF injection": [
+   "crlf injection",
+   5
+  ],
+  "CSS injection": [
+   "css injection",
+   11
+  ],
+  "CSV injection": [
+   "formula injection",
+   4
+  ],
+  "Code injection": [
+   "code injection",
+   88
+  ],
+  "Cross-site WebSocket hijacking": [
+   "cswsh",
+   1
+  ],
+  "DNS rebinding": [
+   "dns rebinding",
+   24
+  ],
+  "DOM clobbering": [
+   "dom clobbering",
+   3
+  ],
+  "DOM-based XSS": [
+   "dom-based xss",
+   2
+  ],
+  "Drive-by download": [
+   "drive-by downloads",
+   11
+  ],
+  "HTTP parameter pollution": [
+   "parameter pollution",
+   2
+  ],
+  "HTTP request smuggling": [
+   "request smuggling",
+   50
+  ],
+  "HTTP response splitting": [
+   "response splitting",
+   2
+  ],
+  "Host header injection": [
+   "host header attack",
+   1
+  ],
+  "LDAP injection": [
+   "ldap injection",
+   2
+  ],
+  "Login CSRF": [
+   "login csrf",
+   3
+  ],
+  "Mutation XSS": [
+   "mxss",
+   8
+  ],
+  "NoSQL injection": [
+   "nosql injection",
+   1
+  ],
+  "Null byte injection": [
+   "null byte injection",
+   2
+  ],
+  "ORM leak": [
+   "orm leaks",
+   1
+  ],
+  "Password spraying": [
+   "password spraying",
+   17
+  ],
+  "Reflected XSS": [
+   "reflected xss",
+   6
+  ],
+  "Remote file inclusion": [
+   "remote file inclusion",
+   1
+  ],
+  "SQL injection": [
+   "sql injection",
+   600
+  ],
+  "SSL stripping": [
+   "tls stripping",
+   4
+  ],
+  "Stored XSS": [
+   "stored xss",
+   11
+  ],
+  "Sweet32": [
+   "sweet32",
+   6
+  ],
+  "Time-based blind SQL injection": [
+   "time-based sql injection",
+   1
+  ],
+  "Universal XSS": [
+   "uxss",
+   6
+  ],
+  "XML bomb": [
+   "billion laughs",
+   10
+  ],
+  "XML external entity injection": [
+   "xml external entity",
+   6
+  ],
+  "XPath injection": [
+   "xpath injection",
+   1
+  ],
+  "XSLT injection": [
+   "xslt injection",
+   1
+  ],
+  "XSS worm": [
+   "xss worm",
+   3
+  ],
+  "clickjacking": [
+   "clickjacking",
+   66
+  ],
+  "client-side path traversal": [
+   "client-side path traversal",
+   1
+  ],
+  "command injection": [
+   "command injection",
+   97
+  ],
+  "credential stuffing": [
+   "credential stuffing",
+   114
+  ],
+  "cross-site request forgery": [
+   "cross-site request forgery",
+   11
+  ],
+  "cross-site scripting": [
+   "cross-site scripting",
+   55
+  ],
+  "insecure deserialization": [
+   "insecure deserialization",
+   4
+  ],
+  "insecure direct object reference": [
+   "idor",
+   52
+  ],
+  "likejacking": [
+   "like-jacking",
+   3
+  ],
+  "local file inclusion": [
+   "local file inclusion",
+   5
+  ],
+  "open redirect": [
+   "open redirect",
+   15
+  ],
+  "path traversal": [
+   "path traversal",
+   110
+  ],
+  "prototype pollution": [
+   "prototype pollution",
+   23
+  ],
+  "server-side request forgery": [
+   "ssrf",
+   135
+  ],
+  "server-side template injection": [
+   "ssti",
+   7
+  ],
+  "session fixation": [
+   "session fixation",
+   6
+  ],
+  "session hijacking": [
+   "session hijacking",
+   29
+  ],
+  "subdomain takeover": [
+   "subdomain takeover",
+   10
+  ],
+  "tabnabbing": [
+   "tabnabbing",
+   1
+  ],
+  "web cache deception": [
+   "cache deception",
+   1
+  ]
+ },
+ "since": "2024-12-01"
+}

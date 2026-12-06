@@ -1,0 +1,291 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "C Bounded Model Checker": [
+   "cbmc",
+   26
+  ],
+  "CPAchecker": [
+   "cpachecker",
+   1
+  ],
+  "Checker Framework": [
+   "checker framework",
+   3
+  ],
+  "Checkmarx": [
+   "checkmarx",
+   34
+  ],
+  "Checkstyle": [
+   "checkstyle",
+   12
+  ],
+  "Clang Static Analyzer": [
+   "clang static analyzer",
+   13
+  ],
+  "Clang-Tidy": [
+   "clang-tidy",
+   86
+  ],
+  "Coccinelle": [
+   "coccinelle",
+   37
+  ],
+  "CodePeer": [
+   "codepeer",
+   6
+  ],
+  "CodeQL": [
+   "codeql",
+   79
+  ],
+  "CodeScene": [
+   "codescene",
+   8
+  ],
+  "CodeSonar": [
+   "codesonar",
+   1
+  ],
+  "ConQAT": [
+   "conqat",
+   1
+  ],
+  "Coverity": [
+   "coverity",
+   40
+  ],
+  "CppDepend": [
+   "cppdepend",
+   1
+  ],
+  "Cppcheck": [
+   "cppcheck",
+   17
+  ],
+  "Cpplint": [
+   "cpplint",
+   1
+  ],
+  "Detekt": [
+   "detekt",
+   7
+  ],
+  "ESLint": [
+   "eslint",
+   411
+  ],
+  "EmmyLua Analyzer": [
+   "emmylua",
+   1
+  ],
+  "FindBugs": [
+   "spotbugs",
+   5
+  ],
+  "Fluctuat": [
+   "fluctuat",
+   1
+  ],
+  "Frama-C": [
+   "frama-c",
+   35
+  ],
+  "FxCop": [
+   "fxcop",
+   1
+  ],
+  "GCC -fanalyzer": [
+   "-fanalyzer",
+   9
+  ],
+  "Gosec": [
+   "gosec",
+   3
+  ],
+  "Infer": [
+   "facebook infer",
+   2
+  ],
+  "JSLint": [
+   "jslint",
+   18
+  ],
+  "Joern": [
+   "joern",
+   8
+  ],
+  "Liquid Haskell": [
+   "liquid haskell",
+   24
+  ],
+  "MALPAS": [
+   "malpas",
+   1
+  ],
+  "NDepend": [
+   "ndepend",
+   5
+  ],
+  "NullAway": [
+   "nullaway",
+   8
+  ],
+  "PC-Lint": [
+   "pc-lint",
+   2
+  ],
+  "PREfast": [
+   "prefast",
+   2
+  ],
+  "PVS-Studio": [
+   "pvs-studio",
+   27
+  ],
+  "Perl::Critic": [
+   "perlcritic",
+   2
+  ],
+  "Polyspace": [
+   "polyspace",
+   5
+  ],
+  "Prusti": [
+   "prusti",
+   10
+  ],
+  "Pylint": [
+   "pylint",
+   68
+  ],
+  "Pyright": [
+   "pyright",
+   231
+  ],
+  "Pysa": [
+   "pysa",
+   1
+  ],
+  "Pytype": [
+   "pytype",
+   17
+  ],
+  "Qodana": [
+   "qodana",
+   5
+  ],
+  "Roslyn analyzers": [
+   "roslyn analyzers",
+   11
+  ],
+  "RuboCop": [
+   "rubocop",
+   54
+  ],
+  "SPARK": [
+   "spark ada",
+   39
+  ],
+  "Semgrep": [
+   "semgrep",
+   159
+  ],
+  "Smatch": [
+   "smatch",
+   2
+  ],
+  "Snyk Code": [
+   "snyk code",
+   1
+  ],
+  "SofCheck Inspector": [
+   "sofcheck",
+   1
+  ],
+  "SonarQube": [
+   "sonarqube",
+   95
+  ],
+  "StyleCop": [
+   "stylecop",
+   6
+  ],
+  "Veracode": [
+   "veracode",
+   26
+  ],
+  "Zoncolan": [
+   "zoncolan",
+   1
+  ],
+  "ast-grep": [
+   "ast-grep",
+   84
+  ],
+  "checkmake": [
+   "checkmake",
+   3
+  ],
+  "clazy": [
+   "clazy",
+   1
+  ],
+  "deptry": [
+   "deptry",
+   2
+  ],
+  "flake8": [
+   "flake8",
+   41
+  ],
+  "flawfinder": [
+   "flawfinder",
+   2
+  ],
+  "golangci-lint": [
+   "golangci",
+   54
+  ],
+  "govulncheck": [
+   "govulncheck",
+   32
+  ],
+  "guarddog": [
+   "guarddog",
+   3
+  ],
+  "hadolint": [
+   "hadolint",
+   2
+  ],
+  "kondo": [
+   "clj-kondo",
+   9
+  ],
+  "mypy": [
+   "mypy",
+   359
+  ],
+  "rumdl": [
+   "rumdl",
+   7
+  ],
+  "shellcheck": [
+   "shellcheck",
+   115
+  ],
+  "staticcheck": [
+   "staticcheck",
+   14
+  ],
+  "zizmor": [
+   "zizmor",
+   43
+  ]
+ },
+ "since": "2024-12-01"
+}

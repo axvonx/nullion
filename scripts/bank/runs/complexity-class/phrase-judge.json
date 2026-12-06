@@ -1,0 +1,22 @@
+{
+ "EXP": {
+  "title": "exponential time",
+  "verdict": "parent",
+  "about": "algorithms with exponential running time, generally"
+ },
+ "2-EXP": {
+  "title": "2-exp",
+  "verdict": "own",
+  "about": "2-exp as a shorthand for double exponential time"
+ },
+ "DSPACE": {
+  "title": "dspace",
+  "verdict": "namesake",
+  "about": "Dspace, a repository software for digital archives"
+ },
+ "ATIME": {
+  "title": "atime",
+  "verdict": "namesake",
+  "about": "file access time (atime) in filesystems"
+ }
+}

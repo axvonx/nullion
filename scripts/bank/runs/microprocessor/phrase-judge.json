@@ -1,0 +1,42 @@
+{
+ "RISC-I": {
+  "title": "risc-i",
+  "verdict": "own",
+  "about": "Berkeley RISC-I processor"
+ },
+ "UltraSPARC": {
+  "title": "ultrasparc",
+  "verdict": "own",
+  "about": "Sun UltraSPARC processors"
+ },
+ "SH-4": {
+  "title": "sh-4",
+  "verdict": "own",
+  "about": "Hitachi SuperH SH-4 CPU (Dreamcast)"
+ },
+ "POWER9": {
+  "title": "power9",
+  "verdict": "own",
+  "about": "IBM POWER9 processor"
+ },
+ "i960": {
+  "title": "i960",
+  "verdict": "own",
+  "about": "Intel i960 embedded RISC processor"
+ },
+ "Elbrus": {
+  "title": "elbrus",
+  "verdict": "own",
+  "about": "Russian Elbrus processors"
+ },
+ "i860": {
+  "title": "i860",
+  "verdict": "own",
+  "about": "Intel i860 RISC processor"
+ },
+ "National SC/MP": {
+  "title": "scmp",
+  "verdict": "namesake",
+  "about": "SCMP, Scmp, or Scheme-related/other acronyms like SCMP newspaper"
+ }
+}

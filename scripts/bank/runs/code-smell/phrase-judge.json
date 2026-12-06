@@ -1,0 +1,12 @@
+{
+ "erratic test": {
+  "title": "flaky tests",
+  "verdict": "own",
+  "about": "unreliable tests that pass and fail intermittently"
+ },
+ "slow tests": {
+  "title": "slow tests",
+  "verdict": "own",
+  "about": "test suites that take too long to run"
+ }
+}

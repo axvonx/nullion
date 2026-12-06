@@ -1,0 +1,119 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Branch Privilege Injection": [
+   "branch privilege injection",
+   6
+  ],
+  "Flush+Reload": [
+   "flush+reload",
+   2
+  ],
+  "Gather Data Sampling": [
+   "gather data sampling",
+   1
+  ],
+  "GoFetch": [
+   "gofetch",
+   5
+  ],
+  "Hertzbleed": [
+   "hertzbleed",
+   5
+  ],
+  "L1 Terminal Fault": [
+   "l1tf",
+   7
+  ],
+  "Lazy FP": [
+   "lazy fp",
+   2
+  ],
+  "Microarchitectural Data Sampling": [
+   "microarchitectural data sampling",
+   1
+  ],
+  "Plundervolt": [
+   "plundervolt",
+   4
+  ],
+  "Processor MMIO Stale Data": [
+   "mmio stale data",
+   1
+  ],
+  "Register File Data Sampling": [
+   "reg-file-data-sampling",
+   1
+  ],
+  "Retbleed": [
+   "retbleed",
+   5
+  ],
+  "Rowhammer": [
+   "rowhammer",
+   143
+  ],
+  "SGAxe": [
+   "sgaxe",
+   2
+  ],
+  "Special Register Buffer Data Sampling": [
+   "srbds",
+   2
+  ],
+  "Spectre v1": [
+   "spectre-v1",
+   7
+  ],
+  "Spectre v2": [
+   "spectre-v2",
+   8
+  ],
+  "Spectre v4": [
+   "spectre-v4",
+   1
+  ],
+  "TSX Async Abort": [
+   "tsx async abort",
+   1
+  ],
+  "TikTag": [
+   "tiktag",
+   2
+  ],
+  "Training Solo": [
+   "training solo",
+   4
+  ],
+  "Transient Scheduler Attacks": [
+   "transient scheduler attacks",
+   5
+  ],
+  "VMSCAPE": [
+   "vmscape",
+   8
+  ],
+  "Zenbleed": [
+   "zenbleed",
+   2
+  ],
+  "acoustic cryptanalysis": [
+   "acoustic side-channel",
+   3
+  ],
+  "electromagnetic attack": [
+   "em side-channel",
+   1
+  ],
+  "power analysis": [
+   "differential power analysis",
+   2
+  ],
+  "timing attack": [
+   "timing attacks",
+   152
+  ]
+ },
+ "since": "2024-12-01"
+}

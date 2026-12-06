@@ -155,6 +155,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - SimHash (auto)
 - leftist tree (auto)
 - distributed hash table (auto)
+- expression tree (auto)
+- perfect hash table (auto)
 
 ## Heisenbug
 - skew heap
@@ -296,7 +298,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - combinatorial map (auto)
 - (a,b)-tree (auto)
 - k-ary tree (auto)
-- expression tree (auto)
 - AA tree (auto)
 - left-leaning red–black tree (auto)
 - parallel array (auto)
@@ -344,7 +345,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - dynamic perfect hash table (auto)
 - AND-OR tree (auto)
 - alternating decision tree (auto)
-- perfect hash table (auto)
 - inverted page table (auto)
 - inode table (auto)
 

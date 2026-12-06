@@ -35,6 +35,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - VML | Vector Markup Language (auto)
 - PGM (auto)
 - APNG (auto)
+- Sixel (auto)
 
 ## Race condition
 - FLIF | Free Lossless Image Format (auto)
@@ -43,12 +44,12 @@ id: image-file-format · domain: everyday-computing · status: approved
 - PCX | PC Paintbrush (auto)
 - JPEG XR | JXR | HD Photo | Windows Media Photo (auto)
 - ICNS | Apple Icon Image format | Apple Icon Image (auto)
-- Sixel (auto)
 - BPG | Better Portable Graphics (auto)
 - XCF | XCF (file format) (auto)
 - PGF | Progressive Graphics File (auto)
 - EMF | Enhanced Metafile (auto)
 - GEM IMG | IMG (auto)
+- MacPaint (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format (auto)
@@ -87,7 +88,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - PAM (auto)
 - WPG | WordPerfect Graphics (auto)
 - AI (auto)
-- MacPaint (auto)
 - DEGAS (auto)
 - DDS | DirectDraw Surface (auto)
 - CDR (auto)

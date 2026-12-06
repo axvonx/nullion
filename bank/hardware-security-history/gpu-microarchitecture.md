@@ -38,6 +38,9 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 ## Race condition
 - Knights Landing | KNL (auto)
 - ATI Rage | Rage (auto)
+- Intel Xe (auto)
+- RDNA 4 (auto)
+- Voodoo | 3dfx Voodoo (auto)
 
 ## Heisenbug
 - Evergreen (auto)
@@ -67,10 +70,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Apple G15 | G15 (auto)
 - Apple G16 | G16 (auto)
 - Knights Ferry | KNF (auto)
-- Intel Xe (auto)
 - Valhall | Arm Valhall (auto)
-- RDNA 4 (auto)
-- Voodoo | 3dfx Voodoo (auto)
 - R300 | Radeon R300 (auto)
 - R600 | Radeon R600 (auto)
 - Curie | NVIDIA Curie (auto)

@@ -54,6 +54,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Xiaohongshu | Little Red Book (auto)
 - Google Buzz (auto)
 - SoundCloud (auto)
+- Moltbook (auto)
 
 ## Memory leak
 - Loopt (auto)
@@ -63,6 +64,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Triller (auto)
 - Amino | Amino (app) (auto)
 - Habbo | Habbo Hotel (auto)
+- Academia.edu | Academia (auto)
 
 ## Race condition
 - Plaxo (auto)
@@ -73,7 +75,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Viva Engage (auto)
 - Kuaishou | Kwai (auto)
 - Behance (auto)
-- Academia.edu | Academia (auto)
 - Tagged | Tagged.com (auto)
 - XING | OpenBC | Xing.com (auto)
 - Yubo (auto)
@@ -88,7 +89,9 @@ id: social-network · domain: everyday-computing · status: approved
 - Cara (auto)
 - Pump.io (auto)
 - Dubsmash (auto)
-- Moltbook (auto)
+- Misskey (auto)
+- Rate Your Music | RYM (auto)
+- 500px (auto)
 
 ## Heisenbug
 - Ryze (auto)
@@ -99,7 +102,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Whrrl (auto)
 - Wall.fm (auto)
 - Zorpia (auto)
-- Misskey (auto)
 - Lapse | Lapse (social network) (auto)
 - GyPSii (auto)
 - GuySpy (auto)
@@ -133,7 +135,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Path | Path (social network) (auto)
 - Skyrock (auto)
 - Taringa! (auto)
-- Rate Your Music | RYM (auto)
 - Qeep (auto)
 - Keek (auto)
 - Anobii (auto)
@@ -215,7 +216,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Tuenti (auto)
 - BlackPlanet (auto)
 - Gaydar | Gaydar (website) (auto)
-- 500px (auto)
 - Spaces | Spaces (social network) (auto)
 - Xfire (auto)
 - Plazes (auto)

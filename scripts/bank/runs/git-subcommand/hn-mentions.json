@@ -1,0 +1,475 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "add": [
+   "git-add",
+   336
+  ],
+  "am": [
+   "git-am",
+   27
+  ],
+  "annotate": [
+   "git-annotate",
+   4
+  ],
+  "apply": [
+   "git-apply",
+   15
+  ],
+  "archive": [
+   "git-archive",
+   16
+  ],
+  "backfill": [
+   "git-backfill",
+   2
+  ],
+  "bisect": [
+   "git-bisect",
+   207
+  ],
+  "blame": [
+   "git-blame",
+   391
+  ],
+  "branch": [
+   "git-branch",
+   272
+  ],
+  "bundle": [
+   "git-bundle",
+   19
+  ],
+  "cat-file": [
+   "cat-file",
+   56
+  ],
+  "check-ignore": [
+   "check-ignore",
+   6
+  ],
+  "checkout": [
+   "git-checkout",
+   245
+  ],
+  "cherry": [
+   "git-cherry",
+   21
+  ],
+  "cherry-pick": [
+   "git-cherry-pick",
+   19
+  ],
+  "clean": [
+   "git-clean",
+   31
+  ],
+  "clone": [
+   "git-clone",
+   755
+  ],
+  "commit": [
+   "git-commit",
+   1023
+  ],
+  "commit-graph": [
+   "git commit-graph",
+   9
+  ],
+  "commit-tree": [
+   "commit-tree",
+   42
+  ],
+  "config": [
+   "git-config",
+   177
+  ],
+  "count-objects": [
+   "count-objects",
+   6
+  ],
+  "credential": [
+   "git credential",
+   17
+  ],
+  "credential-cache": [
+   "git credential-cache",
+   1
+  ],
+  "credential-store": [
+   "credential-store",
+   25
+  ],
+  "cvsimport": [
+   "git-cvsimport",
+   1
+  ],
+  "daemon": [
+   "git-daemon",
+   9
+  ],
+  "describe": [
+   "git-describe",
+   14
+  ],
+  "diff": [
+   "git-diff",
+   511
+  ],
+  "diff-files": [
+   "diff-files",
+   23
+  ],
+  "diff-index": [
+   "diff-index",
+   3
+  ],
+  "diff-tree": [
+   "diff-tree",
+   4
+  ],
+  "difftool": [
+   "git-difftool",
+   10
+  ],
+  "fast-export": [
+   "fast-export",
+   7
+  ],
+  "fast-import": [
+   "fast-import",
+   6
+  ],
+  "fetch": [
+   "git-fetch",
+   90
+  ],
+  "fetch-pack": [
+   "fetch-pack",
+   1
+  ],
+  "filter-branch": [
+   "filter-branch",
+   13
+  ],
+  "for-each-ref": [
+   "git-for-each-ref",
+   11
+  ],
+  "for-each-repo": [
+   "for-each-repo",
+   26
+  ],
+  "format-patch": [
+   "format-patch",
+   46
+  ],
+  "fsck": [
+   "git-fsck",
+   9
+  ],
+  "fsmonitor--daemon": [
+   "git-fsmonitor--daemon",
+   1
+  ],
+  "gc": [
+   "git-gc",
+   23
+  ],
+  "grep": [
+   "git-grep",
+   47
+  ],
+  "gui": [
+   "git-gui",
+   87
+  ],
+  "hash-object": [
+   "hash-object",
+   3
+  ],
+  "help": [
+   "git-help",
+   18
+  ],
+  "history": [
+   "git-history",
+   833
+  ],
+  "hook": [
+   "git-hook",
+   93
+  ],
+  "http-backend": [
+   "git-http-backend",
+   2
+  ],
+  "index-pack": [
+   "index-pack",
+   2
+  ],
+  "init": [
+   "git-init",
+   114
+  ],
+  "instaweb": [
+   "instaweb",
+   1
+  ],
+  "interpret-trailers": [
+   "interpret-trailers",
+   10
+  ],
+  "last-modified": [
+   "git-last-modified",
+   2
+  ],
+  "log": [
+   "git-log",
+   419
+  ],
+  "ls-files": [
+   "ls-files",
+   42
+  ],
+  "ls-remote": [
+   "ls-remote",
+   17
+  ],
+  "ls-tree": [
+   "ls-tree",
+   9
+  ],
+  "maintenance": [
+   "git maintenance",
+   7
+  ],
+  "merge": [
+   "git-merge",
+   127
+  ],
+  "merge-base": [
+   "git-merge-base",
+   7
+  ],
+  "merge-file": [
+   "git-merge-file",
+   1
+  ],
+  "merge-tree": [
+   "merge-tree",
+   23
+  ],
+  "mergetool": [
+   "git-mergetool",
+   7
+  ],
+  "mv": [
+   "git-mv",
+   15
+  ],
+  "notes": [
+   "git-notes",
+   85
+  ],
+  "p4": [
+   "git-p4",
+   5
+  ],
+  "pack-objects": [
+   "pack-objects",
+   4
+  ],
+  "pack-redundant": [
+   "pack-redundant",
+   1
+  ],
+  "pack-refs": [
+   "pack-refs",
+   1
+  ],
+  "prune": [
+   "git prune",
+   6
+  ],
+  "pull": [
+   "git-pull",
+   247
+  ],
+  "push": [
+   "git-push",
+   453
+  ],
+  "range-diff": [
+   "range-diff",
+   12
+  ],
+  "read-tree": [
+   "read-tree",
+   2
+  ],
+  "rebase": [
+   "git-rebase",
+   265
+  ],
+  "receive-pack": [
+   "receive-pack",
+   6
+  ],
+  "reflog": [
+   "git-reflog",
+   65
+  ],
+  "refs": [
+   "git-refs",
+   23
+  ],
+  "remote": [
+   "git-remote",
+   150
+  ],
+  "repack": [
+   "git repack",
+   4
+  ],
+  "replace": [
+   "git-replace",
+   6
+  ],
+  "replay": [
+   "git replay",
+   6
+  ],
+  "repo": [
+   "git repo",
+   1420
+  ],
+  "request-pull": [
+   "git-request-pull",
+   17
+  ],
+  "reset": [
+   "git-reset",
+   184
+  ],
+  "restore": [
+   "git-restore",
+   43
+  ],
+  "rev-list": [
+   "rev-list",
+   11
+  ],
+  "rev-parse": [
+   "rev-parse",
+   39
+  ],
+  "revert": [
+   "git-revert",
+   47
+  ],
+  "rm": [
+   "git-rm",
+   16
+  ],
+  "send-email": [
+   "git-send-email",
+   55
+  ],
+  "shell": [
+   "git-shell",
+   23
+  ],
+  "shortlog": [
+   "git shortlog",
+   5
+  ],
+  "show": [
+   "git-show",
+   45
+  ],
+  "show-branch": [
+   "show-branch",
+   2
+  ],
+  "sparse-checkout": [
+   "sparse-checkout",
+   25
+  ],
+  "stage": [
+   "git-stage",
+   8
+  ],
+  "stash": [
+   "git-stash",
+   77
+  ],
+  "status": [
+   "git-status",
+   191
+  ],
+  "submodule": [
+   "git-submodule",
+   60
+  ],
+  "svn": [
+   "git-svn",
+   39
+  ],
+  "switch": [
+   "git-switch",
+   70
+  ],
+  "symbolic-ref": [
+   "symbolic-ref",
+   6
+  ],
+  "tag": [
+   "git-tag",
+   56
+  ],
+  "update-index": [
+   "update-index",
+   21
+  ],
+  "update-ref": [
+   "update-ref",
+   6
+  ],
+  "update-server-info": [
+   "update-server-info",
+   6
+  ],
+  "upload-pack": [
+   "upload-pack",
+   5
+  ],
+  "var": [
+   "git var",
+   1
+  ],
+  "verify-commit": [
+   "verify-commit",
+   2
+  ],
+  "verify-pack": [
+   "verify-pack",
+   2
+  ],
+  "version": [
+   "git-version",
+   56
+  ],
+  "worktree": [
+   "git-worktree",
+   304
+  ],
+  "write-tree": [
+   "write-tree",
+   5
+  ]
+ },
+ "since": "2024-12-01"
+}

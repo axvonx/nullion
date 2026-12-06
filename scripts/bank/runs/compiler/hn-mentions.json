@@ -1,0 +1,547 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "ABCL": [
+   "abcl",
+   20
+  ],
+  "ALGOL 68S": [
+   "algol 68s",
+   1
+  ],
+  "AMD Optimizing C/C++ Compiler": [
+   "aocc",
+   3
+  ],
+  "Allegro Common Lisp": [
+   "allegro common lisp",
+   9
+  ],
+  "Amsterdam Compiler Kit": [
+   "amsterdam compiler kit",
+   5
+  ],
+  "Apple Dylan": [
+   "apple dylan",
+   2
+  ],
+  "Arm Compiler": [
+   "arm compiler",
+   7
+  ],
+  "Aztec C": [
+   "aztec c",
+   13
+  ],
+  "BDS C": [
+   "bds c",
+   2
+  ],
+  "Babel": [
+   "babeljs",
+   7
+  ],
+  "Bigloo": [
+   "bigloo",
+   5
+  ],
+  "Binaryen": [
+   "binaryen",
+   22
+  ],
+  "BlitzMax": [
+   "blitzmax",
+   6
+  ],
+  "CCL": [
+   "clozure cl",
+   5
+  ],
+  "CHICKEN": [
+   "chicken scheme",
+   45
+  ],
+  "CLISP": [
+   "clisp",
+   36
+  ],
+  "CMUCL": [
+   "cmucl",
+   18
+  ],
+  "Cfront": [
+   "cfront",
+   42
+  ],
+  "Chez Scheme": [
+   "chez scheme",
+   70
+  ],
+  "Classic Flang": [
+   "classic flang",
+   1
+  ],
+  "ClojureScript": [
+   "clojurescript",
+   174
+  ],
+  "CoffeeScript": [
+   "coffeescript",
+   123
+  ],
+  "Comeau C/C++": [
+   "comeau",
+   21
+  ],
+  "CompCert": [
+   "compcert",
+   59
+  ],
+  "CoreRT": [
+   "corert",
+   2
+  ],
+  "Cython": [
+   "cython",
+   162
+  ],
+  "DJGPP": [
+   "djgpp",
+   61
+  ],
+  "DMD": [
+   "digital mars d",
+   3
+  ],
+  "DarkBASIC": [
+   "darkbasic",
+   4
+  ],
+  "Dart": [
+   "dart2js",
+   2
+  ],
+  "Delphi": [
+   "delphi",
+   740
+  ],
+  "Digital Mars DMC": [
+   "digital mars",
+   11
+  ],
+  "DirectXShaderCompiler": [
+   "directxshadercompiler",
+   2
+  ],
+  "ECL": [
+   "embeddable common lisp",
+   7
+  ],
+  "EDG C/C++": [
+   "edg c++",
+   6
+  ],
+  "Easy-ISLisp": [
+   "easy-islisp",
+   1
+  ],
+  "Emscripten": [
+   "emscripten",
+   244
+  ],
+  "FASM": [
+   "fasm",
+   29
+  ],
+  "FPC": [
+   "free pascal",
+   72
+  ],
+  "FreeBASIC": [
+   "freebasic",
+   23
+  ],
+  "GCC": [
+   "gnu compiler collection",
+   11
+  ],
+  "GCL": [
+   "gnu common lisp",
+   2
+  ],
+  "GHC": [
+   "glasgow haskell compiler",
+   10
+  ],
+  "GNU Pascal": [
+   "gnu pascal",
+   2
+  ],
+  "Gambit": [
+   "gambit scheme",
+   8
+  ],
+  "Gerbil": [
+   "gerbil scheme",
+   7
+  ],
+  "GnuCOBOL": [
+   "gnucobol",
+   9
+  ],
+  "Go": [
+   "golang",
+   2494
+  ],
+  "GraalVM": [
+   "graalvm",
+   238
+  ],
+  "Gwydion Dylan": [
+   "gwydion dylan",
+   1
+  ],
+  "Haxe": [
+   "haxe",
+   100
+  ],
+  "IBM COBOL": [
+   "ibm cobol",
+   3
+  ],
+  "IBM XL C++": [
+   "xl c/c++",
+   1
+  ],
+  "IBM XL Fortran": [
+   "ibm xl fortran",
+   1
+  ],
+  "ICC": [
+   "icpc",
+   83
+  ],
+  "IL2CPP": [
+   "il2cpp",
+   37
+  ],
+  "Idris 2": [
+   "idris 2",
+   27
+  ],
+  "Intel Fortran Compiler": [
+   "intel fortran compiler",
+   4
+  ],
+  "Janus/Ada": [
+   "janus/ada",
+   2
+  ],
+  "Jikes": [
+   "jikes",
+   17
+  ],
+  "Jython": [
+   "jython",
+   40
+  ],
+  "LFortran": [
+   "lfortran",
+   23
+  ],
+  "LLVM": [
+   "llvm",
+   2084
+  ],
+  "LLVM Flang": [
+   "llvm flang",
+   6
+  ],
+  "Lattice C": [
+   "lattice c",
+   10
+  ],
+  "LibertyEiffel": [
+   "liberty eiffel",
+   1
+  ],
+  "MLton": [
+   "mlton",
+   25
+  ],
+  "MPW C": [
+   "mpw c",
+   3
+  ],
+  "MSVC": [
+   "msvc",
+   454
+  ],
+  "MTASC": [
+   "mtasc",
+   3
+  ],
+  "Macintosh Common Lisp": [
+   "macintosh common lisp",
+   7
+  ],
+  "MesCC": [
+   "mescc",
+   3
+  ],
+  "MicroHs": [
+   "microhs",
+   17
+  ],
+  "Microsoft Pascal": [
+   "microsoft pascal",
+   3
+  ],
+  "NAG Fortran Compiler": [
+   "nagfor",
+   1
+  ],
+  "Nuitka": [
+   "nuitka",
+   26
+  ],
+  "Numba": [
+   "numba",
+   154
+  ],
+  "Nvidia CUDA Compiler": [
+   "nvcc",
+   51
+  ],
+  "OCaml": [
+   "ocaml",
+   1260
+  ],
+  "Open Watcom": [
+   "watcom",
+   55
+  ],
+  "Open64": [
+   "open64",
+   2
+  ],
+  "Otterkit": [
+   "otterkit",
+   1
+  ],
+  "Pascal P-compiler": [
+   "pascal-p",
+   6
+  ],
+  "Pascal-P": [
+   "pascal-p",
+   6
+  ],
+  "PeachPie": [
+   "peachpie",
+   1
+  ],
+  "Poly/ML": [
+   "poly/ml",
+   7
+  ],
+  "Portable C Compiler": [
+   "portable c compiler",
+   9
+  ],
+  "Portable.NET": [
+   "portable.net",
+   3
+  ],
+  "PowerBASIC": [
+   "powerbasic",
+   11
+  ],
+  "PureBasic": [
+   "purebasic",
+   17
+  ],
+  "PureScript": [
+   "purescript",
+   81
+  ],
+  "QB64": [
+   "qb64",
+   20
+  ],
+  "QuickBASIC": [
+   "quickbasic",
+   83
+  ],
+  "QuickC": [
+   "quickc",
+   9
+  ],
+  "RemObjects C#": [
+   "remobjects c#",
+   1
+  ],
+  "Roslyn": [
+   "roslyn",
+   122
+  ],
+  "Rust": [
+   "rustc",
+   469
+  ],
+  "SBCL": [
+   "sbcl",
+   257
+  ],
+  "SPITBOL": [
+   "spitbol",
+   8
+  ],
+  "Scala": [
+   "scalac",
+   3
+  ],
+  "Shed Skin": [
+   "shedskin",
+   11
+  ],
+  "Silverfrost FTN95": [
+   "silverfrost",
+   1
+  ],
+  "Small Device C Compiler": [
+   "sdcc",
+   34
+  ],
+  "Small-C": [
+   "small-c",
+   132
+  ],
+  "Standard ML of New Jersey": [
+   "sml/nj",
+   16
+  ],
+  "Swift": [
+   "swiftc",
+   13
+  ],
+  "SwiftForth": [
+   "swiftforth",
+   5
+  ],
+  "TCC": [
+   "tinycc",
+   41
+  ],
+  "THINK C": [
+   "think c",
+   125
+  ],
+  "TenDRA": [
+   "tendra",
+   3
+  ],
+  "True BASIC": [
+   "true basic",
+   9
+  ],
+  "Turbo Ada": [
+   "turbo ada",
+   1
+  ],
+  "Turbo C++": [
+   "turbo c++",
+   62
+  ],
+  "Turbo Pascal": [
+   "turbo pascal",
+   426
+  ],
+  "Turbo Pascal for Windows": [
+   "turbo pascal for windows",
+   5
+  ],
+  "VBCC": [
+   "vbcc",
+   5
+  ],
+  "Visual C#": [
+   "visual c#",
+   3
+  ],
+  "Vyper": [
+   "vyper",
+   3
+  ],
+  "WATBOL": [
+   "watbol",
+   1
+  ],
+  "Whitesmiths C compiler": [
+   "whitesmiths c",
+   4
+  ],
+  "XL Fortran": [
+   "xl fortran",
+   1
+  ],
+  "Yosys": [
+   "yosys",
+   55
+  ],
+  "Zig": [
+   "zig cc",
+   41
+  ],
+  "Zortech C++": [
+   "zortech",
+   14
+  ],
+  "arocc": [
+   "arocc",
+   5
+  ],
+  "cc65": [
+   "cc65",
+   13
+  ],
+  "chibicc": [
+   "chibicc",
+   13
+  ],
+  "erlc": [
+   "erlc",
+   4
+  ],
+  "gccrs": [
+   "gccrs",
+   55
+  ],
+  "gfortran": [
+   "gfortran",
+   23
+  ],
+  "javac": [
+   "javac",
+   81
+  ],
+  "kotlinc": [
+   "kotlin compiler",
+   23
+  ],
+  "mypyc": [
+   "mypyc",
+   34
+  ],
+  "ocamlc": [
+   "ocamlopt",
+   5
+  ],
+  "tsc": [
+   "typescript compiler",
+   234
+  ]
+ },
+ "since": "2024-12-01"
+}

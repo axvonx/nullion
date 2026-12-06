@@ -16,7 +16,7 @@
 - **EPAM** (Heisenbug today) — wiki EPAM: 306 readers a month in 2024-11, 619 now (Hacker News does not agree)
 - **HOL Light** (Heisenbug today) — hn "hol light": 8 in the two years to 2024-12, 23 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Logic Theorist** (Race condition today) — hn "logic theorist": 1 in the two years to 2024-12, 20 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Metamath** (Heisenbug today) — hn "metamath": 52 in the two years to 2024-12, 88 since (70 of them in the last 12 months), by 31 people before and 40 since in 55 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **Metamath** (Race condition today) — hn "metamath": 52 in the two years to 2024-12, 88 since (70 of them in the last 12 months), by 31 people before and 40 since in 55 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Procedural reasoning system** (Heisenbug today) — hn "prs + agent": 55 in the two years to 2024-12, 1,788 since (1,492 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Radiant AI** (Heisenbug today) — hn "radiant ai": 2 in the two years to 2024-12, 20 since (4 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 

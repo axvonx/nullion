@@ -1,0 +1,1047 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "6LoWPAN": [
+   "6lowpan",
+   5
+  ],
+  "6in4": [
+   "6in4",
+   10
+  ],
+  "9P": [
+   "9p protocol",
+   13
+  ],
+  "AES50": [
+   "aes50",
+   8
+  ],
+  "AES67": [
+   "aes67",
+   19
+  ],
+  "AFP": [
+   "apple filing protocol",
+   3
+  ],
+  "AFS": [
+   "andrew file system",
+   6
+  ],
+  "AIM": [
+   "aol instant messenger",
+   41
+  ],
+  "AMQP": [
+   "amqp",
+   34
+  ],
+  "AODV": [
+   "aodv",
+   3
+  ],
+  "APRS": [
+   "aprs",
+   58
+  ],
+  "ARCNET": [
+   "arcnet",
+   9
+  ],
+  "ARP": [
+   "address resolution protocol",
+   1
+  ],
+  "ATA over Ethernet": [
+   "ata over ethernet",
+   2
+  ],
+  "ATM": [
+   "asynchronous transfer mode",
+   5
+  ],
+  "ATM Adaptation Layer 2": [
+   "aal2",
+   1
+  ],
+  "AVB": [
+   "audio video bridging",
+   2
+  ],
+  "AWDL": [
+   "awdl",
+   59
+  ],
+  "AX.25": [
+   "ax.25",
+   23
+  ],
+  "AYIYA": [
+   "anything in anything",
+   2
+  ],
+  "AppleTalk": [
+   "appletalk",
+   52
+  ],
+  "Art-Net": [
+   "art-net",
+   8
+  ],
+  "Automatic Certificate Management Environment": [
+   "automatic certificate management environment",
+   2
+  ],
+  "B.A.T.M.A.N.": [
+   "b.a.t.m.a.n.",
+   7
+  ],
+  "BACnet": [
+   "bacnet",
+   8
+  ],
+  "BGP": [
+   "border gateway protocol",
+   19
+  ],
+  "BPSec": [
+   "bpsec",
+   1
+  ],
+  "Banana": [
+   "banyan vines",
+   6
+  ],
+  "Banyan VINES": [
+   "banyan vines",
+   6
+  ],
+  "BitTorrent": [
+   "bittorrent",
+   724
+  ],
+  "Bitcoin protocol": [
+   "bitcoin protocol",
+   24
+  ],
+  "Bluetooth": [
+   "bluetooth",
+   4248
+  ],
+  "Bolt": [
+   "bolt protocol",
+   4
+  ],
+  "Bootstrap Protocol": [
+   "bootp",
+   21
+  ],
+  "Bundle Protocol version 7": [
+   "bundle protocol",
+   7
+  ],
+  "CANopen": [
+   "canopen",
+   1
+  ],
+  "CAPWAP": [
+   "capwap",
+   2
+  ],
+  "CARP": [
+   "common address redundancy protocol",
+   2
+  ],
+  "CHARGEN": [
+   "chargen",
+   6
+  ],
+  "CLNP": [
+   "clnp",
+   5
+  ],
+  "CMIP": [
+   "cmip",
+   2
+  ],
+  "CSLIP": [
+   "cslip",
+   2
+  ],
+  "Chaosnet": [
+   "chaosnet",
+   11
+  ],
+  "Cisco HDLC": [
+   "cisco-hdlc",
+   1
+  ],
+  "CoAP": [
+   "coap",
+   17
+  ],
+  "CobraNet": [
+   "cobranet",
+   1
+  ],
+  "Coloured Book protocols": [
+   "coloured book protocols",
+   2
+  ],
+  "ControlNet": [
+   "controlnet",
+   63
+  ],
+  "CredSSP": [
+   "credssp",
+   1
+  ],
+  "DASH": [
+   "mpeg-dash",
+   11
+  ],
+  "DCCP": [
+   "dccp",
+   7
+  ],
+  "DCE/RPC": [
+   "dce/rpc",
+   9
+  ],
+  "DCOM": [
+   "dcom",
+   70
+  ],
+  "DECnet": [
+   "decnet",
+   20
+  ],
+  "DHCP": [
+   "dhcp",
+   688
+  ],
+  "DHCPv6": [
+   "dhcpv6",
+   134
+  ],
+  "DICT": [
+   "dict protocol",
+   1
+  ],
+  "DMX512": [
+   "dmx512",
+   4
+  ],
+  "DNP3": [
+   "dnp3",
+   5
+  ],
+  "DNS": [
+   "domain name system",
+   47
+  ],
+  "DNS over HTTPS": [
+   "dns over https",
+   210
+  ],
+  "DNS over TLS": [
+   "dns over tls",
+   88
+  ],
+  "DNSCrypt": [
+   "dnscrypt",
+   43
+  ],
+  "DOCSIS": [
+   "docsis",
+   131
+  ],
+  "DSDV": [
+   "dsdv",
+   1
+  ],
+  "DTLS": [
+   "dtls",
+   80
+  ],
+  "Datakit": [
+   "datakit",
+   8
+  ],
+  "Digital Audio Access Protocol": [
+   "daap",
+   5
+  ],
+  "Directory Access Protocol": [
+   "directory access protocol",
+   3
+  ],
+  "Discard": [
+   "discard protocol",
+   1
+  ],
+  "Discovery and Launch": [
+   "discovery and launch",
+   1
+  ],
+  "DoIP": [
+   "doip",
+   3
+  ],
+  "EAPOL": [
+   "eapol",
+   3
+  ],
+  "EIGRP": [
+   "eigrp",
+   3
+  ],
+  "Echo": [
+   "echo protocol",
+   1
+  ],
+  "EtherNet/IP": [
+   "ethernet/ip",
+   19
+  ],
+  "Etherloop": [
+   "etherloop",
+   1
+  ],
+  "Ethernet": [
+   "ethernet",
+   2409
+  ],
+  "Ethernet VPN": [
+   "evpn",
+   22
+  ],
+  "FDDI": [
+   "fddi",
+   11
+  ],
+  "FIX": [
+   "fix protocol",
+   9
+  ],
+  "FTP": [
+   "file transfer protocol",
+   22
+  ],
+  "FastCGI": [
+   "fastcgi",
+   120
+  ],
+  "Fibre Channel": [
+   "fibre channel",
+   21
+  ],
+  "Finger": [
+   "finger protocol",
+   9
+  ],
+  "FlexRay": [
+   "flexray",
+   5
+  ],
+  "Frame Relay": [
+   "frame relay",
+   17
+  ],
+  "G.hn": [
+   "g.hn",
+   11
+  ],
+  "G.hn (G.9960)": [
+   "g.hn",
+   11
+  ],
+  "GDB remote serial protocol": [
+   "gdb remote serial protocol",
+   2
+  ],
+  "GPSR": [
+   "gpsr",
+   11
+  ],
+  "Gadu-Gadu": [
+   "gadu-gadu",
+   3
+  ],
+  "Gemini": [
+   "gemini protocol",
+   122
+  ],
+  "Gnutella": [
+   "gnutella",
+   53
+  ],
+  "H.248": [
+   "megaco",
+   1
+  ],
+  "H.323": [
+   "h.323",
+   4
+  ],
+  "HDLC": [
+   "hdlc",
+   10
+  ],
+  "HNAP": [
+   "hnap",
+   1
+  ],
+  "HSLS": [
+   "hsls",
+   2
+  ],
+  "HSRP": [
+   "hsrp",
+   1
+  ],
+  "HTTP": [
+   "https",
+   165013
+  ],
+  "HTTP Live Streaming": [
+   "http live streaming",
+   14
+  ],
+  "HTTP/2": [
+   "http/2",
+   453
+  ],
+  "HTTP/3": [
+   "http/3",
+   346
+  ],
+  "Handle System": [
+   "handle system",
+   8
+  ],
+  "HiSLIP": [
+   "hislip",
+   1
+  ],
+  "ICMP": [
+   "icmp",
+   305
+  ],
+  "ICMPv6": [
+   "icmpv6",
+   21
+  ],
+  "IDP": [
+   "internet datagram protocol",
+   1
+  ],
+  "IEEE 802.11": [
+   "wifi",
+   6284
+  ],
+  "IEEE 802.15.4": [
+   "ieee 802.15.4",
+   9
+  ],
+  "IEEE 802.1X": [
+   "802.1x",
+   40
+  ],
+  "IF-MAP": [
+   "if-map",
+   8
+  ],
+  "IGMP": [
+   "igmp",
+   19
+  ],
+  "IMAP": [
+   "imap",
+   943
+  ],
+  "IP": [
+   "ip address",
+   2231
+  ],
+  "IP Flow Information Export": [
+   "ipfix",
+   3
+  ],
+  "IP-HTTPS": [
+   "ip-https",
+   62
+  ],
+  "IPX/SPX": [
+   "ipx/spx",
+   19
+  ],
+  "IPsec": [
+   "ipsec",
+   215
+  ],
+  "IPv6": [
+   "ipv6",
+   2459
+  ],
+  "IRC": [
+   "internet relay chat",
+   19
+  ],
+  "ISDN": [
+   "isdn",
+   171
+  ],
+  "Ident protocol": [
+   "ident protocol",
+   1
+  ],
+  "IndieAuth": [
+   "indieauth",
+   13
+  ],
+  "InterPlanetary File System": [
+   "ipfs",
+   459
+  ],
+  "Internet Gateway Device Protocol": [
+   "internet gateway device",
+   1
+  ],
+  "JXTA": [
+   "jxta",
+   3
+  ],
+  "JetDirect": [
+   "jetdirect",
+   2
+  ],
+  "Kerberos": [
+   "kerberos",
+   186
+  ],
+  "L2CAP": [
+   "l2cap",
+   6
+  ],
+  "L2TP": [
+   "l2tp",
+   16
+  ],
+  "L2TPv3": [
+   "l2tpv3",
+   1
+  ],
+  "LACP": [
+   "lacp",
+   20
+  ],
+  "LDAP": [
+   "ldap",
+   331
+  ],
+  "LLDP": [
+   "lldp",
+   19
+  ],
+  "Link-Local Multicast Name Resolution": [
+   "llmnr",
+   4
+  ],
+  "LocalTalk": [
+   "localtalk",
+   13
+  ],
+  "MPLS": [
+   "mpls",
+   71
+  ],
+  "MQTT": [
+   "mqtt",
+   450
+  ],
+  "MS-CHAP": [
+   "mschapv2",
+   2
+  ],
+  "MSDP": [
+   "msdp",
+   1
+  ],
+  "Mapping of Airline Traffic over Internet Protocol": [
+   "matip",
+   1
+  ],
+  "Media Resource Control Protocol": [
+   "mrcp",
+   1
+  ],
+  "Microsoft RPC": [
+   "microsoft rpc",
+   2
+  ],
+  "Modbus": [
+   "modbus",
+   64
+  ],
+  "NAT Port Mapping Protocol": [
+   "nat-pmp",
+   21
+  ],
+  "NBF": [
+   "netbios frames",
+   1
+  ],
+  "NC-SI": [
+   "nc-si",
+   1
+  ],
+  "NDP": [
+   "neighbor discovery protocol",
+   2
+  ],
+  "NETCONF": [
+   "netconf",
+   4
+  ],
+  "NFS": [
+   "nfsv4",
+   47
+  ],
+  "NHRP": [
+   "nhrp",
+   1
+  ],
+  "NTLM": [
+   "ntlm",
+   50
+  ],
+  "NTP": [
+   "network time protocol",
+   20
+  ],
+  "Needham–Schroeder protocol": [
+   "needham–schroeder",
+   1
+  ],
+  "NetBEUI": [
+   "netbeui",
+   8
+  ],
+  "NetBIOS": [
+   "netbios",
+   29
+  ],
+  "NetFlow": [
+   "netflow",
+   42
+  ],
+  "Netlink": [
+   "netlink",
+   39
+  ],
+  "OAuth": [
+   "oauth",
+   2443
+  ],
+  "OLSR": [
+   "olsr",
+   2
+  ],
+  "OSPF": [
+   "ospf",
+   48
+  ],
+  "Online Certificate Status Protocol": [
+   "ocsp",
+   128
+  ],
+  "Open Archives Initiative Protocol for Metadata Harvesting": [
+   "oai-pmh",
+   1
+  ],
+  "OpenFlow": [
+   "openflow",
+   20
+  ],
+  "OpenID": [
+   "openid",
+   242
+  ],
+  "PIM": [
+   "protocol-independent multicast",
+   1
+  ],
+  "PNNI": [
+   "pnni",
+   1
+  ],
+  "POP3": [
+   "pop3",
+   129
+  ],
+  "PPP": [
+   "point-to-point protocol",
+   4
+  ],
+  "PPPoE": [
+   "pppoe",
+   88
+  ],
+  "PPTP": [
+   "pptp",
+   3
+  ],
+  "PTP": [
+   "precision time protocol",
+   16
+  ],
+  "Point-to-Point Protocol over ATM": [
+   "pppoa",
+   1
+  ],
+  "Port Control Protocol": [
+   "port control protocol",
+   4
+  ],
+  "Portmap": [
+   "portmapper",
+   1
+  ],
+  "Protected Extensible Authentication Protocol": [
+   "peap",
+   2
+  ],
+  "Proximity-1 Space Link Protocol": [
+   "proximity-1",
+   2
+  ],
+  "QOTD": [
+   "qotd",
+   12
+  ],
+  "QUIC": [
+   "quic",
+   725
+  ],
+  "RADIUS": [
+   "radius server",
+   13
+  ],
+  "RDP": [
+   "remote desktop protocol",
+   13
+  ],
+  "RFCOMM": [
+   "rfcomm",
+   4
+  ],
+  "RIP": [
+   "routing information protocol",
+   1
+  ],
+  "RPC": [
+   "remote procedure call",
+   26
+  ],
+  "RTCP": [
+   "rtcp",
+   3
+  ],
+  "RTSP": [
+   "rtsp",
+   163
+  ],
+  "Real-Time Messaging Protocol": [
+   "rtmp",
+   69
+  ],
+  "Registration Data Access Protocol": [
+   "rdap",
+   110
+  ],
+  "Reliable User Datagram Protocol": [
+   "reliable udp",
+   7
+  ],
+  "Remote Audio Output Protocol": [
+   "raop",
+   3
+  ],
+  "Remote Job Entry": [
+   "remote job entry",
+   2
+  ],
+  "Reverse Address Resolution Protocol": [
+   "rarp",
+   7
+  ],
+  "RxRPC": [
+   "rxrpc",
+   15
+  ],
+  "SAE J1939": [
+   "j1939",
+   9
+  ],
+  "SASL": [
+   "sasl",
+   26
+  ],
+  "SCTP": [
+   "sctp",
+   105
+  ],
+  "SCVP": [
+   "scvp",
+   1
+  ],
+  "SIP": [
+   "session initiation protocol",
+   1
+  ],
+  "SMB": [
+   "cifs",
+   64
+  ],
+  "SMBus": [
+   "smbus",
+   12
+  ],
+  "SMPP": [
+   "smpp",
+   6
+  ],
+  "SMTP": [
+   "smtp",
+   1121
+  ],
+  "SNMP": [
+   "snmp",
+   96
+  ],
+  "SOCKS": [
+   "socks5",
+   112
+  ],
+  "SPDY": [
+   "spdy",
+   19
+  ],
+  "SPNEGO": [
+   "spnego",
+   7
+  ],
+  "SSH": [
+   "secure shell",
+   28
+  ],
+  "SSL": [
+   "secure sockets layer",
+   1
+  ],
+  "STP": [
+   "spanning tree protocol",
+   10
+  ],
+  "Secure Socket Tunneling Protocol": [
+   "secure socket tunneling protocol",
+   1
+  ],
+  "Signalling System No. 7": [
+   "signaling system 7",
+   4
+  ],
+  "Simple Network Paging Protocol": [
+   "simple network paging protocol",
+   1
+  ],
+  "TACACS": [
+   "tacacs+",
+   5
+  ],
+  "TCAP": [
+   "tcap",
+   2
+  ],
+  "TCP": [
+   "transmission control protocol",
+   5
+  ],
+  "TCP Port Service Multiplexer": [
+   "tcpmux",
+   2
+  ],
+  "TLS": [
+   "tls 1.3",
+   147
+  ],
+  "Telnet": [
+   "telnet",
+   638
+  ],
+  "Token Ring": [
+   "token-ring",
+   98
+  ],
+  "TransferJet": [
+   "transferjet",
+   1
+  ],
+  "Trivial File Transfer Protocol": [
+   "tftp",
+   80
+  ],
+  "Tsunami UDP Protocol": [
+   "tsunami udp",
+   1
+  ],
+  "Tymnet": [
+   "tymnet",
+   8
+  ],
+  "UDP": [
+   "user datagram protocol",
+   6
+  ],
+  "USB/IP": [
+   "usb/ip",
+   15
+  ],
+  "UUCP": [
+   "uucp",
+   106
+  ],
+  "Universal 2nd Factor": [
+   "universal 2nd factor",
+   1
+  ],
+  "Universal Plug and Play": [
+   "upnp",
+   174
+  ],
+  "VMPS": [
+   "vmps",
+   1
+  ],
+  "VPLS": [
+   "vpls",
+   11
+  ],
+  "VRRP": [
+   "vrrp",
+   15
+  ],
+  "VSRP": [
+   "vsrp",
+   1
+  ],
+  "VXLAN": [
+   "vxlan",
+   58
+  ],
+  "Virtual Interface Adapter": [
+   "virtual interface architecture",
+   1
+  ],
+  "WAIS": [
+   "wide area information servers",
+   1
+  ],
+  "WAMP": [
+   "web application messaging protocol",
+   1
+  ],
+  "WCCP": [
+   "wccp",
+   2
+  ],
+  "WHOIS": [
+   "whois",
+   500
+  ],
+  "WHOIS++": [
+   "whois++",
+   1
+  ],
+  "WebDAV": [
+   "webdav",
+   378
+  ],
+  "WebFinger": [
+   "webfinger",
+   17
+  ],
+  "WebNFS": [
+   "webnfs",
+   2
+  ],
+  "WebSocket": [
+   "websocket",
+   1266
+  ],
+  "WireGuard": [
+   "wireguard",
+   1709
+  ],
+  "Wireless Application Protocol": [
+   "wireless application protocol",
+   2
+  ],
+  "X.25": [
+   "x.25",
+   43
+  ],
+  "X.400": [
+   "x.400",
+   39
+  ],
+  "XML-RPC": [
+   "xml-rpc",
+   31
+  ],
+  "XMPP": [
+   "xmpp",
+   630
+  ],
+  "Z-Wave": [
+   "z-wave",
+   118
+  ],
+  "ZMODEM": [
+   "zmodem",
+   53
+  ],
+  "eDonkey": [
+   "edonkey",
+   17
+  ],
+  "gQUIC": [
+   "google quic",
+   2
+  ],
+  "gRPC": [
+   "grpc",
+   871
+  ],
+  "iSCSI": [
+   "iscsi",
+   122
+  ],
+  "iSNS": [
+   "isns",
+   2
+  ],
+  "iWARP": [
+   "iwarp",
+   3
+  ],
+  "syslog": [
+   "syslog",
+   185
+  ]
+ },
+ "since": "2024-12-01"
+}

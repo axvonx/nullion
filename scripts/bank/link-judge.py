@@ -2,7 +2,7 @@
 """Is each Wikipedia article score.py counts the answer's own? A judge pass over every article whose readers can
 move a tier; with --tags, the same question of every Stack Exchange tag whose questions hold a tier. Stdlib only.
 
-Usage: python3 -I scripts/bank/link-judge.py <id>... | --approved  [--tags] [--apply]
+Usage: python3 -I scripts/bank/link-judge.py <id>... | --approved  [--tags | --phrases] [--apply]
 
 Why (owner, 2026-12-04): an article counts only when it is the answer's own (docs/answer-bank.md). The malware
 Mozart was linked to the composer, the EGO engine to Codemasters, AF_ATM to Asynchronous Transfer Mode: a
@@ -39,6 +39,17 @@ alone it ruled on category membership (Cirq "is not a programming language", so 
 told not to, it called [ninja], the build system's tag, the .ninja domain's own. Writes design/links/not-own-tags.md; --apply puts the pairs on scripts/bank/not-this-tag.json, which
 score.py obeys. The same-name rule holds here too, so in practice a parent's tag is taken away only when a synonym
 led to it.
+
+--phrases (owner, 2026-12-05): score.py counts the different people who wrote an answer's bare phrase on Hacker
+News (its MENTIONS). A phrase is matched as words, so it can mean something else: "asml" is the lithography company,
+not Abstract State Machine Language; "that-depends" is two words of plain speech; "my domain" is not the .my
+domain. For every answer whose tier would differ with those people counted, the phrase is judged the same way
+(own, parent, namesake), from the phrase alone. Verdicts are cached in runs/<id>/phrase-judge.json, and score.py
+reads that file: a phrase made only of everyday words counts only once it is judged own there, with or without
+--apply. The same-name rule holds here too, more narrowly: a phrase that mostly means a parent still counts when
+it is the entry's name ("rdna" for RDNA, "load shedding" for load shedding), not when it is only one of its other
+accepted names ("git repo" for the subcommand repo, "phoronix" for the Phoronix Test Suite). Writes design/links/not-own-phrases.md;
+--apply puts every other phrase not judged own on scripts/bank/not-this-phrase.json, which score.py obeys.
 """
 import argparse
 import concurrent.futures
@@ -65,6 +76,7 @@ import score as S  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "links" / "not-own.md"
 OUT_TAGS = REPO / "design" / "links" / "not-own-tags.md"
+OUT_PHRASES = REPO / "design" / "links" / "not-own-phrases.md"
 EXCERPTS = S.CORPORA / "derived" / "se-tag-excerpts.json"
 SE_API = "https://api.stackexchange.com/2.3"
 SE_KEY_FILE = pathlib.Path("~/.config/nullion/stackexchange-key").expanduser()  # an app key: 10,000 requests a day
@@ -126,15 +138,38 @@ number | answer | its other names | tag | questions per site | the tag's own des
 """
 
 
+PHRASE_PROMPT = """A trivia category's prompt: "{prompt}"
+
+For each answer below we count the different people who wrote one phrase on Hacker News (a general technology
+forum) in the last two years as people who know the answer. The phrase is matched as whole words in any case, with
+a hyphen or a slash read as a space, so most of those people may have meant something else.
+
+Say what people writing that phrase there most often mean ("about", at most 8 words), then the verdict:
+  "own"       nearly always this answer, under this or another of its names ("dillo" for the browser Dillo;
+              "token ring" for Token Ring; "type confusion" for the bug; "lunar lake" for Intel Lunar Lake).
+  "parent"    mostly a larger or other related thing: what the answer is a part, version or variant of, or its
+              maker ("snapdragon" for the chip Snapdragon 8 Gen 3; "git repo" for a git subcommand named repo).
+  "namesake"  mostly something unrelated with the same name, or ordinary words that are no name at all ("asml"
+              for Abstract State Machine Language: the lithography company; "my domain" for the top-level domain
+              .my; "that depends" for the library that-depends; "one at a time" for a hash function).
+Do not rule on whether the answer really belongs in the category.
+
+Reply with JSON only: {{"<number>": {{"about": "...", "verdict": "own" | "parent" | "namesake"}}, ...}}, one key per line below.
+
+number | answer | its other names | phrase | people who wrote it
+{lines}
+"""
+
+
 def categories_of(title: str) -> list[str]:
     return [c for c in sorted(pipeline.wiki_categories_of(title.replace("_", " "))) if not c.startswith(NOISE)][:6]
 
 
-def judge(cid: str, prompt: str, items: list[dict], tags: bool = False) -> dict[str, dict]:
-    """key -> {"title", "verdict", "about"} for every item (name, aliases, title: the article, or the tag with its
-    "context"). An article's key is the answer, a tag's the answer and the tag ("key"). Cached, and asked again only
-    when the title under a key changes."""
-    stem = "tag-judge" if tags else "link-judge"
+def judge(cid: str, prompt: str, items: list[dict], tags: bool = False, phrases: bool = False) -> dict[str, dict]:
+    """key -> {"title", "verdict", "about"} for every item (name, aliases, title: the article, the tag with its
+    "context", or the phrase with its "people"). An article's or a phrase's key is the answer, a tag's the answer and
+    the tag ("key"). Cached, and asked again only when the title under a key changes."""
+    stem = "phrase-judge" if phrases else "tag-judge" if tags else "link-judge"
     path = HERE / "runs" / cid / f"{stem}.json"
     have: dict = json.loads(path.read_text()) if path.exists() else {}
     key = lambda it: it.get("key", it["name"])  # noqa: E731
@@ -160,11 +195,11 @@ def judge(cid: str, prompt: str, items: list[dict], tags: bool = False) -> dict[
 
         lines = "\n".join(" | ".join(
             [k, it["name"], ", ".join(it["aliases"]) or "-", *(
-                [it["title"], it["context"]] if tags else
+                [it["title"], it["context"]] if tags else [it["title"], str(it["people"])] if phrases else
                 [it["title"].replace("_", " "), "; ".join(categories_of(it["title"])) or "(none recorded)"])])
             for k, it in numbered.items())
-        print(f"  {cid}: asking Sonnet about {len(part)} {'tags' if tags else 'articles'}...", flush=True)
-        have.update(llm.call("sonnet", (TAG_PROMPT if tags else PROMPT).format(prompt=prompt, lines=lines), validate,
+        print(f"  {cid}: asking Sonnet about {len(part)} {'phrases' if phrases else 'tags' if tags else 'articles'}...", flush=True)
+        have.update(llm.call("sonnet", (PHRASE_PROMPT if phrases else TAG_PROMPT if tags else PROMPT).format(prompt=prompt, lines=lines), validate,
                              log=HERE / "runs" / cid / "logs" / f"{stem}.log"))
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(have, indent=1, ensure_ascii=False) + "\n")
@@ -326,6 +361,75 @@ def main_tags(ids: list[str], apply: bool) -> int:
     return 0
 
 
+def phrase_items(rows: list[dict]) -> list[dict]:
+    """One item per answer whose tier would differ with the people who wrote its Hacker News phrase counted
+    (all of them: a phrase not yet judged, or already denied, is asked about as well)."""
+    return [{"name": r["name"], "aliases": r["aliases"], "title": r["ev"]["phrase"], "people": r["ev"]["said"]}
+            for r in rows if r["ev"]["phrase"] is not None
+            and without(r, people=r["ev"]["said"]) != without(r, people=0)]
+
+
+def block_phrases(pairs: list[tuple[str, str, str]]) -> None:
+    """Add (category, answer, phrase) pairs to not-this-phrase.json."""
+    deny = json.loads(S.NOT_PHRASES.read_text())
+    for cid, name, phrase in pairs:
+        ps = deny.setdefault(cid, {}).setdefault(name, [])
+        if phrase not in ps:
+            ps.append(phrase)
+    S.NOT_PHRASES.write_text(json.dumps(deny, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def main_phrases(ids: list[str], apply: bool) -> int:
+    print(f"{len(ids)} categories; loading evidence...", flush=True)
+    ev = S.Evidence(ids)
+    rows, prompts, items = {}, {}, {}
+    for cid in ids:
+        prompts[cid] = pipeline.parse_bank(pipeline.bank_path(cid))["prompt"]
+        rows[cid] = S.score(cid, ev)
+        items[cid] = phrase_items(rows[cid])
+    busy = [cid for cid in ids if items[cid]]
+    total = sum(len(v) for v in items.values())
+    print(f"{total} answers would hold a tier on the people who wrote their phrase, in {len(busy)} categories", flush=True)
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:  # one category per worker; each writes only its own file
+        verdicts = dict(zip(busy, pool.map(lambda cid: judge(cid, prompts[cid], items[cid], phrases=True), busy)))
+    L, K, pairs, n, kept = [], [], [], {v: 0 for v in VERDICTS}, 0
+    for cid in busy:
+        by = {r["name"]: r for r in rows[cid]}
+        bad, same = [], []
+        for it in sorted(items[cid], key=lambda it: it["name"].lower()):
+            v = verdicts[cid][it["name"]]
+            n[v["verdict"]] += 1
+            if S.passes(v["verdict"], it["title"], it["name"]):
+                if v["verdict"] == "parent":
+                    kept += 1
+                    same.append(f"{it['name']} \"{it['title']}\" ({v['about']})")
+                continue
+            r = by[it["name"]]
+            pairs.append((cid, it["name"], it["title"]))
+            bad.append(f"- **{it['name']}** → \"{it['title']}\" ({v['verdict']}: {v['about']}; {it['people']:,} people); "
+                       f"scores {S.HEADINGS[without(r, people=0)]}, {S.HEADINGS[without(r, people=it['people'])]} if they counted")
+        if bad:
+            L += [f"## {cid} ({prompts[cid]})", "", *bad, ""]
+        if same:
+            K.append(f"- **{cid}:** " + "; ".join(same))
+    if K:
+        L += ["## Still counted: a phrase that mostly means a parent, and is the entry's name", "", *K, ""]
+    head = ["# Hacker News phrases that are not the answer's own", "",
+            f"{total} answers would hold a tier on the people who wrote their phrase on Hacker News, in {len(busy)} categories "
+            f"(`scripts/bank/link-judge.py --phrases`): {n['own']} phrases are the answer's own, {n['parent']} mostly mean "
+            f"a parent, {n['namesake']} a namesake or plain speech. {kept} of the parents "
+            f"are the entry's name and still count. The {len(pairs)} below do not count. "
+            + ("They are on the list now (`scripts/bank/not-this-phrase.json`)." if apply else
+               "Nothing is changed: `--apply` puts them on `scripts/bank/not-this-phrase.json`."), ""]
+    OUT_PHRASES.parent.mkdir(parents=True, exist_ok=True)
+    OUT_PHRASES.write_text("\n".join(head + L))
+    print(head[2])
+    if apply:
+        block_phrases(pairs)
+        print(f"{len(pairs)} pairs on the list")
+    return 0
+
+
 def block(pairs: list[tuple[str, str, str]]) -> int:
     """Add (category, answer, article title) pairs to not-this-article.json and drop their links. Returns the links removed."""
     deny = json.loads(pipeline.NOT_ARTICLES.read_text())
@@ -354,11 +458,16 @@ def main() -> int:
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--approved", action="store_true", help="every approved category")
     ap.add_argument("--tags", action="store_true", help="judge Stack Exchange tags instead of Wikipedia articles")
+    ap.add_argument("--phrases", action="store_true", help="judge the Hacker News phrases whose people score.py counts")
     ap.add_argument("--apply", action="store_true")
     a = ap.parse_args()
     ids = [c for c in S.categories() if pipeline.parse_bank(pipeline.bank_path(c))["status"] == "approved"] if a.approved else a.ids
     if not ids:
         ap.error("give category ids or --approved")
+    if a.tags and a.phrases:
+        ap.error("--tags or --phrases, not both")
+    if a.phrases:
+        return main_phrases(ids, a.apply)
     if a.tags:
         return main_tags(ids, a.apply)
     print(f"{len(ids)} categories; loading evidence...", flush=True)

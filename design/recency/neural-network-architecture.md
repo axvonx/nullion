@@ -20,13 +20,13 @@
 - **variational autoencoder** (Null pointer exception today) — wiki Variational_autoencoder: 17,280 -> 5,009 readers a month
 - **bidirectional recurrent neural network** (Null pointer exception today) — wiki Bidirectional_recurrent_neural_networks: 827 -> 229 readers a month
 - **Siamese neural network** (Null pointer exception today) — wiki Siamese_neural_network: 3,876 -> 942 readers a month
+- **RWKV** (Race condition today) — hn "rwkv": 354 -> 109
 - **Wasserstein GAN** (Heisenbug today) — wiki Wasserstein_GAN: 1,600 -> 378 readers a month
 - **probabilistic neural network** (Heisenbug today) — wiki Probabilistic_neural_network: 667 -> 137 readers a month
 - **capsule neural network** (Heisenbug today) — wiki Capsule_neural_network: 1,552 -> 423 readers a month
 - **general regression neural network** (Heisenbug today) — wiki General_regression_neural_network: 418 -> 94 readers a month
 - **radial basis function network** (Heisenbug today) — wiki Radial_basis_function_network: 2,796 -> 717 readers a month
 - **adaptive neuro fuzzy inference system** (Heisenbug today) — wiki Adaptive_neuro_fuzzy_inference_system: 1,318 -> 300 readers a month
-- **RWKV** (Heisenbug today) — hn "rwkv": 354 -> 109
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -1,0 +1,115 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "Bacon-Rajan cycle collection": [
+   "bacon-rajan",
+   3
+  ],
+  "Baker's algorithm": [
+   "incremental copying",
+   1
+  ],
+  "Boehm GC": [
+   "boehm gc",
+   27
+  ],
+  "C4": [
+   "pauseless gc",
+   9
+  ],
+  "Cheney's algorithm": [
+   "cheney's algorithm",
+   2
+  ],
+  "Concurrent Mark Sweep": [
+   "concurrent mark-sweep",
+   3
+  ],
+  "Deutsch-Schorr-Waite algorithm": [
+   "schorr-waite",
+   1
+  ],
+  "G1": [
+   "g1gc",
+   10
+  ],
+  "Oilpan": [
+   "oilpan",
+   12
+  ],
+  "Orinoco": [
+   "v8 orinoco",
+   1
+  ],
+  "Parallel GC": [
+   "parallel gc",
+   16
+  ],
+  "Serial GC": [
+   "serial gc",
+   8
+  ],
+  "Shenandoah": [
+   "shenandoah gc",
+   4
+  ],
+  "accurate garbage collection": [
+   "precise garbage collection",
+   1
+  ],
+  "concurrent garbage collection": [
+   "concurrent gc",
+   22
+  ],
+  "conservative garbage collection": [
+   "conservative gc",
+   23
+  ],
+  "copying garbage collection": [
+   "copying gc",
+   15
+  ],
+  "deferred reference counting": [
+   "deferred reference counting",
+   1
+  ],
+  "generational ZGC": [
+   "generational zgc",
+   8
+  ],
+  "generational garbage collection": [
+   "generational gc",
+   49
+  ],
+  "incremental garbage collection": [
+   "incremental gc",
+   17
+  ],
+  "mark-compact": [
+   "mark-compact",
+   2
+  ],
+  "mark-sweep": [
+   "mark-and-sweep",
+   46
+  ],
+  "reference counting": [
+   "reference counting",
+   371
+  ],
+  "snapshot-at-the-beginning": [
+   "snapshot-at-the-beginning",
+   1
+  ],
+  "tri-color marking": [
+   "tri-color marking",
+   1
+  ],
+  "trial deletion": [
+   "trial deletion",
+   2
+  ]
+ },
+ "since": "2024-12-01"
+}

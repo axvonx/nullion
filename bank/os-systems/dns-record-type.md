@@ -28,6 +28,9 @@ id: dns-record-type · domain: os-systems · status: approved
 
 ## Race condition
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
+- SVCB | service binding | generic service binding (auto)
+- SSHFP | SSH fingerprint | SSH host key fingerprint | SSHFP record (auto)
+- DS | delegation signer | delegation signer record (auto)
 
 ## Heisenbug
 - AMTRELAY (auto)
@@ -49,7 +52,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - PX (auto)
 - WKS (auto)
 - AFSDB (auto)
-- SVCB | service binding | generic service binding (auto)
 - SIG (auto)
 - OPT (auto)
 - TSIG (auto)
@@ -63,11 +65,9 @@ id: dns-record-type · domain: os-systems · status: approved
 - ZONEMD (auto)
 - CSYNC (auto)
 - RP (auto)
-- SSHFP | SSH fingerprint | SSH host key fingerprint | SSHFP record (auto)
 - WALLET (auto)
 - KEY (auto)
 - DNSKEY | DNS public key (auto)
-- DS | delegation signer | delegation signer record (auto)
 - RRSIG | resource record signature | RR signature (auto)
 - NSEC | next secure (auto)
 - NSEC3 | NSEC version 3 | hashed NSEC (auto)

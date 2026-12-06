@@ -44,6 +44,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - SmarterChild | SmarterChild bot (auto)
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
+- Pi | Inflection Pi (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -67,7 +68,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - S Voice | Samsung S Voice (auto)
 - Viv (auto)
 - Meena (auto)
-- Pi | Inflection Pi (auto)
 - Intercom Fin (auto)
 - Racter (auto)
 - YouChat (auto)

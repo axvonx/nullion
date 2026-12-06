@@ -1,0 +1,59 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "aio": [
+   "aio/0",
+   2
+  ],
+  "btrfs-cleaner": [
+   "btrfs-cleaner",
+   2
+  ],
+  "events": [
+   "events/0",
+   23
+  ],
+  "jbd2": [
+   "jbd2",
+   1
+  ],
+  "khugepaged": [
+   "khugepaged",
+   2
+  ],
+  "ksoftirqd": [
+   "ksoftirqd",
+   2
+  ],
+  "kswapd": [
+   "kswapd",
+   4
+  ],
+  "kthreadd": [
+   "kthreadd",
+   1
+  ],
+  "kworker": [
+   "kworker",
+   4
+  ],
+  "lockd": [
+   "lockd",
+   4
+  ],
+  "migration": [
+   "migration/0",
+   9
+  ],
+  "nfsd": [
+   "nfsd",
+   9
+  ],
+  "oom_reaper": [
+   "oom reaper",
+   7
+  ]
+ },
+ "since": "2024-12-01"
+}

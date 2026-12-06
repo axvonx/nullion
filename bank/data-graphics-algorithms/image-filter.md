@@ -43,6 +43,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Floyd-Steinberg | Floyd-Steinberg dithering (auto)
 - Bayer ordered dithering | Bayer dithering (auto)
 - Wiener filter (auto)
+- Chromatic aberration (auto)
 
 ## Heisenbug
 - BlurPool (auto)
@@ -88,7 +89,6 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - black hat transform (auto)
 - Reinhard tone mapping (auto)
 - wavelet denoising (auto)
-- Chromatic aberration (auto)
 
 ## Bit Flip
 - StackBlur

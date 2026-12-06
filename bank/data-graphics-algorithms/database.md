@@ -127,6 +127,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Polyhedra (auto)
 - EDB Postgres Advanced Server | EnterpriseDB (auto)
 - Visual FoxPro (auto)
+- Microsoft Visual FoxPro (auto)
 
 ## Race condition
 - StarRocks (auto)
@@ -137,7 +138,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - FileMaker Pro (auto)
 - H2 (auto)
 - Access Database Engine (auto)
-- Microsoft Visual FoxPro (auto)
 - Oracle Rdb | Oracle Rdb for OpenVMS (auto)
 - Clusterpoint (auto)
 - Bento | Bento (database) (auto)
@@ -148,6 +148,8 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Xeround (auto)
 - Firebird | Firebird (database server) (auto)
   note: The open-source relational database forked from Borland's InterBase in 2000.
+- RisingWave (auto)
+- Cloudflare D1 | D1 (auto)
 
 ## Heisenbug
 - Hologres (auto)
@@ -157,9 +159,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Apache Doris | Doris (auto)
 - Firebolt (auto)
 - OceanBase (auto)
-- RisingWave (auto)
 - YDB | YDB (database) (auto)
-- Cloudflare D1 | D1 (auto)
 - IMS | IBM Information Management System (auto)
 - IBM Business System 12 (auto)
 - PRTV (auto)

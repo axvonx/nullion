@@ -21,6 +21,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - JCUKEN | ЙЦУКЕН | YCUKEN | Russian layout | ЙЦУКЕН layout (auto)
 - Georgian | Georgian keyboard (auto)
 - Halmak (auto)
+- Colemak-DH | Colemak-DHm (auto)
 
 ## Heisenbug
 - Blickensderfer | Blickensderfer typewriter (auto)
@@ -49,7 +50,6 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - ISIRI 2901 (auto)
 - BÉPO | BÉPO layout (auto)
 - Neo | Neo (keyboard layout) | Neo layout | KOY Neo | Neo 2 (auto)
-- Colemak-DH | Colemak-DHm (auto)
 - Workman | Workman layout | Workman keyboard (auto)
 - Albanian keyboard layout | Tastiera shqip (auto)
 - Icelandic | Icelandic keyboard layout (auto)

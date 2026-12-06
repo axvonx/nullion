@@ -4,7 +4,7 @@
 
 ## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **Cursor**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "cursor ai": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads
+- **Cursor**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "cursor ai": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads
 
 ## 2. Risen, but already in the head: no lift (0)
 

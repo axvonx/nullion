@@ -1,0 +1,367 @@
+{
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "measured": "2026-12-01",
+ "people": {
+  "6502": [
+   "6502 assembly",
+   119
+  ],
+  "65816": [
+   "65c816",
+   14
+  ],
+  "6800": [
+   "motorola 6800",
+   14
+  ],
+  "6809": [
+   "motorola 6809",
+   10
+  ],
+  "8051": [
+   "mcs-51",
+   6
+  ],
+  "8080": [
+   "intel 8080",
+   30
+  ],
+  "8086": [
+   "intel 8086",
+   28
+  ],
+  "AArch64": [
+   "arm64",
+   1071
+  ],
+  "AM29000": [
+   "am29000",
+   14
+  ],
+  "AMD GCN": [
+   "amdgpu",
+   186
+  ],
+  "ARCompact": [
+   "arcompact",
+   1
+  ],
+  "ARM": [
+   "armv7",
+   70
+  ],
+  "AVR": [
+   "atmega",
+   49
+  ],
+  "AVR32": [
+   "avr32",
+   3
+  ],
+  "Andes NDS32": [
+   "nds32",
+   2
+  ],
+  "Blackfin": [
+   "bfin",
+   1
+  ],
+  "Burroughs B5000": [
+   "b5000",
+   6
+  ],
+  "Burroughs B6x00-7x00": [
+   "burroughs b6700",
+   1
+  ],
+  "C-SKY": [
+   "csky",
+   1
+  ],
+  "CDC 3000 series": [
+   "cdc 3600",
+   1
+  ],
+  "CDC 6000 series": [
+   "cdc 6600",
+   25
+  ],
+  "CDC 6600": [
+   "cdc 6600",
+   25
+  ],
+  "CP1600": [
+   "cp1600",
+   4
+  ],
+  "ColdFire": [
+   "coldfire",
+   15
+  ],
+  "Cray-1": [
+   "cray-1",
+   99
+  ],
+  "DEC Alpha": [
+   "dec alpha",
+   108
+  ],
+  "Elbrus 2000": [
+   "elbrus 2000",
+   1
+  ],
+  "Freescale HC11": [
+   "68hc11",
+   10
+  ],
+  "Fujitsu FR30": [
+   "fr30",
+   1
+  ],
+  "Hitachi H8": [
+   "hitachi h8",
+   1
+  ],
+  "IBM Series/1": [
+   "ibm series/1",
+   1
+  ],
+  "IBM System/7": [
+   "ibm system/7",
+   1
+  ],
+  "Infineon TriCore": [
+   "tricore",
+   8
+  ],
+  "Intel 8085": [
+   "intel 8085",
+   6
+  ],
+  "Intel i960": [
+   "i960",
+   21
+  ],
+  "Intel iAPX 432": [
+   "iapx 432",
+   22
+  ],
+  "JVM bytecode": [
+   "java bytecode",
+   104
+  ],
+  "LC-3": [
+   "lc-3",
+   11
+  ],
+  "LatticeMico32": [
+   "lm32",
+   2
+  ],
+  "LoongArch": [
+   "loongarch",
+   69
+  ],
+  "MAXQ": [
+   "maxq",
+   5
+  ],
+  "MCS-48": [
+   "intel 8048",
+   5
+  ],
+  "MIPS": [
+   "mips64",
+   9
+  ],
+  "MIX": [
+   "mixal",
+   3
+  ],
+  "MSP430": [
+   "msp430",
+   40
+  ],
+  "Matsushita MN10300": [
+   "mn10300",
+   1
+  ],
+  "MicroBlaze": [
+   "microblaze",
+   10
+  ],
+  "Mitsubishi M32R": [
+   "m32r",
+   1
+  ],
+  "Motorola 68000": [
+   "m68k",
+   143
+  ],
+  "Motorola 88000": [
+   "motorola 88000",
+   5
+  ],
+  "NEC V850": [
+   "v850",
+   8
+  ],
+  "NEC Vector Engine": [
+   "sx-aurora",
+   2
+  ],
+  "NS320xx": [
+   "ns32000",
+   6
+  ],
+  "Nios II": [
+   "nios2",
+   3
+  ],
+  "Nova": [
+   "data general nova",
+   4
+  ],
+  "OpenRISC": [
+   "openrisc",
+   8
+  ],
+  "OpenRISC 1000": [
+   "or1k",
+   2
+  ],
+  "PA-RISC": [
+   "pa-risc",
+   105
+  ],
+  "PDP-1": [
+   "pdp-1",
+   36
+  ],
+  "PDP-10": [
+   "pdp-10",
+   121
+  ],
+  "PDP-11": [
+   "pdp-11",
+   326
+  ],
+  "PDP-5": [
+   "pdp-5",
+   2
+  ],
+  "PDP-8": [
+   "pdp-8",
+   55
+  ],
+  "PIC": [
+   "pic microcontroller",
+   8
+  ],
+  "PTX": [
+   "nvptx",
+   8
+  ],
+  "PowerPC": [
+   "powerpc",
+   506
+  ],
+  "Qualcomm Hexagon": [
+   "hexagon dsp",
+   13
+  ],
+  "RCA CDP1802": [
+   "rca 1802",
+   8
+  ],
+  "RISC-V": [
+   "risc-v",
+   1578
+  ],
+  "Renesas RL78": [
+   "rl78",
+   3
+  ],
+  "Renesas RX": [
+   "renesas rx",
+   2
+  ],
+  "SH-5": [
+   "sh-5",
+   8
+  ],
+  "SPARC": [
+   "sparc",
+   390
+  ],
+  "SuperH": [
+   "sh-2",
+   34
+  ],
+  "System/360": [
+   "system/360",
+   76
+  ],
+  "System/370": [
+   "ibm 370",
+   17
+  ],
+  "TI PRU": [
+   "ti pru",
+   5
+  ],
+  "TMS320": [
+   "tms320",
+   1
+  ],
+  "TMS9900": [
+   "tms9900",
+   16
+  ],
+  "Transputer": [
+   "transputer",
+   75
+  ],
+  "Unisys 2200 Series": [
+   "unisys 2200",
+   1
+  ],
+  "WE 32000": [
+   "we32000",
+   2
+  ],
+  "WebAssembly": [
+   "wasm",
+   4356
+  ],
+  "XMOS XCore": [
+   "xcore",
+   4
+  ],
+  "Xtensa": [
+   "xtensa",
+   72
+  ],
+  "Z80": [
+   "zilog z80",
+   17
+  ],
+  "eBPF": [
+   "ebpf",
+   722
+  ],
+  "i860": [
+   "i860",
+   30
+  ],
+  "x86": [
+   "x86-64",
+   650
+  ],
+  "z/Architecture": [
+   "s390x",
+   57
+  ]
+ },
+ "since": "2024-12-01"
+}

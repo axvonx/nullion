@@ -89,6 +89,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - presentation model (auto)
 - multiton (auto)
 - thread-specific storage | Thread-Local Storage (auto)
+- load shedding (auto)
 
 ## Race condition
 - identity map (auto)
@@ -98,6 +99,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Naked Objects (auto)
 - write-ahead log | WAL (auto)
 - monostate (auto)
+- transactional outbox (auto)
 
 ## Heisenbug
 - factory kit (auto)
@@ -110,9 +112,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - transaction script (auto)
 - spatial partition (auto)
 - trampoline (auto)
-- transactional outbox (auto)
 - virtual proxy (auto)
-- load shedding (auto)
 - acyclic visitor (auto)
 - balking (auto)
 - business delegate (auto)

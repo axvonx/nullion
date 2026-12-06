@@ -31,6 +31,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Simbody (auto)
 - JBullet (auto)
 - Chipmunk | Chipmunk2D | Chipmunk Physics (auto)
+- Brax (auto)
 
 ## Heisenbug
 - Meqon (auto)
@@ -58,7 +59,6 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Simulation Open Framework Architecture (auto)
 - Endorphin | NaturalMotion Endorphin (auto)
 - RealFlow | Next Limit RealFlow (auto)
-- Brax (auto)
 - ReactPhysics3D (auto)
 - BEPUphysics | BEPU (auto)
 - Tiny Differentiable Simulator | TinyDiffSim (auto)

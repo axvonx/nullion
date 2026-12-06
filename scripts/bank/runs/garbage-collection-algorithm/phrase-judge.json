@@ -1,0 +1,7 @@
+{
+ "conservative garbage collection": {
+  "title": "conservative gc",
+  "verdict": "own",
+  "about": "garbage collectors that treat ambiguous words as pointers (Boehm GC)"
+ }
+}
