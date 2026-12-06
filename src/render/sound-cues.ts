@@ -39,17 +39,29 @@ interface Cue {
 export class SoundCues {
   private cues: Cue[] = [];
 
-  /** A cue at screen position x, y (canvas pixels), born at `now` (ms, the clock `draw` gets). */
+  /** A cue at screen position x, y (canvas pixels), born at `now` (ms, the clock `draw` gets; later: it waits). */
   add(x: number, y: number, kind: CueKind, now: number) {
     enforce(Number.isFinite(x) && Number.isFinite(y), `sound cue: bad position ${x},${y}`);
     this.cues.push({ x, y, kind, born: now, vx: (Math.random() - 0.5) * 18 });
     if (this.cues.length > MAX_CUES) this.cues.shift();
   }
 
+  /**
+   * The arrival flourish (`arrivalNotes`) seen: one cue per note, at its time, fanning out left and right from the
+   * cursor at x, y.
+   */
+  addArrival(notes: readonly { at: number; kind: CueKind | 'cross' }[], x: number, y: number, now: number) {
+    notes.forEach((n, i) => {
+      const side = i % 2 ? 1 : -1;
+      this.add(x + side * (8 + i * 6), y - 4, n.kind === 'cross' ? 'setpiece' : n.kind, now + n.at * 1000);
+    });
+  }
+
   /** Draw the live cues and drop the finished ones. `reduced`: reduced motion, a still blink instead of a glyph. */
   draw(ctx: CanvasRenderingContext2D, reduced: boolean, now: number) {
     this.cues = this.cues.filter((c) => now - c.born < LIFE[c.kind]);
     for (const c of this.cues) {
+      if (now < c.born) continue;
       const k = (now - c.born) / LIFE[c.kind];
       if (reduced) {
         if (Math.floor(k * 4) % 2 === 0) brackets(ctx, Math.round(c.x), Math.round(c.y), COL[c.kind]);

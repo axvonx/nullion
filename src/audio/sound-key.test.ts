@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { ALL_LAYER_IDS } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
-import { C_MAJOR, pitchClass } from './tonal';
+import { C_MAJOR, C_PENTATONIC, pitchClass } from './tonal';
 import { SoundEngine, type FmVoiceOpts, type VoiceOpts } from './sound';
 
 /**
@@ -35,12 +36,12 @@ function recordingEngine() {
   return { notes, play };
 }
 
-/** Distance in cents from `hz` to the nearest note of C major. */
-function centsOffKey(hz: number): number {
+/** Distance in cents from `hz` to the nearest note of `key` (C major unless given). */
+function centsOffKey(hz: number, key: readonly number[] = C_MAJOR): number {
   const m = 69 + 12 * Math.log2(hz / 440);
   let best = Infinity;
   for (let c = Math.floor(m) - 1; c <= Math.ceil(m) + 1; c++) {
-    if (C_MAJOR.includes(pitchClass(c))) best = Math.min(best, Math.abs(m - c) * 100);
+    if (key.includes(pitchClass(c))) best = Math.min(best, Math.abs(m - c) * 100);
   }
   return best;
 }
@@ -84,5 +85,22 @@ describe('game sound effects are in C major', () => {
     const wide = notes.filter((n) => Math.abs(n.cents) > 10);
     expect(new Set(wide.map((n) => n.sound))).toEqual(new Set(['playTier race']));
     for (const n of wide) expect(n.cents).toBe(51);
+  });
+});
+
+describe('critter calls and arrival flourishes are on C major pentatonic', () => {
+  const { notes, play } = recordingEngine();
+  for (const id of ALL_LAYER_IDS) {
+    play(`playCritter ${id}`, (s) => s.playCritter(id, 0.2));
+    play(`playArrival ${id}`, (s) => s.playArrival(id));
+  }
+
+  it('records the sounds it checks', () => {
+    expect(notes.length).toBeGreaterThan(100);
+  });
+
+  it('every note starts on C D E G or A', () => {
+    const off = notes.filter((n) => centsOffKey(n.hz, C_PENTATONIC) > 1).map((n) => `${n.sound}: ${n.hz.toFixed(2)} Hz`);
+    expect(off).toEqual([]);
   });
 });

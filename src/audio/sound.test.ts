@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ALL_LAYER_IDS } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
-import { SoundEngine, encodeWav, normalizeVolume } from './sound';
+import { SoundEngine, arrivalNotes, encodeWav, normalizeVolume } from './sound';
 
 function makeMockAudioContext() {
   let oscCount = 0;
@@ -38,6 +38,9 @@ function makeMockAudioContext() {
     }
     createConvolver() {
       return { buffer: null, connect() {} };
+    }
+    createDelay() {
+      return { delayTime: param(), connect() {} };
     }
     createWaveShaper() {
       shaperCount++;
@@ -132,6 +135,29 @@ describe('sound engine', () => {
       engine.setMode('sfx'); // SFX only: no hum
       engine.setHum(at);
       expect(counts().oscCount).toBe(voices);
+    } finally {
+      (globalThis as unknown as { window: unknown }).window = prevWin;
+    }
+  });
+
+  it('arrival flourish: six of the layer\'s own sounds within 2 s, none on a frozen layer, cut by the next answer', () => {
+    const notes = arrivalNotes('application');
+    expect(notes).toHaveLength(6);
+    expect(notes.at(-1)!.at).toBeLessThan(2);
+    for (const n of notes) expect(['critter', 'foley', 'setpiece', 'cross']).toContain(n.kind);
+    expect(arrivalNotes('ring-2')).toEqual([]);
+    const { MockAudioContext, counts } = makeMockAudioContext();
+    const prevWin = globalThis.window;
+    (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
+    try {
+      const engine = new SoundEngine();
+      engine.unlock();
+      engine.playArrival('application');
+      const started = counts().oscCount + counts().noiseCount;
+      expect(started).toBeGreaterThan(0);
+      const before = counts().stopped;
+      engine.stopReactions();
+      expect(counts().stopped - before).toBeGreaterThanOrEqual(started);
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;
     }

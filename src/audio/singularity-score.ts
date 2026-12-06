@@ -53,7 +53,7 @@ export interface ScoreHandle {
 // ---------------------------------------------------------------------------------------------
 // The synth (one score at a time: `S` is the context and bus the current job writes into)
 
-interface Bus {
+export interface Bus {
   dry: AudioNode;
   wet: AudioNode;
   echo: AudioNode;
@@ -96,8 +96,11 @@ function crusher(ctx: BaseAudioContext, levels: number): WaveShaperNode {
   return w;
 }
 
-/** The score's bus: a compressor and a gentle lo-fi stage (about 12-bit, ~32 kHz bandwidth) into `dest`. */
-function makeBus(ctx: BaseAudioContext, dest: AudioNode): { bus: Bus; out: GainNode } {
+/**
+ * The score's bus: a compressor and a gentle lo-fi stage (about 12-bit, ~32 kHz bandwidth) into `dest`, with a 2.6 s
+ * reverb (`wet`) and a 0.26 s console echo (`echo`). The sound engine's world sounds ring out on one too.
+ */
+export function makeBus(ctx: BaseAudioContext, dest: AudioNode): { bus: Bus; out: GainNode } {
   const out = ctx.createGain();
   out.connect(dest);
   const comp = ctx.createDynamicsCompressor();

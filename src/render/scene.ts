@@ -23,7 +23,7 @@ import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
 import { holeDrawnAt, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
-import { sound } from '../audio/sound';
+import { arrivalNotes, sound, type HumAt } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
 import { SubPixelCamera } from './sub-pixel-camera';
 import { text } from '../text';
@@ -32,7 +32,6 @@ import { SoundCues, type CueKind } from './sound-cues';
 import { setpieceEventSpot } from './v4/setpieces';
 import { takeHums } from './v4/kit';
 import { nearestHum } from './hum';
-import type { HumAt } from '../audio/sound';
 
 export { pixelScale } from './cursor-geom';
 
@@ -1140,6 +1139,13 @@ export class Scene {
       this.landThudMag = d.to - d.from >= 10 ? 3 : 2;
     }
     if (d.react) sound.playLand(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    // Landing in a new layer: its arrival flourish, heard and seen (docs/sound.md, "Arrival").
+    const layers = layersFor(this.stackMode);
+    const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
+    if (d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id) {
+      sound.playArrival(to);
+      this.soundCues.addArrival(arrivalNotes(to), this.W / 2, this.cursorY, performance.now());
+    }
     if (d.react === 'leak') this.paint.leakAtLanding();
     if (d.react) this.reactionLandedAt = now;
     d.onLand?.();

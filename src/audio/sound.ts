@@ -1,4 +1,4 @@
-import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
+import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
 import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
@@ -166,6 +166,36 @@ export interface HumAt {
   distance: number;
 }
 
+/** Semitones each note of the arrival flourish falls from the layer's own pitch: down C major pentatonic. */
+const ARRIVAL_FALL = [0, 2, 4, 7, 9, 12];
+
+/** One note of a layer's arrival flourish: when (seconds after landing) and which of the layer's own sounds. */
+export interface ArrivalNote {
+  at: number;
+  kind: 'critter' | 'foley' | 'setpiece' | 'cross';
+}
+
+/**
+ * The arrival flourish's six notes for `layer`: its own sounds in turn (critter call, foley, setpiece, crossing,
+ * those it has), each a little sooner after the last. None for a silent layer or one with no sounds of its own.
+ */
+export function arrivalNotes(layer: LayerId): ArrivalNote[] {
+  if (isSilent(layer)) return [];
+  const s = LAYER_ART[layer].sound;
+  const kinds = (
+    [
+      ['critter', s.critterCall],
+      ['foley', s.artifact],
+      ['setpiece', s.setpiece],
+      ['cross', s.cross],
+    ] as const
+  )
+    .filter(([, r]) => r)
+    .map(([k]) => k);
+  if (!kinds.length) return [];
+  return Array.from({ length: 6 }, (_, i) => ({ at: 0.42 * i * (1 - i * 0.04), kind: kinds[i % kinds.length]! }));
+}
+
 /** Everything the sound engine knows about a layer; the engine holds no per-layer tables of its own. */
 export interface SoundProfile {
   timbre: Timbre;
@@ -288,6 +318,10 @@ export class SoundEngine {
   private crushCurve: Float32Array<ArrayBuffer> | null = null;
   private reactionNodes: ActiveNode[] = [];
   private hum: HumBed | null = null;
+  /** The finale's bus, for world sounds to ring out on (`ringOut`); built per context on first use. */
+  private worldBus: { dry: AudioNode; wetSend: GainNode; echoSend: GainNode } | null = null;
+  /** Voices route through `worldBus` while true (`ringOut`). */
+  private onBus = false;
   private currentLayer: LayerId = 'application';
   private ambienceFrozen = false;
   private ambienceEnabled = true;
@@ -367,7 +401,7 @@ export class SoundEngine {
   playAmbientEvent(layer: LayerId): boolean {
     if (!LAYER_ART[layer].sound.artifact || !this.worldEventDue(layer)) return false;
     const ctx = this.worldCtx();
-    if (ctx) this.playAmbienceArtifact(ctx, layer);
+    if (ctx) this.ringOut(() => this.playAmbienceArtifact(ctx, layer));
     return true;
   }
 
@@ -377,7 +411,7 @@ export class SoundEngine {
     enforce(recipe, `sound: layer ${layer} has a setpiece event but no sound.setpiece`);
     if (!this.worldEventDue(layer)) return false;
     const ctx = this.worldCtx();
-    if (ctx) recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
+    if (ctx) this.ringOut(() => recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8));
     return true;
   }
 
@@ -413,7 +447,7 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const exit = LAYER_ART[layer].sound.critterExit;
     // Short descending dissolve blip
-    this.voice(ctx, {
+    this.ringOut(() => this.voice(ctx, {
       freq: exit.freq,
       toFreq: 160,
       at: t,
@@ -423,7 +457,7 @@ export class SoundEngine {
       gain: 0.16 * tm.gainScale,
       pan: p,
       crush: exit.crush,
-    });
+    }));
     return true;
   }
 
@@ -436,7 +470,7 @@ export class SoundEngine {
     if (!call || this.ambienceFrozen || isSilent(layer)) return false;
     const ctx = this.worldCtx();
     if (!ctx) return true;
-    call(this.pentatonicKit(ctx), ctx.currentTime, Math.max(-0.85, Math.min(0.85, pan)));
+    this.ringOut(() => call(this.pentatonicKit(ctx), ctx.currentTime, Math.max(-0.85, Math.min(0.85, pan))));
     return true;
   }
 
@@ -602,8 +636,11 @@ export class SoundEngine {
   }
 
   private updateReverbForLayer(layer: LayerId) {
-    if (!this.reverbSend || !this.ctx) return;
-    this.reverbSend.gain.setValueAtTime(timbreFor(layer).reverbWet, this.ctx.currentTime);
+    if (!this.ctx) return;
+    const wet = timbreFor(layer).reverbWet;
+    this.reverbSend?.gain.setValueAtTime(wet, this.ctx.currentTime);
+    this.worldBus?.wetSend.gain.setValueAtTime(wet * 1.4, this.ctx.currentTime);
+    this.worldBus?.echoSend.gain.setValueAtTime(wet > 0 ? 0.16 : 0, this.ctx.currentTime);
   }
 
   /** Attach an existing BaseAudioContext (used by offline WAV export). */
@@ -638,6 +675,7 @@ export class SoundEngine {
     this.ctx = ctx;
     this.master = master;
     this.reverbSend = reverbSend;
+    this.worldBus = null;
     this.noiseBuf = null;
     this.pulse25 = makePulseWave(ctx, 0.25);
     this.pulse12 = makePulseWave(ctx, 0.125);
@@ -714,17 +752,47 @@ export class SoundEngine {
       node.connect(p);
       node = p;
     }
-    node.connect(this.master!);
-    if (this.reverbSend && (opts.reverb ?? 1) > 0) {
+    const bus = this.onBus ? this.worldBusFor(ctx) : null;
+    node.connect(bus ? bus.dry : this.master!);
+    const rev = bus ? bus.wetSend : this.reverbSend;
+    if (rev && (opts.reverb ?? 1) > 0) {
       if (opts.reverb !== undefined && opts.reverb !== 1) {
         const send = ctx.createGain();
         send.gain.setValueAtTime(opts.reverb, opts.at);
         node.connect(send);
-        send.connect(this.reverbSend);
+        send.connect(rev);
       } else {
-        node.connect(this.reverbSend);
+        node.connect(rev);
       }
+      if (bus) node.connect(bus.echoSend);
     }
+  }
+
+  /**
+   * Play `fn`'s voices on the finale's bus (lo-fi, a 0.26 s console echo, a 2.6 s reverb), so a world sound rings
+   * out in the room for a moment after it happens (owner, 2026-12-06, SFX lab V1). The sends follow the layer's own
+   * reverb, so a dry layer stays dry.
+   */
+  private ringOut(fn: () => void) {
+    const prev = this.onBus;
+    this.onBus = true;
+    try {
+      fn();
+    } finally {
+      this.onBus = prev;
+    }
+  }
+
+  private worldBusFor(ctx: BaseAudioContext) {
+    if (this.worldBus) return this.worldBus;
+    const { bus } = makeBus(ctx, this.master!);
+    const wetSend = ctx.createGain();
+    wetSend.connect(bus.wet);
+    const echoSend = ctx.createGain();
+    echoSend.connect(bus.echo);
+    this.worldBus = { dry: bus.dry, wetSend, echoSend };
+    this.updateReverbForLayer(this.currentLayer);
+    return this.worldBus;
   }
 
   private voice(
@@ -1413,6 +1481,44 @@ export class SoundEngine {
 
   // -------------------------------------------------------------------------------------------
   // Layer Boundary Crossings
+
+  /**
+   * Arriving in a new layer (a dive lands there): its own sounds as a 2–4 s flourish falling down C major
+   * pentatonic, widening across the stereo field and ringing out on the finale's bus (owner, 2026-12-06, SFX lab R2).
+   * The notes are `arrivalNotes(layer)`; the scene shows them as sound cues from the cursor.
+   */
+  playArrival(layer: LayerId) {
+    const notes = arrivalNotes(layer);
+    if (!notes.length) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    this.duckAmbience(3);
+    const t0 = ctx.currentTime + 0.05;
+    const s = LAYER_ART[layer].sound;
+    notes.forEach((n, i) => {
+      const ratio = Math.pow(2, -ARRIVAL_FALL[i % ARRIVAL_FALL.length]! / 12);
+      const pan = (i % 2 ? 1 : -1) * Math.min(0.85, 0.15 + i * 0.14);
+      const k = this.flourishKit(ctx, ratio, 0.85 - i * 0.11);
+      const at = t0 + n.at;
+      this.ringOut(() => {
+        if (n.kind === 'critter') s.critterCall!(k, at, pan);
+        else if (n.kind === 'foley') s.artifact!(k, at, pan);
+        else if (n.kind === 'setpiece') s.setpiece!(k, at, pan);
+        else s.cross!(k, at);
+      });
+    });
+  }
+
+  /** The kit with every pitch scaled by `ratio` then put on C major pentatonic, every gain by `gain`; all tracked. */
+  private flourishKit(ctx: BaseAudioContext, ratio: number, gain: number): SoundKit {
+    const pitch = (hz: number | undefined) => (hz === undefined ? undefined : nearestInKey(hz * ratio, C_PENTATONIC));
+    return {
+      voice: (o) => this.voice(ctx, { ...o, freq: pitch(o.freq)!, toFreq: pitch(o.toFreq), gain: (o.gain ?? 0.34) * gain, track: true }),
+      fmVoice: (o) => this.fmVoice(ctx, { ...o, carrierHz: pitch(o.carrierHz)!, toCarrierHz: pitch(o.toCarrierHz), gain: (o.gain ?? 0.3) * gain, track: true }),
+      noiseBurst: (o) => this.noiseBurst(ctx, { ...o, filterHz: o.filterHz * ratio, toFilterHz: o.toFilterHz && o.toFilterHz * ratio, gain: (o.gain ?? 0.28) * gain, track: true }),
+      thud: (at, fromHz = 150, toHz = 44, dur, g = 0.48) => this.thud(ctx, at, fromHz * ratio, toHz * ratio, dur, g * gain, true),
+    };
+  }
 
   playLayerCross(layer: LayerId) {
     this.setLayer(layer);

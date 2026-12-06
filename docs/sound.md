@@ -48,6 +48,20 @@ so everything else points toward it. Read this before adding or changing any sou
      enforces it). First used by the Endless kernel split (owner, 2026-12-06).
 - Anything else needs a reason written here. A sound with no visible cause reads as a bug, the same as a flicker.
 
+## World sounds ring out; arriving has a flourish
+
+- **World sounds ring out** on the finale's bus (`ringOut` in `src/audio/sound.ts`; `makeBus` in
+  `singularity-score.ts`): lo-fi, a 0.26 s console echo and a 2.6 s reverb, so a critter's call or a machine's
+  click hangs in the room for a moment (owner, 2026-12-06, SFX lab V1). The sends follow the layer's own reverb, so a
+  dry layer (Ring −3) stays dry. Game sound effects stay dry.
+- **Critter calls are on C major pentatonic** (C D E G A): each call keeps its random spread, moved to the nearest
+  note (`pentatonicKit`; SFX lab E5).
+- **Arriving in a new layer** (a dive lands there) plays its arrival flourish (`playArrival`; SFX lab R2): six of the
+  layer's own sounds in turn (critter call, foley, setpiece, crossing), each falling further down the pentatonic
+  and wider in stereo, on the bus, about 2–4 s with the tail. It is seen too: one cue per note fanning out from the
+  cursor (`SoundCues.addArrival`). Only on landing, not at each boundary a dive passes, so a deep dive doesn't pile
+  them up. The next answer cuts it (its voices are tracked).
+
 ## Seeing sound: cues
 
 Every world sound shows where it came from (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small
