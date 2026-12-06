@@ -43,6 +43,9 @@ export interface CritterCall {
   pan: number;
   /** 'call' = normal vocalization on a physical beat; 'exit' = lifespan despawn ("paged out!", "GC'd!", etc.). */
   kind: 'call' | 'exit';
+  /** Screen position of the critter (for the sound-cue look). */
+  x: number;
+  y: number;
 }
 
 interface PropTop {
@@ -341,7 +344,7 @@ export class CritterSystem {
       if (exiting && emitCalls && !b.reduced && c.exitedGen !== c.gen) {
         c.exitedGen = c.gen;
         if (c.x > 8 && c.x < W - 8 && sy > 12 && sy < H - 12) {
-          onCall?.({ layer: layerId, pan, kind: 'exit' });
+          onCall?.({ layer: layerId, pan, kind: 'exit', x: c.x + 3, y: sy });
         }
       }
 
@@ -362,7 +365,7 @@ export class CritterSystem {
           c.calledAtT = t;
           this.lastGlobalCall = t;
           this.nextCallGap = 1.35 + hash(Math.floor(t * 13) + i * 31 + this.seed) * 1.6;
-          onCall?.({ layer: layerId, pan, kind: 'call' });
+          onCall?.({ layer: layerId, pan, kind: 'call', x: c.x + 3, y: sy });
         }
       }
 

@@ -11,6 +11,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **Every sound effect is in C major** (home note C5 on every layer): the countdown, round open, reject, tier
   reactions, dives and landings all play real notes of one key now. Bit Flip and Works on my machine keep their
   climb, now from C4 to G5.
+- **You can see where world sounds come from:** a little glyph pops out of a critter when it calls or leaves, out
+  of a machine part when it clicks, and out of a setpiece when something happens in it, sound on or off. With
+  reduced motion it is a still blink instead. Critter calls are now tuned to C major pentatonic.
 
 ## 0.11.0-alpha — 2026-12-06
 

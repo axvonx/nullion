@@ -1,7 +1,7 @@
 import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
 import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
-import { hzOf, sfxHz, type NoteName } from './tonal';
+import { C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
@@ -358,40 +358,54 @@ export class SoundEngine {
     }
   }
 
-  /** Event-driven micro-foley triggered by visible on-screen activity (rate-limited so it stays sparse & musical). */
-  /** Returns whether it played (the rate limit and the layer's state decide). */
+  /**
+   * Event-driven micro-foley for a visible on-screen event (rate-limited so it stays sparse). Returns whether the
+   * event is due: true even when sound is off, so the sound cues (src/render/sound-cues.ts) keep the same pace muted.
+   */
   playAmbientEvent(layer: LayerId): boolean {
-    const ctx = this.worldEventSlot(layer);
-    if (!ctx || !LAYER_ART[layer].sound.artifact) return false;
-    this.playAmbienceArtifact(ctx, layer);
+    if (!LAYER_ART[layer].sound.artifact || !this.worldEventDue(layer)) return false;
+    const ctx = this.worldCtx();
+    if (ctx) this.playAmbienceArtifact(ctx, layer);
     return true;
   }
 
-  /** The layer's setpiece event sound (`sound.setpiece`), under the same rate limit as the other world sounds. */
+  /** The layer's setpiece event sound (`sound.setpiece`), under the same rate limit; returns whether it was due. */
   playSetpieceEvent(layer: LayerId): boolean {
     const recipe = LAYER_ART[layer].sound.setpiece;
     enforce(recipe, `sound: layer ${layer} has a setpiece event but no sound.setpiece`);
-    const ctx = this.worldEventSlot(layer);
-    if (!ctx) return false;
-    recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
+    if (!this.worldEventDue(layer)) return false;
+    const ctx = this.worldCtx();
+    if (ctx) recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
     return true;
   }
 
-  /** The audio context when a world sound may play now (one every 1.8 s at most), else null. */
-  private worldEventSlot(layer: LayerId): BaseAudioContext | null {
-    if (!this.ambienceEnabled || !this.enabled || this.ambienceFrozen || isSilent(layer)) return null;
-    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return null;
+  /**
+   * Whether a rate-limited world sound is due now (one every 1.8 s at most). Counted whether or not sound is on, so
+   * muting changes what you hear, never what the world shows.
+   */
+  private worldEventDue(layer: LayerId): boolean {
+    if (this.ambienceFrozen || isSilent(layer)) return false;
     const nowMs = performance.now();
-    if (nowMs - this.lastEventAt < 1800) return null;
+    if (nowMs - this.lastEventAt < 1800) return false;
     this.lastEventAt = nowMs;
+    return true;
+  }
+
+  /** The audio context when world sounds are audible now, else null. */
+  private worldCtx(): BaseAudioContext | null {
+    if (!this.ambienceEnabled || !this.enabled) return null;
+    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return null;
     return this.ctx;
   }
 
-  /** Subtle exit micro-sound when a critter reaches the end of its lifespan (e.g. "GC'd!", "paged out!"). */
-  playCritterExit(layer: LayerId, pan: number) {
-    if (!this.ambienceEnabled || !this.enabled || this.ambienceFrozen || isSilent(layer)) return;
-    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return;
-    const ctx = this.ctx;
+  /**
+   * Subtle exit micro-sound when a critter reaches the end of its lifespan (e.g. "GC'd!", "paged out!"). Returns
+   * whether the exit makes a sound on this layer, heard or not (the sound cue follows it).
+   */
+  playCritterExit(layer: LayerId, pan: number): boolean {
+    if (this.ambienceFrozen || isSilent(layer)) return false;
+    const ctx = this.worldCtx();
+    if (!ctx) return true;
     const t = ctx.currentTime;
     const p = Math.max(-0.85, Math.min(0.85, pan));
     const tm = timbreFor(layer);
@@ -408,27 +422,33 @@ export class SoundEngine {
       pan: p,
       crush: exit.crush,
     });
+    return true;
   }
 
   /**
-   * Living System Biosphere critter call, stereo-panned to the critter's exact x position on screen:
-   *   Application  → 2–3 note songbird chirp
-   *   Runtime      → bouncy upward helper-blob bloop
-   *   Libraries    → calmer, lower-pitched bookworm-blob bloop
-   *   OS userspace → mischievous low crunchy daemon mutter
-   *   Kernel       → robotic thread-bot servo blip + IRQ pip
-   *   Drivers      → fast click-clack bus-beetle skitter
-   *   Firmware     → distant miniature 1000 Hz POST ping + relay tick
-   *   Ring −1      → stereo-crossing twin mirror-wisp FM shimmer
-   *   Ring −3      → stark 1-bit piezo bit-mote snap
+   * A critter's call (the layer's `sound.critterCall`), stereo-panned to the critter's x position on screen and tuned
+   * to C major pentatonic (`pentatonicKit`). Returns whether the call makes a sound on this layer, heard or not.
    */
-  playCritter(layer: LayerId, pan: number) {
-    if (!this.ambienceEnabled || !this.enabled || this.ambienceFrozen || isSilent(layer)) return;
-    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return;
-    const ctx = this.ctx;
-    const t = ctx.currentTime;
-    const p = Math.max(-0.85, Math.min(0.85, pan));
-    LAYER_ART[layer].sound.critterCall?.(this.kit(ctx), t, p);
+  playCritter(layer: LayerId, pan: number): boolean {
+    const call = LAYER_ART[layer].sound.critterCall;
+    if (!call || this.ambienceFrozen || isSilent(layer)) return false;
+    const ctx = this.worldCtx();
+    if (!ctx) return true;
+    call(this.pentatonicKit(ctx), ctx.currentTime, Math.max(-0.85, Math.min(0.85, pan)));
+    return true;
+  }
+
+  /**
+   * The kit with every pitch it is given moved to the nearest note of C major pentatonic (C D E G A), glide ends too:
+   * critter calls keep their own random spread but always land in the game's key (owner, 2026-12-06, SFX lab E5).
+   */
+  private pentatonicKit(ctx: BaseAudioContext): SoundKit {
+    const snap = (hz: number | undefined) => (hz === undefined ? undefined : nearestInKey(hz, C_PENTATONIC));
+    return {
+      ...this.kit(ctx),
+      voice: (o) => this.voice(ctx, { ...o, freq: snap(o.freq)!, toFreq: snap(o.toFreq) }),
+      fmVoice: (o) => this.fmVoice(ctx, { ...o, carrierHz: snap(o.carrierHz)!, toCarrierHz: snap(o.toCarrierHz) }),
+    };
   }
 
   /** The engine's voices bound to `ctx`, for a layer's sound recipes. */

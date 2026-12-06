@@ -147,6 +147,8 @@ export const kernelSched: LayerArt = {
       }
       const fr = 26;
       const fy = R((y0 + y1) / 2);
+      // the event: a car moving one slot on, which ticks the dial's hand
+      e.eventAt(cx, fy);
       disc(ctx, cx, fy, fr + 3, K);
       disc(ctx, cx, fy, fr, SCH);
       disc(ctx, cx, fy, fr - 3, G);

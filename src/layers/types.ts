@@ -32,6 +32,11 @@ export interface SetpieceEnv {
   bot: number;
   cy: number;
   H: number;
+  /**
+   * Say where the setpiece's events happen this frame (a capsule's flange, a wagon's coupling), in the same screen
+   * pixels it draws in; the scene puts the event's sound cue there. Required with `setpiece.event`.
+   */
+  eventAt(x: number, y: number): void;
 }
 
 /** The ambient-detail pass adds three small recipes shared by many layers. */
@@ -66,8 +71,8 @@ export interface AmbientEnv {
   s1: number;
   s2: number;
   s3: number;
-  /** Ask the sound engine for a micro-foley event (rate-limited there). */
-  pulse(): void;
+  /** Ask the sound engine for a micro-foley event (rate-limited there), made at screen position x, y. */
+  pulse(x: number, y: number): void;
 }
 
 /** What a critter sprite is drawn with: `px` writes into the critter's 1 px grid, which is outlined afterwards. */

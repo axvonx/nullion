@@ -24,11 +24,19 @@ function bandSpan(b: Band, open: 'top' | 'bottom' | undefined): { top: number; b
   return { top: R(top), bot: R(bot), mid: R(top + h * 0.5), h: R(h) };
 }
 
+/** Where each layer's setpiece last said its events happen, in screen pixels (`SetpieceEnv.eventAt`). */
+const eventSpots = new Map<LayerId, { x: number; y: number }>();
+
+/** Where `id`'s setpiece events happen, as of its last drawn frame; undefined if it never said. */
+export function setpieceEventSpot(id: LayerId): { x: number; y: number } | undefined {
+  return eventSpots.get(id);
+}
+
 export function drawSetpiece(ctx: Ctx, b: Band, id: LayerId, t: number) {
   const art = LAYER_ART[id];
   const { top, bot, mid: cy, h: H } = bandSpan(b, art.open);
   const W = b.w;
-  const env: SetpieceEnv = { ctx, b, t, W, cx: R(W / 2), top, bot, cy, H };
+  const env: SetpieceEnv = { ctx, b, t, W, cx: R(W / 2), top, bot, cy, H, eventAt: (x, y) => eventSpots.set(id, { x, y }) };
   art.setpiece.base(env);
   if (!art.setpiece.detail) return;
   const detail: DetailEnv = {

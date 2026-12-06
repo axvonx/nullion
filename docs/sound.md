@@ -45,6 +45,22 @@ so everything else points toward it. Read this before adding or changing any sou
      enforces it). First used by the Endless kernel split (owner, 2026-12-06).
 - Anything else needs a reason written here. A sound with no visible cause reads as a bug, the same as a flicker.
 
+## Seeing sound: cues
+
+Every world sound shows where it came from (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small
+pixel glyph pops out of the thing that made it and floats up for about a second.
+
+- **By kind:** a note for a critter's call, a puff for a critter leaving, a spark for micro-foley, a burst for a
+  setpiece event. Each has a dark 1 px outline so it reads on light layers too.
+- **Reduced motion:** a still blink of corner brackets around the source instead.
+- **World sounds only.** The player's sounds and the game's answers already have their own big visuals.
+- **Always shown, sound on or off:** they are part of the world's animation, and captions for players who can't
+  hear. The engine decides whether a world sound is due (`playCritter`, `playAmbientEvent`, `playSetpieceEvent`
+  return it) whether or not it is audible, so muting changes what you hear, never what you see.
+- **Where:** a critter reports its screen position with its call; an ambient pulse passes its own position to
+  `pulse(x, y)`; a setpiece with events says where they happen each frame (`SetpieceEnv.eventAt`, required with
+  `setpiece.event`; the scene fails loudly without it). An event whose spot is off screen makes no sound.
+
 ## Background noise: what is acceptable
 
 - **Every layer has a bed (room tone) except Ring −2,** which is frozen and silent. Each bed has at least one voice

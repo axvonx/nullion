@@ -167,6 +167,8 @@ export const kernelBlock: LayerArt = {
         disc(ctx, x + 15, ty + 9, 2, K);
       };
       for (let k = 0; k < cars; k++) wagon(locoX - 24 * (k + 1));
+      // the event: the newest wagon coupling on, at its join with the car in front
+      e.eventAt(locoX - 24 * Math.max(0, cars - 1) - 2, ty);
       if (depart === 0 && cars < MAX_CARS) {
         const q = mod(cyc * COUPLE_STEPS, 1);
         wagon(R(-30 + q * (locoX - 24 * (cars + 1) + 30)));

@@ -7,7 +7,7 @@ export function irqPulse(color: string) {
     const speed = 28 + s3 * 42;
     const x = Math.round((((s1 * W + dir * t * speed) % (W + 12)) + (W + 12)) % (W + 12) - 6);
     const y = Math.round(s2 * H);
-    if (i === 0 && Math.abs(x - W / 2) < 2) pulse();
+    if (i === 0 && Math.abs(x - W / 2) < 2) pulse(x, y);
     ctx.globalAlpha = 0.5;
     ctx.fillStyle = col(color);
     ctx.fillRect(x, y, 3, 1);

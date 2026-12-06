@@ -28,6 +28,8 @@ import { toCss, uiZoom } from '../ui/ui-scale';
 import { SubPixelCamera } from './sub-pixel-camera';
 import { text } from '../text';
 import { activeEvents } from './v4/events';
+import { SoundCues, type CueKind } from './sound-cues';
+import { setpieceEventSpot } from './v4/setpieces';
 
 export { pixelScale } from './cursor-geom';
 
@@ -342,6 +344,13 @@ export class Scene {
   private rain: { y: number; speed: number }[] = [];
   /** Living System Biosphere critters (unique per layer, animated on artTime, spatial SFX). */
   private critters = new CritterSystem();
+  /** Where each world sound came from (docs/sound.md, "Seeing sound"). */
+  private soundCues = new SoundCues();
+
+  /** A sound cue at screen x, y when the world sound there was due (`due`: the engine says, heard or not). */
+  private cue(x: number, y: number, kind: CueKind, due: boolean) {
+    if (due) this.soundCues.add(x, y, kind, performance.now());
+  }
   /** What the last frame drew that can be clicked or reacted to; props and critters report into it. */
   private readonly collectibles = new Collectibles();
   /** Cursor morph flash when crossing into a layer with a different cursor form. */
@@ -1335,7 +1344,10 @@ export class Scene {
         stack[i]!.id,
         b,
         i === layerIdx && !worldFrozen,
-        (ev) => (ev.kind === 'exit' ? sound.playCritterExit(ev.layer, ev.pan) : sound.playCritter(ev.layer, ev.pan)),
+        (ev) => {
+          if (ev.kind === 'exit') this.cue(ev.x, ev.y, 'exit', sound.playCritterExit(ev.layer, ev.pan));
+          else this.cue(ev.x, ev.y, 'critter', sound.playCritter(ev.layer, ev.pan));
+        },
         propsSince,
       );
       ctx.restore();
@@ -1371,6 +1383,7 @@ export class Scene {
     const { now, dt, reduced, surf, layer, dv, worldFrozen, act } = f;
     // 3a. Subtle per-layer ambient particles (on artTime, so frozen states hold them still; off under reduced motion).
     this.drawAmbience(layer.id, reduced);
+    this.soundCues.draw(this.ctx, reduced, performance.now());
     this.setpieceEvents(layer.id, reduced || worldFrozen);
 
     // 3b. Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
@@ -1577,7 +1590,7 @@ export class Scene {
     const col = (hex: string) => (perLayer ? snapColor(hex, pal) : hex);
     const count = 12;
     const ambient = LAYER_ART[layerId].ambient;
-    const pulse = () => sound.playAmbientEvent(layerId);
+    const pulse = (x: number, y: number) => this.cue(x, y, 'foley', sound.playAmbientEvent(layerId));
 
     ctx.save();
     for (let i = 0; i < count; i++) {
@@ -1599,7 +1612,13 @@ export class Scene {
     const n = event(this.artTime);
     const last = this.lastSetpieceEvent;
     this.lastSetpieceEvent = { layer: layerId, n };
-    if (last && last.layer === layerId && n !== last.n) sound.playSetpieceEvent(layerId);
+    if (last && last.layer === layerId && n !== last.n) {
+      const spot = setpieceEventSpot(layerId);
+      enforce(spot, `scene: layer ${layerId}'s setpiece has events but never reported where (SetpieceEnv.eventAt)`);
+      // a world sound needs a visible cause: an event off screen is silent
+      const onScreen = spot.x >= 0 && spot.x < this.W && spot.y >= 0 && spot.y < this.H;
+      if (onScreen) this.cue(spot.x, spot.y, 'setpiece', sound.playSetpieceEvent(layerId));
+    }
   }
 
   /** Vertical 1px pixel speed-streaks rushing upward along the outer margins during big dives (>= 5 frames). */

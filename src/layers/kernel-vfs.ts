@@ -198,6 +198,8 @@ export const kernelVfs: LayerArt = {
       for (let k = 0; k < 4; k++) disc(ctx, cx - 12 + k * 8, jy + 8, 2, VFS);
       const ph = mod(t * TRIP_RATE, 1);
       const bx = xs[mod(Math.floor(t * TRIP_RATE), 4)]!;
+      // the event: the last trip's capsule reaching its flange
+      e.eventAt(xs[mod(Math.floor(t * TRIP_RATE) - 1, 4)]!, fy);
       let x: number;
       let y: number;
       if (ph < 0.35) {
