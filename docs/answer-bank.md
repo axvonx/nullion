@@ -92,7 +92,12 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   316 and Sonnet's 150, and every real answer the smaller models found was also on Opus's pages (216 only on Opus's,
   206 of them win32 functions). Small sample: two categories carry the difference, and four (sysctl keys, logging
   libraries, shading techniques, software metrics) got no list page from any model, so a stronger searcher does not
-  help a category with no list to find. Report: `design/authority/discovery/compare.md`.
+  help a category with no list to find. Report: `design/authority/discovery/compare.md`. Opus is the default since (owner, 2026-12-05).
+- **Why a find was missed (2026-12-05, `scripts/bank/miss-cause.py <gap report>...`):** no model calls; each real
+  answer a gap or triage report sent to the Inbox is traced through the category's harvest record
+  (`scripts/bank/mined/<id>/`): not mined (no harvested line is it), mentioned (inside a longer line), filtered, lost
+  in compare/escalate, or moved out after final. On the Sonnet gap sweep's 468: 91% never mined, 3% mentioned, 5%
+  filtered, 3 later. The sources are the leak, not the filter. Report: `design/recall/miss-cause.md`.
 - **List pages and venues as sources (2026-12-02):** a plan's `"wikilist"` names Wikipedia list or catalog pages
   (`harvest.py` `wikilist_lines`: every bullet, table row's first cell and heading; fetched once into
   `~/nullion-corpora/wikipedia/lists/`), for members with no article or category of their own: GPU and SoC models, ANT

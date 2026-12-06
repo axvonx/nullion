@@ -1,0 +1,559 @@
+# Missed-guess triage: 2026-12-05-authority-opus.md (2026-12-05)
+
+## ci-service · Name a continuous integration service
+
+- Abstruse CI (×1): **to the Inbox** as Abstruse CI (race): Abstruse is an open-source, Docker-based self-hosted CI system for GitHub and Bitbucket projects.
+- Agola CI (×1): **to the Inbox** as Agola CI (heisenbug): Agola is an open-source, self-hosted CI/CD framework from Sorint.lab with pipelines triggered by repository changes.
+- Appcircle.io (×1): the model's name 'Appcircle' is already in the bank: Appcircle is a hosted mobile CI/CD platform that automatically builds and tests app code on each change.
+- Bamboo by Atlassian (×1): the model's name 'Bamboo' is already in the bank: Bamboo is Atlassian's CI/CD server that builds and tests code automatically on commits.
+- CodeFresh (×1): **to the Inbox** as Codefresh (leak): Codefresh is a hosted CI/CD platform built around Docker and Kubernetes pipelines.
+- Codefresh (×1): the model's name 'Codefresh' is **in the Inbox only: still rejected in play**: Codefresh is a hosted CI/CD platform built around Docker and Kubernetes pipelines.
+- Continua CI (×1): **to the Inbox** as Continua CI (heisenbug): Continua CI was a commercial, self-hosted continuous integration server from WebSoft.
+- Earthly CI (×1): **to the Inbox** as Earthly CI (race): Earthly CI is Earthly's hosted CI product that runs Earthfile-based builds and tests on each change.
+- Expo Application Services (×1): **to the Inbox** as Expo Application Services (race): Expo Application Services (EAS) is a hosted cloud build and CI service for React Native and Expo apps.
+- Jaypore CI (×1): **to the Inbox** as Jaypore CI (heisenbug): Jaypore CI is a small, self-hosted Python-based CI tool that runs pipelines defined in code.
+- Kraken CI (×1): **to the Inbox** as Kraken CI (race): KrakenCI is an open-source, self-hosted CI/CD system for hardware and software test automation.
+- Laminar CI (×1): the model's name 'Laminar' is already in the bank: Laminar is a lightweight, self-hosted open-source CI/CD tool that runs jobs on repository triggers.
+- LayerCI (×1): **to the Inbox** as LayerCI (heisenbug): LayerCI is a hosted CI service that builds and tests pull requests and spins up preview environments.
+- Screwdriver (×1): **to the Inbox** as Screwdriver (race): Screwdriver is an open-source, self-hosted build and CI/CD platform originally developed at Yahoo.
+- Semaphore CE (×1): **to the Inbox** as Semaphore CE (race): Semaphore CE was the self-hosted Community Edition of the Semaphore CI/CD platform.
+- Sourcehut (×1): **to the Inbox** as SourceHut (race): SourceHut's builds.sr.ht is a hosted CI service that automatically builds and tests submitted code.
+- Strider CD (×1): **to the Inbox** as Strider CD (heisenbug): Strider was an open-source, self-hosted Node.js continuous integration and deployment platform.
+- TeamCity by JetBrains (×1): the model's name 'TeamCity' is already in the bank: TeamCity is JetBrains' CI/CD server that automatically builds and tests projects on each change.
+- Vela (×1): **to the Inbox** as Vela (race): Vela is an open-source, Go-based, container-native CI/CD platform originally built at Target.
+- Woodpecker (×1): the model's name 'Woodpecker CI' is already in the bank: Woodpecker CI is a community-maintained, self-hosted CI engine forked from Drone.
+- continuousphp (×1): **to the Inbox** as continuousphp (heisenbug): continuousphp was a hosted continuous integration service for PHP projects.
+
+## documentation-generator · Name a documentation generator
+
+- C# Docfx (×1): the model's name 'DocFX' is already in the bank: DocFX is a real .NET documentation generator that builds API reference from C# XML doc comments.
+- Doctave (×1): not an answer: Doctave is a docs platform built on Markdown, not a tool that generates reference docs from source comments, and I am unsure of it.
+- Docus (×1): not an answer: Docus is a Nuxt-based Markdown documentation framework that does not extract docs from source code comments.
+- Elements (×1): not an answer: Stoplight Elements renders docs from OpenAPI specs, not from source code comments or annotations.
+- Fern (×1): not an answer: Fern generates docs and SDKs from API definition files rather than from source code comments.
+- Kotlin Dokka (×1): the model's name 'Dokka' is already in the bank: Dokka is JetBrains' documentation engine that generates Kotlin API reference from KDoc comments.
+- Log4brains (×1): not an answer: Log4brains builds a site from architecture decision record Markdown files, not from source code.
+- Magidoc (×1): not an answer: Magidoc generates docs from GraphQL schemas, not from source code comments or annotations.
+- RAML to HTML (×1): not an answer: RAML to HTML converts RAML API spec files to HTML, not source code comments, and is not a usual tool name.
+- RapiDoc (×1): not an answer: RapiDoc renders OpenAPI specs as docs, not reference docs built from source code comments.
+- Rust Rustdoc (×1): the model's name 'rustdoc' is already in the bank: rustdoc is Rust's official documentation generator that builds reference docs from doc comments in source.
+- SpectaQL (×1): not an answer: SpectaQL generates static docs from GraphQL schemas, not from source code comments.
+- Starlight (×1): not an answer: Starlight is an Astro documentation theme for hand-written Markdown content, not a source-comment generator.
+- docToolchain (×1): not an answer: docToolchain is a docs-as-code toolchain for AsciiDoc content, not primarily a generator from source code comments.
+
+## historical-cipher · Name a historical cipher
+
+- Alberti (×1): the model's name 'Alberti cipher' is already in the bank: Leon Battista Alberti's polyalphabetic cipher disk, described around 1467, is a named classical cipher system.
+- Bacon (×1): the model's name "Bacon's cipher" is already in the bank: Francis Bacon's 1605 biliteral cipher is a named historical cipher system.
+- Book (×1): the model's name 'Book cipher' is already in the bank: The book cipher, which encodes text by reference to a shared book, is a named historical cipher method.
+- Columnar (×1): the model's name 'Columnar transposition cipher' is already in the bank: The columnar transposition cipher is a named classical transposition system used before modern computing.
+
+## typeface · Name a font or typeface
+
+- Akzidenz-Grotesk and derivatives like Gothic 725 (×1): the model's name 'Akzidenz-Grotesk' is already in the bank: Akzidenz-Grotesk is a historic German grotesque sans-serif, the ancestor of Helvetica.
+- Aldus (×1): **to the Inbox** as Aldus (race): Aldus is a 1950s Hermann Zapf serif typeface named after the Aldine press.
+- Antique Olive and derivatives like Incised 901 (×1): the model's name 'Antique Olive' is already in the bank: Antique Olive is a sans-serif typeface designed by Roger Excoffon, documented in type-history references.
+- Apple Chancery (×1): **to the Inbox** as Apple Chancery (leak): Apple Chancery is a script font bundled with macOS.
+- Arno * (×1): the model's name 'Arno' is already in the bank: Arno is an Adobe serif typeface designed by Robert Slimbach.
+- Aurora and derivatives like News 706 (×1): the model's name 'Aurora' is already in the bank: Aurora is a Nebiolo grotesque typeface documented in type-history references.
+- Bembo and derivatives like Aldine 401 (×1): the model's name 'Bembo' is already in the bank: Bembo is a Monotype serif typeface based on Renaissance Venetian designs.
+- Benguiat Gothic (×1): **to the Inbox** as Benguiat Gothic (race): Benguiat Gothic is an ITC sans-serif typeface designed by Ed Benguiat.
+- Berlin Sans (×1): **to the Inbox** as Berlin Sans FB (race): Berlin Sans FB is a Microsoft Office font.
+- Bookshelf Symbol 7 (×1): **to the Inbox** as Bookshelf Symbol 7 (heisenbug): Bookshelf Symbol 7 is a symbol font distributed with Windows and Microsoft Office.
+- Cambria Math (×1): **to the Inbox** as Cambria Math (race): Cambria Math is a Microsoft font family for mathematical notation shipped with Office.
+- Candida (×1): **to the Inbox** as Candida (race): Candida is a Monotype serif typeface designed by Hermann Zapf's contemporaries and documented in type references.
+- Caslon Antique / Fifteenth Century (×1): the model's name 'Caslon Antique' is already in the bank: Caslon Antique is a 19th-century revival of Caslon, also sold as Fifteenth Century.
+- Century Gothic * (×1): the model's name 'Century Gothic' is already in the bank: Century Gothic is a Monotype geometric sans-serif bundled with Windows and Office.
+- Cheltenham and derivatives like Gloucester (×1): the model's name 'Cheltenham' is already in the bank: Cheltenham is an early 20th-century American typeface documented in type-history references.
+- Choc and derivatives like Staccato 555 (×1): the model's name 'Choc' is already in the bank: Choc is a 1930s display sans-serif typeface, also sold as Staccato 555.
+- Cloister Black (×1): **to the Inbox** as Cloister Black (race): Cloister Black is a Monotype blackletter typeface.
+- Cochin and derivatives like Engravers' Oldstyle 205 (×1): the model's name 'Cochin' is already in the bank: Cochin is an early 20th-century French serif typeface by Georges Peignot.
+- Coronet and derivatives like Ribbon 131 (×1): the model's name 'Coronet' is already in the bank: Coronet is a 1930s script typeface documented in type-history references.
+- Courier Courier New (×1): the model's name 'Courier New' is already in the bank: Courier New is a Monospace typeface bundled with Windows and Office, derived from IBM's Courier.
+- DejaVu Serif (×1): **to the Inbox** as DejaVu Serif (leak): DejaVu Serif is a Linux font family from the DejaVu project.
+- Droid Sans (×1): **to the Inbox** as Droid Sans (leak): Droid Sans is the Android system sans-serif typeface by Ascender.
+- Droid Serif (×1): **to the Inbox** as Droid Serif (leak): Droid Serif is an Android serif typeface by Ascender.
+- Eurostile and derivatives like Square 721 (×1): the model's name 'Eurostile' is already in the bank: Eurostile is a geometric sans-serif typeface designed by Aldo Novarese.
+- FF Meta * (×1): the model's name 'FF Meta' is already in the bank: FF Meta is a FontFont humanist sans-serif typeface designed by Erik Spiekermann.
+- Fira Mono and Fira Code (×1): the model's name 'Fira Code' is already in the bank: Both Fira Mono and Fira Code are real monospace families from Mozilla's Fira project, and Fira Code is popular with programmers.
+- Fira Sans and variants (×1): the model's name 'Fira Sans' is already in the bank: Fira Sans is a real sans-serif family from the Mozilla Fira project, known mainly to designers and web developers.
+- Franklin Gothic * (×1): the model's name 'Franklin Gothic' is already in the bank: Franklin Gothic is a real American sans-serif family with a long history, though it is less familiar to casual users.
+- FreeSans (×1): **to the Inbox** as FreeSans (race): FreeSans is a real Helvetica-metric clone in the GNU FreeFont collection, mostly known to Linux users.
+- Freight (×1): **to the Inbox** as Freight (race): Freight is a real serif family (Freight Text, Freight Display, Freight Sans) designed by Joshua Darden.
+- French Script (×1): **to the Inbox** as French Script (race): French Script is a real script typeface, a Monotype font bundled with Windows and Office.
+- Frutiger and derivatives like Humanist 777 (×1): the model's name 'Frutiger' is already in the bank: Frutiger is a real sans-serif designed by Adrian Frutiger, and Humanist 777 is a known derivative of it.
+- Gill Sans * Gill Sans Schoolbook (×1): the model's name 'Gill Sans' is already in the bank: Gill Sans is a real humanist sans-serif by Eric Gill, widely known and shipped with macOS.
+- Gill Sans Schoolbook (×1): **to the Inbox** as Gill Sans Schoolbook (race): Gill Sans Schoolbook is a real Monotype variant of Gill Sans designed for educational use.
+- Gotham * (×1): the model's name 'Gotham' is already in the bank: Gotham is a real geometric sans-serif by Hoefler & Co., popular among designers and in campaign branding.
+- Goudy (×1): the model's name 'Goudy Old Style' is already in the bank: Goudy Old Style is a real serif typeface designed by Frederic Goudy, and "Goudy" refers to that family.
+- Goudy Old Style / Goudy (×1): the model's name 'Goudy Old Style' is already in the bank: Goudy Old Style is a real serif typeface designed by Frederic Goudy.
+- Hei (×1): not an answer: "Hei" is only a short form of the Chinese Heiti style category, not a specific named typeface.
+- Helvetica and derivatives like Helvetica Neue and Swiss 721 (×1): the model's name 'Helvetica' is already in the bank: Helvetica is the most widely known sans-serif typeface, and Helvetica Neue and Swiss 721 are its well-known derivatives.
+- IBM Plex Mono * (×1): the model's name 'IBM Plex Mono' is already in the bank: IBM Plex Mono is a real open-source monospace family, popular with developers.
+- IBM Plex Sans * (×1): the model's name 'IBM Plex Sans' is already in the bank: IBM Plex Sans is a real open-source sans-serif family from IBM.
+- IBM Plex Serif * (×1): the model's name 'IBM Plex Serif' is already in the bank: IBM Plex Serif is a real open-source serif family from IBM, less commonly known than Plex Sans or Mono.
+- Johnston/New Johnston (×1): the model's name 'Johnston' is already in the bank: Johnston is a real sans-serif designed for the London Underground, and New Johnston is its revival.
+- Kabel and clones like Geometric 231 (×1): the model's name 'Kabel' is already in the bank: Kabel is a real geometric sans-serif designed by Rudolf Koch, and Geometric 231 is a known clone.
+- Kristen (×1): **to the Inbox** as Kristen ITC (race): Kristen ITC is a real casual script-style typeface bundled with Microsoft Office.
+- Kruti Dev (×1): **to the Inbox** as Kruti Dev (heisenbug): Kruti Dev is a real legacy Devanagari (Hindi) font family used in Indian publishing.
+- Liberation Serif (×1): **to the Inbox** as Liberation Serif (leak): Liberation Serif is a real open-source serif family, a metric-compatible replacement for Times New Roman.
+- Lucida * and variants (×1): the model's name 'Lucida' is already in the bank: Lucida is a real family of typefaces by Charles Bigelow and Kris Holmes, including Lucida Grande and Lucida Sans.
+- Lucida Blackletter (×1): **to the Inbox** as Lucida Blackletter (heisenbug): Lucida Blackletter is a real blackletter display typeface from the Lucida family.
+- Lucida Bright (×1): **to the Inbox** as Lucida Bright (race): Lucida Bright is a real serif typeface in the Lucida family by Charles Bigelow and Kris Holmes.
+- Lucida Bright * (×1): the model's name 'Lucida Bright' is **in the Inbox only: still rejected in play**: A real serif typeface by Bigelow & Holmes, documented in font catalogues and shipped with Lucida families.
+- Lucida Handwriting (×1): **to the Inbox** as Lucida Handwriting (leak): A real script typeface in the Lucida family, bundled with Microsoft Office and Windows.
+- Lucida Math * (×1): **to the Inbox** as Lucida Math (race): A real math-oriented typeface in the Lucida family, used in TeX and technical typesetting.
+- MS Gothic (×1): **to the Inbox** as MS Gothic (npe): A real sans-serif Japanese font shipped with Windows and widely used as a default CJK face.
+- MS Mincho (×1): **to the Inbox** as MS Mincho (leak): A real serif Japanese font shipped with Windows, the Mincho counterpart to MS Gothic.
+- Melior (×1): **to the Inbox** as Melior (race): A real humanist sans-serif typeface designed by Hermann Zapf.
+- Melior and derivatives like Zapf Elliptical 711 (×1): the model's name 'Melior' is **in the Inbox only: still rejected in play**: Melior is a real typeface by Hermann Zapf, and the guess names it with its derivatives.
+- Meta (×1): **to the Inbox** as Meta (leak): A real sans-serif typeface designed by Erik Spiekermann, documented in type references.
+- Minion * (×1): the model's name 'Minion' is already in the bank: A real Adobe serif typeface designed by Robert Slimbach, widely used in print.
+- Mistral and derivatives like Staccato 222 (×1): the model's name 'Mistral' is already in the bank: A real brush-script typeface designed by Roger Excoffon, with Staccato 222 as a known derivative.
+- Monotype Corsiva (×1): **to the Inbox** as Monotype Corsiva (leak): A real cursive typeface shipped with Microsoft Office and Windows.
+- Mrs Eaves * (×1): the model's name 'Mrs Eaves' is already in the bank: A real serif typeface by Zuzana Licko, a revival of Baskerville for Mrs Eaves.
+- Myriad * (×1): the model's name 'Myriad' is already in the bank: A real humanist sans-serif typeface by Robert Slimbach and Carol Twombly, sold as Myriad Pro.
+- Noto Sans [ 2 ] (×1): the model's name 'Noto Sans' is already in the bank: A real Google open-source sans-serif font family covering many scripts.
+- Noto Serif * (×1): the model's name 'Noto Serif' is already in the bank: A real Google open-source serif font family covering many scripts.
+- Noto Serif [ 2 ] (×1): the model's name 'Noto Serif' is already in the bank: A real Google open-source serif font family covering many scripts.
+- Old English Text MT and clones like Cloister Black (×1): the model's name 'Old English Text MT' is already in the bank: A real blackletter typeface by Monotype, with Cloister Black as a known clone.
+- Old English Text and clones like Cloister Black (×1): the model's name 'Old English Text MT' is already in the bank: Old English Text is a real blackletter typeface by Monotype, with Cloister Black as a known clone.
+- Optima Zapf Humanist 601 (×1): the model's name 'Optima' is already in the bank: A real flared sans-serif typeface designed by Hermann Zapf.
+- Perpetua Greek [ 3 ] (×1): **to the Inbox** as Perpetua Greek (race): A real Greek companion to Eric Gill's Perpetua, documented in type catalogues.
+- Perpetua and derivatives like Lapidary 333 (×1): the model's name 'Perpetua' is already in the bank: A real serif typeface by Eric Gill, with Lapidary 333 as a known derivative.
+- Plantin and derivatives like Aldine 721 (×1): the model's name 'Plantin' is already in the bank: A real serif typeface by Frank Hinman Pierpont for Monotype, with Aldine 721 as a known derivative.
+- Porson (×1): **to the Inbox** as Porson (heisenbug): A real Greek typeface named after Richard Porson, documented in type histories.
+- Proxima Nova (×1): **to the Inbox** as Proxima Nova (leak): A real geometric sans-serif typeface designed by Mark Simonson.
+- Rockwell and clones like Geometric Slabserif 712 (×1): the model's name 'Rockwell' is already in the bank: A real slab-serif typeface by Monotype, with Geometric Slabserif 712 as a known clone.
+- Rotis * (×1): the model's name 'Rotis' is already in the bank: Rotis is a real sans/serif family by Otl Aicher, and the asterisk reads as a wildcard for the family.
+- Rotis Semi Serif (×1): **to the Inbox** as Rotis Semi Serif (race): Rotis Semi Serif is a documented member of the Rotis family by Otl Aicher.
+- Rotunda (×1): **to the Inbox** as Rotunda (race): Rotunda is a named blackletter/gothic typeface in type reference works.
+- Schadow (×1): **to the Inbox** as Schadow (heisenbug): Schadow is a named Fraktur-style blackletter typeface.
+- Segoe Script (×1): **to the Inbox** as Segoe Script (leak): Segoe Script is a real Microsoft Windows font family.
+- Segoe UI Symbol (×1): **to the Inbox** as Segoe UI Symbol (leak): Segoe UI Symbol is a real Microsoft Windows symbol font.
+- Shruti (×1): **to the Inbox** as Shruti (heisenbug): Shruti is a named Indic-script font shipped with Windows.
+- SimHei (×1): **to the Inbox** as SimHei (race): SimHei (Chinese 黑体) is a real named Chinese sans-serif font shipped with Windows.
+- SimSun (×1): **to the Inbox** as SimSun (leak): SimSun (Chinese 宋体) is a real named Chinese serif font shipped with Windows.
+- Source Sans Pro (×1): **to the Inbox** as Source Sans Pro (leak): Source Sans Pro is a real Adobe open-source sans-serif family, later renamed Source Sans 3.
+- Theano Didot (×1): **to the Inbox** as Theano Didot (heisenbug): Theano Didot is a real Didone-style serif family distributed through Google Fonts.
+- Thesis Sans (×1): **to the Inbox** as Thesis Sans (race): Thesis Sans is a real sans-serif family by Lucas de Groot, part of the Thesis superfamily.
+- Thesis Sans * (×1): the model's name 'Thesis Sans' is **in the Inbox only: still rejected in play**: Thesis Sans is a real family by Lucas de Groot, and the asterisk reads as a wildcard for the family.
+- Theuerdank Fraktur (×1): **to the Inbox** as Theuerdank Fraktur (heisenbug): Theuerdank Fraktur is a named blackletter typeface modelled on the 1517 Theuerdank book.
+- Tibetan Machine Uni (×1): **to the Inbox** as Tibetan Machine Uni (heisenbug): Tibetan Machine Uni is a real named Unicode font for Tibetan script.
+- Vera Sans (×1): **to the Inbox** as Vera Sans (leak): Vera Sans is a real Bitstream typeface widely shipped with Linux and X systems.
+- Vera Serif (×1): **to the Inbox** as Vera Serif (race): Vera Serif is a real Bitstream typeface from the Bitstream Vera family.
+- Wingdings 3 (×1): **to the Inbox** as Wingdings 3 (leak): Wingdings 3 is a real Microsoft symbol font.
+- Wingdings Wingdings 2 (×1): not an answer: This combines two font names into one non-existent font rather than naming a real typeface.
+- Zapf Humanist 601 (×1): **to the Inbox** as Zapf Humanist 601 (race): Zapf Humanist 601 is a real Linotype typeface designed by Hermann Zapf.
+- and clones like Humanist 521 (×1): not an answer: This is a descriptive phrase rather than the name of a specific typeface.
+
+## video-game-console-1990s · Name a video game console from the 1990s
+
+- CD-i Intelligent Discman IVO Released in 1991 (×1): the model's name 'Philips CD-i' is already in the bank: Philips CD-i was a home multimedia console released in 1991.
+- CDTV (×1): the model's name 'Commodore CDTV' is already in the bank: Commodore CDTV was a 1991 home console built on the Amiga.
+- Commodore CDTV Released in 1991 (×1): the model's name 'Commodore CDTV' is already in the bank: Commodore CDTV was a 1991 home console built on the Amiga.
+- Gamate Released in 1991 [ 104 ] (×1): the model's name 'Gamate' is already in the bank: Gamate was a Bit Corporation handheld released around 1990 to 1991.
+- Game.com . Released in 1997 (×1): the model's name 'Tiger Game.com' is already in the bank: Tiger Game.com was a 1997 handheld from Tiger Electronics.
+- Genesis Nomad (×1): the model's name 'Sega Nomad' is already in the bank: Sega Nomad was a 1995 handheld that played Genesis cartridges.
+- LaserActive by Pioneer Released in 1993 (×1): the model's name 'Pioneer LaserActive' is already in the bank: Pioneer LaserActive was a 1993 laserdisc-based home console.
+- M2 (×1): not an answer: The Panasonic M2 was a 3DO-based console that was never commercially released.
+- Mega Duck/Cougar Boy (×1): the model's name 'Mega Duck' is already in the bank: Mega Duck, also sold as Cougar Boy, was a 1993 handheld by Welback.
+- Mega Duck/Cougar Boy Released in 1993 (×1): the model's name 'Mega Duck' is already in the bank: Mega Duck, also sold as Cougar Boy, was a 1993 handheld by Welback.
+- Neo Geo CD [ d ] (×1): the model's name 'Neo Geo CD' is already in the bank: Neo Geo CD was a 1994 home console from SNK.
+- PC Engine GT/TurboExpress JP (×1): the model's name 'TurboExpress' is already in the bank: TurboExpress, sold as the PC Engine GT in Japan, was a 1990 handheld.
+- Panasonic Q (×1): not an answer: Panasonic Q was a 2001 GameCube variant, not a 1990s console.
+- Pyuuta Jr (×1): not an answer: Not a confirmed 1990s video game console.
+- R-Zone (×1): **to the Inbox** as R-Zone (race): Tiger R-Zone was a 1995 Tiger Electronics headset-based gaming system.
+- Sega Pico Released in 1993 (×1): the model's name 'Sega Pico' is already in the bank: Sega Pico was a 1993 educational home console.
+- Super A'Can Released in Taiwan on October 25 (×1): the model's name "Super A'Can" is already in the bank: Super A'Can was a Hartung handheld released in Taiwan in the mid-1990s.
+- Super Famicom/Super NES (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The Super Famicom and Super NES are the same 1990 home console.
+- Super NES/Super Famicom (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The Super NES and Super Famicom are the same 1990 home console.
+- Super Nintendo Entertainment System SNS-101 (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The SNS-101 is the model number of the 1990 Super Nintendo console.
+- Terebikko (×1): **to the Inbox** as Terebikko (heisenbug): Terebikko was a Bandai educational TV-connected console for children in Japan in the 1990s.
+- Video Information System (×1): **to the Inbox** as Tandy Video Information System (race): Tandy's Video Information System was a 1992 interactive home console.
+- Video Information System by Tandy Released in 1992 (×1): the model's name 'Tandy Video Information System' is **in the Inbox only: still rejected in play**: Tandy's Video Information System was a 1992 interactive home console.
+- View-Master Interactive Vision (×1): **to the Inbox** as View-Master Interactive Vision (heisenbug): View-Master Interactive Vision was a 1992 home console from Tyco Toys.
+- Watara Supervision Released in 1992 (×1): the model's name 'Watara Supervision' is already in the bank: The Watara Supervision was a 1992 handheld console.
+
+## win32-api-function · Name a Windows API function
+
+- AcquireSRWLockExclusive (×1): **to the Inbox** as AcquireSRWLockExclusive (race): Exported by kernel32 and documented by Microsoft for slim reader/writer locks.
+- AcquireSRWLockShared (×1): **to the Inbox** as AcquireSRWLockShared (race): Exported by kernel32 and documented by Microsoft for slim reader/writer locks.
+- ActivateActCtx (×1): **to the Inbox** as ActivateActCtx (heisenbug): Documented Win32 activation-context function in kernel32.
+- AddAtomA (×1): **to the Inbox** as AddAtomA (leak): Documented Win32 atom-table function in kernel32.
+- AddAtomW (×1): **to the Inbox** as AddAtomW (leak): Documented Win32 atom-table function in kernel32.
+- AddConsoleAliasA (×1): **to the Inbox** as AddConsoleAliasA (heisenbug): Documented Win32 console-alias function in kernel32.
+- AddConsoleAliasW (×1): **to the Inbox** as AddConsoleAliasW (heisenbug): Documented Win32 console-alias function in kernel32.
+- AddDllDirectory (×1): **to the Inbox** as AddDllDirectory (race): Documented Win32 DLL search-path function in kernel32.
+- AddIntegrityLabelToBoundaryDescriptor (×1): **to the Inbox** as AddIntegrityLabelToBoundaryDescriptor (heisenbug): Documented Win32 boundary-descriptor function in advapi32.
+- AddLocalAlternateComputerNameA (×1): **to the Inbox** as AddLocalAlternateComputerNameA (heisenbug): Documented Win32 computer-name function in kernel32.
+- AddLocalAlternateComputerNameW (×1): **to the Inbox** as AddLocalAlternateComputerNameW (heisenbug): Documented Win32 computer-name function in kernel32.
+- AddRefActCtx (×1): **to the Inbox** as AddRefActCtx (heisenbug): Documented Win32 activation-context function in kernel32.
+- AddResourceAttributeAce (×1): **to the Inbox** as AddResourceAttributeAce (heisenbug): Documented Win32 security ACE function in advapi32.
+- AddScopedPolicyIDAce (×1): **to the Inbox** as AddScopedPolicyIDAce (heisenbug): Documented Win32 security ACE function in advapi32.
+- AddSecureMemoryCacheCallback (×1): **to the Inbox** as AddSecureMemoryCacheCallback (heisenbug): Documented Win32 memory-cache callback function in kernel32.
+- AddVectoredContinueHandler (×1): **to the Inbox** as AddVectoredContinueHandler (race): Documented Win32 vectored exception handling function in kernel32.
+- AddVectoredExceptionHandler (×1): **to the Inbox** as AddVectoredExceptionHandler (leak): Documented Win32 vectored exception handling function in kernel32.
+- AdjustCalendarDate (×1): **to the Inbox** as AdjustCalendarDate (heisenbug): Documented Win32 calendar function in kernel32.
+- AllocConsole (×1): **to the Inbox** as AllocConsole (npe): Documented Win32 console function in kernel32, widely used.
+- AllocateUserPhysicalPages (×1): **to the Inbox** as AllocateUserPhysicalPages (race): Documented Win32 AWE memory function in kernel32.
+- AllocateUserPhysicalPagesNuma (×1): **to the Inbox** as AllocateUserPhysicalPagesNuma (heisenbug): Documented Win32 NUMA-aware AWE memory function in kernel32.
+- AppContainerDeriveSidFromMoniker (×1): not an answer: Could not confirm as a documented or exported Windows API function.
+- AppContainerFreeMemory (×1): not an answer: Could not confirm as a documented or exported Windows API function.
+- AppContainerLookupDisplayNameMrtReference (×1): not an answer: Could not confirm as a documented or exported Windows API function.
+- AppContainerLookupMoniker (×1): not an answer: Could not confirm as a documented or exported Windows API function.
+- AppContainerRegisterSid (×1): **to the Inbox** as AppContainerRegisterSid (heisenbug): Undocumented AppContainer export of the Windows system DLLs (KernelBase).
+- AppContainerUnregisterSid (×1): **to the Inbox** as AppContainerUnregisterSid (heisenbug): Undocumented AppContainer export of the Windows system DLLs (KernelBase), paired with AppContainerRegisterSid.
+- AppXFreeMemory (×1): **to the Inbox** as AppXFreeMemory (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for releasing memory from AppX calls.
+- AppXGetApplicationData (×1): not an answer: Unsure this AppX export exists.
+- AppXGetDevelopmentMode (×1): **to the Inbox** as AppXGetDevelopmentMode (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for querying developer mode.
+- AppXGetOSMaxVersionTested (×1): **to the Inbox** as AppXGetOSMaxVersionTested (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for the maximum tested OS version.
+- AppXGetOSMinVersion (×1): **to the Inbox** as AppXGetOSMinVersion (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for the minimum OS version.
+- AppXGetPackageCapabilities (×1): **to the Inbox** as AppXGetPackageCapabilities (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for a package's capabilities.
+- AppXGetPackageSid (×1): **to the Inbox** as AppXGetPackageSid (race): Exported AppX/appmodel function in the Windows system DLLs for a package's SID.
+- AppXGetPackageState (×1): **to the Inbox** as AppXGetPackageState (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for a package's state.
+- AppXLookupDisplayName (×1): **to the Inbox** as AppXLookupDisplayName (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for looking up a package display name.
+- AppXLookupMoniker (×1): **to the Inbox** as AppXLookupMoniker (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for looking up a package moniker.
+- AppXSetPackageState (×1): **to the Inbox** as AppXSetPackageState (heisenbug): Exported AppX/appmodel function in the Windows system DLLs for setting a package's state.
+- ApplicationRecoveryFinished (×1): **to the Inbox** as ApplicationRecoveryFinished (race): Documented Win32 Application Recovery and Restart function in kernel32.
+- ApplicationRecoveryInProgress (×1): **to the Inbox** as ApplicationRecoveryInProgress (race): Documented Win32 Application Recovery and Restart function in kernel32.
+- AreFileApisANSI (×1): **to the Inbox** as AreFileApisANSI (race): Documented Win32 kernel32 function reporting the file API code page mode.
+- AssignProcessToJobObject (×1): **to the Inbox** as AssignProcessToJobObject (leak): Documented Win32 kernel32 function for placing a process into a job object.
+- AttachConsole (×1): **to the Inbox** as AttachConsole (leak): Documented Win32 kernel32 function for attaching a process to a parent's console.
+- BackupRead (×1): **to the Inbox** as BackupRead (race): Documented Win32 kernel32 function for reading file data for backup.
+- BackupSeek (×1): **to the Inbox** as BackupSeek (heisenbug): Documented Win32 kernel32 function for seeking within a backup stream.
+- BackupWrite (×1): **to the Inbox** as BackupWrite (race): Documented Win32 kernel32 function for writing file data for backup.
+- Beep (×1): **to the Inbox** as Beep (npe): Documented Win32 kernel32 function that plays a tone through the speaker.
+- BeginUpdateResourceA (×1): **to the Inbox** as BeginUpdateResourceA (race): Documented Win32 kernel32 function for starting a resource update, ANSI variant.
+- BeginUpdateResourceW (×1): **to the Inbox** as BeginUpdateResourceW (race): Documented Win32 kernel32 function for starting a resource update, Unicode variant.
+- BindIoCompletionCallback (×1): **to the Inbox** as BindIoCompletionCallback (heisenbug): Documented Win32 kernel32 function for binding a file handle to a completion callback, now superseded.
+- BuildCommDCBA (×1): **to the Inbox** as BuildCommDCBA (heisenbug): Exported by kernel32 and documented by Microsoft as an ANSI serial-port DCB helper.
+- BuildCommDCBAndTimeoutsA (×1): **to the Inbox** as BuildCommDCBAndTimeoutsA (heisenbug): Exported by kernel32 and documented by Microsoft as an ANSI serial-port DCB and timeouts helper.
+- BuildCommDCBAndTimeoutsW (×1): **to the Inbox** as BuildCommDCBAndTimeoutsW (heisenbug): Exported by kernel32 and documented by Microsoft as a wide-character serial-port DCB and timeouts helper.
+- BuildCommDCBW (×1): **to the Inbox** as BuildCommDCBW (heisenbug): Exported by kernel32 and documented by Microsoft as a wide-character serial-port DCB helper.
+- CLSIDFromString (×1): **to the Inbox** as CLSIDFromString (leak): Exported by ole32 and documented by Microsoft as a COM function that converts a string to a CLSID.
+- CallNamedPipeA (×1): **to the Inbox** as CallNamedPipeA (leak): Exported by kernel32 and documented by Microsoft as the ANSI named-pipe call function.
+- CallNamedPipeW (×1): **to the Inbox** as CallNamedPipeW (leak): Exported by kernel32 and documented by Microsoft as the wide-character named-pipe call function.
+- CallbackMayRunLong (×1): **to the Inbox** as CallbackMayRunLong (heisenbug): Exported by kernel32 and documented by Microsoft as a thread-pool callback hint function.
+- CalloutOnFiberStack (×1): **to the Inbox** as CalloutOnFiberStack (heisenbug): Exported by kernel32 as a fiber-related Win32 function that runs a callout on the fiber stack.
+- CancelDeviceWakeupRequest (×1): **to the Inbox** as CancelDeviceWakeupRequest (heisenbug): Exported by kernel32 and documented by Microsoft as a power-management call to cancel a device wake request.
+- CancelIo (×1): **to the Inbox** as CancelIo (race): Exported by kernel32 and documented by Microsoft as the call that cancels pending I/O on a file handle.
+- CancelIoEx (×1): **to the Inbox** as CancelIoEx (race): Exported by kernel32 and documented by Microsoft as the call that cancels pending I/O on a handle, optionally for one request.
+- CancelSynchronousIo (×1): **to the Inbox** as CancelSynchronousIo (race): Exported by kernel32 and documented by Microsoft as the call that cancels a synchronous I/O operation on a thread.
+- CancelThreadpoolIo (×1): **to the Inbox** as CancelThreadpoolIo (heisenbug): Exported by kernel32 and documented by Microsoft as a thread-pool I/O cancellation function.
+- CancelTimerQueueTimer (×1): **to the Inbox** as CancelTimerQueueTimer (heisenbug): Exported by kernel32 and documented by Microsoft as the call that cancels a timer-queue timer.
+- CancelWaitableTimer (×1): **to the Inbox** as CancelWaitableTimer (leak): Exported by kernel32 and documented by Microsoft as the call that cancels a waitable timer.
+- ChangeTimerQueueTimer (×1): **to the Inbox** as ChangeTimerQueueTimer (heisenbug): Exported by kernel32 and documented by Microsoft as the call that changes a timer-queue timer's due time and period.
+- CheckAllowDecryptedRemoteDestinationPolicy (×1): **to the Inbox** as CheckAllowDecryptedRemoteDestinationPolicy (heisenbug): Exported by a Windows system DLL and documented by Microsoft as a policy-check function for decrypted remote destinations.
+- CheckNameLegalDOS8Dot3A (×1): **to the Inbox** as CheckNameLegalDOS8Dot3A (heisenbug): Exported by kernel32 and documented by Microsoft as the ANSI call that checks whether a name is a legal DOS 8.3 name.
+- CheckNameLegalDOS8Dot3W (×1): **to the Inbox** as CheckNameLegalDOS8Dot3W (heisenbug): Exported by kernel32 and documented by Microsoft as the wide-character call that checks whether a name is a legal DOS 8.3 name.
+- CheckRemoteDebuggerPresent (×1): **to the Inbox** as CheckRemoteDebuggerPresent (leak): Exported by kernel32 and documented by Microsoft as the call that checks whether a remote debugger is attached to a process.
+- CheckTokenCapability (×1): **to the Inbox** as CheckTokenCapability (heisenbug): Exported by a Windows system DLL and documented by Microsoft as the call that checks a token for a capability SID.
+- CheckTokenMembershipEx (×1): **to the Inbox** as CheckTokenMembershipEx (heisenbug): Exported by a Windows system DLL and documented by Microsoft as an extended token group-membership check.
+- ClearCommBreak (×1): **to the Inbox** as ClearCommBreak (heisenbug): Exported by kernel32 and documented by Microsoft as the call that restores normal transmission on a serial port after a break.
+- ClearCommError (×1): **to the Inbox** as ClearCommError (heisenbug): Exported by kernel32 and documented by Microsoft as the call that reports serial-port errors and clears the error flag.
+- CloseConsoleHandle (×1): not an answer: No such Win32 export exists; the real handle-closing function is CloseHandle.
+- ClosePackageInfo (×1): **to the Inbox** as ClosePackageInfo (heisenbug): Real appmodel.h API (Windows 8+) that releases a handle from OpenPackageInfoByFullName.
+- ClosePrivateNamespace (×1): **to the Inbox** as ClosePrivateNamespace (race): Real kernel32 export (Windows 7+) that closes a handle from CreatePrivateNamespace.
+- CloseProfileUserMapping (×1): **to the Inbox** as CloseProfileUserMapping (heisenbug): Real userenv.dll export that closes a profile user mapping handle.
+- CloseThreadpool (×1): **to the Inbox** as CloseThreadpool (race): Real kernel32 threadpool API that frees a thread pool object.
+- CloseThreadpoolCleanupGroup (×1): **to the Inbox** as CloseThreadpoolCleanupGroup (race): Real kernel32 threadpool API that releases a cleanup group.
+- CloseThreadpoolCleanupGroupMembers (×1): **to the Inbox** as CloseThreadpoolCleanupGroupMembers (heisenbug): Real kernel32 threadpool API that waits for or cancels cleanup group members.
+- CloseThreadpoolIo (×1): **to the Inbox** as CloseThreadpoolIo (race): Real kernel32 threadpool API that releases an I/O completion object.
+- CloseThreadpoolTimer (×1): **to the Inbox** as CloseThreadpoolTimer (race): Real kernel32 threadpool API that releases a timer object.
+- CloseThreadpoolWait (×1): **to the Inbox** as CloseThreadpoolWait (race): Real kernel32 threadpool API that releases a wait object.
+- CloseThreadpoolWork (×1): **to the Inbox** as CloseThreadpoolWork (race): Real kernel32 threadpool API that releases a work object.
+- CoCreateFreeThreadedMarshaler (×1): **to the Inbox** as CoCreateFreeThreadedMarshaler (race): Real ole32 export that creates a free-threaded marshaler for COM objects.
+- CoCreateGuid (×1): **to the Inbox** as CoCreateGuid (leak): Real ole32 export that generates a GUID, widely used in COM code.
+- CoCreateInstanceFromApp (×1): **to the Inbox** as CoCreateInstanceFromApp (race): Real Windows 8+ COM API for creating instances from app containers.
+- CoDisconnectObject (×1): **to the Inbox** as CoDisconnectObject (race): Real ole32 export that disconnects all remote references to an object.
+- CoFreeUnusedLibraries (×1): **to the Inbox** as CoFreeUnusedLibraries (leak): Real ole32 export that unloads DLLs no longer in use, well known from COM code.
+- CoFreeUnusedLibrariesEx (×1): **to the Inbox** as CoFreeUnusedLibrariesEx (race): Real ole32 export that unloads unused DLLs after a given delay.
+- CoGetApartmentType (×1): **to the Inbox** as CoGetApartmentType (race): Real ole32 export that reports the calling thread's apartment type.
+- CoGetContextToken (×1): **to the Inbox** as CoGetContextToken (race): Real COM export that retrieves the context token for the current object context.
+- CoGetCurrentLogicalThreadId (×1): **to the Inbox** as CoGetCurrentLogicalThreadId (race): Real Windows 8+ COM API that returns the logical thread ID of the current call.
+- CoGetInterfaceAndReleaseStream (×1): **to the Inbox** as CoGetInterfaceAndReleaseStream (race): Real ole32 export that unmarshals an interface from a stream and releases the stream.
+- CoGetMarshalSizeMax (×1): **to the Inbox** as CoGetMarshalSizeMax (race): Real ole32 export that returns the maximum size of marshaling data for an interface.
+- CoGetObjectContext (×1): **to the Inbox** as CoGetObjectContext (race): Real COM+ export that retrieves the object context interface.
+- CoGetStandardMarshal (×1): **to the Inbox** as CoGetStandardMarshal (race): Real ole32 export that returns the standard marshaler for an interface.
+- CoInitializeSecurity (×1): **to the Inbox** as CoInitializeSecurity (leak): Real ole32 export that sets process-wide COM security, commonly used in COM code.
+- CoMarshalInterThreadInterfaceInStream (×1): **to the Inbox** as CoMarshalInterThreadInterfaceInStream (heisenbug): Documented COM function exported by ole32.dll.
+- CoMarshalInterface (×1): **to the Inbox** as CoMarshalInterface (race): Documented COM marshalling function exported by ole32.dll.
+- CoRegisterClassObject (×1): **to the Inbox** as CoRegisterClassObject (race): Documented COM class-factory registration function exported by ole32.dll.
+- CoReleaseMarshalData (×1): **to the Inbox** as CoReleaseMarshalData (heisenbug): Documented COM marshalling function exported by ole32.dll.
+- CoResumeClassObjects (×1): **to the Inbox** as CoResumeClassObjects (heisenbug): Documented COM function exported by ole32.dll.
+- CoRevokeClassObject (×1): **to the Inbox** as CoRevokeClassObject (race): Documented COM function exported by ole32.dll.
+- CoSuspendClassObjects (×1): **to the Inbox** as CoSuspendClassObjects (heisenbug): Documented COM function exported by ole32.dll.
+- CoSwitchCallContext (×1): **to the Inbox** as CoSwitchCallContext (heisenbug): Documented COM function exported by ole32.dll.
+- CoTaskMemAlloc (×1): **to the Inbox** as CoTaskMemAlloc (npe): Documented COM memory allocator exported by ole32.dll.
+- CoTaskMemRealloc (×1): **to the Inbox** as CoTaskMemRealloc (leak): Documented COM memory reallocator exported by ole32.dll.
+- CoUninitialize (×1): **to the Inbox** as CoUninitialize (npe): Documented COM initialization counterpart exported by ole32.dll.
+- CoUnmarshalInterface (×1): **to the Inbox** as CoUnmarshalInterface (heisenbug): Documented COM marshalling function exported by ole32.dll.
+- CommConfigDialogA (×1): **to the Inbox** as CommConfigDialogA (heisenbug): Documented serial-port configuration dialog function exported by comdlg32.dll.
+- CommConfigDialogW (×1): **to the Inbox** as CommConfigDialogW (heisenbug): Documented serial-port configuration dialog function exported by comdlg32.dll.
+- CompareFileTime (×1): **to the Inbox** as CompareFileTime (race): Documented kernel32 function for comparing FILETIME values.
+- CompareObjectHandles (×1): **to the Inbox** as CompareObjectHandles (heisenbug): Documented Win32 function exported by kernel32/kernelbase for comparing object handles.
+- CompareStringA (×1): **to the Inbox** as CompareStringA (leak): Documented kernel32 locale string comparison function.
+- CompareStringEx (×1): **to the Inbox** as CompareStringEx (leak): Documented kernel32 locale string comparison function.
+- CompareStringOrdinal (×1): **to the Inbox** as CompareStringOrdinal (race): Documented kernel32 ordinal string comparison function.
+- CompareStringW (×1): **to the Inbox** as CompareStringW (leak): Documented kernel32 locale string comparison function.
+- ConnectNamedPipe (×1): **to the Inbox** as ConnectNamedPipe (leak): Documented kernel32 named-pipe server function.
+- ContinueDebugEvent (×1): **to the Inbox** as ContinueDebugEvent (race): Documented kernel32 debugging function.
+- ConvertCalDateTimeToSystemTime (×1): **to the Inbox** as ConvertCalDateTimeToSystemTime (heisenbug): Documented kernel32 calendar conversion function.
+- ConvertDefaultLocale (×1): **to the Inbox** as ConvertDefaultLocale (heisenbug): Documented kernel32 locale-conversion function.
+- ConvertFiberToThread (×1): **to the Inbox** as ConvertFiberToThread (race): Documented kernel32 fiber function.
+- ConvertNLSDayOfWeekToWin32DayOfWeek (×1): **to the Inbox** as ConvertNLSDayOfWeekToWin32DayOfWeek (heisenbug): Exported by kernel32 for converting NLS day-of-week values to Win32 values.
+- ConvertThreadToFiber (×1): **to the Inbox** as ConvertThreadToFiber (leak): Documented Win32 function that converts the calling thread into a fiber.
+- ConvertThreadToFiberEx (×1): **to the Inbox** as ConvertThreadToFiberEx (heisenbug): Extended variant of ConvertThreadToFiber exported by kernel32.
+- ConvertToGlobalHandle (×1): **to the Inbox** as ConvertToGlobalHandle (heisenbug): Legacy kernel32 export that converts a local handle to a global handle.
+- CopyContext (×1): **to the Inbox** as CopyContext (heisenbug): Documented Win32 function that copies a CONTEXT structure with extended state.
+- CopyFile2 (×1): **to the Inbox** as CopyFile2 (race): Documented Win32 file-copy function with extended parameters, introduced in Windows 8.
+- CopyFileA (×1): **to the Inbox** as CopyFileA (npe): Documented ANSI variant of the Win32 CopyFile function.
+- CopyFileExA (×1): **to the Inbox** as CopyFileExA (race): Documented ANSI variant of the Win32 CopyFileEx function with progress callbacks.
+- CopyFileExW (×1): **to the Inbox** as CopyFileExW (race): Documented Unicode variant of the Win32 CopyFileEx function.
+- CopyFileTransactedA (×1): **to the Inbox** as CopyFileTransactedA (heisenbug): Documented ANSI Win32 file-copy function that participates in a transaction.
+- CopyFileTransactedW (×1): **to the Inbox** as CopyFileTransactedW (heisenbug): Documented Unicode Win32 file-copy function that participates in a transaction.
+- CopyFileW (×1): **to the Inbox** as CopyFileW (npe): Documented Unicode variant of the Win32 CopyFile function.
+- CopyLZFile (×1): **to the Inbox** as CopyLZFile (heisenbug): Exported by lz32.dll to decompress LZ-compressed files.
+- CreateActCtxA (×1): **to the Inbox** as CreateActCtxA (race): Documented ANSI Win32 function that creates an activation context.
+- CreateActCtxW (×1): **to the Inbox** as CreateActCtxW (race): Documented Unicode Win32 function that creates an activation context.
+- CreateBoundaryDescriptorA (×1): **to the Inbox** as CreateBoundaryDescriptorA (heisenbug): Documented ANSI Win32 function that creates a boundary descriptor for namespace objects.
+- CreateBoundaryDescriptorW (×1): **to the Inbox** as CreateBoundaryDescriptorW (heisenbug): Documented Unicode Win32 function that creates a boundary descriptor for namespace objects.
+- CreateConsoleScreenBuffer (×1): **to the Inbox** as CreateConsoleScreenBuffer (leak): Documented Win32 console function that creates a new screen buffer.
+- CreateDirectoryA (×1): **to the Inbox** as CreateDirectoryA (npe): Documented ANSI variant of the Win32 CreateDirectory function.
+- CreateDirectoryExA (×1): **to the Inbox** as CreateDirectoryExA (race): Documented ANSI Win32 function that creates a directory using a template directory.
+- CreateDirectoryExW (×1): **to the Inbox** as CreateDirectoryExW (race): Documented Unicode Win32 function that creates a directory using a template directory.
+- CreateDirectoryTransactedA (×1): **to the Inbox** as CreateDirectoryTransactedA (heisenbug): Documented ANSI Win32 function that creates a directory within a transaction.
+- CreateDirectoryTransactedW (×1): **to the Inbox** as CreateDirectoryTransactedW (heisenbug): Documented Unicode Win32 function that creates a directory within a transaction.
+- CreateDirectoryW (×1): **to the Inbox** as CreateDirectoryW (npe): Documented Unicode variant of the Win32 CreateDirectory function.
+- CreateEventA (×1): **to the Inbox** as CreateEventA (npe): Documented ANSI variant of the Win32 CreateEvent function.
+- CreateEventExA (×1): **to the Inbox** as CreateEventExA (race): ANSI variant of the extended event-creation function in kernel32, added in Windows Vista.
+- CreateEventExW (×1): **to the Inbox** as CreateEventExW (race): Wide-character variant of the extended event-creation function in kernel32.
+- CreateEventW (×1): **to the Inbox** as CreateEventW (leak): Wide-character variant of the basic CreateEvent function in kernel32.
+- CreateFiber (×1): **to the Inbox** as CreateFiber (npe): Win32 fiber-creation function in kernel32, documented by Microsoft.
+- CreateFiberEx (×1): **to the Inbox** as CreateFiberEx (leak): Extended fiber-creation function in kernel32, documented by Microsoft.
+- CreateFile2 (×1): **to the Inbox** as CreateFile2 (race): Windows 8+ extended file-creation function in kernel32, documented by Microsoft.
+- CreateFileMappingA (×1): **to the Inbox** as CreateFileMappingA (leak): ANSI variant of the file-mapping creation function in kernel32.
+- CreateFileMappingFromApp (×1): **to the Inbox** as CreateFileMappingFromApp (race): App-container file-mapping function exported by kernel32/kernelbase and documented by Microsoft.
+- CreateFileMappingNumaA (×1): **to the Inbox** as CreateFileMappingNumaA (heisenbug): NUMA-aware ANSI file-mapping function in kernel32, documented by Microsoft.
+- CreateFileMappingNumaW (×1): **to the Inbox** as CreateFileMappingNumaW (heisenbug): NUMA-aware wide-character file-mapping function in kernel32, documented by Microsoft.
+- CreateFileMappingW (×1): **to the Inbox** as CreateFileMappingW (leak): Wide-character variant of the file-mapping creation function in kernel32.
+- CreateFileTransactedA (×1): **to the Inbox** as CreateFileTransactedA (heisenbug): ANSI transacted file-creation function in kernel32 (TxF, now deprecated) documented by Microsoft.
+- CreateFileTransactedW (×1): **to the Inbox** as CreateFileTransactedW (heisenbug): Wide-character transacted file-creation function in kernel32 (TxF, now deprecated) documented by Microsoft.
+- CreateHardLinkA (×1): **to the Inbox** as CreateHardLinkA (leak): ANSI hard-link creation function in kernel32, documented by Microsoft.
+- CreateHardLinkTransactedA (×1): **to the Inbox** as CreateHardLinkTransactedA (heisenbug): ANSI transacted hard-link function in kernel32 (TxF), documented by Microsoft.
+- CreateHardLinkTransactedW (×1): **to the Inbox** as CreateHardLinkTransactedW (heisenbug): Wide-character transacted hard-link function in kernel32 (TxF), documented by Microsoft.
+- CreateHardLinkW (×1): **to the Inbox** as CreateHardLinkW (leak): Wide-character hard-link creation function in kernel32, documented by Microsoft.
+- CreateILockBytesOnHGlobal (×1): **to the Inbox** as CreateILockBytesOnHGlobal (heisenbug): OLE function exported by the system DLL ole32.dll and documented by Microsoft.
+- CreateIoCompletionPort (×1): **to the Inbox** as CreateIoCompletionPort (race): I/O completion port creation function in kernel32, documented by Microsoft.
+- CreateJobObjectA (×1): **to the Inbox** as CreateJobObjectA (race): ANSI job-object creation function in kernel32, documented by Microsoft.
+- CreateJobObjectW (×1): **to the Inbox** as CreateJobObjectW (race): Wide-character job-object creation function in kernel32, documented by Microsoft.
+- CreateJobSet (×1): **to the Inbox** as CreateJobSet (heisenbug): Job-set creation function in kernel32 (Windows 8+), documented by Microsoft.
+- CreateMailslotA (×1): **to the Inbox** as CreateMailslotA (race): ANSI mailslot creation function in kernel32, documented by Microsoft.
+- CreateMailslotW (×1): **to the Inbox** as CreateMailslotW (race): Wide-character mailslot creation function in kernel32, documented by Microsoft.
+- CreateMemoryResourceNotification (×1): **to the Inbox** as CreateMemoryResourceNotification (heisenbug): Memory-notification object creation function in kernel32, documented by Microsoft.
+- CreateMutexA (×1): **to the Inbox** as CreateMutexA (npe): Real kernel32 export, the ANSI variant of CreateMutex.
+- CreateMutexExA (×1): **to the Inbox** as CreateMutexExA (leak): Real kernel32 export, the extended ANSI mutex creation function (Vista and later).
+- CreateMutexExW (×1): **to the Inbox** as CreateMutexExW (leak): Real kernel32 export, the extended Unicode mutex creation function (Vista and later).
+- CreateMutexW (×1): **to the Inbox** as CreateMutexW (npe): Real kernel32 export, the Unicode variant of CreateMutex.
+- CreateNamedPipeA (×1): **to the Inbox** as CreateNamedPipeA (leak): Real kernel32 export that creates a named pipe instance, ANSI variant.
+- CreateNamedPipeW (×1): **to the Inbox** as CreateNamedPipeW (leak): Real kernel32 export that creates a named pipe instance, Unicode variant.
+- CreatePipe (×1): **to the Inbox** as CreatePipe (npe): Real kernel32 export that creates an anonymous pipe.
+- CreatePrivateNamespaceA (×1): **to the Inbox** as CreatePrivateNamespaceA (race): Real kernel32 export for creating a private object namespace, ANSI variant.
+- CreatePrivateNamespaceW (×1): **to the Inbox** as CreatePrivateNamespaceW (race): Real kernel32 export for creating a private object namespace, Unicode variant.
+- CreateProcessAsUserA (×1): **to the Inbox** as CreateProcessAsUserA (leak): Real advapi32 export that creates a process under a specified user token, ANSI variant.
+- CreateProcessAsUserW (×1): **to the Inbox** as CreateProcessAsUserW (leak): Real advapi32 export that creates a process under a specified user token, Unicode variant.
+- CreateRemoteThreadEx (×1): **to the Inbox** as CreateRemoteThreadEx (leak): Real kernel32 export that creates a thread in another process, with extended attributes.
+- CreateSemaphoreA (×1): **to the Inbox** as CreateSemaphoreA (npe): Real kernel32 export, the ANSI variant of CreateSemaphore.
+- CreateSemaphoreExA (×1): **to the Inbox** as CreateSemaphoreExA (leak): Real kernel32 export, the extended ANSI semaphore creation function.
+- CreateSemaphoreExW (×1): **to the Inbox** as CreateSemaphoreExW (leak): Real kernel32 export, the extended Unicode semaphore creation function.
+- CreateSemaphoreW (×1): **to the Inbox** as CreateSemaphoreW (npe): Real kernel32 export, the Unicode variant of CreateSemaphore.
+- CreateStreamOnHGlobal (×1): **to the Inbox** as CreateStreamOnHGlobal (leak): Real ole32 export that wraps an HGLOBAL memory block as an IStream.
+- CreateSymbolicLinkA (×1): **to the Inbox** as CreateSymbolicLinkA (leak): Real kernel32 export that creates a symbolic link, ANSI variant.
+- CreateSymbolicLinkTransactedA (×1): **to the Inbox** as CreateSymbolicLinkTransactedA (race): Real kernel32 export for creating a symbolic link within a transaction, ANSI variant.
+- CreateSymbolicLinkTransactedW (×1): **to the Inbox** as CreateSymbolicLinkTransactedW (race): Real kernel32 export for creating a symbolic link within a transaction, Unicode variant.
+- CreateSymbolicLinkW (×1): **to the Inbox** as CreateSymbolicLinkW (leak): Real kernel32 export that creates a symbolic link, Unicode variant.
+- CreateTapePartition (×1): **to the Inbox** as CreateTapePartition (race): Real kernel32 export that partitions a tape, from the tape API.
+- CreateThreadpool (×1): **to the Inbox** as CreateThreadpool (leak): Real kernel32 export that allocates a thread pool (Vista and later).
+- CreateThreadpoolCleanupGroup (×1): **to the Inbox** as CreateThreadpoolCleanupGroup (race): Real kernel32 export that creates a thread pool cleanup group.
+- CreateThreadpoolIo (×1): **to the Inbox** as CreateThreadpoolIo (race): Real kernel32 export that associates an I/O handle with a thread pool.
+- CreateThreadpoolTimer (×1): **to the Inbox** as CreateThreadpoolTimer (race): Exported by kernel32 as part of the Win32 thread pool API, documented by Microsoft.
+- CreateThreadpoolWait (×1): **to the Inbox** as CreateThreadpoolWait (race): Exported by kernel32 as part of the Win32 thread pool API, documented by Microsoft.
+- CreateThreadpoolWork (×1): **to the Inbox** as CreateThreadpoolWork (race): Exported by kernel32 as part of the Win32 thread pool API, documented by Microsoft.
+- CreateTimerQueue (×1): **to the Inbox** as CreateTimerQueue (leak): Win32 timer-queue function exported by kernel32 and documented by Microsoft.
+- DeleteFiber (×1): **to the Inbox** as DeleteFiber (leak): Win32 fiber function exported by kernel32 and documented by Microsoft.
+- DeleteFileA (×1): **to the Inbox** as DeleteFileA (npe): ANSI variant of DeleteFile, exported by kernel32 and documented by Microsoft.
+- DeleteFileW (×1): **to the Inbox** as DeleteFileW (npe): Wide-character variant of DeleteFile, exported by kernel32 and documented by Microsoft.
+- DisableThreadLibraryCalls (×1): **to the Inbox** as DisableThreadLibraryCalls (leak): Win32 function exported by kernel32 and documented by Microsoft for DLL thread notifications.
+- DiscardVirtualMemory (×1): **to the Inbox** as DiscardVirtualMemory (race): Win32 memory function exported by kernel32 (Windows 8.1 and later) and documented by Microsoft.
+- EnumCalendarInfoExEx (×1): **to the Inbox** as EnumCalendarInfoExEx (heisenbug): Locale enumeration function exported by kernel32 and documented by Microsoft.
+- EnumDateFormatsExEx (×1): **to the Inbox** as EnumDateFormatsExEx (heisenbug): Locale enumeration function exported by kernel32 and documented by Microsoft.
+- EnumSystemCodePagesW (×1): **to the Inbox** as EnumSystemCodePagesW (race): Wide-character locale enumeration function exported by kernel32 and documented by Microsoft.
+- EnumSystemGeoID (×1): **to the Inbox** as EnumSystemGeoID (heisenbug): Geographic location enumeration function exported by kernel32 and documented by Microsoft.
+- EnumSystemLocalesEx (×1): **to the Inbox** as EnumSystemLocalesEx (heisenbug): Locale enumeration function exported by kernel32 and documented by Microsoft.
+- EnumTimeFormatsEx (×1): **to the Inbox** as EnumTimeFormatsEx (heisenbug): Locale enumeration function exported by kernel32 and documented by Microsoft.
+- EnumUILanguagesA (×1): **to the Inbox** as EnumUILanguagesA (heisenbug): ANSI variant of the UI language enumeration function, exported by kernel32 and documented by Microsoft.
+- FileTimeToLocalFileTime (×1): **to the Inbox** as FileTimeToLocalFileTime (leak): Win32 time-conversion function exported by kernel32 and documented by Microsoft.
+- FindClose (×1): **to the Inbox** as FindClose (npe): Win32 file search function exported by kernel32 and documented by Microsoft.
+- FindFirstFileA (×1): **to the Inbox** as FindFirstFileA (npe): ANSI variant of FindFirstFile, exported by kernel32 and documented by Microsoft.
+- FindFirstFileExA (×1): **to the Inbox** as FindFirstFileExA (leak): ANSI extended file search function exported by kernel32 and documented by Microsoft.
+- FindFirstFileExW (×1): **to the Inbox** as FindFirstFileExW (leak): Wide-character extended file search function exported by kernel32 and documented by Microsoft.
+- FindFirstFileW (×1): **to the Inbox** as FindFirstFileW (npe): Wide-character variant of FindFirstFile, exported by kernel32 and documented by Microsoft.
+- FindNLSStringEx (×1): **to the Inbox** as FindNLSStringEx (heisenbug): Locale string search function exported by kernel32 and documented by Microsoft.
+- FindNextFileA (×1): **to the Inbox** as FindNextFileA (npe): ANSI variant of FindNextFile, exported by kernel32 and documented by Microsoft.
+- FindNextFileW (×1): **to the Inbox** as FindNextFileW (npe): Wide-character variant of FindNextFile, exported by kernel32 and documented by Microsoft.
+- FindStringOrdinal (×1): **to the Inbox** as FindStringOrdinal (heisenbug): Documented Win32 string-comparison function in kernel32/kernelbase, rarely recalled.
+- FlsAlloc (×1): **to the Inbox** as FlsAlloc (race): Documented Win32 fiber-local storage function in kernel32.
+- FlsFree (×1): **to the Inbox** as FlsFree (race): Documented Win32 fiber-local storage function in kernel32.
+- FlsGetValue (×1): **to the Inbox** as FlsGetValue (race): Documented Win32 fiber-local storage function in kernel32.
+- FlsSetValue (×1): **to the Inbox** as FlsSetValue (race): Documented Win32 fiber-local storage function in kernel32.
+- FlushFileBuffers (×1): **to the Inbox** as FlushFileBuffers (leak): Documented Win32 file I/O function in kernel32, fairly familiar to systems programmers.
+- FlushViewOfFile (×1): **to the Inbox** as FlushViewOfFile (leak): Documented Win32 memory-mapped file function in kernel32.
+- FmtIdToPropStgName (×1): **to the Inbox** as FmtIdToPropStgName (heisenbug): Documented OLE property-set function exported by ole32.
+- FormatMessageA (×1): **to the Inbox** as FormatMessageA (npe): Documented Win32 function in kernel32, a common error-handling call.
+- FormatMessageW (×1): **to the Inbox** as FormatMessageW (npe): Documented Win32 function in kernel32, a common error-handling call.
+- FreeLibrary (×1): **to the Inbox** as FreeLibrary (npe): Documented Win32 function in kernel32, paired with LoadLibrary and widely known.
+- FreePropVariantArray (×1): **to the Inbox** as FreePropVariantArray (heisenbug): Documented COM/property system function exported by ole32.
+- GetCPInfo (×1): **to the Inbox** as GetCPInfo (race): Documented Win32 code-page function in kernel32.
+- GetCPInfoExW (×1): **to the Inbox** as GetCPInfoExW (heisenbug): Documented Win32 code-page function in kernel32, rarely recalled.
+- GetCalendarInfoEx (×1): **to the Inbox** as GetCalendarInfoEx (heisenbug): Documented Win32 locale function in kernel32.
+- GetCommandLineA (×1): **to the Inbox** as GetCommandLineA (leak): Documented Win32 function in kernel32 returning the process command line.
+- GetCommandLineW (×1): **to the Inbox** as GetCommandLineW (leak): Documented Win32 function in kernel32 returning the process command line.
+- GetConvertStg (×1): **to the Inbox** as GetConvertStg (heisenbug): Documented OLE compound-storage function exported by ole32.
+- GetCurrencyFormatEx (×1): **to the Inbox** as GetCurrencyFormatEx (heisenbug): Documented Win32 locale function in kernel32.
+- GetCurrentDirectoryW (×1): **to the Inbox** as GetCurrentDirectoryW (leak): Documented Win32 file-path function in kernel32.
+- GetDateFormatEx (×1): **to the Inbox** as GetDateFormatEx (heisenbug): Documented Win32 locale function in kernel32.
+- GetDiskFreeSpaceA (×1): **to the Inbox** as GetDiskFreeSpaceA (race): Documented Win32 disk-space function in kernel32.
+- GetDiskFreeSpaceExA (×1): **to the Inbox** as GetDiskFreeSpaceExA (race): Documented Win32 disk-space function in kernel32.
+- GetDiskFreeSpaceExW (×1): **to the Inbox** as GetDiskFreeSpaceExW (race): Documented Win32 disk-space function in kernel32.
+- GetDiskFreeSpaceW (×1): **to the Inbox** as GetDiskFreeSpaceW (race): Documented Win32 disk-space function in kernel32.
+- GetDurationFormatEx (×1): **to the Inbox** as GetDurationFormatEx (race): Real kernel32 NLS function (Windows Vista+) that formats a duration as a localized string, documented by Microsoft.
+- GetFileAttributesA (×1): **to the Inbox** as GetFileAttributesA (npe): The ANSI variant of the kernel32 function that returns file attribute flags, documented by Microsoft.
+- GetFileAttributesExA (×1): **to the Inbox** as GetFileAttributesExA (leak): The ANSI variant of the kernel32 function that retrieves extended file attributes, documented by Microsoft.
+- GetFileAttributesExW (×1): **to the Inbox** as GetFileAttributesExW (leak): The wide-character variant of the kernel32 function that retrieves extended file attributes, documented by Microsoft.
+- GetFileAttributesW (×1): **to the Inbox** as GetFileAttributesW (npe): The wide-character variant of the kernel32 function that returns file attribute flags, documented by Microsoft.
+- GetFileInformationByHandleEx (×1): **to the Inbox** as GetFileInformationByHandleEx (leak): Real kernel32 function (Windows Vista+) that retrieves file information by handle, documented by Microsoft.
+- GetFileSizeEx (×1): **to the Inbox** as GetFileSizeEx (npe): Real kernel32 function that returns a 64-bit file size, documented by Microsoft.
+- GetFileTime (×1): **to the Inbox** as GetFileTime (npe): Real kernel32 function that retrieves a file's creation, access, and write times, documented by Microsoft.
+- GetFileType (×1): **to the Inbox** as GetFileType (npe): Real kernel32 function that identifies a file handle's type, documented by Microsoft.
+- GetFinalPathNameByHandleA (×1): **to the Inbox** as GetFinalPathNameByHandleA (leak): The ANSI variant of the kernel32 function that resolves a file handle to its final path, documented by Microsoft.
+- GetFinalPathNameByHandleW (×1): **to the Inbox** as GetFinalPathNameByHandleW (leak): The wide-character variant of the kernel32 function that resolves a file handle to its final path, documented by Microsoft.
+- GetFullPathNameW (×1): **to the Inbox** as GetFullPathNameW (leak): The wide-character variant of the kernel32 function that expands a relative path to a full path, documented by Microsoft.
+- GetGeoInfoW (×1): **to the Inbox** as GetGeoInfoW (race): Real kernel32 NLS function that retrieves geographic location information, documented by Microsoft.
+- GetHGlobalFromILockBytes (×1): **to the Inbox** as GetHGlobalFromILockBytes (heisenbug): Real ole32 export that retrieves an HGLOBAL from an ILockBytes object, documented by Microsoft.
+- GetHGlobalFromStream (×1): **to the Inbox** as GetHGlobalFromStream (heisenbug): Real ole32 export that retrieves an HGLOBAL from an IStream object, documented by Microsoft.
+- GetLocaleInfoEx (×1): **to the Inbox** as GetLocaleInfoEx (leak): Real kernel32 NLS function (Windows Vista+) that retrieves locale information by locale name, documented by Microsoft.
+- GetLongPathNameW (×1): **to the Inbox** as GetLongPathNameW (leak): The wide-character kernel32 function that converts a path to its long form, documented by Microsoft.
+- GetModuleFileNameA (×1): **to the Inbox** as GetModuleFileNameA (npe): The ANSI variant of the kernel32 function that returns a module's file path, documented by Microsoft.
+- GetModuleFileNameW (×1): **to the Inbox** as GetModuleFileNameW (npe): The wide-character variant of the kernel32 function that returns a module's file path, documented by Microsoft.
+- GetNLSVersionEx (×1): **to the Inbox** as GetNLSVersionEx (race): Real kernel32 NLS function that retrieves version information for a locale, documented by Microsoft.
+- GetNumberFormatEx (×1): **to the Inbox** as GetNumberFormatEx (leak): Real kernel32 NLS function (Windows Vista+) that formats a number for a named locale, documented by Microsoft.
+- GetOverlappedResultEx (×1): **to the Inbox** as GetOverlappedResultEx (race): Real kernel32 function that retrieves the result of an overlapped operation with a timeout, documented by Microsoft.
+- GetProcessHeap (×1): **to the Inbox** as GetProcessHeap (leak): Real kernel32 function that returns a handle to the process's default heap, documented by Microsoft.
+- GetQueuedCompletionStatus (×1): **to the Inbox** as GetQueuedCompletionStatus (leak): Real kernel32 function that dequeues an I/O completion packet from an I/O completion port, documented by Microsoft.
+- GetQueuedCompletionStatusEx (×1): **to the Inbox** as GetQueuedCompletionStatusEx (race): Real kernel32 function (Vista+) that dequeues multiple I/O completion packets at once, documented by Microsoft.
+- GetStringScripts (×1): not an answer: Could not confirm it as a documented or DLL-exported Windows API function, so treated as unsure.
+- GetStringTypeExA (×1): **to the Inbox** as GetStringTypeExA (leak): Documented kernel32 function that classifies characters in a string using a specified locale.
+- GetSystemDefaultLocaleName (×1): **to the Inbox** as GetSystemDefaultLocaleName (leak): Documented kernel32 function returning the system default locale name, available since Windows Vista.
+- GetTempFileNameW (×1): **to the Inbox** as GetTempFileNameW (npe): Documented kernel32 wide-character function that creates a uniquely named temporary file.
+- GetTempPathW (×1): **to the Inbox** as GetTempPathW (npe): Documented kernel32 wide-character function that returns the temporary directory path.
+- GetThreadErrorMode (×1): **to the Inbox** as GetThreadErrorMode (race): Documented kernel32 function (Windows 7+) that returns the calling thread's error mode.
+- GetTimeFormatEx (×1): **to the Inbox** as GetTimeFormatEx (leak): Documented kernel32 function that formats a time value for a named locale.
+- GetUserDefaultLocaleName (×1): **to the Inbox** as GetUserDefaultLocaleName (leak): Documented kernel32 function returning the current user's default locale name.
+- GetUserGeoID (×1): **to the Inbox** as GetUserGeoID (race): Documented kernel32 function returning the user's geographical location identifier.
+- GetWriteWatch (×1): **to the Inbox** as GetWriteWatch (race): Documented kernel32 function that reports pages written to in an address-window-extension region.
+- HeapCompact (×1): **to the Inbox** as HeapCompact (leak): Documented kernel32 function that coalesces free memory in a heap.
+- HeapDestroy (×1): **to the Inbox** as HeapDestroy (npe): Documented kernel32 function that destroys a private heap object.
+- HeapFree (×1): **to the Inbox** as HeapFree (npe): Documented kernel32 function that frees a memory block allocated from a heap.
+- HeapReAlloc (×1): **to the Inbox** as HeapReAlloc (leak): Documented kernel32 function that reallocates a memory block from a heap.
+- HeapSetInformation (×1): **to the Inbox** as HeapSetInformation (leak): Documented kernel32 function that sets heap control information such as low-fragmentation heap mode.
+- HeapSize (×1): **to the Inbox** as HeapSize (leak): Documented kernel32 function that returns the size of a heap memory block.
+- IIDFromString (×1): **to the Inbox** as IIDFromString (race): Documented ole32 function that converts a string representation into a GUID/IID.
+- IdnToAscii (×1): **to the Inbox** as IdnToAscii (race): Documented Normaliz.dll function that converts an internationalized domain name to ASCII (Punycode).
+- IdnToNameprepUnicode (×1): **to the Inbox** as IdnToNameprepUnicode (heisenbug): Exported Normaliz.dll function that applies IDN nameprep processing to a Unicode string.
+- IdnToUnicode (×1): **to the Inbox** as IdnToUnicode (race): Documented Normaliz.dll function that converts an ASCII (Punycode) domain name to Unicode.
+- InitializeSListHead (×1): **to the Inbox** as InitializeSListHead (race): Documented kernel32 function that initializes the head of a singly linked list for lock-free use.
+- InterlockedFlushSList (×1): **to the Inbox** as InterlockedFlushSList (race): Documented kernel32 function that removes all entries from a singly linked list.
+- InterlockedPopEntrySList (×1): **to the Inbox** as InterlockedPopEntrySList (race): Documented kernel32 function that pops the first entry from a singly linked list.
+- InterlockedPushEntrySList (×1): **to the Inbox** as InterlockedPushEntrySList (race): Documented kernel32 function that pushes an entry onto a singly linked list.
+- InterlockedPushListSListEx (×1): **to the Inbox** as InterlockedPushListSListEx (heisenbug): Documented kernel32 function (Windows 8+) that pushes a chain of entries onto a singly linked list.
+- IsDebuggerPresent (×1): **to the Inbox** as IsDebuggerPresent (npe): Documented kernel32 function for detecting an attached user-mode debugger, widely known from anti-debugging discussions.
+- IsNormalizedString (×1): **to the Inbox** as IsNormalizedString (race): Documented Win32 normalization function exported from normaliz.dll.
+- IsThreadAFiber (×1): **to the Inbox** as IsThreadAFiber (leak): Documented kernel32 fiber-API function.
+- IsValidCodePage (×1): **to the Inbox** as IsValidCodePage (leak): Documented kernel32 national-language-support function.
+- IsValidLocaleName (×1): **to the Inbox** as IsValidLocaleName (leak): Documented kernel32 locale-name validation function.
+- IsValidNLSVersion (×1): **to the Inbox** as IsValidNLSVersion (heisenbug): Exported kernel32 NLS function, rarely encountered outside locale internals.
+- LCIDToLocaleName (×1): **to the Inbox** as LCIDToLocaleName (race): Documented kernel32 function converting a legacy LCID to a locale name.
+- LCMapStringEx (×1): **to the Inbox** as LCMapStringEx (race): Documented kernel32 locale-aware string mapping function.
+- LoadPackagedLibrary (×1): **to the Inbox** as LoadPackagedLibrary (heisenbug): Documented Windows 8+ library-loader function for packaged apps.
+- LocalFileTimeToFileTime (×1): **to the Inbox** as LocalFileTimeToFileTime (race): Documented kernel32 time-conversion function.
+- LocaleNameToLCID (×1): **to the Inbox** as LocaleNameToLCID (race): Documented kernel32 function converting a locale name to an LCID.
+- LockFileEx (×1): **to the Inbox** as LockFileEx (leak): Documented kernel32 file-locking function, familiar to systems programmers.
+- MapViewOfFileFromApp (×1): **to the Inbox** as MapViewOfFileFromApp (heisenbug): Documented app-restricted (UWP) variant of MapViewOfFile.
+- MoveFileExA (×1): **to the Inbox** as MoveFileExA (leak): Documented kernel32 ANSI variant of MoveFileEx.
+- MoveFileExW (×1): **to the Inbox** as MoveFileExW (leak): Documented kernel32 wide-character variant of MoveFileEx.
+- MulDiv (×1): **to the Inbox** as MulDiv (race): Exported kernel32 arithmetic helper for scaled multiply-and-divide.
+- NormalizeString (×1): **to the Inbox** as NormalizeString (race): Documented Win32 normalization function exported from normaliz.dll.
+- OfferVirtualMemory (×1): **to the Inbox** as OfferVirtualMemory (heisenbug): Documented Windows 8+ kernel32 function for offering memory pages to the system.
+- OpenFileMappingFromApp (×1): **to the Inbox** as OpenFileMappingFromApp (heisenbug): Documented app-restricted (UWP) variant of OpenFileMapping.
+- OutputDebugStringA (×1): **to the Inbox** as OutputDebugStringA (npe): Documented kernel32 ANSI debug-output function, commonly used by developers.
+- OutputDebugStringW (×1): **to the Inbox** as OutputDebugStringW (leak): Documented kernel32 wide-character debug-output function.
+- PostQueuedCompletionStatus (×1): **to the Inbox** as PostQueuedCompletionStatus (leak): Documented kernel32 I/O completion port function.
+- PropStgNameToFmtId (×1): **to the Inbox** as PropStgNameToFmtId (heisenbug): Documented ole32 property-set function, rarely used directly.
+- PropVariantClear (×1): **to the Inbox** as PropVariantClear (race): Documented ole32 PROPVARIANT cleanup function.
+- PropVariantCopy (×1): **to the Inbox** as PropVariantCopy (race): Documented ole32 PROPVARIANT copy function.
+- QueryDepthSList (×1): **to the Inbox** as QueryDepthSList (heisenbug): Documented kernel32 function that returns the number of entries in an interlocked singly linked list.
+- QueryOptionalDelayLoadedAPI (×1): **to the Inbox** as QueryOptionalDelayLoadedAPI (heisenbug): Documented delay-load helper that checks whether an optional delay-loaded DLL function is available.
+- RaiseException (×1): **to the Inbox** as RaiseException (npe): Documented kernel32 function that raises a software exception in the calling thread.
+- RaiseFailFastException (×1): **to the Inbox** as RaiseFailFastException (race): Documented Win32 function that immediately terminates the process via fail-fast without running handlers.
+- ReadClassStg (×1): **to the Inbox** as ReadClassStg (race): Documented ole32 function that reads the CLSID stored in a storage object.
+- ReadClassStm (×1): **to the Inbox** as ReadClassStm (heisenbug): Documented ole32 function that reads a CLSID from a stream.
+- ReadFileEx (×1): **to the Inbox** as ReadFileEx (leak): Documented kernel32 asynchronous file read that uses a completion routine.
+- ReclaimVirtualMemory (×1): **to the Inbox** as ReclaimVirtualMemory (heisenbug): Documented kernel32 function (Windows 8+) that tells the OS memory pages can be reclaimed.
+- RemoveDirectoryA (×1): **to the Inbox** as RemoveDirectoryA (race): Documented kernel32 ANSI variant that deletes an empty directory.
+- RemoveDirectoryW (×1): **to the Inbox** as RemoveDirectoryW (race): Documented kernel32 wide-character variant that deletes an empty directory.
+- ReplaceFileA (×1): **to the Inbox** as ReplaceFileA (race): Documented kernel32 ANSI variant that replaces one file's contents with another's.
+- ReplaceFileW (×1): **to the Inbox** as ReplaceFileW (race): Documented kernel32 wide-character variant that replaces one file's contents with another's.
+- ResetWriteWatch (×1): **to the Inbox** as ResetWriteWatch (heisenbug): Documented kernel32 function that resets write-watch tracking on a memory region.
+- ResolveDelayLoadedAPI (×1): **to the Inbox** as ResolveDelayLoadedAPI (heisenbug): Documented delay-load helper that resolves a delay-loaded imported function.
+- ResolveDelayLoadsFromDll (×1): **to the Inbox** as ResolveDelayLoadsFromDll (heisenbug): Documented delay-load helper that resolves all delay-loaded imports from a given DLL.
+- ResolveLocaleName (×1): **to the Inbox** as ResolveLocaleName (heisenbug): Documented kernel32 function that resolves a locale name to its canonical form.
+- RoGetAgileReference (×1): **to the Inbox** as RoGetAgileReference (heisenbug): Documented WinRT combase function that creates an agile reference to an object.
+- SetCurrentDirectoryW (×1): **to the Inbox** as SetCurrentDirectoryW (race): Documented kernel32 wide-character function that sets the process's current directory.
+- SetEndOfFile (×1): **to the Inbox** as SetEndOfFile (leak): Documented kernel32 function that truncates or extends a file at the current file pointer.
+- SetFileAttributesA (×1): **to the Inbox** as SetFileAttributesA (race): Documented kernel32 ANSI variant that sets a file's attributes.
+- SetFileAttributesW (×1): **to the Inbox** as SetFileAttributesW (race): Documented kernel32 wide-character variant that sets a file's attributes.
+- SetFileInformationByHandle (×1): **to the Inbox** as SetFileInformationByHandle (heisenbug): Documented kernel32 function that sets file information for an open handle.
+- SetFilePointer (×1): **to the Inbox** as SetFilePointer (npe): Documented kernel32 function that moves a file's read/write pointer.
+- SetFilePointerEx (×1): **to the Inbox** as SetFilePointerEx (leak): Documented kernel32 64-bit-offset variant that moves a file's read/write pointer.
+- SetFileTime (×1): **to the Inbox** as SetFileTime (race): Documented kernel32 function that sets a file's creation, access, and write times.
+- SetLastError (×1): **to the Inbox** as SetLastError (npe): Documented Win32 kernel32 function for setting the calling thread's last-error code.
+- SetProcessValidCallTargets (×1): **to the Inbox** as SetProcessValidCallTargets (heisenbug): Documented Windows 10 kernel32 function for configuring Control Flow Guard call targets.
+- SetThreadErrorMode (×1): **to the Inbox** as SetThreadErrorMode (leak): Documented kernel32 function that sets the error mode for the calling thread.
+- SetUnhandledExceptionFilter (×1): **to the Inbox** as SetUnhandledExceptionFilter (npe): Documented kernel32 function that installs a top-level unhandled exception filter.
+- StgCreateDocfile (×1): **to the Inbox** as StgCreateDocfile (race): Documented ole32 structured storage function exported by the system DLL.
+- StgCreateDocfileOnILockBytes (×1): **to the Inbox** as StgCreateDocfileOnILockBytes (heisenbug): Documented ole32 structured storage function exported by the system DLL.
+- StgCreatePropSetStg (×1): **to the Inbox** as StgCreatePropSetStg (race): Documented ole32 property set storage function exported by the system DLL.
+- StgCreatePropStg (×1): **to the Inbox** as StgCreatePropStg (race): Documented ole32 property storage function exported by the system DLL.
+- StgCreateStorageEx (×1): **to the Inbox** as StgCreateStorageEx (race): Documented ole32 structured storage function exported by the system DLL.
+- StgIsStorageFile (×1): **to the Inbox** as StgIsStorageFile (race): Documented ole32 structured storage function exported by the system DLL.
+- StgIsStorageILockBytes (×1): **to the Inbox** as StgIsStorageILockBytes (heisenbug): Documented ole32 structured storage function exported by the system DLL.
+- StgOpenPropStg (×1): **to the Inbox** as StgOpenPropStg (race): Documented ole32 property storage function exported by the system DLL.
+- StgOpenStorage (×1): **to the Inbox** as StgOpenStorage (race): Documented ole32 structured storage function exported by the system DLL.
+- StgOpenStorageEx (×1): **to the Inbox** as StgOpenStorageEx (race): Documented ole32 structured storage function exported by the system DLL.
+- StgOpenStorageOnILockBytes (×1): **to the Inbox** as StgOpenStorageOnILockBytes (heisenbug): Documented ole32 structured storage function exported by the system DLL.
+- StgSetTimes (×1): **to the Inbox** as StgSetTimes (race): Documented ole32 structured storage function exported by the system DLL.
+- StringFromCLSID (×1): **to the Inbox** as StringFromCLSID (leak): Documented ole32 COM utility function exported by the system DLL.
+- StringFromGUID2 (×1): **to the Inbox** as StringFromGUID2 (race): Documented ole32 GUID utility function exported by the system DLL.
+- StringFromIID (×1): **to the Inbox** as StringFromIID (race): Documented ole32 COM utility function exported by the system DLL.
+- SwitchToFiber (×1): **to the Inbox** as SwitchToFiber (leak): Documented kernel32 function for switching execution to another fiber.
+- UnlockFileEx (×1): **to the Inbox** as UnlockFileEx (race): Documented kernel32 function that unlocks a byte range in a file.
+- UnmapViewOfFile (×1): **to the Inbox** as UnmapViewOfFile (leak): Documented kernel32 function that unmaps a mapped file view.
+- UnmapViewOfFileEx (×1): **to the Inbox** as UnmapViewOfFileEx (race): Documented kernel32 function that unmaps a file view with extended options.
+- VirtualAllocFromApp (×1): **to the Inbox** as VirtualAllocFromApp (heisenbug): Documented Windows 8+ KernelBase/kernel32 export for restricted app memory allocation.
+- VirtualFree (×1): **to the Inbox** as VirtualFree (leak): Documented kernel32 function that releases or decommits virtual memory.
+- VirtualProtectFromApp (×1): **to the Inbox** as VirtualProtectFromApp (heisenbug): Exported by kernelbase.dll and documented by Microsoft as a UWP-compatible variant of VirtualProtect.
+- VirtualQuery (×1): **to the Inbox** as VirtualQuery (npe): Documented Win32 kernel32 function that reports information about a range of pages in a process's virtual address space.
+- WriteClassStg (×1): **to the Inbox** as WriteClassStg (race): Documented OLE storage function exported by ole32.dll that writes a CLSID to a storage object.
+- WriteClassStm (×1): **to the Inbox** as WriteClassStm (heisenbug): Documented OLE function exported by ole32.dll that writes a CLSID to a stream object.
+- WriteFileEx (×1): **to the Inbox** as WriteFileEx (leak): Documented asynchronous Win32 file-write function exported by kernel32.dll, a counterpart to WriteFile.

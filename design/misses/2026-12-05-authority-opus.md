@@ -1,0 +1,553 @@
+# nullion missed guesses (Opus source finding, real by searcher-compare, 2026-12-05)
+
+## ci-service · Name a continuous integration service
+- Abstruse CI · ×1
+- Agola CI · ×1
+- Appcircle.io · ×1
+- Bamboo by Atlassian · ×1
+- CodeFresh · ×1
+- Codefresh · ×1
+- Continua CI · ×1
+- Earthly CI · ×1
+- Expo Application Services · ×1
+- Jaypore CI · ×1
+- Kraken CI · ×1
+- Laminar CI · ×1
+- LayerCI · ×1
+- Screwdriver · ×1
+- Semaphore CE · ×1
+- Sourcehut · ×1
+- Strider CD · ×1
+- TeamCity by JetBrains · ×1
+- Vela · ×1
+- Woodpecker · ×1
+- continuousphp · ×1
+
+## documentation-generator · Name a documentation generator
+- C# Docfx · ×1
+- Doctave · ×1
+- Docus · ×1
+- Elements · ×1
+- Fern · ×1
+- Kotlin Dokka · ×1
+- Log4brains · ×1
+- Magidoc · ×1
+- RAML to HTML · ×1
+- RapiDoc · ×1
+- Rust Rustdoc · ×1
+- SpectaQL · ×1
+- Starlight · ×1
+- docToolchain · ×1
+
+## historical-cipher · Name a historical cipher
+- Alberti · ×1
+- Bacon · ×1
+- Book · ×1
+- Columnar · ×1
+
+## typeface · Name a font or typeface
+- Akzidenz-Grotesk and derivatives like Gothic 725 · ×1
+- Aldus · ×1
+- Antique Olive and derivatives like Incised 901 · ×1
+- Apple Chancery · ×1
+- Arno * · ×1
+- Aurora and derivatives like News 706 · ×1
+- Bembo and derivatives like Aldine 401 · ×1
+- Benguiat Gothic · ×1
+- Berlin Sans · ×1
+- Bookshelf Symbol 7 · ×1
+- Cambria Math · ×1
+- Candida · ×1
+- Caslon Antique / Fifteenth Century · ×1
+- Century Gothic * · ×1
+- Cheltenham and derivatives like Gloucester · ×1
+- Choc and derivatives like Staccato 555 · ×1
+- Cloister Black · ×1
+- Cochin and derivatives like Engravers' Oldstyle 205 · ×1
+- Coronet and derivatives like Ribbon 131 · ×1
+- Courier Courier New · ×1
+- DejaVu Serif · ×1
+- Droid Sans · ×1
+- Droid Serif · ×1
+- Eurostile and derivatives like Square 721 · ×1
+- FF Meta * · ×1
+- Fira Mono and Fira Code · ×1
+- Fira Sans and variants · ×1
+- Franklin Gothic * · ×1
+- FreeSans · ×1
+- Freight · ×1
+- French Script · ×1
+- Frutiger and derivatives like Humanist 777 · ×1
+- Gill Sans * Gill Sans Schoolbook · ×1
+- Gill Sans Schoolbook · ×1
+- Gotham * · ×1
+- Goudy · ×1
+- Goudy Old Style / Goudy · ×1
+- Hei · ×1
+- Helvetica and derivatives like Helvetica Neue and Swiss 721 · ×1
+- IBM Plex Mono * · ×1
+- IBM Plex Sans * · ×1
+- IBM Plex Serif * · ×1
+- Johnston/New Johnston · ×1
+- Kabel and clones like Geometric 231 · ×1
+- Kristen · ×1
+- Kruti Dev · ×1
+- Liberation Serif · ×1
+- Lucida * and variants · ×1
+- Lucida Blackletter · ×1
+- Lucida Bright · ×1
+- Lucida Bright * · ×1
+- Lucida Handwriting · ×1
+- Lucida Math * · ×1
+- MS Gothic · ×1
+- MS Mincho · ×1
+- Melior · ×1
+- Melior and derivatives like Zapf Elliptical 711 · ×1
+- Meta · ×1
+- Minion * · ×1
+- Mistral and derivatives like Staccato 222 · ×1
+- Monotype Corsiva · ×1
+- Mrs Eaves * · ×1
+- Myriad * · ×1
+- Noto Sans [ 2 ] · ×1
+- Noto Serif * · ×1
+- Noto Serif [ 2 ] · ×1
+- Old English Text MT and clones like Cloister Black · ×1
+- Old English Text and clones like Cloister Black · ×1
+- Optima Zapf Humanist 601 · ×1
+- Perpetua Greek [ 3 ] · ×1
+- Perpetua and derivatives like Lapidary 333 · ×1
+- Plantin and derivatives like Aldine 721 · ×1
+- Porson · ×1
+- Proxima Nova · ×1
+- Rockwell and clones like Geometric Slabserif 712 · ×1
+- Rotis * · ×1
+- Rotis Semi Serif · ×1
+- Rotunda · ×1
+- Schadow · ×1
+- Segoe Script · ×1
+- Segoe UI Symbol · ×1
+- Shruti · ×1
+- SimHei · ×1
+- SimSun · ×1
+- Source Sans Pro · ×1
+- Theano Didot · ×1
+- Thesis Sans · ×1
+- Thesis Sans * · ×1
+- Theuerdank Fraktur · ×1
+- Tibetan Machine Uni · ×1
+- Vera Sans · ×1
+- Vera Serif · ×1
+- Wingdings 3 · ×1
+- Wingdings Wingdings 2 · ×1
+- Zapf Humanist 601 · ×1
+- and clones like Humanist 521 · ×1
+
+## video-game-console-1990s · Name a video game console from the 1990s
+- CD-i Intelligent Discman IVO Released in 1991 · ×1
+- CDTV · ×1
+- Commodore CDTV Released in 1991 · ×1
+- Gamate Released in 1991 [ 104 ] · ×1
+- Game.com . Released in 1997 · ×1
+- Genesis Nomad · ×1
+- LaserActive by Pioneer Released in 1993 · ×1
+- M2 · ×1
+- Mega Duck/Cougar Boy · ×1
+- Mega Duck/Cougar Boy Released in 1993 · ×1
+- Neo Geo CD [ d ] · ×1
+- PC Engine GT/TurboExpress JP · ×1
+- Panasonic Q · ×1
+- Pyuuta Jr · ×1
+- R-Zone · ×1
+- Sega Pico Released in 1993 · ×1
+- Super A'Can Released in Taiwan on October 25 · ×1
+- Super Famicom/Super NES · ×1
+- Super NES/Super Famicom · ×1
+- Super Nintendo Entertainment System SNS-101 · ×1
+- Terebikko · ×1
+- Video Information System · ×1
+- Video Information System by Tandy Released in 1992 · ×1
+- View-Master Interactive Vision · ×1
+- Watara Supervision Released in 1992 · ×1
+
+## win32-api-function · Name a Windows API function
+- AcquireSRWLockExclusive · ×1
+- AcquireSRWLockShared · ×1
+- ActivateActCtx · ×1
+- AddAtomA · ×1
+- AddAtomW · ×1
+- AddConsoleAliasA · ×1
+- AddConsoleAliasW · ×1
+- AddDllDirectory · ×1
+- AddIntegrityLabelToBoundaryDescriptor · ×1
+- AddLocalAlternateComputerNameA · ×1
+- AddLocalAlternateComputerNameW · ×1
+- AddRefActCtx · ×1
+- AddResourceAttributeAce · ×1
+- AddScopedPolicyIDAce · ×1
+- AddSecureMemoryCacheCallback · ×1
+- AddVectoredContinueHandler · ×1
+- AddVectoredExceptionHandler · ×1
+- AdjustCalendarDate · ×1
+- AllocConsole · ×1
+- AllocateUserPhysicalPages · ×1
+- AllocateUserPhysicalPagesNuma · ×1
+- AppContainerDeriveSidFromMoniker · ×1
+- AppContainerFreeMemory · ×1
+- AppContainerLookupDisplayNameMrtReference · ×1
+- AppContainerLookupMoniker · ×1
+- AppContainerRegisterSid · ×1
+- AppContainerUnregisterSid · ×1
+- AppXFreeMemory · ×1
+- AppXGetApplicationData · ×1
+- AppXGetDevelopmentMode · ×1
+- AppXGetOSMaxVersionTested · ×1
+- AppXGetOSMinVersion · ×1
+- AppXGetPackageCapabilities · ×1
+- AppXGetPackageSid · ×1
+- AppXGetPackageState · ×1
+- AppXLookupDisplayName · ×1
+- AppXLookupMoniker · ×1
+- AppXSetPackageState · ×1
+- ApplicationRecoveryFinished · ×1
+- ApplicationRecoveryInProgress · ×1
+- AreFileApisANSI · ×1
+- AssignProcessToJobObject · ×1
+- AttachConsole · ×1
+- BackupRead · ×1
+- BackupSeek · ×1
+- BackupWrite · ×1
+- Beep · ×1
+- BeginUpdateResourceA · ×1
+- BeginUpdateResourceW · ×1
+- BindIoCompletionCallback · ×1
+- BuildCommDCBA · ×1
+- BuildCommDCBAndTimeoutsA · ×1
+- BuildCommDCBAndTimeoutsW · ×1
+- BuildCommDCBW · ×1
+- CLSIDFromString · ×1
+- CallNamedPipeA · ×1
+- CallNamedPipeW · ×1
+- CallbackMayRunLong · ×1
+- CalloutOnFiberStack · ×1
+- CancelDeviceWakeupRequest · ×1
+- CancelIo · ×1
+- CancelIoEx · ×1
+- CancelSynchronousIo · ×1
+- CancelThreadpoolIo · ×1
+- CancelTimerQueueTimer · ×1
+- CancelWaitableTimer · ×1
+- ChangeTimerQueueTimer · ×1
+- CheckAllowDecryptedRemoteDestinationPolicy · ×1
+- CheckNameLegalDOS8Dot3A · ×1
+- CheckNameLegalDOS8Dot3W · ×1
+- CheckRemoteDebuggerPresent · ×1
+- CheckTokenCapability · ×1
+- CheckTokenMembershipEx · ×1
+- ClearCommBreak · ×1
+- ClearCommError · ×1
+- CloseConsoleHandle · ×1
+- ClosePackageInfo · ×1
+- ClosePrivateNamespace · ×1
+- CloseProfileUserMapping · ×1
+- CloseThreadpool · ×1
+- CloseThreadpoolCleanupGroup · ×1
+- CloseThreadpoolCleanupGroupMembers · ×1
+- CloseThreadpoolIo · ×1
+- CloseThreadpoolTimer · ×1
+- CloseThreadpoolWait · ×1
+- CloseThreadpoolWork · ×1
+- CoCreateFreeThreadedMarshaler · ×1
+- CoCreateGuid · ×1
+- CoCreateInstanceFromApp · ×1
+- CoDisconnectObject · ×1
+- CoFreeUnusedLibraries · ×1
+- CoFreeUnusedLibrariesEx · ×1
+- CoGetApartmentType · ×1
+- CoGetContextToken · ×1
+- CoGetCurrentLogicalThreadId · ×1
+- CoGetInterfaceAndReleaseStream · ×1
+- CoGetMarshalSizeMax · ×1
+- CoGetObjectContext · ×1
+- CoGetStandardMarshal · ×1
+- CoInitializeSecurity · ×1
+- CoMarshalInterThreadInterfaceInStream · ×1
+- CoMarshalInterface · ×1
+- CoRegisterClassObject · ×1
+- CoReleaseMarshalData · ×1
+- CoResumeClassObjects · ×1
+- CoRevokeClassObject · ×1
+- CoSuspendClassObjects · ×1
+- CoSwitchCallContext · ×1
+- CoTaskMemAlloc · ×1
+- CoTaskMemRealloc · ×1
+- CoUninitialize · ×1
+- CoUnmarshalInterface · ×1
+- CommConfigDialogA · ×1
+- CommConfigDialogW · ×1
+- CompareFileTime · ×1
+- CompareObjectHandles · ×1
+- CompareStringA · ×1
+- CompareStringEx · ×1
+- CompareStringOrdinal · ×1
+- CompareStringW · ×1
+- ConnectNamedPipe · ×1
+- ContinueDebugEvent · ×1
+- ConvertCalDateTimeToSystemTime · ×1
+- ConvertDefaultLocale · ×1
+- ConvertFiberToThread · ×1
+- ConvertNLSDayOfWeekToWin32DayOfWeek · ×1
+- ConvertThreadToFiber · ×1
+- ConvertThreadToFiberEx · ×1
+- ConvertToGlobalHandle · ×1
+- CopyContext · ×1
+- CopyFile2 · ×1
+- CopyFileA · ×1
+- CopyFileExA · ×1
+- CopyFileExW · ×1
+- CopyFileTransactedA · ×1
+- CopyFileTransactedW · ×1
+- CopyFileW · ×1
+- CopyLZFile · ×1
+- CreateActCtxA · ×1
+- CreateActCtxW · ×1
+- CreateBoundaryDescriptorA · ×1
+- CreateBoundaryDescriptorW · ×1
+- CreateConsoleScreenBuffer · ×1
+- CreateDirectoryA · ×1
+- CreateDirectoryExA · ×1
+- CreateDirectoryExW · ×1
+- CreateDirectoryTransactedA · ×1
+- CreateDirectoryTransactedW · ×1
+- CreateDirectoryW · ×1
+- CreateEventA · ×1
+- CreateEventExA · ×1
+- CreateEventExW · ×1
+- CreateEventW · ×1
+- CreateFiber · ×1
+- CreateFiberEx · ×1
+- CreateFile2 · ×1
+- CreateFileMappingA · ×1
+- CreateFileMappingFromApp · ×1
+- CreateFileMappingNumaA · ×1
+- CreateFileMappingNumaW · ×1
+- CreateFileMappingW · ×1
+- CreateFileTransactedA · ×1
+- CreateFileTransactedW · ×1
+- CreateHardLinkA · ×1
+- CreateHardLinkTransactedA · ×1
+- CreateHardLinkTransactedW · ×1
+- CreateHardLinkW · ×1
+- CreateILockBytesOnHGlobal · ×1
+- CreateIoCompletionPort · ×1
+- CreateJobObjectA · ×1
+- CreateJobObjectW · ×1
+- CreateJobSet · ×1
+- CreateMailslotA · ×1
+- CreateMailslotW · ×1
+- CreateMemoryResourceNotification · ×1
+- CreateMutexA · ×1
+- CreateMutexExA · ×1
+- CreateMutexExW · ×1
+- CreateMutexW · ×1
+- CreateNamedPipeA · ×1
+- CreateNamedPipeW · ×1
+- CreatePipe · ×1
+- CreatePrivateNamespaceA · ×1
+- CreatePrivateNamespaceW · ×1
+- CreateProcessAsUserA · ×1
+- CreateProcessAsUserW · ×1
+- CreateRemoteThreadEx · ×1
+- CreateSemaphoreA · ×1
+- CreateSemaphoreExA · ×1
+- CreateSemaphoreExW · ×1
+- CreateSemaphoreW · ×1
+- CreateStreamOnHGlobal · ×1
+- CreateSymbolicLinkA · ×1
+- CreateSymbolicLinkTransactedA · ×1
+- CreateSymbolicLinkTransactedW · ×1
+- CreateSymbolicLinkW · ×1
+- CreateTapePartition · ×1
+- CreateThreadpool · ×1
+- CreateThreadpoolCleanupGroup · ×1
+- CreateThreadpoolIo · ×1
+- CreateThreadpoolTimer · ×1
+- CreateThreadpoolWait · ×1
+- CreateThreadpoolWork · ×1
+- CreateTimerQueue · ×1
+- DeleteFiber · ×1
+- DeleteFileA · ×1
+- DeleteFileW · ×1
+- DisableThreadLibraryCalls · ×1
+- DiscardVirtualMemory · ×1
+- EnumCalendarInfoExEx · ×1
+- EnumDateFormatsExEx · ×1
+- EnumSystemCodePagesW · ×1
+- EnumSystemGeoID · ×1
+- EnumSystemLocalesEx · ×1
+- EnumTimeFormatsEx · ×1
+- EnumUILanguagesA · ×1
+- FileTimeToLocalFileTime · ×1
+- FindClose · ×1
+- FindFirstFileA · ×1
+- FindFirstFileExA · ×1
+- FindFirstFileExW · ×1
+- FindFirstFileW · ×1
+- FindNLSStringEx · ×1
+- FindNextFileA · ×1
+- FindNextFileW · ×1
+- FindStringOrdinal · ×1
+- FlsAlloc · ×1
+- FlsFree · ×1
+- FlsGetValue · ×1
+- FlsSetValue · ×1
+- FlushFileBuffers · ×1
+- FlushViewOfFile · ×1
+- FmtIdToPropStgName · ×1
+- FormatMessageA · ×1
+- FormatMessageW · ×1
+- FreeLibrary · ×1
+- FreePropVariantArray · ×1
+- GetCPInfo · ×1
+- GetCPInfoExW · ×1
+- GetCalendarInfoEx · ×1
+- GetCommandLineA · ×1
+- GetCommandLineW · ×1
+- GetConvertStg · ×1
+- GetCurrencyFormatEx · ×1
+- GetCurrentDirectoryW · ×1
+- GetDateFormatEx · ×1
+- GetDiskFreeSpaceA · ×1
+- GetDiskFreeSpaceExA · ×1
+- GetDiskFreeSpaceExW · ×1
+- GetDiskFreeSpaceW · ×1
+- GetDurationFormatEx · ×1
+- GetFileAttributesA · ×1
+- GetFileAttributesExA · ×1
+- GetFileAttributesExW · ×1
+- GetFileAttributesW · ×1
+- GetFileInformationByHandleEx · ×1
+- GetFileSizeEx · ×1
+- GetFileTime · ×1
+- GetFileType · ×1
+- GetFinalPathNameByHandleA · ×1
+- GetFinalPathNameByHandleW · ×1
+- GetFullPathNameW · ×1
+- GetGeoInfoW · ×1
+- GetHGlobalFromILockBytes · ×1
+- GetHGlobalFromStream · ×1
+- GetLocaleInfoEx · ×1
+- GetLongPathNameW · ×1
+- GetModuleFileNameA · ×1
+- GetModuleFileNameW · ×1
+- GetNLSVersionEx · ×1
+- GetNumberFormatEx · ×1
+- GetOverlappedResultEx · ×1
+- GetProcessHeap · ×1
+- GetQueuedCompletionStatus · ×1
+- GetQueuedCompletionStatusEx · ×1
+- GetStringScripts · ×1
+- GetStringTypeExA · ×1
+- GetSystemDefaultLocaleName · ×1
+- GetTempFileNameW · ×1
+- GetTempPathW · ×1
+- GetThreadErrorMode · ×1
+- GetTimeFormatEx · ×1
+- GetUserDefaultLocaleName · ×1
+- GetUserGeoID · ×1
+- GetWriteWatch · ×1
+- HeapCompact · ×1
+- HeapDestroy · ×1
+- HeapFree · ×1
+- HeapReAlloc · ×1
+- HeapSetInformation · ×1
+- HeapSize · ×1
+- IIDFromString · ×1
+- IdnToAscii · ×1
+- IdnToNameprepUnicode · ×1
+- IdnToUnicode · ×1
+- InitializeSListHead · ×1
+- InterlockedFlushSList · ×1
+- InterlockedPopEntrySList · ×1
+- InterlockedPushEntrySList · ×1
+- InterlockedPushListSListEx · ×1
+- IsDebuggerPresent · ×1
+- IsNormalizedString · ×1
+- IsThreadAFiber · ×1
+- IsValidCodePage · ×1
+- IsValidLocaleName · ×1
+- IsValidNLSVersion · ×1
+- LCIDToLocaleName · ×1
+- LCMapStringEx · ×1
+- LoadPackagedLibrary · ×1
+- LocalFileTimeToFileTime · ×1
+- LocaleNameToLCID · ×1
+- LockFileEx · ×1
+- MapViewOfFileFromApp · ×1
+- MoveFileExA · ×1
+- MoveFileExW · ×1
+- MulDiv · ×1
+- NormalizeString · ×1
+- OfferVirtualMemory · ×1
+- OpenFileMappingFromApp · ×1
+- OutputDebugStringA · ×1
+- OutputDebugStringW · ×1
+- PostQueuedCompletionStatus · ×1
+- PropStgNameToFmtId · ×1
+- PropVariantClear · ×1
+- PropVariantCopy · ×1
+- QueryDepthSList · ×1
+- QueryOptionalDelayLoadedAPI · ×1
+- RaiseException · ×1
+- RaiseFailFastException · ×1
+- ReadClassStg · ×1
+- ReadClassStm · ×1
+- ReadFileEx · ×1
+- ReclaimVirtualMemory · ×1
+- RemoveDirectoryA · ×1
+- RemoveDirectoryW · ×1
+- ReplaceFileA · ×1
+- ReplaceFileW · ×1
+- ResetWriteWatch · ×1
+- ResolveDelayLoadedAPI · ×1
+- ResolveDelayLoadsFromDll · ×1
+- ResolveLocaleName · ×1
+- RoGetAgileReference · ×1
+- SetCurrentDirectoryW · ×1
+- SetEndOfFile · ×1
+- SetFileAttributesA · ×1
+- SetFileAttributesW · ×1
+- SetFileInformationByHandle · ×1
+- SetFilePointer · ×1
+- SetFilePointerEx · ×1
+- SetFileTime · ×1
+- SetLastError · ×1
+- SetProcessValidCallTargets · ×1
+- SetThreadErrorMode · ×1
+- SetUnhandledExceptionFilter · ×1
+- StgCreateDocfile · ×1
+- StgCreateDocfileOnILockBytes · ×1
+- StgCreatePropSetStg · ×1
+- StgCreatePropStg · ×1
+- StgCreateStorageEx · ×1
+- StgIsStorageFile · ×1
+- StgIsStorageILockBytes · ×1
+- StgOpenPropStg · ×1
+- StgOpenStorage · ×1
+- StgOpenStorageEx · ×1
+- StgOpenStorageOnILockBytes · ×1
+- StgSetTimes · ×1
+- StringFromCLSID · ×1
+- StringFromGUID2 · ×1
+- StringFromIID · ×1
+- SwitchToFiber · ×1
+- UnlockFileEx · ×1
+- UnmapViewOfFile · ×1
+- UnmapViewOfFileEx · ×1
+- VirtualAllocFromApp · ×1
+- VirtualFree · ×1
+- VirtualProtectFromApp · ×1
+- VirtualQuery · ×1
+- WriteClassStg · ×1
+- WriteClassStm · ×1
+- WriteFileEx · ×1

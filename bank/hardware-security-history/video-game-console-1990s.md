@@ -51,3 +51,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 ## Bit Flip
 - Casio Loopy | Loopy
   note: Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.
+
+## Inbox
+- R-Zone (suggested: race)
+- Terebikko (suggested: heisenbug)
+- Tandy Video Information System | Video Information System (suggested: race)
+- View-Master Interactive Vision (suggested: heisenbug)

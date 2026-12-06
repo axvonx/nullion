@@ -4,8 +4,8 @@
 Usage: [NULLION_AUTHORITY_MODEL=<model id>] python3 -I scripts/bank/discover-authorities.py <id>... | --approved | --drafts [--jobs J] [--recheck]
        --recheck refetches the pages a previous run found (design/authority/discovery/<id>.json) without searching.
 
-Per category, one lean `claude -p` call (Haiku, no settings, a short system prompt, only the WebSearch tool;
-measured 2026-11-29 at ~16k input and ~2k output tokens, 14 s) proposes up to 6 pages. Every page is then fetched
+Per category, one lean `claude -p` call (Opus, no settings, a short system prompt, only the WebSearch tool;
+measured 2026-12-05 at ~28k input and ~0.9k output tokens; Haiku ~17k and ~1.3k) proposes up to 6 pages. Every page is then fetched
 here (generic client name, nothing about the user) and parsed mechanically; page text never goes back to a model.
 For each page:
   - head: how many of the bank's head answers (Off-by-one to Memory leak, plus the obvious-answer list) it names: a
@@ -32,8 +32,9 @@ import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 
-# NULLION_AUTHORITY_MODEL: compare searchers (2026-12-05). Its runs go to their own folder, so the Haiku reports stay.
-MODEL = os.environ.get("NULLION_AUTHORITY_MODEL") or llm.HAIKU_MODEL
+# Opus by default (owner, 2026-12-05): on 10 categories its pages held every real answer Haiku's and Sonnet's did,
+# plus 216 (scripts/research/searcher-compare.py). NULLION_AUTHORITY_MODEL runs another model into its own folder.
+MODEL = os.environ.get("NULLION_AUTHORITY_MODEL") or llm.OPUS_MODEL
 OUT = REPO / "design" / "authority" / "discovery" / (MODEL if os.environ.get("NULLION_AUTHORITY_MODEL") else "")
 RECHECK = "--recheck" in sys.argv  # refetch and remeasure the pages already found; no searching
 UA = "nullion-research/1.0 (trivia answer bank; source discovery)"
