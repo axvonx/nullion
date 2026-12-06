@@ -27,10 +27,10 @@ Stages (see STAGES below for the code):
   merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
   aliases    alias-pass.py --bare-only --with-search: other names players type, for entries the filter gave none, and
              every answer's web-search query in the same calls (bank/search/<id>.json)
-  recall     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players would type with a depth
+  recall     one Haiku call (measure/<id>/memory.json): per sub-kind, answers players would type with a depth
              (off-by-one / npe = obvious, mid, deep) and sources that enumerate the sub-kind. From it, by script:
              the obvious list when there is none (obvious-draft/<id>.json; approval moves it to obvious/), applied by
-             apply-obvious.py (gate: all covered, the Bit Flip not obvious); the head-recall probe (runs/<id>/probe.json;
+             apply-obvious.py (gate: all covered, the Bit Flip not obvious); the head-recall probe (measure/<id>/probe.json;
              an owner-curated scripts/bank/probes/<id>.json replaces it), whose misses are judged (misses.triage) and
              real ones go to the Inbox (gate: the evidence head's playable share >= the bar calibrated for the probe writer, headrecall.py); the source-gap report (design/source-audit/)
   links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
@@ -69,6 +69,7 @@ import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (t
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
 RUNS = HERE / "runs"
+MEASURE = BE.MEASURE  # what a run measured: tracked (runs/ is machine-local)
 MINED = HERE / "mined"
 PLANS = HERE / "plans"
 OBVIOUS = HERE / "obvious"
@@ -175,31 +176,27 @@ def load_module(name: str, path: pathlib.Path):
 
 # ---------------------------------------------------------------- bank file helpers
 
+bank_files = BE.bank_files  # every category file by id: the one lookup (bankedit.py)
+
+
 def bank_path(cid: str) -> pathlib.Path:
-    hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name not in ("reports", "links")]
-    if len(hits) != 1:
-        raise PipelineError(f"{cid}: expected exactly one bank file bank/<domain>/{cid}.md, found {len(hits)}")
-    return hits[0]
+    try:
+        return BE.bank_file(cid)
+    except BE.BankEditError as e:
+        raise PipelineError(str(e)) from e
 
 
 def parse_bank(path: pathlib.Path) -> dict:
-    lines = path.read_text().split("\n")
-    prompt = lines[0].removeprefix("# ").strip()
-    status = re.search(r"status:\s*(\w+)", "\n".join(lines[:4]))
-    accepts = next((l[1:].strip().removeprefix("Accepts:").strip() for l in lines if l.startswith(">")), "")
-    tiers: dict[str, list[dict]] = {}
-    inbox: list[str] = []
-    sec = None
-    for l in lines:
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec == "Inbox":
-            inbox.append(l[2:])
-        elif l.startswith("- ") and sec in TIER_HEADINGS:
-            auto = l.endswith(" (auto)")
-            names = [n.strip() for n in re.sub(r"\s+\(auto\)$", "", l[2:].strip()).split(" | ")]
-            tiers.setdefault(sec, []).append({"name": names[0], "aliases": names[1:], "auto": auto})
-    return {"prompt": prompt, "status": status.group(1) if status else "?", "accepts": accepts, "tiers": tiers, "inbox": inbox}
+    """A category as plain data, read by bankedit.Bank (the one Python parser, held to the game's loader by
+    src/data/bank-parity.test.ts). A file it cannot read raises PipelineError, for the per-category handlers."""
+    try:
+        b = BE.Bank(path)
+    except BE.BankEditError as e:
+        raise PipelineError(str(e)) from e
+    tiers = {s: [{"name": e.name, "aliases": e.names[1:], "auto": e.auto} for e in b.sections[s]]
+             for s in TIER_HEADINGS if b.sections.get(s)}
+    return {"prompt": b.prompt, "status": b.status, "accepts": b.accepts, "tiers": tiers,
+            "inbox": [e.line("Inbox")[2:] for e in b.inbox()]}
 
 
 def answers_total(b: dict) -> int:
@@ -212,6 +209,7 @@ class Run:
     def __init__(self, cid: str):
         self.cid = cid
         self.dir = RUNS / cid
+        self.measure = MEASURE / cid
         self.logs = self.dir / "logs"
         self.mined = MINED / cid
         self.bank = bank_path(cid)
@@ -341,6 +339,7 @@ def check_aliases(d) -> dict:
 
 
 def write_json(path: pathlib.Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)  # measure/<id>/ is not made by Run (runs/<id>/ is)
     path.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
 
 
@@ -1592,7 +1591,7 @@ def source_report(run: Run, b: dict, memory: dict) -> str:
 
 def stage_recall(run: Run) -> None:
     """One Haiku call lists, per sub-kind, the answers players would type with a depth, and sources that enumerate
-    the sub-kind (runs/<id>/memory.json). From it, by script: the obvious list (when there is none), the head-recall
+    the sub-kind (measure/<id>/memory.json). From it, by script: the obvious list (when there is none), the head-recall
     probe (unless an owner probe exists), and the source-gap report."""
     scope = scope_text(run.cid)
     if scope is None:
@@ -1611,7 +1610,7 @@ def stage_recall(run: Run) -> None:
             raise PipelineError(f"{obv.relative_to(REPO)}: {len(ob) if isinstance(ob, list) else '?'} obvious answers; "
                                 f"an existing list needs 1 to {hi} for a category of {n_answers}")
     owner_probe = HERE / "probes" / f"{run.cid}.json"
-    memory_path = run.dir / "memory.json"
+    memory_path = run.measure / "memory.json"
     memory = None
     # The probe writer (owner, 2026-12-02): the stronger model by default, since a probe exists to find gaps; its exact
     # model id is recorded, and the gate's bar is the one calibrated for that id (headrecall.py). A cached memory
@@ -1637,7 +1636,7 @@ def stage_recall(run: Run) -> None:
         run.state["obvious_origin"] = "existing"
     apply_obvious(run, obv)
     b = parse_bank(run.bank)
-    probe_path = run.dir / "probe.json"
+    probe_path = run.measure / "probe.json"
     if owner_probe.exists():
         # An owner-curated probe (the generated one overreached: procedural-noise-function's "PCG hash noise"): it wins,
         # is never regenerated, and an invalid one is an error, not a silent redraft.

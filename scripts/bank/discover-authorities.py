@@ -195,7 +195,7 @@ def main() -> int:
     argv = sys.argv[1:]
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 4
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
-    files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name not in ("reports", "links") and p.name != "index.md"]
+    files = list(pipeline.bank_files().values())
     for flag, st in (("--approved", "approved"), ("--drafts", "draft")):
         if flag in argv:
             ids += [p.stem for p in files if pipeline.parse_bank(p)["status"] == st]

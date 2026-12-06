@@ -77,9 +77,8 @@ def block(cid: str) -> list[str]:
 
 def main(ids: list[str]) -> int:
     if not ids:
-        ids = [p.stem for p in sorted((REPO / "bank").glob("*/*.md"))
-               if p.parent.name not in ("reports", "links", "drafts") and p.name != "index.md"
-               and pipeline.parse_bank(p)["status"] == "draft"
+        ids = [p.stem for p in pipeline.bank_files().values()
+               if pipeline.parse_bank(p)["status"] == "draft"
                and (REPO / "scripts" / "bank" / "mined" / p.stem / "pins.json").exists() and complete(p.stem)]
         ids.sort(key=lambda c: (len(warnings(c)), c))
     out = ["# Picks review: Bit Flip and Works on my machine for draft categories", "",

@@ -11,6 +11,7 @@ import urllib.parse
 import contextlib
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import tempfile
@@ -73,11 +74,11 @@ class Sandbox:
         for d in ("runs", "plans", "mined", "scopes"):
             (self.root / d).mkdir()
         (self.root / "scripts").symlink_to(ROOT / "scripts")  # check_plan loads harvest.py from REPO/scripts
-        self.patches = [mock.patch.object(P, "REPO", self.root), mock.patch.object(P, "RUNS", self.root / "runs"),
+        self.patches = [mock.patch.object(P, "REPO", self.root), mock.patch.object(P, "RUNS", self.root / "runs"), mock.patch.object(P, "MEASURE", self.root / "measure"),
                         mock.patch.object(P, "PLANS", self.root / "plans"), mock.patch.object(P, "MINED", self.root / "mined"),
                         mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root),
                         mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test"),
-                        mock.patch.object(BE, "REPO", self.root), mock.patch.object(BE, "RUNS", self.root / "runs"),
+                        mock.patch.object(BE, "REPO", self.root), mock.patch.object(BE, "RUNS", self.root / "runs"), mock.patch.object(BE, "MEASURE", self.root / "measure"),
                         mock.patch.object(BE, "reindex", lambda: None)]
 
     def __enter__(self):
@@ -275,8 +276,8 @@ class ResourceReview(unittest.TestCase):
             (sb.root / "corp" / "refs" / "l.txt").write_text("a\n")
             (sb.root / "plans" / "thing.json").write_text(json.dumps(
                 {"extract": [{"tree": "refs", "file": "l.txt", "regex": "^(.+)$"}], "covers": {"covered": ["refs/l.txt"]}}))
-            (sb.root / "runs" / "thing").mkdir(parents=True)
-            (sb.root / "runs" / "thing" / "memory.json").write_text(json.dumps({"subkinds": []}))
+            (sb.root / "measure" / "thing").mkdir(parents=True)
+            (sb.root / "measure" / "thing" / "memory.json").write_text(json.dumps({"subkinds": []}))
             r = RS.Resource("thing")
             r.sources()
             self.assertEqual(r.st["sources"]["added"], [])
@@ -706,8 +707,8 @@ class BankEdit(unittest.TestCase):
             arts, tags = pathlib.Path(t) / "not-this-article.json", pathlib.Path(t) / "not-this-tag.json"
             arts.write_text(json.dumps({"other": {"Echo-ish": ["Kept"]}, "thing": {"Echo-ish": ["Echo_(nymph)"], "Swift": ["Swift_(bird)"]}}, indent=1, sort_keys=True) + "\n")
             tags.write_text(json.dumps({"thing": {"Echo-ish": ["echo"], "echo-ish": ["echoes"]}}, indent=1, sort_keys=True) + "\n")
-            run = sb.root / "runs" / "thing"
-            run.mkdir()
+            run = sb.root / "measure" / "thing"  # the tracked measurements (2026-12-06; runs/ is machine-local)
+            run.mkdir(parents=True)
             (run / "recency.json").write_text(json.dumps({"measured": "2026-12-04", "rises": {"Echo-ish": {"how": "burst"}}}))
             (run / "evidence-queries.json").write_text(json.dumps({"Alpha": [["alpha", None]], "Echo-ish": [["echo", None]]}, indent=1))
             (run / "familiarity-jev.json").write_text(json.dumps({"echo-ish": {"score": 1.0}, "Echo-ish": {"score": 5.0}}))
@@ -904,7 +905,7 @@ class ScopeDraftTakesTheProposalVet(unittest.TestCase):
             scopes.mkdir(parents=True)
             (scopes / "unix-daemon.md").write_text((ROOT / "scripts/bank/scopes/unix-daemon.md").read_text())
             (pathlib.Path(d) / "bank").mkdir()
-            with mock.patch.object(BD, "REPO", pathlib.Path(d)):
+            with mock.patch.object(BD, "REPO", pathlib.Path(d)), mock.patch.object(BE, "REPO", pathlib.Path(d)):
                 self.assertEqual(BD.draft_scope("Name a zz", "zz-vet-test"), "anything")
         self.assertEqual(len(asked), 1)
         self.assertIn("VET-BRIEF-MARKER", asked[0])
@@ -1046,7 +1047,9 @@ class DraftLinks(unittest.TestCase):
             (root / "bank" / "os-systems").mkdir(parents=True)
             (root / "bank" / "os-systems" / "x.md").write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n")
             (root / "bank" / "os-systems" / "y.md").write_text("# Name a y\nid: y · domain: os-systems · status: approved\n> Y.\n")
-            with mock.patch.object(DL, "REPO", root), mock.patch.object(DL, "DRAFTS", root / "bank" / "drafts"):
+            # bankedit.bank_files() is the lookup the loaders share: the sandbox's bank, not the real one
+            with mock.patch.object(DL, "REPO", root), mock.patch.object(BE, "REPO", root), \
+                    mock.patch.object(DL, "DRAFTS", root / "bank" / "drafts"):
                 self.assertEqual(DL.rebuild(), 1)
                 self.assertEqual(sorted(str(p.relative_to(root / "bank")) for p in (root / "bank").glob("*/*.md")),
                                  ["os-systems/x.md", "os-systems/y.md"])  # the loaders' glob never sees the link
@@ -1454,7 +1457,7 @@ class NotThisTag(unittest.TestCase):
             self.assertEqual(len(asked), 1)
             self.assertIn("1 | Mozart | - | mozart | stackoverflow 80 | Mozart is an Oz implementation", asked[0])
             self.assertIn("Stack Exchange tag", asked[0])
-            self.assertTrue((pathlib.Path(t) / "runs" / "x" / "tag-judge.json").exists())  # not the articles' cache
+            self.assertTrue((pathlib.Path(t) / "measure" / "x" / "tag-judge.json").exists())  # not the articles' cache
             deny = pathlib.Path(t) / "not-this-tag.json"
             deny.write_text('{"x": {"Mozart": ["mozart"]}}\n')
             with mock.patch.object(LJ.S, "NOT_TAGS", deny):
@@ -1579,7 +1582,7 @@ class Recency(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t, mock.patch.object(S, "REPO", pathlib.Path(t)), \
                 mock.patch.object(S.pipeline, "parse_bank", return_value=bank), mock.patch.object(S.pipeline, "bank_path"), \
                 mock.patch.object(S.F, "jev", return_value={n: {"score": f, "confidence": 0.9} for n, f in fam.items()}):
-            rdir = pathlib.Path(t) / "scripts" / "bank" / "runs" / "x"
+            rdir = pathlib.Path(t) / "scripts" / "bank" / "measure" / "x"
             rdir.mkdir(parents=True)
             (rdir / "recency.json").write_text(json.dumps({"measured": measured, "rises": {
                 "Risen": {"how": "solo", "signals": "hn: 23 -> 93"}, "Known": {"how": "solo", "signals": "hn: 1 -> 99"}}}))
@@ -1618,8 +1621,8 @@ class Recency(unittest.TestCase):
                 mock.patch.object(RC.llm, "call", lambda model, text, validate, log: validate(reply)), \
                 contextlib.redirect_stdout(io.StringIO()) as out:
             if cached is not None:
-                (pathlib.Path(t) / "runs" / "x").mkdir(parents=True)
-                (pathlib.Path(t) / "runs" / "x" / "evidence-queries.json").write_text(json.dumps(cached))
+                (pathlib.Path(t) / "measure" / "x").mkdir(parents=True)
+                (pathlib.Path(t) / "measure" / "x" / "evidence-queries.json").write_text(json.dumps(cached))
             return RC.queries_for("x", {"prompt": "Name a thing", "accepts": ""}, [{"name": n, "aliases": []} for n in answers],
                                   {"all"}), out.getvalue()
 
@@ -1889,10 +1892,10 @@ class Mentions(unittest.TestCase):
         qs = {"Dillo": [("dillo browser", None), ("dillo", None)], "Air": [("air", "r")], "Ghost": [("nobody wrote this", None)]}
         with tempfile.TemporaryDirectory() as t, mock.patch.object(RC, "HERE", pathlib.Path(t)), mock.patch.object(RC, "job_status"), \
                 contextlib.redirect_stdout(io.StringIO()):
-            (pathlib.Path(t) / "runs" / "x").mkdir(parents=True)
+            (pathlib.Path(t) / "measure" / "x").mkdir(parents=True)
             hn.fill({q for lst in qs.values() for q in lst})
             RC.write_mentions("x", qs, hn)
-            d = json.loads((pathlib.Path(t) / "runs" / "x" / "hn-mentions.json").read_text())
+            d = json.loads((pathlib.Path(t) / "measure" / "x" / "hn-mentions.json").read_text())
         self.assertEqual(d["people"], {"Dillo": ["dillo", 2]})  # ann and bob; no context phrase, nobody for Ghost
         self.assertEqual(d["measured"], RC.NOW)
 
@@ -2149,3 +2152,77 @@ class SourceTreesNamed(unittest.TestCase):
             subprocess.run(["git", "init", "-q", str(src / "elsewhere")], check=True)
             subprocess.run(["git", "-C", str(src / "elsewhere"), "remote", "add", "origin", "https://gitlab.com/x/y.git"], check=True)
             self.assertIsNone(sn.tree_from_clone("elsewhere", src))
+
+
+class OneBankReader(unittest.TestCase):
+    """2026-12-06 (R5): every script reads bank files through bankedit.Bank and finds them through
+    bankedit.bank_files(). Before, ~20 scripts globbed bank/*/*.md with their own exclusion lists (some missed
+    drafts/ or sources/) and three parsers re-implemented the grammar, already drifting."""
+
+    TEXT = ("# Name an x\nid: x · domain: os-systems · status: draft\n> Accepts: an x.\n\n"
+            "## Null pointer exception\n- Foo | foo-alias (auto)\n- Bar\n\n## Inbox\n- Baz (suggested: npe)\n")
+
+    def test_bank_files_skips_non_category_folders_and_refuses_a_twice_used_id(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            for sub in ("os-systems", "reports", "links", "search", "sources", "drafts"):
+                (root / "bank" / sub).mkdir(parents=True)
+                (root / "bank" / sub / "x.md").write_text(self.TEXT)
+            (root / "bank" / "index.md").write_text("| id |\n")
+            with mock.patch.object(BE, "REPO", root):
+                self.assertEqual(BE.bank_files(), {"x": root / "bank" / "os-systems" / "x.md"})
+                self.assertEqual(BE.bank_file("x"), root / "bank" / "os-systems" / "x.md")
+                with self.assertRaises(BE.BankEditError):
+                    BE.bank_file("nope")
+                (root / "bank" / "languages-tools").mkdir()
+                (root / "bank" / "languages-tools" / "x.md").write_text(self.TEXT)
+                with self.assertRaises(BE.BankEditError):
+                    BE.bank_files()
+
+    def test_header_fields_and_source_lines(self):
+        b = BE.Bank(pathlib.Path("x.md"), self.TEXT)
+        self.assertEqual((b.prompt, b.id, b.domain, b.status, b.accepts), ("Name an x", "x", "os-systems", "draft", "an x."))
+        self.assertEqual([(s, e.names, e.auto, e.at) for s, e in b.tiered()],
+                         [("Null pointer exception", ["Foo", "foo-alias"], True, 5), ("Null pointer exception", ["Bar"], False, 6)])
+        self.assertEqual([(e.names, e.suggested, e.at) for e in b.inbox()], [(["Baz"], "npe", 9)])
+
+    def test_a_bad_header_fails_loudly_and_parse_bank_says_which_category(self):
+        for bad in (self.TEXT.replace("# Name an x\n", ""), self.TEXT.replace("status: draft", "status draft")):
+            with self.assertRaises(BE.BankEditError):
+                BE.Bank(pathlib.Path("x.md"), bad)
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "x.md"
+            p.write_text(self.TEXT.replace("· status: draft", ""))
+            with self.assertRaisesRegex(P.PipelineError, "x.md"):  # the per-category handlers catch PipelineError
+                P.parse_bank(p)
+
+    def test_parse_bank_is_the_bank_as_plain_data(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "x.md"
+            p.write_text(self.TEXT)
+            self.assertEqual(P.parse_bank(p), {
+                "prompt": "Name an x", "status": "draft", "accepts": "an x.", "inbox": ["Baz (suggested: npe)"],
+                "tiers": {"Null pointer exception": [{"name": "Foo", "aliases": ["foo-alias"], "auto": True},
+                                                     {"name": "Bar", "aliases": [], "auto": False}]}})
+
+    def test_no_script_globs_the_bank_itself(self):
+        offenders = [f.name for f in sorted((ROOT / "scripts" / "bank").glob("*.py")) if f.name != "bankedit.py"
+                     and re.search(r'"bank"\)?\.glob\(f?"\*/', f.read_text())]
+        self.assertEqual(offenders, [], "use bankedit.bank_files() (or pipeline.bank_files)")
+
+
+class MeasurementsHaveTheirOwnFolder(unittest.TestCase):
+    """2026-12-06 (R6): what a run measured lives in the tracked scripts/bank/measure/<id>/; runs/ is machine-local
+    (logs, state, locks). A script that still reads or writes a measurement under runs/ would pay for it again."""
+
+    NAMES = ("memory.json", "probe.json", "recency.json", "hn-mentions.json", "evidence-queries.json", "link-judge",
+             "tag-judge", "phrase-judge", "samename-jev.json", "derived-verdicts.json", "derived-keep.json", "familiarity-")
+
+    def test_no_script_puts_a_measurement_under_runs(self):
+        hits = []
+        for f in sorted([*(ROOT / "scripts").glob("*.py"), *(ROOT / "scripts" / "bank").glob("*.py"),
+                         *(ROOT / "scripts" / "sources").glob("*.py")]):
+            for i, line in enumerate(f.read_text().split("\n"), 1):
+                if ("runs" in line or "run.dir" in line) and any(n in line for n in self.NAMES):
+                    hits.append(f"{f.relative_to(ROOT)}:{i}: {line.strip()[:100]}")
+        self.assertEqual(hits, [])

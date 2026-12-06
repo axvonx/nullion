@@ -19,7 +19,7 @@ Sources (the two general audiences):
   wiki  readers reaching the answer's Wikipedia article in a month: score.py's Evidence now, the 2024-11 clickstream
         then (former titles included, so a renamed article is not a rise).
 
-Queries (scripts/bank/runs/<id>/evidence-queries.json, written once per answer by Sonnet; hand edits are kept): an
+Queries (scripts/bank/measure/<id>/evidence-queries.json, written once per answer by Sonnet; hand edits are kept): an
 exact phrase that is unambiguous alone ("ghostty", "http 402"), or the form people really write plus one context
 word that must appear in the same comment ("foot + terminal"). A number or a one- or two-character name never
 takes a context word. A context query is loose ("bolt + browser" finds bolt.new), so it never confirms a rise alone.
@@ -43,12 +43,12 @@ old thing's name is not caught by any rule here: its query is corrected by hand 
 2025 lab's name; the 1983 company keeps "thinking machines corporation" and "thinking machines + hillis").
 The counts behind every confirmed rise are fetched a second time.
 
-A confirmed rise goes to scripts/bank/runs/<id>/recency.json, where `score.py --recency` lifts the answer's scored
+A confirmed rise goes to scripts/bank/measure/<id>/recency.json, where `score.py --recency` lifts the answer's scored
 tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are listed in the report and change nothing
 (owner, 2026-12-03: people do not forget a thing as fast as they stop posting about it).
 
 Writes design/recency/<id>.md and design/recency/summary.md (every lift the scorer would make, with its signals).
-Also writes scripts/bank/runs/<id>/hn-mentions.json from the local copy: per answer, the different people who wrote
+Also writes scripts/bank/measure/<id>/hn-mentions.json from the local copy: per answer, the different people who wrote
 its bare phrase since T0, which score.py takes as evidence (its MENTIONS). Not with --service.
 Caches: with --service, Hacker News counts in ~/nullion-corpora/derived/hn-counts.json and who wrote them in
 hn-people.json (the local copy needs none); the 2024-11 click totals beside the others.
@@ -185,7 +185,7 @@ def parse_query(name: str, q) -> tuple[str, str | None]:
 
 
 def queries_for(cid: str, b: dict, answers: list[dict], words: set[str]) -> dict[str, list[tuple[str, str | None]]]:
-    path = HERE / "runs" / cid / "evidence-queries.json"
+    path = HERE / "measure" / cid / "evidence-queries.json"
     have: dict = json.loads(path.read_text()) if path.exists() else {}
     todo = [a for a in answers if a["name"] not in have]
     scope_file = HERE / "scopes" / f"{cid}.md"
@@ -636,7 +636,8 @@ def gather(cid: str, b: dict, answers: list[dict], qs: dict[str, list[Query]], e
 
 def write_rises(cid: str, rows: list[dict], tide: dict[str, float], source: str) -> None:
     """What score.py reads. Written for every measured category, risen answers or none."""
-    path = HERE / "runs" / cid / "recency.json"
+    path = HERE / "measure" / cid / "recency.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
         "measured": NOW, "since": T0, "hn": source, "tide": {s: round(v, 3) for s, v in tide.items()},
         "rises": {r["name"]: {"how": r["rise"], "signals": r["signals"]} for r in rows if r["rise"]}},
@@ -652,7 +653,8 @@ def write_mentions(cid: str, qs: dict[str, list[Query]], hn: "LocalHackerNews") 
         if bare and max(bare)[0] > 0:
             n, phrase = max(bare)
             people[name] = [phrase, n]
-    (HERE / "runs" / cid / "hn-mentions.json").write_text(json.dumps(
+    (HERE / "measure" / cid).mkdir(parents=True, exist_ok=True)
+    (HERE / "measure" / cid / "hn-mentions.json").write_text(json.dumps(
         {"measured": NOW, "since": T0, "hn": hn.source, "people": people}, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
 
 

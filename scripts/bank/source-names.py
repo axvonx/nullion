@@ -542,9 +542,7 @@ def write(cid: str, obj: dict) -> None:
 
 def category_ids(p) -> list[str]:
     ids = []
-    for f in sorted((REPO / "bank").glob("*/*.md")):
-        if f.parent.name in ("reports", "links"):
-            continue
+    for f in p.bank_files().values():
         status = p.parse_bank(f)["status"]
         if status not in ("approved", "draft", "retired"):
             raise SourceError(f"{f}: status {status!r}")

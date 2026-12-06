@@ -41,9 +41,7 @@ def ready(cid: str, status: str) -> bool:
 
 def categories() -> list[str]:
     out = []
-    for p in sorted((P.REPO / "bank").glob("*/*.md")):
-        if p.name == "index.md" or p.parent.name in ("reports", "links", "search", "drafts", "sources"):
-            continue
+    for p in P.bank_files().values():
         b = P.parse_bank(p)
         if ready(p.stem, b["status"]) and b["tiers"].get("Bit Flip"):
             out.append(p.stem)

@@ -3,8 +3,8 @@ plan.draft.json
 batch.json
 # Machine-local run output: logs, resume state, locks and before-snapshots. They stay on disk for the scripts that
 # read them (build.py, resource.py, the status line) but are not tracked: tracked, they put thousands of files in
-# every diff. The measurements a run produces (recency, probe, familiarity, link/tag judges, evidence queries,
-# memory) are still tracked; they move to their own folder in a later pass.
+# every diff. The measurements a run produces (recency, probe, familiarity, link/tag/phrase judges, evidence queries,
+# memory) live in the tracked scripts/bank/measure/<id>/ (2026-12-06).
 logs/
 *.log
 state.json

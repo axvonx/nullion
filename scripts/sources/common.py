@@ -26,6 +26,7 @@ import json
 import math
 import pathlib
 import re
+import sys
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 
@@ -337,26 +338,22 @@ def tier_of(score: float, cutoffs: list[float]) -> str:
 
 # ---------------------------------------------------------------- the bank, the probe, the report
 
+def _bankedit():
+    """scripts/bank/bankedit.py: the one bank-file lookup and reader (imported once, shared with every script)."""
+    if str(REPO / "scripts" / "bank") not in sys.path:
+        sys.path.insert(0, str(REPO / "scripts" / "bank"))
+    import bankedit  # pyright: ignore[reportMissingImports]
+    return bankedit
+
+
 def bank_file(cid: str) -> pathlib.Path:
-    hits = [p for p in (REPO / "bank").glob(f"*/{cid}.md") if p.parent.name != "reports"]
-    enforce(len(hits) == 1, f"{cid}: expected one bank file, found {hits}")
-    return hits[0]
+    return _bankedit().bank_file(cid)
 
 
 def bank_answers(cid: str) -> list[dict]:
     """The tier lines (the playable answers; the Inbox is never played): [{name, aliases, tier}]."""
-    out, tier = [], None
-    for line in bank_file(cid).read_text().splitlines():
-        if line.startswith("## "):
-            h = line[3:].strip()
-            if h == "Inbox":
-                break
-            enforce(h in HEADINGS, f"{cid}: unknown heading {h!r}")
-            tier = HEADINGS[h]
-        elif line.startswith("- ") and tier:
-            body = re.sub(r"\s*\((?:auto|suggested: [a-z-]+)\)\s*$", "", line[2:])
-            parts = [p.strip() for p in body.split("|") if p.strip()]
-            out.append({"name": parts[0], "aliases": parts[1:], "tier": tier})
+    BE = _bankedit()
+    out = [{"name": e.name, "aliases": e.names[1:], "tier": HEADINGS[s]} for s, e in BE.Bank(bank_file(cid)).tiered()]
     enforce(bool(out), f"{cid}: no tiered answers")
     return out
 

@@ -59,10 +59,10 @@ def parse_paste(text: str) -> dict[str, dict]:
 
 
 def bank_file(cid: str) -> pathlib.Path:
-    hits = [p for p in (REPO / "bank").glob(f"*/{cid}.md") if p.parent.name != "reports"]
-    if len(hits) != 1:
-        raise SystemExit(f"{cid}: expected one bank file, found {len(hits)}")
-    return hits[0]
+    try:
+        return BE.bank_file(cid)
+    except BE.BankEditError as e:
+        raise SystemExit(str(e)) from e
 
 
 def known_keys(text: str) -> set[str]:

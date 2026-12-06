@@ -112,8 +112,7 @@ def main() -> None:
     dry = "--dry-run" in sys.argv
     any_source, do_demote = "--any-source" in sys.argv, "--demote" in sys.argv
     if args == ["--approved"]:
-        ids = [p.stem for p in sorted((REPO / "bank").glob("*/*.md"))
-               if p.parent.name != "reports" and re.search(r"· status: approved\b", p.read_text())]
+        ids = [cid for cid, p in BE.bank_files().items() if BE.Bank(p).status == "approved"]
     elif args and "--approved" not in args:
         ids = args
     else:

@@ -20,28 +20,21 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 MIN_PRECISION = 0.9
 HEADINGS = {"Off-by-one", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug"}
 
 
 def auto_entries(path: pathlib.Path) -> list[dict]:
-    out, sec = [], None
-    for line in path.read_text().split("\n"):
-        if line.startswith("## "):
-            sec = line[3:].strip()
-        elif line.startswith("- ") and sec in HEADINGS and line.endswith(" (auto)"):
-            names = re.sub(r"\s+\(auto\)$", "", line[2:].strip()).split(" | ")
-            out.append({"name": names[0], "aliases": names[1:], "tier": sec})
-    return out
+    return [{"name": e.name, "aliases": e.names[1:], "tier": s} for s, e in BE.Bank(path).tiered() if s in HEADINGS and e.auto]
 
 
 def main() -> None:
     if len(sys.argv) < 3 or sys.argv[2] not in ("sample", "score"):
         raise SystemExit(__doc__)
     cid, mode = sys.argv[1], sys.argv[2]
-    hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
-    if len(hits) != 1:
-        raise RuntimeError(f"{cid}: expected one bank file, found {len(hits)}")
+    path = BE.bank_file(cid)
     d = REPO / "scripts" / "bank" / "mined" / cid
     d.mkdir(parents=True, exist_ok=True)
     if mode == "sample":
@@ -52,7 +45,7 @@ def main() -> None:
             only = set(json.loads(pathlib.Path(args[i + 1]).read_text()))
             args = args[:i] + args[i + 2:]
         n = int(args[0]) if args else 20
-        pool = [e for e in auto_entries(hits[0]) if only is None or e["name"] in only]
+        pool = [e for e in auto_entries(path) if only is None or e["name"] in only]
         if not pool:
             raise RuntimeError(f"{cid}: no (auto) answers to sample")
         pick = random.Random(cid).sample(pool, min(n, len(pool)))  # seeded by id: re-runs sample the same

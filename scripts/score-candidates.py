@@ -75,10 +75,7 @@ AUTO = re.compile(r"\s+\(auto\)$")
 
 
 def bank_file(tag: str) -> pathlib.Path:
-    hits = [h for h in (REPO / "bank").glob(f"*/{tag}.md") if h.parent.name != "reports"]
-    if len(hits) != 1:
-        raise RuntimeError(f"{tag}: expected exactly one bank/<domain>/{tag}.md, found {len(hits)}")
-    return hits[0]
+    return BE.bank_file(tag)
 
 
 def read_bank(path: pathlib.Path) -> dict:

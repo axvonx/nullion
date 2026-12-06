@@ -25,7 +25,7 @@ index  builds the full-text index (SQLite FTS5) over the posts since SINCE, on t
        Dead and deleted posts are left out (the mirror has no text for them). Title, link, text and author are separate
        columns: a phrase never runs from one into the next.
 compare  asks the index every count recency.py has cached from the search service (hn-counts.json) for a phrase it
-       still asks (runs/<id>/evidence-queries.json), and says how far the two agree. Writes nothing.
+       still asks (measure/<id>/evidence-queries.json), and says how far the two agree. Writes nothing.
 
 Matching (`mentions`): the search service takes a quoted phrase as whole words in order, and a context word as the
 start of some OTHER word of the same post, a plural taken as its singular ("foot" + termin 129, + terminal 105,
@@ -256,7 +256,7 @@ def open_index() -> sqlite3.Connection:
 def compare() -> int:
     db = open_index()
     cache: dict[str, int] = json.loads(HN_CACHE.read_text())
-    asked = {f"{p} + {c}" if c else p for f in (pathlib.Path(__file__).resolve().parent / "runs").glob("*/evidence-queries.json")
+    asked = {f"{p} + {c}" if c else p for f in (pathlib.Path(__file__).resolve().parent / "measure").glob("*/evidence-queries.json")
              for lst in json.loads(f.read_text()).values() for p, c in lst}  # the cache also holds phrases no longer asked
     by_query: dict[str, dict[str, int]] = {}
     for key, n in cache.items():

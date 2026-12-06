@@ -26,7 +26,7 @@ def dump(path: pathlib.Path) -> dict:
 
 
 def main() -> None:
-    files = sorted(p for p in (HERE.parent.parent / "bank").glob("*/*.md") if p.parent.name != "reports")
+    files = list(bankedit.bank_files().values())
     json.dump({str(p.relative_to(HERE.parent.parent)): dump(p) for p in files}, sys.stdout, ensure_ascii=False)
 
 

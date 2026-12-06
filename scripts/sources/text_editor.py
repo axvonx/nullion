@@ -239,7 +239,7 @@ def main() -> None:
     bank = C.bank_answers(CID)
     cutoffs, matched = C.calibrate(entries, bank, TAILS)
     out = C.write_derived(CID, entries)
-    probe = json.loads((C.REPO / "scripts/bank/runs" / CID / "probe.json").read_text())
+    probe = json.loads((C.REPO / "scripts/bank/measure" / CID / "probe.json").read_text())
     import report  # noqa: E402
     report.write(CID, "Name a text editor", entries, cutoffs, matched, rejected, probe, TAILS, info,
                  sources_doc=__doc__,

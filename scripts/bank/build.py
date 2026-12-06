@@ -137,7 +137,7 @@ def draft_scope(prompt: str, cid: str) -> str | None:
     # An existing category is anchored to what it already is: its Accepts line and its confirmed answers. Unanchored,
     # with only the prompt and a sub-kind quota, the compiler draft (2026-11-29) padded the edges with a neighbouring
     # kind (parser generators, "compiler-compilers"), and every later stage obeyed it.
-    bank = next((p for p in (REPO / "bank").glob(f"*/{cid}.md") if p.parent.name != "reports"), None)
+    bank = pipeline.bank_files().get(cid)
     anchor, kinds = "", "5-10 lines"
     if bank:
         b = pipeline.parse_bank(bank)
@@ -322,7 +322,7 @@ def do_new(prompt: str, domain: str, cid: str | None) -> None:
     start_batch("new", [cid])
     path = REPO / "bank" / domain / f"{cid}.md"
     scope = REPO / "scripts" / "bank" / "scopes" / f"{cid}.md"
-    if any((REPO / "bank").glob(f"*/{cid}.md")) and not path.exists():
+    if cid in pipeline.bank_files() and not path.exists():
         raise SystemExit(f"{cid} already exists in another domain")
     accepts = draft_scope(prompt, cid)
     if accepts is not None:
@@ -341,9 +341,7 @@ def do_new(prompt: str, domain: str, cid: str | None) -> None:
 
 def empty_drafts() -> list[str]:
     out = []
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links") or p.name == "index.md":
-            continue
+    for p in pipeline.bank_files().values():
         b = pipeline.parse_bank(p)
         if b["status"] != "draft":
             continue
@@ -450,9 +448,7 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
 def resource_pending() -> list[str]:
     """Approved categories with no finished re-source (runs/<id>/resource.json), smallest first."""
     out = []
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links") or p.name == "index.md":
-            continue
+    for p in pipeline.bank_files().values():
         b = pipeline.parse_bank(p)
         rs = REPO / "scripts" / "bank" / "runs" / p.stem / "resource.json"
         if b["status"] != "approved" or (rs.exists() and json.loads(rs.read_text()).get("finished")):
@@ -519,9 +515,7 @@ def do_resource(ids: list[str], jobs: int, limit: int | None) -> None:
 def do_status() -> None:
     b = builders()
     print(f"{'category':34} {'status':9} {'scope':5} {'builder':7} {'scored':6} {'auto':>5} {'pipeline':10} gates")
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links"):
-            continue
+    for p in pipeline.bank_files().values():
         c = pipeline.parse_bank(p)
         n = sum(len(v) for v in c["tiers"].values())
         if not n and c["status"] == "retired":
@@ -532,7 +526,7 @@ def do_status() -> None:
         gates = state.get("gates", {})
         ver = pipeline.stage_versions(state) if state else "-"
         fails = [k for k, v in gates.items() if v["level"] == "fail"]
-        scored = (REPO / "scripts" / "bank" / "runs" / p.stem / "familiarity-jev.json").exists()
+        scored = (REPO / "scripts" / "bank" / "measure" / p.stem / "familiarity-jev.json").exists()
         print(f"{p.stem:34} {c['status']:9} {'yes' if (REPO / 'scripts/bank/scopes' / f'{p.stem}.md').exists() else '-':5} "
               f"{'yes' if p.stem in b else '-':7} {'yes' if scored else '-':6} {(auto / n if n else 0):5.0%} {ver.replace(' (unversioned)', ''):10} "
               f"{'FAIL: ' + ', '.join(fails) if fails else ''}")

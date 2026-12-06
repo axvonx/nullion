@@ -28,6 +28,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(REPO / "scripts" / "bank"))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 REFS = pathlib.Path("~/nullion-corpora/refs").expanduser()
 CID = "x86-instruction"
@@ -84,17 +85,9 @@ def main() -> int:
     lines = path.read_text().split("\n")
     head_end = next(i for i, l in enumerate(lines) if l.startswith("## "))
     header = lines[:head_end]
-    old: list[dict] = []
-    inbox: list[str] = []
-    sec = None
-    for l in lines[head_end:]:
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec == "Inbox":
-            inbox.append(l)
-        elif l.startswith("- ") and sec in ORDER:
-            names = [n.strip() for n in AUTO.sub("", l[2:]).split(" | ")]
-            old.append({"tier": sec, "auto": bool(AUTO.search(l)), "names": names, "line": l})
+    bank = BE.Bank(path, "\n".join(lines))
+    old = [{"tier": s, "auto": e.auto, "names": e.names, "line": e.line(s)} for s, e in bank.tiered()]
+    inbox = [e.line("Inbox") for e in bank.inbox()]
     pinned = [o for o in old if o["tier"] in ("Bit Flip", "Works on my machine")]
     pinned_keys = {misses.norm(n) for o in pinned for n in o["names"]}
 

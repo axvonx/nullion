@@ -57,24 +57,18 @@ def main() -> None:
     if len(sys.argv) < 4:
         raise SystemExit(__doc__)
     tag, out, prefixes = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3:]
-    hits = [h for h in (REPO / "bank").glob(f"*/{tag}.md") if h.parent.name != "reports"]
-    if len(hits) != 1:
-        raise RuntimeError(f"{tag}: expected one bank file, found {len(hits)}")
-    path = hits[0]
-    lines = path.read_text().split("\n")
+    path = BE.bank_file(tag)
+    text = path.read_text()
+    lines = text.split("\n")
 
     # Loose key of every tiered name/alias -> its line. Inbox lines are not answers yet: a candidate that
     # matches one stays a candidate (the scorer drops the Inbox line once it is scored).
     line_of: dict[str, int] = {}
     line_names: list[str] = []  # tiered names as written (line_of only keeps loose keys)
-    section = None
-    for i, l in enumerate(lines):
-        if l.startswith("## "):
-            section = l[3:].strip()
-        elif l.startswith("- ") and section != "Inbox":
-            for n in AUTO.sub("", l[2:].strip()).split(" | "):
-                line_of[key(n)] = i
-                line_names.append(n)
+    for _, e in BE.Bank(path, text).tiered():
+        for n in e.names:
+            line_of[key(n)] = e.at
+            line_names.append(n)
 
     merged: dict[str, dict] = {}
     alias_adds: dict[int, list[str]] = {}

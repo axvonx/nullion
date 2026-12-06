@@ -5,7 +5,7 @@ Usage: python3 -I scripts/sources/familiarity_routing.py <category id>...
 
 Builds on scripts/sources/familiarity.py's cached Jev scores and Haiku levels (run that first). Adds, per answer, a
 Jev Choice question "how well do you recognise this exact name?" with options high / medium / low (asked in the same
-request shape, 25 answers per request; cached in scripts/bank/runs/<id>/familiarity-jev-recognition.json).
+request shape, 25 answers per request; cached in scripts/bank/measure/<id>/familiarity-jev-recognition.json).
 Compares two confidence signals: (a) Jev's built-in Score confidence (how concentrated its distribution is), split
 into thirds by a fixed threshold, and (b) the explicit recognition choice. For each, reports how rare "low" is, how
 often low lands on answers where Jev and the source score disagree, and the rank correlation with the source score
@@ -71,7 +71,7 @@ def recognition(prompt: str, answers: list[dict], cache: dict) -> dict:
 def run(cid: str) -> None:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     answers = [a for h, lst in b["tiers"].items() if h in F.HEADING_TIER for a in lst]
-    rdir = REPO / "scripts" / "bank" / "runs" / cid
+    rdir = REPO / "scripts" / "bank" / "measure" / cid
     J = json.loads((rdir / "familiarity-jev.json").read_text())
     H = json.loads((rdir / "familiarity-haiku.json").read_text())
     rp = rdir / "familiarity-jev-recognition.json"

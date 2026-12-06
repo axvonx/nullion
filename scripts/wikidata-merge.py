@@ -70,10 +70,7 @@ def main() -> None:
     lowercase_only = "--lowercase-only" in args
     allow_short = "--allow-short" in args
     default_tier = args[args.index("--default-tier") + 1] if "--default-tier" in args else None
-    hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
-    if len(hits) != 1:
-        raise RuntimeError(f"{cid}: expected one bank file, found {len(hits)}")
-    path = hits[0]
+    path = BE.bank_file(cid)
     before = path.read_text()
     lines = before.rstrip("\n").split("\n")
     taken = set()

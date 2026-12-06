@@ -23,7 +23,7 @@ assert abs(sum(s for _, s in SHARES) - 1) < 1e-9
 def run(cid: str) -> None:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     answers = [{**a, "bank": F.HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in F.HEADING_TIER for a in lst]
-    rdir = REPO / "scripts" / "bank" / "runs" / cid
+    rdir = REPO / "scripts" / "bank" / "measure" / cid
     J = json.loads((rdir / "familiarity-jev.json").read_text())
     H = json.loads((rdir / "familiarity-haiku.json").read_text())
     for a in answers:

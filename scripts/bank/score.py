@@ -7,14 +7,14 @@ For each category (every bank file with tiered answers, retired ones skipped), f
 Bit Flip and Works on my machine (the owner hand-picks those):
   1. familiarity: TypeSafe Jev scores it on one 8-level rubric (scripts/sources/familiarity.py; TYPESAFE_API_KEY);
      when Jev's confidence is below ROUTE_BELOW, Claude Haiku's level is used instead. Both cached per category in
-     scripts/bank/runs/<id>/familiarity-{jev,haiku}.json, so a rerun only pays for new answers.
+     scripts/bank/measure/<id>/familiarity-{jev,haiku}.json, so a rerun only pays for new answers.
   2. evidence (local, no LLM): readers reaching its Wikipedia article in a month (clickstream, through the bank's
      answer -> Wikipedia links in bank/links/<id>.json, else an article found in the clickstream itself; a list or
      section shared by several answers counts for none), Stack Exchange question counts on its tag (four sites,
      synonyms followed; one-word dictionary words skipped, any case: their tags mean something else), how many distro
      families package it (Repology), and GitHub stars of its upstream repo (Repology's links; only a repo whose
      description or topics name the prompt's subject; scripts/sources/github_stars.py, cached), and how many
-     different people wrote its name on Hacker News in the last two years (runs/<id>/hn-mentions.json, written by
+     different people wrote its name on Hacker News in the last two years (measure/<id>/hn-mentions.json, written by
      recency.py from the local copy: the answer's bare phrase only, never one that needs a context word, and only
      a phrase link-judge.py --phrases has not found to mean something else; see MENTIONS).
   3. tier (a category where nothing clears the Off-by-one bar gets its top MIN_HEAD there):
@@ -23,7 +23,7 @@ Bit Flip and Works on my machine (the owner hand-picks those):
      Null pointer exception (Jev underrates what is new or outside its training: Ghostty, Zig, Objective-C), strong
      -> Memory leak, some -> Race condition ("deep, but documented"), none -> Heisenbug ("deep and barely documented").
   4. recency (`--recency`; owner, 2026-12-03): a tail answer with a confirmed rise in public attention over the last
-     two years (scripts/bank/runs/<id>/recency.json, measured by scripts/bank/recency.py) goes one tier shallower
+     two years (scripts/bank/measure/<id>/recency.json, measured by scripts/bank/recency.py) goes one tier shallower
      (RECENCY_LIFT), never into Off-by-one and never from the head: "402 Payment Required" after x402. Without the
      flag the risen answers are only listed in the report.
 Writes design/scoring/<id>.md per category and design/scoring/summary.md. `--apply` moves `(auto)` lines to their
@@ -197,10 +197,10 @@ class Evidence:
         self.denied_tags = not_tags()
         self.denied_phrases = not_phrases()
         # A category recency.py never measured from the local copy has no file: no mentions, as it has no rises.
-        runs = REPO / "scripts" / "bank" / "runs"
-        self.mentions = {cid: json.loads(f.read_text())["people"] for cid in ids if (f := runs / cid / "hn-mentions.json").exists()}
+        measured = REPO / "scripts" / "bank" / "measure"
+        self.mentions = {cid: json.loads(f.read_text())["people"] for cid in ids if (f := measured / cid / "hn-mentions.json").exists()}
         self.judged_phrases = {cid: {n: (v["title"], v["verdict"]) for n, v in json.loads(f.read_text()).items()}
-                               for cid in ids if (f := runs / cid / "phrase-judge.json").exists()}
+                               for cid in ids if (f := measured / cid / "phrase-judge.json").exists()}
         for p in (REPO / "bank" / "links").glob("*.json"):
             d = json.loads(p.read_text())
             self.links[p.stem] = self.undenied(d.get("answers", {}), self.denied.get(p.stem, {}))
@@ -381,9 +381,7 @@ def tier_for(fam: float, ev: str) -> str:
 
 def categories() -> list[str]:
     out = []
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        if p.parent.name in ("reports", "links") or p.name == "index.md":
-            continue
+    for p in BE.bank_files().values():
         b = pipeline.parse_bank(p)
         if b["status"] != "retired" and any(h in HEADING_TIER for h in b["tiers"]):
             out.append(p.stem)
@@ -397,7 +395,7 @@ def rises(cid: str, strict: bool, today: datetime.date | None = None) -> dict[st
     """Answer -> what confirmed its rise, from recency.py's last measurement of this category; {} when it was never
     measured. A measurement too old to act on stops a `--recency` run (strict); otherwise it is left out and the
     category's report says so."""
-    path = REPO / "scripts" / "bank" / "runs" / cid / "recency.json"
+    path = REPO / "scripts" / "bank" / "measure" / cid / "recency.json"
     if not path.exists():
         return {}
     d = json.loads(path.read_text())
@@ -417,7 +415,7 @@ def score(cid: str, ev: Evidence | None, recency: bool = False) -> list[dict]:
     answers = [{**a, "bank": HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in HEADING_TIER for a in lst]
     if not answers:
         return []
-    rdir = REPO / "scripts" / "bank" / "runs" / cid
+    rdir = REPO / "scripts" / "bank" / "measure" / cid
     rdir.mkdir(parents=True, exist_ok=True)
     jp, hp = rdir / "familiarity-jev.json", rdir / "familiarity-haiku.json"
     J = F.jev(b["prompt"], answers, json.loads(jp.read_text()) if jp.exists() else {})

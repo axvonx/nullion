@@ -35,23 +35,13 @@ NOTE_SHARE = 0.10  # reported, not flagged: worth a "cross-tags with X" line in 
 
 
 def live_banks() -> dict[str, pathlib.Path]:
-    out = {}
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        head = p.read_text().split("\n", 3)
-        if len(head) > 1 and head[0].startswith("# ") and "domain:" in head[1] and "status: retired" not in head[1]:
-            out[p.stem] = p
-    return out
+    return {cid: p for cid, p in pipeline.bank_files().items() if pipeline.parse_bank(p)["status"] != "retired"}
 
 
 def retired_banks() -> dict[str, pathlib.Path]:
     """Retired categories: never played, but a proposal of the same id is re-proposing something the owner retired
     (2026-12-02: map-projection, retired 2026-11-30, came back in round 3 because live_banks() skips it)."""
-    out = {}
-    for p in sorted((REPO / "bank").glob("*/*.md")):
-        head = p.read_text().split("\n", 3)
-        if len(head) > 1 and head[0].startswith("# ") and "domain:" in head[1] and "status: retired" in head[1]:
-            out[p.stem] = p
-    return out
+    return {cid: p for cid, p in pipeline.bank_files().items() if pipeline.parse_bank(p)["status"] == "retired"}
 
 
 def entries(path: pathlib.Path) -> list[list[str]]:
