@@ -8,15 +8,24 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
+1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
+   item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve
+   as it stands; a swap goes in the item's owner line (`owner: Bit Flip <contender>`). The 8 that need you: 7 whose
+   pick record a plan redraft cleared (the bank's picks stand, no runners-up shown) and computer-pre-1960, whose bank
+   pick differs from the pipeline's. A Sonnet membership check of all 91 Bit Flips: 77 yes, 12 borderline, 2 no;
+   Claude checked the 2 (camping is in ruby-gem's scope as a Bit Flip; IANA lists 33434 for traceroute) and calls the
+   borderlines fair (`design/bitflip/membership-drafts-2026-12-06.json`). Tell Claude when done: it applies swaps and
+   flips the ticked ones to approved. **Not on it:** 15 drafts below the head-recall bar and 10 with plan or
+   obvious-list failures (stopped drafts; Claude's question in the session).
+2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
-   Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Its section D lists round 2's 45,
-   building now (drafts until approved). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
+   Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
+   round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
    from their proposal and are **held (unticked)** until you decide their reword: each has a `vet:` line under its
    risks with the suggested prompt, and a `held` line; re-tick to build (Claude releases it from
    `scripts/bank/held.json`, which `build.py drafts` respects). `system-sound`, `tech-law` and
    `software-company` are the worst. The scope draft takes the vet's rulings either way.
-2. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
+3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
    each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens). The worst are guesses a sensible reading

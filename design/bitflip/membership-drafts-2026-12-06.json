@@ -1,0 +1,639 @@
+{
+ "analog-computer": {
+  "prompt": "Name an analog computer or mechanical calculating device",
+  "pick": "FERMIAC",
+  "member": "yes",
+  "is_a": "mechanical analog computing aid for Monte Carlo neutron-transport simulation",
+  "why": "The FERMIAC is a specific, named, non-electronic hand-operated trolley that tracked neutron paths using drums set from random numbers, so it fits as an analog computing device."
+ },
+ "android-version": {
+  "prompt": "Name an Android version",
+  "pick": "Petit Four",
+  "member": "yes",
+  "is_a": "Android release (internal codename for 1.1)",
+  "why": "Petit Four is the early internal dessert codename for Android 1.1, which the scope spec explicitly lists under internal codenames, and the aliases Android 1.1 and Android Petit Four are valid forms."
+ },
+ "antivirus": {
+  "prompt": "Name an antivirus program",
+  "pick": "Disinfectant",
+  "member": "yes",
+  "is_a": "classic Mac OS antivirus scanner (freeware by John Norstad)",
+  "why": "Disinfectant was a widely used Mac OS Classic virus scanner and remover, and the scope spec explicitly lists it as In."
+ },
+ "apache-project": {
+  "prompt": "Name an Apache Software Foundation project",
+  "pick": "OODT",
+  "member": "yes",
+  "is_a": "Apache top-level project (Object Oriented Data Technology)",
+  "why": "Apache OODT is a data-management framework originally from NASA JPL that is a top-level ASF project, so it is a member."
+ },
+ "app-store": {
+  "prompt": "Name an app store or game store",
+  "pick": "GameLine",
+  "member": "borderline",
+  "is_a": "early online game-download service for the Atari 2600 (1982-84)",
+  "why": "GameLine let users pay to download Atari 2600 games over a phone line, so it is a closed digital game distributor, but it worked as a subscription service with rented game plays rather than a browsable store, so a player could go either way."
+ },
+ "apple-framework": {
+  "prompt": "Name an Apple framework",
+  "pick": "iAd",
+  "member": "yes",
+  "is_a": "deprecated Apple advertising framework",
+  "why": "iAd was a public Apple developer framework for in-app advertising, now deprecated, and the scope spec explicitly lists iAd under accepted deprecated frameworks."
+ },
+ "apple-product": {
+  "prompt": "Name an Apple product that isn't a Mac",
+  "pick": "Polishing Cloth",
+  "member": "borderline",
+  "is_a": "Apple-branded cleaning accessory (hardware)",
+  "why": "Apple sells the Polishing Cloth as a physical accessory, which fits 'Apple-branded accessories' in scope, but it is a cleaning cloth rather than a device or peripheral, so a sensible player might not call it a product line like iPhone or Magic Mouse."
+ },
+ "archive-file-format": {
+  "prompt": "Name an archive file format",
+  "pick": "vimball",
+  "member": "yes",
+  "is_a": "Vim plugin archive file format (.vba)",
+  "why": "A Vimball is a single-file container that bundles multiple files (with paths) for Vim plugin distribution and is extracted by Vim's :UseVimball, so it is a bundling archive format, though obscure and text-based."
+ },
+ "arm-instruction": {
+  "prompt": "Name an ARM instruction",
+  "pick": "BXJ",
+  "member": "yes",
+  "is_a": "AArch32 (A32/T32) branch instruction",
+  "why": "BXJ (Branch and Exchange, Jazelle) has its own page in the A32/T32 instruction set reference, so it is a base mnemonic in the branch and control flow group."
+ },
+ "audio-format": {
+  "prompt": "Name an audio file format or codec",
+  "pick": "QOA",
+  "member": "yes",
+  "is_a": "lossy audio codec and file format",
+  "why": "QOA (Quite OK Audio) is a real, named lossy time-domain audio compression format with its own spec and .qoa file format, so it is an audio codec even though it is obscure."
+ },
+ "aws-service": {
+  "prompt": "Name an AWS service",
+  "pick": "Snowmobile",
+  "member": "yes",
+  "is_a": "AWS hardware-backed data transfer service (shipping-container truck)",
+  "why": "The scope spec explicitly lists Snowmobile as an In example of a hardware-backed offering AWS sells as a named service, retired or not."
+ },
+ "barcode-symbology": {
+  "prompt": "Name a barcode type",
+  "pick": "KarTrak ACI",
+  "member": "yes",
+  "is_a": "historic railcar identification barcode symbology",
+  "why": "KarTrak ACI (Automatic Car Identification) is a named, documented color-bar barcode scheme used on North American railcars from the 1960s-70s, so it counts as a named historical symbology."
+ },
+ "browser-extension": {
+  "prompt": "Name a browser extension",
+  "pick": "Web of Trust",
+  "member": "yes",
+  "is_a": "browser extension (website reputation/safety rating add-on)",
+  "why": "Web of Trust (WOT) was a widely used add-on for Chrome, Firefox and others with millions of users, so it clears the 100,000-user floor even though it was pulled from stores in 2016 after a data-selling scandal and later returned."
+ },
+ "c-stdlib-function": {
+  "prompt": "Name a C standard library function",
+  "pick": "memset_explicit",
+  "member": "yes",
+  "is_a": "C23 standard library function (<string.h>)",
+  "why": "memset_explicit was added in ISO C23 as a memset variant that the compiler may not optimize away, and the scope spec explicitly lists it as a later-revision name that counts."
+ },
+ "calculator": {
+  "prompt": "Name a calculator",
+  "pick": "Elektronika B3-34",
+  "member": "yes",
+  "is_a": "Soviet electronic pocket/desktop calculator model",
+  "why": "The Elektronika B3-34 is a Soviet programmable pocket calculator (a clone-like analogue of the HP-34C-class devices), a named calculator model, so it fits the scope's programmable and pocket electronic sub-kinds."
+ },
+ "cartridge-chip": {
+  "prompt": "Name a cartridge enhancement chip or mapper",
+  "pick": "ST018",
+  "member": "yes",
+  "is_a": "SNES in-cartridge coprocessor (ARM6 DSP, Seta)",
+  "why": "The ST018 is a Seta ARM-based coprocessor inside the Hayazashi Nidan Morita Shogi 2 cartridge, the same kind as ST010 and the other SNES coprocessors in scope, so it is an in-cartridge enhancement chip."
+ },
+ "certificate-authority": {
+  "prompt": "Name a certificate authority",
+  "pick": "TrustCor",
+  "member": "yes",
+  "is_a": "distrusted public TLS certificate authority",
+  "why": "TrustCor had roots in the Mozilla included-roots list before being removed in 2022, and the scope spec explicitly lists it under distrusted or removed CAs."
+ },
+ "cloud-storage": {
+  "prompt": "Name a cloud storage or file sync service",
+  "pick": "Bitcasa",
+  "member": "yes",
+  "is_a": "defunct cloud storage and sync service",
+  "why": "Bitcasa was an account-based cloud drive with a sync client (shut down in 2017), fitting the defunct hosted consumer storage sub-kind."
+ },
+ "common-password": {
+  "prompt": "Name a common password",
+  "pick": "joshua",
+  "member": "yes",
+  "is_a": "common password (a first name, also the WarGames password)",
+  "why": "\"joshua\" is a common first-name password that I recall appearing in SecLists' 10k-most-common list (not checked against the file here), so it matches exactly as written; the alias \"josh\" would need its own list entry."
+ },
+ "computer-pre-1960": {
+  "prompt": "Name a computer built before 1960",
+  "pick": "CIFA-1",
+  "member": "yes",
+  "is_a": "Romanian electronic stored-program computer (1957)",
+  "why": "CIFA-1 was built at the Institute of Atomic Physics in Bucharest and operating by 1957, so it is a real machine that ran before 1960."
+ },
+ "console-accessory": {
+  "prompt": "Name a video game controller or accessory",
+  "pick": "Atari Mindlink",
+  "member": "yes",
+  "is_a": "brain-computer headband controller peripheral (Atari, unreleased prototype)",
+  "why": "The Atari Mindlink was a headband that read facial muscle signals as game input for the Atari 2600, so it is a named input peripheral, though it never reached retail release."
+ },
+ "cpp-stdlib-name": {
+  "prompt": "Name a C++ standard library component",
+  "pick": "valarray",
+  "member": "yes",
+  "is_a": "class template (numeric array container in <valarray>)",
+  "why": "std::valarray is a real class template declared in <valarray> and listed in the cppreference Symbol index."
+ },
+ "cryptographer": {
+  "prompt": "Name a cryptographer",
+  "pick": "Giovan Battista Bellaso",
+  "member": "yes",
+  "is_a": "Renaissance Italian cryptographer",
+  "why": "Bellaso devised the polyalphabetic cipher with keyword (1553) later misattributed to Vigenère, so he is a pre-computer-era cipher designer."
+ },
+ "data-breach": {
+  "prompt": "Name a data breach",
+  "pick": "Vastaamo",
+  "member": "yes",
+  "is_a": "Finnish psychotherapy provider data breach (2020)",
+  "why": "Vastaamo's patient therapy records were stolen and used for extortion, a named breach identified by the victim organization."
+ },
+ "dating-app": {
+  "prompt": "Name a dating app or site",
+  "pick": "Operation Match",
+  "member": "yes",
+  "is_a": "defunct computer-based dating service (1965, Harvard)",
+  "why": "Operation Match was an early computer-matching dating service explicitly listed under In as a defunct or historical service, so it qualifies."
+ },
+ "dos-game": {
+  "prompt": "Name an MS-DOS game",
+  "pick": "Snipes",
+  "member": "yes",
+  "is_a": "MS-DOS multiplayer maze shooter game (1982)",
+  "why": "Snipes is a video game written by SuperSet Software for MS-DOS (originally a network test program for Novell NetWare), so it is a DOS-released game."
+ },
+ "dotnet-class": {
+  "prompt": "Name a .NET class",
+  "pick": "TypedReference",
+  "member": "yes",
+  "is_a": "public BCL struct (System.TypedReference)",
+  "why": "TypedReference is a public ref struct in the System namespace of the base class library, and well-known BCL structs count under the scope spec, though it is obscure and rarely used."
+ },
+ "e-reader": {
+  "prompt": "Name an e-reader",
+  "pick": "Data Discman",
+  "member": "yes",
+  "is_a": "Sony's 1990s portable electronic book player (dedicated e-book reader)",
+  "why": "The Data Discman is a named product line of dedicated e-book readers, a historical LCD device like the Rocket eBook that read books from 8cm CD-ROMs, and the scope does not require e-ink for historical readers."
+ },
+ "early-video-game": {
+  "prompt": "Name a video game made before 1980",
+  "pick": "Maze War",
+  "member": "yes",
+  "is_a": "early networked first-person maze video game (1973-74, NASA Ames/MIT)",
+  "why": "Maze War was first played in 1973-74 on Imlac PDS-1 terminals, before 1980, and the scope spec lists it among the in-scope examples."
+ },
+ "electronic-component": {
+  "prompt": "Name an electronic component",
+  "pick": "krytron",
+  "member": "yes",
+  "is_a": "cold-cathode gas-discharge switching tube",
+  "why": "A krytron is a discrete gas-discharge tube used as a fast high-voltage switch, the same family as the thyratron, so it counts as its own component type."
+ },
+ "email-client": {
+  "prompt": "Name an email client or service",
+  "pick": "PostPet",
+  "member": "yes",
+  "is_a": "Japanese desktop email client with a virtual pet mascot",
+  "why": "PostPet (Sony, 1997) is a mail client program for sending and receiving email, whose pet character delivers the messages, so it is an email client and also operated as a consumer email service."
+ },
+ "email-standard": {
+  "prompt": "Name an email standard or anti-spam scheme",
+  "pick": "Transport Neutral Encapsulation Format",
+  "member": "yes",
+  "is_a": "email attachment encapsulation format (Microsoft Outlook/Exchange)",
+  "why": "TNEF is a named message-format standard used to encapsulate MAPI properties and attachments in email (winmail.dat), so it is a format rather than software, though it is proprietary rather than an IETF standard."
+ },
+ "emoji": {
+  "prompt": "Name an emoji",
+  "pick": "ophiuchus",
+  "member": "yes",
+  "is_a": "zodiac sign emoji (⛎)",
+  "why": "Ophiuchus is the CLDR short name of the Unicode emoji ⛎, a symbol-category zodiac emoji."
+ },
+ "etc-file": {
+  "prompt": "Name a file in /etc",
+  "pick": "phones",
+  "member": "yes",
+  "is_a": "historical top-level /etc file (remote phone-number database)",
+  "why": "/etc/phones is a top-level file in /etc used by tip and cu on BSD and older Unix for remote host phone numbers, matching the 'historical or other-Unix top-level files' rule, though it is obscure and not on most Linux systems."
+ },
+ "file-manager": {
+  "prompt": "Name a file manager",
+  "pick": "File System Visualizer",
+  "member": "borderline",
+  "is_a": "3D file system visualizer/navigator (fsn clone)",
+  "why": "fsv is a 3D directory-browsing tool that is often listed among file managers (it may appear in Wikipedia's comparison), but it mainly visualizes and navigates rather than copying, moving or deleting files, so a player's reading could go either way."
+ },
+ "fractal": {
+  "prompt": "Name a fractal",
+  "pick": "Lichtenberg figure",
+  "member": "yes",
+  "is_a": "random fractal pattern (electrical discharge branching figure)",
+  "why": "The scope spec explicitly lists Lichtenberg figure under random and natural-model fractals, and it is a named branching figure with fractal structure."
+ },
+ "game-company": {
+  "prompt": "Name a video game company",
+  "pick": "Ultimate Play the Game",
+  "member": "yes",
+  "is_a": "defunct British video game developer/publisher (Ultimate Play The Game, later Rare)",
+  "why": "Ultimate Play the Game was a UK ZX Spectrum game developer and publisher (Jetpac, Sabre Wulf) that later became Rare, so it is a defunct video game company."
+ },
+ "go-stdlib-package": {
+  "prompt": "Name a Go standard library package",
+  "pick": "compress/lzw",
+  "member": "yes",
+  "is_a": "Go standard library package (LZW compression)",
+  "why": "compress/lzw is an importable package on pkg.go.dev/std, and the leaf 'lzw' is unique among standard-library packages so it is accepted as an alias."
+ },
+ "graphics-pioneer": {
+  "prompt": "Name a computer graphics pioneer",
+  "pick": "Russell Kirsch",
+  "member": "yes",
+  "is_a": "computer scientist, inventor of the first digital image scanner",
+  "why": "Russell Kirsch built the first drum scanner and produced the first digital image in 1957, a landmark technical contribution to digital imaging and pixel-based graphics, and the surname alone identifies him."
+ },
+ "gui-toolkit": {
+  "prompt": "Name a GUI toolkit",
+  "pick": "Internet Foundation Classes",
+  "member": "yes",
+  "is_a": "Netscape's historical Java GUI class library (1997), a precursor to Swing",
+  "why": "Internet Foundation Classes supplied windows, widgets, event handling and drawing for Java applications, so it is a retro language-bundled GUI toolkit, not to be confused with the BIM 'Industry Foundation Classes'."
+ },
+ "gui-widget": {
+  "prompt": "Name a GUI widget",
+  "pick": "cover flow",
+  "member": "borderline",
+  "is_a": "3D carousel browsing view (Apple's album/file browsing interface)",
+  "why": "Cover Flow is a named, visible browsing control that appears in iTunes and Finder, but it is an Apple-specific branded feature (more like a view mode than a general widget kind), so a sensible player could count it as a carousel widget or reject it as a one-off app feature."
+ },
+ "hacker-group": {
+  "prompt": "Name a hacker group",
+  "pick": "Goatse Security",
+  "member": "yes",
+  "is_a": "grey-hat hacker collective / security research group",
+  "why": "Goatse Security was a named group of hackers best known for the 2010 AT&T iPad email-address disclosure, and it is documented in court records and news as a hacking collective, so it fits the underground crews sub-kind."
+ },
+ "http-header": {
+  "prompt": "Name an HTTP header",
+  "pick": "P3P",
+  "member": "yes",
+  "is_a": "HTTP response header (Platform for Privacy Preferences compact policy)",
+  "why": "P3P is an HTTP response header documented in the IANA Message Headers registry (and historically on MDN), a deprecated W3C privacy-policy header, so it counts as a header field name."
+ },
+ "ibm-computer": {
+  "prompt": "Name an IBM computer",
+  "pick": "IBM M44/44X",
+  "member": "yes",
+  "is_a": "experimental IBM research computer system (modified IBM 7044 with virtual memory)",
+  "why": "The M44/44X was an IBM Research system at Yorktown Heights, a one-off machine built on a modified IBM 7044 to explore virtual memory and virtual machines, so it is a named IBM computer."
+ },
+ "information-unit": {
+  "prompt": "Name a unit of information",
+  "pick": "deciban",
+  "member": "yes",
+  "is_a": "information-theory unit (a tenth of a ban)",
+  "why": "The scope spec lists deciban explicitly under information-theory units (ban, also deciban, dit), so it is a defined unit of information."
+ },
+ "internet-access-technology": {
+  "prompt": "Name an internet access technology",
+  "pick": "CorDECT",
+  "member": "yes",
+  "is_a": "fixed wireless local-loop access technology",
+  "why": "CorDECT is a DECT-based wireless local loop system providing last-mile voice and internet access to homes and businesses, fitting the fixed and local wireless sub-kind."
+ },
+ "internet-acronym": {
+  "prompt": "Name an internet slang acronym",
+  "pick": "YOYOW",
+  "member": "borderline",
+  "is_a": "niche internet/blogging slang initialism (You Only Yield One Wish... actually 'You Own Your Own Words')",
+  "why": "YOYOW ('you own your own words') is an online-coined initialism from early web community/forum culture, but it is obscure and not widely recognised across platforms, so a sensible player might not accept it."
+ },
+ "internet-meme": {
+  "prompt": "Name an internet meme",
+  "pick": "Zalgo text",
+  "member": "borderline",
+  "is_a": "glitch-text effect / Unicode combining-character text style",
+  "why": "Zalgo is a named internet creepypasta meme character and the corrupted text style spread as a meme, but it is also a Unicode text technique, so a sensible player might read it as a technique rather than a meme."
+ },
+ "isp": {
+  "prompt": "Name an internet service provider",
+  "pick": "BowieNet",
+  "member": "yes",
+  "is_a": "defunct dial-up ISP (David Bowie's)",
+  "why": "BowieNet, launched in 1998, sold paying subscribers dial-up internet access (with exclusive content), so it is a historic retail ISP."
+ },
+ "java-exception": {
+  "prompt": "Name a Java exception or error",
+  "pick": "ThreadDeath",
+  "member": "yes",
+  "is_a": "Java Error subclass (java.lang.ThreadDeath, deprecated)",
+  "why": "ThreadDeath is a public java.lang.Error subclass in the JDK API, and the scope spec explicitly lists it as an In case for deprecated or rarely seen classes."
+ },
+ "java-stdlib-class": {
+  "prompt": "Name a Java standard library class",
+  "pick": "StringBufferInputStream",
+  "member": "yes",
+  "is_a": "deprecated public java.io class (InputStream subclass)",
+  "why": "java.io.StringBufferInputStream is a public, deprecated class still listed in the Java SE API docs, and it is not a Throwable, so it qualifies."
+ },
+ "javascript-builtin": {
+  "prompt": "Name a JavaScript built-in",
+  "pick": "blink",
+  "member": "yes",
+  "is_a": "Annex B legacy String prototype method",
+  "why": "String.prototype.blink is defined in ECMA-262 Annex B (HTML comment-style string methods like anchor), and the scope spec explicitly includes deprecated Annex B items."
+ },
+ "job-scheduler": {
+  "prompt": "Name a job scheduler or workload manager",
+  "pick": "JES",
+  "member": "yes",
+  "is_a": "mainframe job entry subsystem (batch job scheduler/manager for MVS/z/OS)",
+  "why": "JES2/JES3 receive, queue, schedule and output batch jobs on IBM mainframes, fitting the 'Mainframe and enterprise batch' sub-kind alongside JCL, though the scope spec does not list it by name."
+ },
+ "keyboard-key": {
+  "prompt": "Name a keyboard key",
+  "pick": "Coffee",
+  "member": "borderline",
+  "is_a": "Linux input keycode name (KEY_COFFEE) for the screen lock/screensaver key",
+  "why": "Linux does name a key code KEY_COFFEE, which is now aliased to KEY_SCREENLOCK, but players know the key as Screen Lock and not 'Coffee', so it is only a constant name and not a recognised key name."
+ },
+ "killed-by-google": {
+  "prompt": "Name a Google product that was shut down",
+  "pick": "GOOG-411",
+  "member": "yes",
+  "is_a": "discontinued Google telephone directory-assistance service",
+  "why": "GOOG-411 was a standalone Google voice-based business search service launched in 2007 and shut down in 2010, listed by Killed by Google and Wikipedia as discontinued."
+ },
+ "mac-bundled-app": {
+  "prompt": "Name a program that came with a Mac",
+  "pick": "Grapher",
+  "member": "yes",
+  "is_a": "Utilities-folder graphing application bundled with macOS",
+  "why": "Grapher is an Apple-made equation-plotting app that shipped in macOS's Utilities folder, and the scope spec explicitly lists it under Utilities-folder apps."
+ },
+ "machine-translation": {
+  "prompt": "Name a machine translation system",
+  "pick": "AN/GSQ-16 Automatic Language Translator",
+  "member": "yes",
+  "is_a": "historical Russian-to-English machine translation system (US Air Force, IBM Mark II-based)",
+  "why": "It is a named, dedicated, automatic natural-language translation system from the 1960s, which fits the scope's historical systems like the Georgetown-IBM experiment."
+ },
+ "malware-type": {
+  "prompt": "Name a type of malware",
+  "pick": "Warhol worm",
+  "member": "borderline",
+  "is_a": "theoretical class of fast-spreading worm",
+  "why": "A Warhol worm is a worm characterised by spreading across nearly all vulnerable hosts within minutes (a self-replicating behaviour-based subtype, like flash worm), so it fits the worm sub-kind, but it is a niche theoretical term rather than a commonly used malware type, and a sensible player might read it as just a worm."
+ },
+ "microsoft-api": {
+  "prompt": "Name a Microsoft API or framework",
+  "pick": "Fahrenheit",
+  "member": "borderline",
+  "is_a": "cancelled graphics API co-developed by Microsoft and SGI",
+  "why": "It was a retired graphics API in the DirectX/Direct3D space, so it fits in kind, but it was a joint Microsoft-SGI project that was cancelled before the low-level part shipped, so whether it counts as a Microsoft API is debatable."
+ },
+ "mobile-network-standard": {
+  "prompt": "Name a mobile network standard",
+  "pick": "IEEE 802.20",
+  "member": "borderline",
+  "is_a": "IEEE mobile broadband wireless access standard (MBWA), a WiMAX-like air interface",
+  "why": "IEEE 802.20 is a wide-area mobile broadband air-interface standard comparable to mobile WiMAX (802.16e, which the scope accepts), but it was never commercially deployed and was suspended in 2012, so a player might not count it as a mobile network standard."
+ },
+ "modern-ai-system": {
+  "prompt": "Name an AI system from 2012 on",
+  "pick": "GPT-4Chan",
+  "member": "yes",
+  "is_a": "fine-tuned language model (GPT-J trained on 4chan /pol/)",
+  "why": "GPT-4chan is a named AI model released in 2022 by Yannic Kilcher and has its own Wikipedia article, fitting the named-model and chatbot sub-kinds despite being a niche, controversial fine-tune."
+ },
+ "music-streaming-service": {
+  "prompt": "Name a music streaming service",
+  "pick": "Murfie",
+  "member": "borderline",
+  "is_a": "CD-ripping cloud music locker and used-CD marketplace with streaming and FLAC downloads",
+  "why": "Murfie streamed and let users download lossless rips of discs they owned or bought, so it is a named online music service with on-demand streaming, but it was not a catalogue-based service like Spotify, so whether it counts depends on the player's reading."
+ },
+ "nodejs-core-module": {
+  "prompt": "Name a Node.js core module",
+  "pick": "test",
+  "member": "yes",
+  "is_a": "node:-only Node.js core module (test runner)",
+  "why": "node:test is a built-in module in the nodejs.org/api index, loadable only with the node: prefix, and the scope spec explicitly lists test as an In node:-only module, with test/reporters being a submodule alias of it."
+ },
+ "npm-command": {
+  "prompt": "Name an npm command",
+  "pick": "unpublish",
+  "member": "yes",
+  "is_a": "npm CLI subcommand (registry and publishing)",
+  "why": "unpublish is a real npm subcommand that removes a published package version from the registry, and the scope spec explicitly lists it as In."
+ },
+ "office-program": {
+  "prompt": "Name a Microsoft Office program",
+  "pick": "SharePoint Workspace",
+  "member": "yes",
+  "is_a": "Office suite collaboration app (Groove, renamed SharePoint Workspace)",
+  "why": "The scope spec lists Groove and SharePoint Workspace as a renamed form of a legacy suite app that shipped in Office Professional Plus/Enterprise editions (2007 and 2010), so it counts as a member."
+ },
+ "online-scam": {
+  "prompt": "Name a type of online scam",
+  "pick": "brushing scam",
+  "member": "yes",
+  "is_a": "online marketplace fraud type",
+  "why": "Brushing is a recognised named scam (sellers send unsolicited cheap items and post fake positive reviews in the recipient's name) discussed in consumer-protection guidance, fitting the marketplace and payment fraud sub-kind."
+ },
+ "pda": {
+  "prompt": "Name a PDA or handheld computer",
+  "pick": "IBM Simon",
+  "member": "yes",
+  "is_a": "1994 PDA-phone hybrid handheld device",
+  "why": "The IBM Simon (1994) was a touchscreen PDA with phone functions, predating the 2007 smartphone era, and the scope explicitly includes pre-2007 PDA-phone hybrids that people call PDAs."
+ },
+ "personal-computer-1970s": {
+  "prompt": "Name a personal computer from the 1970s",
+  "pick": "Micral N",
+  "member": "yes",
+  "is_a": "early microprocessor-based microcomputer (France, 1973)",
+  "why": "The Micral N, released in 1973 by R2E and built on the Intel 8008, was sold as a microcomputer within the 1970-1979 window and is generally counted among the first personal computers, though it was aimed at industrial and scientific control use."
+ },
+ "php-function": {
+  "prompt": "Name a PHP function",
+  "pick": "get_magic_quotes_gpc",
+  "member": "yes",
+  "is_a": "removed PHP core function (config/magic quotes)",
+  "why": "get_magic_quotes_gpc has its own php.net manual page (deprecated in 7.4, removed in 8.0), and removed documented functions count."
+ },
+ "powershell-cmdlet": {
+  "prompt": "Name a PowerShell cmdlet",
+  "pick": "Convert-String",
+  "member": "yes",
+  "is_a": "built-in PowerShell cmdlet (Microsoft.PowerShell.Utility)",
+  "why": "Convert-String is a compiled cmdlet in Microsoft.PowerShell.Utility, shipped with Windows PowerShell 5.1 and PowerShell 7, that performs example-based string conversion (Flash Fill style)."
+ },
+ "pre-iphone-phone": {
+  "prompt": "Name a mobile phone from before the iPhone",
+  "pick": "Sharp J-SH04",
+  "member": "yes",
+  "is_a": "Japanese camera phone (Sharp, J-Phone)",
+  "why": "The J-SH04, released in November 2000 as the first commercial camera phone, is a cellular handset model from well before 29 June 2007 and is listed in the scope spec's examples."
+ },
+ "probability-distribution": {
+  "prompt": "Name a probability distribution",
+  "pick": "Tracy-Widom",
+  "member": "yes",
+  "is_a": "continuous probability distribution (random matrix theory)",
+  "why": "The Tracy–Widom distribution is a named continuous law for the scaled largest eigenvalue of random Hermitian matrices, with its own named variants (β=1,2,4) and implementations in statistics and random matrix libraries, so it is a probability distribution rather than a process, test, or sampler."
+ },
+ "ruby-gem": {
+  "prompt": "Name a Ruby gem",
+  "pick": "camping",
+  "member": "no",
+  "is_a": "Ruby microframework (low-download gem)",
+  "why": "Camping is a real gem but falls outside the top ~600 download cap, and the scope spec explicitly lists it as out unless hand-added as a historical or Bit Flip item."
+ },
+ "screensaver": {
+  "prompt": "Name a screensaver",
+  "pick": "Lament",
+  "member": "yes",
+  "is_a": "XScreenSaver hack (Lament Configuration puzzle box)",
+  "why": "Lament is an individual OpenGL module in the XScreenSaver collection that animates the Hellraiser puzzle box, so it counts as a named collection module."
+ },
+ "self-hosted-app": {
+  "prompt": "Name a self-hosted app",
+  "pick": "CyberChef",
+  "member": "yes",
+  "is_a": "self-hostable web app for data encoding/decoding and analysis (the 'Cyber Swiss Army Knife')",
+  "why": "CyberChef is an end-user web app that can be run on your own server (it has an official Docker image and is listed in awesome-selfhosted), so it counts as a self-hosted app even though it is often used from the public hosted copy."
+ },
+ "semiconductor-company": {
+  "prompt": "Name a semiconductor company still in business",
+  "pick": "XMOS",
+  "member": "yes",
+  "is_a": "fabless semiconductor company",
+  "why": "XMOS is a UK-based fabless chip designer still operating today, making xCORE multicore processors and voice/audio chips under its own name."
+ },
+ "smart-home": {
+  "prompt": "Name a smart home device or platform",
+  "pick": "Revolv",
+  "member": "yes",
+  "is_a": "defunct smart home hub and automation platform",
+  "why": "Revolv was a network-controlled home-automation hub and app (acquired by Nest, shut down in 2016) and is explicitly listed as In under defunct and historical products."
+ },
+ "soviet-computer": {
+  "prompt": "Name a Soviet or Eastern Bloc computer",
+  "pick": "MESM",
+  "member": "yes",
+  "is_a": "early Soviet experimental electronic computer (Kyiv, 1950)",
+  "why": "MESM is the first Soviet stored-program computer, built in the USSR, and the scope spec lists it explicitly under Soviet experimental and unusual designs."
+ },
+ "sql-keyword": {
+  "prompt": "Name a SQL keyword",
+  "pick": "LEAKPROOF",
+  "member": "yes",
+  "is_a": "PostgreSQL non-reserved SQL keyword (function attribute)",
+  "why": "LEAKPROOF is listed in PostgreSQL's keyword documentation as a non-reserved keyword used in CREATE/ALTER FUNCTION, so it qualifies as an engine-defined keyword."
+ },
+ "sysinternals-tool": {
+  "prompt": "Name a Sysinternals tool",
+  "pick": "NotMyFault",
+  "member": "yes",
+  "is_a": "Sysinternals crash-testing utility",
+  "why": "NotMyFault is a tool in the Sysinternals suite (it deliberately crashes or hangs Windows to test drivers and generate crash dumps), and it appears on the Microsoft Learn Sysinternals index."
+ },
+ "tech-business-person": {
+  "prompt": "Name a tech company founder or CEO",
+  "pick": "Ramalinga Raju",
+  "member": "yes",
+  "is_a": "founder of an Indian IT services company (Satyam Computer Services)",
+  "why": "B. Ramalinga Raju founded Satyam Computer Services, a technology company, and led it as chairman, so he qualifies as a non-US tech founder despite the 2009 accounting scandal."
+ },
+ "volunteer-computing": {
+  "prompt": "Name a volunteer computing project",
+  "pick": "MD5CRK",
+  "member": "yes",
+  "is_a": "ended distributed-computing project (MD5 cracking)",
+  "why": "MD5CRK was a 2004 distributed.net-style project where volunteers donated idle CPU time to find an MD5 hash collision, so it is an ended standalone volunteer computing project."
+ },
+ "wearable": {
+  "prompt": "Name a smartwatch or fitness tracker line",
+  "pick": "IBM WatchPad",
+  "member": "yes",
+  "is_a": "historical wrist-worn Linux smartwatch product",
+  "why": "IBM WatchPad was a prototype Linux wrist computer (2000-2001) that is a named line of wrist computers, so it fits the historical wrist-computer sub-kind, though it was only a research prototype with a couple of versions, not a mass-market line."
+ },
+ "web-api": {
+  "prompt": "Name a Web API",
+  "pick": "Battery Status API",
+  "member": "yes",
+  "is_a": "browser device-access Web API (deprecated/experimental)",
+  "why": "MDN documents the Battery Status API under Web APIs, and the scope spec explicitly lists it under device and hardware access and in the In rules, with BatteryManager as its main interface alias."
+ },
+ "webcomic": {
+  "prompt": "Name a webcomic",
+  "pick": "Doctor Fun",
+  "member": "yes",
+  "is_a": "web-first gag webcomic",
+  "why": "Doctor Fun (David Farley, begun 1993) is widely regarded as one of the first webcomics, published online first, and is a comic title in Wikipedia's list of webcomics."
+ },
+ "well-known-ip-address": {
+  "prompt": "Name a well-known IP address",
+  "pick": "3ffe::/16",
+  "member": "borderline",
+  "is_a": "retired IPv6 prefix (former 6bone testing network block)",
+  "why": "It is a real RFC-published block (RFC 2471), but the 6bone use ended in 2006 (RFC 3701) and it is now only 'reserved by IETF', so it is a historical block that few players would recognise."
+ },
+ "well-known-port": {
+  "prompt": "Name a well-known port number",
+  "pick": "33434",
+  "member": "no",
+  "is_a": "UDP destination port range start used by traceroute probes",
+  "why": "33434 is a high registered/dynamic-range port (the start of traceroute's probe range 33434-33534), not a standard service port that few experts would name like 3306 or 5432, and traceroute is a tool rather than a service."
+ },
+ "windows-accessory": {
+  "prompt": "Name a program that came with Windows",
+  "pick": "SULFNBK.EXE",
+  "member": "yes",
+  "is_a": "Windows 98/Me utility (Long File Name Backup restore tool)",
+  "why": "SULFNBK.EXE shipped with Windows 98 and Me as a named command-line utility for restoring long filenames, which the scope's In list covers."
+ },
+ "windows-bug-check": {
+  "prompt": "Name a Windows stop code (BSOD)",
+  "pick": "END_OF_NT_EVALUATION_PERIOD",
+  "member": "yes",
+  "is_a": "Windows bug check (stop code)",
+  "why": "END_OF_NT_EVALUATION_PERIOD is bug check 0x98, documented by Microsoft and listed in bugcodes.h, raised when a trial NT evaluation period expires."
+ },
+ "windows-command": {
+  "prompt": "Name a Windows command",
+  "pick": "pentnt",
+  "member": "yes",
+  "is_a": "legacy Windows NT command-line program",
+  "why": "Pentnt.exe is a command-line tool that detects the Pentium FDIV floating-point flaw, and it is listed in Microsoft's older Windows (NT/2000/XP/2003) command references, so it fits the historical-commands rule."
+ },
+ "wireless-technology": {
+  "prompt": "Name a wireless technology (not cellular)",
+  "pick": "ALOHAnet",
+  "member": "yes",
+  "is_a": "historical wireless packet network protocol/technology",
+  "why": "ALOHAnet was a named UHF radio packet data network (University of Hawaii, 1971) and its ALOHA protocol is a non-cellular wireless data technology, fitting 'named standards, protocols and technology families, current or historical'."
+ }
+}
