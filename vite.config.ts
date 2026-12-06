@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { defineConfig, type Plugin } from 'vitest/config';
+import { configDefaults, defineConfig, type Plugin } from 'vitest/config';
 import { parseWritingFile } from './src/data/writing-format';
 
 const WRITING_DIR = resolve(import.meta.dirname, 'writing');
@@ -136,5 +136,7 @@ export default defineConfig({
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
   define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()) },
   plugins: [manualFiles(), writingFiles(), siteText()],
-  test: { environment: 'node' },
+  // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
+  // pipeline's obvious-list check, which wants exactly one verdict, fails).
+  test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**'] },
 });
