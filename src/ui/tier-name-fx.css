@@ -13,15 +13,24 @@
   outline: 1px dashed rgba(255, 95, 122, 0.8); outline-offset: 1px; background: rgba(255, 95, 122, 0.25);
 }
 .nf-l.is-tipped { rotate: 14deg; translate: 0 2px; transform-origin: 20% 100%; }
+/* Idle: the tipped letter wobbles at the edge now and then; the missing cell blinks. */
+.nf-ob.is-idle .nf-l.is-tipped { animation: nf-tip 3.2s steps(1) infinite; }
+.nf-ob.is-idle::before { animation: nf-cell 1.6s steps(1) infinite; }
+@keyframes nf-tip { 0%, 78% { rotate: 14deg; } 82% { rotate: 22deg; } 88% { rotate: 8deg; } 94% { rotate: 17deg; } }
+@keyframes nf-cell { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0.45; } }
 
-/* Works on my machine: a narrow sheen over solid text (the text stays readable under it). */
+/* Works on my machine: a narrow sheen over solid text (the text stays readable under it). At rest the sheen is off
+   the text (parked mid-word it read as a rendering artifact); idle, it sweeps across now and then under a soft glow. */
 .nf-womm { --nf-sheen: 140%; }
-.nf-womm.is-still { --nf-sheen: 50%; }
 .nf-womm::after {
   content: attr(data-text); position: absolute; inset: 0; pointer-events: none; color: transparent; text-shadow: none;
   background: linear-gradient(105deg, transparent 0 44%, rgba(255, 255, 255, 0.95) 47% 50%, transparent 53% 100%);
   background-size: 250% 100%; background-position: var(--nf-sheen) 0; -webkit-background-clip: text; background-clip: text;
 }
+.nf-womm.is-idle { animation: nf-womm-glow 4.5s steps(6) infinite; }
+.nf-womm.is-idle::after { animation: nf-sheen 4.5s steps(18) infinite; }
+@keyframes nf-sheen { 0%, 62% { background-position: 140% 0; } 100% { background-position: -40% 0; } }
+@keyframes nf-womm-glow { 0%, 55%, 100% { filter: none; } 80% { filter: drop-shadow(0 0 4px rgba(255, 159, 67, 0.55)); } }
 .nf-check {
   position: absolute; width: 2px; height: 2px; color: var(--t-womm); background: currentColor; pointer-events: none;
   box-shadow: 2px 2px 0 currentColor, 4px 0 0 currentColor, 6px -2px 0 currentColor, 8px -4px 0 currentColor, -2px -2px 0 currentColor;
@@ -43,6 +52,11 @@
 /* Race condition: a purple name and a white copy, out of step. */
 .nf-race { --nf-ax: 0px; --nf-ay: 0px; --nf-bx: 0px; --nf-bo: 0.85; translate: var(--nf-ax) var(--nf-ay); }
 .nf-race.is-still { --nf-ax: -2px; --nf-ay: 1px; --nf-bx: 4px; }
+/* Idle: the two copies twitch out of step for a moment, then settle back. */
+.nf-race.is-idle { animation: nf-race-a 2.8s steps(1) infinite; }
+.nf-race.is-idle::after { animation: nf-race-b 2.8s steps(1) infinite; }
+@keyframes nf-race-a { 0%, 80% { translate: -2px 1px; } 84% { translate: 2px -1px; } 88% { translate: -4px 2px; } 92% { translate: 0 0; } }
+@keyframes nf-race-b { 0%, 80% { translate: 4px -2px; opacity: 0.85; } 84% { translate: -3px 1px; opacity: 0.3; } 88% { translate: 6px -2px; opacity: 0.85; } 92% { translate: 2px 0; opacity: 0.5; } }
 .nf-race::after {
   content: attr(data-text); position: absolute; inset: 0; pointer-events: none; color: #fff; mix-blend-mode: screen; text-shadow: none;
   opacity: var(--nf-bo); translate: var(--nf-bx) calc(var(--nf-ay) * -2);
@@ -56,10 +70,17 @@
 .nf-heis.is-still::after { animation: none; translate: 4px 1px; }
 @keyframes nf-ghost-a { 0%, 100% { translate: -4px -1px; } 50% { translate: 6px 2px; opacity: 0.14; } }
 @keyframes nf-ghost-b { 0%, 100% { translate: 4px 1px; } 50% { translate: -6px -2px; opacity: 0.45; } }
+/* Idle: the ghosts keep drifting, slower and closer in. */
+.nf-heis.is-idle::before { animation: nf-ghost-idle-a 5s steps(10) infinite; }
+.nf-heis.is-idle::after { animation: nf-ghost-idle-b 6s steps(10) infinite; }
+@keyframes nf-ghost-idle-a { 0%, 100% { translate: -4px -1px; } 50% { translate: -1px 1px; opacity: 0.2; } }
+@keyframes nf-ghost-idle-b { 0%, 100% { translate: 4px 1px; } 50% { translate: 1px -1px; opacity: 0.4; } }
 
 /* Bit Flip: settled bright, one letter still inverted, a faint comet trail behind it. */
 .nf-bf.is-still { text-shadow: -8px -3px 0 rgba(255, 226, 90, 0.22), -16px -6px 0 rgba(255, 226, 90, 0.1); }
-.nf-l.is-flipped { background: var(--t-bitflip); color: #000; text-shadow: none; padding: 0 1px; }
+.nf-l.is-flipped { background: var(--t-bitflip); color: #000; text-shadow: none; outline: 1px solid var(--t-bitflip); }
+.nf-bf.is-idle .nf-l.is-flipped { animation: nf-bf-glow 1.5s steps(3) infinite; }
+@keyframes nf-bf-glow { 0%, 100% { box-shadow: 0 0 0 rgba(255, 226, 90, 0); } 50% { box-shadow: 0 0 6px rgba(255, 226, 90, 0.7); } }
 
 .nf-chip { position: absolute; pointer-events: none; box-shadow: 0 0 0 1px #000; }
 .nf-chip-t { box-shadow: none; font-family: var(--display); font-size: 11px; text-shadow: 1px 1px 0 #000; }

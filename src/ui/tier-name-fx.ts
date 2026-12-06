@@ -6,18 +6,26 @@ import './tier-name-fx.css';
  * Off-by-one lands one cell too far right, Works on my machine puffs up under a sheen then sags grey, Null pointer
  * dereferences its letters to 0 and SIGSEGV stamps in, Memory leak drips into a spreading puddle, Race condition
  * splits into two copies that jitter out of step, Heisenbug's ghosts drift, and Bit Flip flies in like a comet and
- * inverts. Each effect runs once and settles into a still pose that keeps a trace of it; under reduced motion the
- * still pose is all there is.
+ * inverts. Each effect runs once and settles into a still pose that keeps a trace of it, which then idles with a
+ * light loop of the same bug (a sheen passing, a letter dereferencing to 0 and back, a drip, a twitch; owner,
+ * 2026-12-06: a frozen mid-sweep sheen read as an artifact). Under reduced motion the still pose is all there is,
+ * and it never parks an effect mid-motion.
  *
  * The name's text never changes (screen readers, tests and the reveal layout read it): letters are wrapped in
  * spans with plain spaces between them, extra copies come from `data-text` pseudo-elements, and everything thrown
  * around (chips, drops, SIGSEGV) lives in `layer`, an aria-hidden overlay.
  */
 
+/** The idle loop's clock: `fn` runs every `ms` until the name is cancelled or replayed. */
+interface Idle {
+  every(fn: () => void, ms: number): void;
+}
+
 interface Fx {
   /** How long the run takes before it settles. */
   dur: number;
-  still(name: HTMLElement, layer: HTMLElement): void;
+  /** The settled pose; with `idle` (not under reduced motion) it also starts its light loop. */
+  still(name: HTMLElement, layer: HTMLElement, idle?: Idle): void;
   run(name: HTMLElement, layer: HTMLElement, later: (fn: () => void, ms: number) => void): void;
 }
 
@@ -202,8 +210,19 @@ const FX: Record<TierId, Fx> = {
   },
   npe: {
     dur: 3300,
-    still(name) {
-      for (const s of letters(name)) if (s.textContent?.toUpperCase() === 'O') s.classList.add('is-null');
+    still(name, _layer, idle) {
+      const sp = letters(name);
+      const isO = (s: HTMLSpanElement) => s.textContent?.toUpperCase() === 'O';
+      for (const s of sp) if (isO(s)) s.classList.add('is-null');
+      // Idle: one other letter at a time dereferences to 0 for a beat, then comes back; every third beat rests.
+      const others = sp.filter((s) => !isO(s));
+      let cur: HTMLSpanElement | undefined;
+      let beat = 0;
+      idle?.every(() => {
+        cur?.classList.remove('is-null');
+        cur = beat++ % 3 === 2 ? undefined : others[Math.floor(Math.random() * others.length)];
+        cur?.classList.add('is-null');
+      }, 650);
     },
     run(name, layer, later) {
       const sp = letters(name);
@@ -255,7 +274,7 @@ const FX: Record<TierId, Fx> = {
   },
   leak: {
     dur: 5600,
-    still(name, layer) {
+    still(name, layer, idle) {
       const sp = letters(name);
       requestAnimationFrame(() => {
         [1, 4, 8].forEach((i, k) => {
@@ -264,6 +283,12 @@ const FX: Record<TierId, Fx> = {
           const { neck, d } = drip(layer, s);
           neck.style.height = `${4 + k * 2}px`;
           d.style.top = `${parseFloat(d.style.top) + k * 2}px`;
+          // Idle: each drop swells and stretches toward the puddle, out of step with the others.
+          if (idle) {
+            const o = { duration: 2600, delay: k * 900, iterations: Infinity, easing: 'steps(6)' };
+            d.animate([{ transform: 'none' }, { transform: 'translateY(3px) scaleY(1.2)', offset: 0.6 }, { transform: 'translateY(5px) scaleY(1.3)', offset: 0.8 }, { transform: 'none' }], o);
+            neck.animate([{ transform: 'none' }, { transform: 'scaleY(1.5)', offset: 0.7 }, { transform: 'none' }], o);
+          }
         });
         puddle(layer, name, 0.45);
       });
@@ -330,9 +355,17 @@ const FX: Record<TierId, Fx> = {
   },
   bitflip: {
     dur: 1700,
-    still(name) {
+    still(name, _layer, idle) {
       name.classList.add('nf-bf', 'is-still');
-      letters(name)[0]?.classList.add('is-flipped');
+      const sp = letters(name);
+      let cur = sp[0];
+      cur?.classList.add('is-flipped');
+      // Idle: the flipped bit hops to another letter now and then.
+      idle?.every(() => {
+        cur?.classList.remove('is-flipped');
+        cur = sp[Math.floor(Math.random() * sp.length)];
+        cur?.classList.add('is-flipped');
+      }, 1500);
     },
     run(name, layer, later) {
       name.classList.add('nf-bf');
@@ -365,7 +398,7 @@ const FX: Record<TierId, Fx> = {
   },
 };
 
-const FX_CLASSES = ['nf-ob', 'nf-womm', 'nf-race', 'nf-heis', 'nf-bf', 'is-still'];
+const FX_CLASSES = ['nf-ob', 'nf-womm', 'nf-race', 'nf-heis', 'nf-bf', 'is-still', 'is-idle'];
 
 /** Put `name` back to plain text and empty the layer. Its own animations hold no end state, so they're left to finish. */
 function reset(name: HTMLElement, layer: HTMLElement) {
@@ -376,18 +409,26 @@ function reset(name: HTMLElement, layer: HTMLElement) {
 }
 
 /**
- * Act out `tier` on the reveal's name (whose text is already set), then settle into its still pose.
- * `reduced` skips straight to the still pose. Returns a cancel that puts the name back to plain text.
+ * Act out `tier` on the reveal's name (whose text is already set), then settle into its still pose and idle there.
+ * `reduced` skips straight to the still pose, without the idle loop. Returns a cancel that puts the name back to plain text.
  */
 export function playTierName(name: HTMLElement, layer: HTMLElement, tier: TierId, reduced: boolean): () => void {
   const fx = FX[tier];
   const timers: number[] = [];
+  const intervals: number[] = [];
   const later = (fn: () => void, ms: number) => {
     timers.push(window.setTimeout(fn, ms));
   };
+  const idle: Idle = {
+    every: (fn, ms) => {
+      intervals.push(window.setInterval(fn, ms));
+    },
+  };
+  // The CSS half of the idle loops hangs off .is-idle (tier-name-fx.css).
   const settle = () => {
     reset(name, layer);
-    fx.still(name, layer);
+    fx.still(name, layer, idle);
+    name.classList.add('is-idle');
   };
   reset(name, layer);
   if (reduced) fx.still(name, layer);
@@ -397,6 +438,7 @@ export function playTierName(name: HTMLElement, layer: HTMLElement, tier: TierId
   }
   return () => {
     timers.forEach((t) => clearTimeout(t));
+    intervals.forEach((t) => clearInterval(t));
     reset(name, layer);
   };
 }
