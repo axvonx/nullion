@@ -5,8 +5,17 @@ so everything else points toward it. Read this before adding or changing any sou
 
 ## Tonal map: the game is in C
 
-- **Daily and Endless are in C minor, and going deeper means falling in pitch.** Each layer has a home note,
-  `sound.root` in its module.
+- **The game's sound effects are in C major, home note C5, the same on every layer** (owner, 2026-12-06, picked by
+  ear in the SFX lab over per-layer C minor and E♭ major drafts). These are the player's sounds and the game's
+  answers: countdown, round open, reject, suggest, watchdog, unwind, switches, the title dive and glitches, the tier
+  reactions, dives, landings, the cursor morph, the end of day.
+  - `sfxHz(d)` in `src/audio/tonal.ts` is scale degree `d` from C5 (`N(d)` in `sound.ts`; `N4(d)` an octave down).
+  - Off-by-one slips down C major's own half step (F4 → E4). Race condition's second copy is 51 cents sharp on
+    purpose. Bit Flip and WOMM keep their smooth climb (every step higher than the last, so the steps between its
+    ends are not notes), from C4 to G5; Bit Flip's chord lands on C, WOMM freezes on G.
+  - A voice that is deliberately not a note says why: `unkeyed: 'drum'` (a thud's drop) or `'climb'`.
+- **The layers' beds and the finale's score are in C minor, and going deeper means falling in pitch.** Each layer
+  has a home note, `sound.root` in its module.
   - Daily is a descending C minor arpeggio: Application C4 · Runtime G3 · Libraries Eb3 · OS userspace C3 ·
     Kernel G2 · Drivers Eb2 · Firmware C2 · Ring −1 G1 · Ring −2 (silent) · Ring −3 C1.
   - Endless runs down the C minor scale through its extra layers and holds a C1 pedal from Ring −3 to the Landauer
@@ -19,10 +28,8 @@ so everything else points toward it. Read this before adding or changing any sou
 - **True Endless (the machine's dreams) is in C major,** the key of the finale's pop-out bloom: Slab Spa C4,
   Kthread Kabin G3.
 - Notes and scales live in `src/audio/tonal.ts`. A bed voice is `interval` semitones above its layer's root.
-- **New sounds:** pitch a sound that has a pitch to the current layer's root, or to a note of its key. Unpitched
-  sounds (clicks, noise bursts) are exempt.
-- **Not done yet:** the player-action sounds (typing, submit, reject, suggest) still use their own fixed pitches.
-  Retuning them to the root is the next step.
+- **New sounds:** a new game sound effect takes its notes from `N`/`N4`; a layer's bed voice from its root and key.
+  Unpitched sounds (clicks, noise bursts) are exempt.
 
 ## What makes a sound: three kinds of trigger
 
@@ -55,6 +62,8 @@ so everything else points toward it. Read this before adding or changing any sou
 
 ## Checked in code
 
+- `src/audio/sound-key.test.ts` plays every game sound effect into a recorder and fails if a note starts off C major
+  (beyond a chorus detune of 10 cents, the Race copy aside).
 - `src/audio/tonal.test.ts` checks four things:
   - every root and bed voice is a note of its stack's key;
   - roots never rise going down any stack;

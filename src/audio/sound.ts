@@ -1,7 +1,7 @@
 import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
 import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
-import { hzOf, type NoteName } from './tonal';
+import { hzOf, sfxHz, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
@@ -9,6 +9,11 @@ import type { TitleGlitchKind } from '../ui/title-logo';
 
 /** The sample rate the finale score's bed renders at (see prepareSingularityScore). */
 const SCORE_BED_RATE = 22050;
+
+/** Scale degree `d` of C major from C5, the home note of every game sound effect (docs/sound.md, "Tonal map"). */
+const N = (d: number) => sfxHz(d);
+/** The same an octave down, home C4: the climb, the chords and the title. */
+const N4 = (d: number) => sfxHz(d, -1);
 
 /**
  * Rich, layered procedural Web Audio API sound engine for Nullion.
@@ -70,6 +75,12 @@ export interface VoiceOpts {
   crush?: boolean;
   reverb?: number;
   track?: boolean;
+  /**
+   * Why this voice is not on a note of C major, when it deliberately isn't: a `drum` (a thud's pitch drop) or the
+   * Bit Flip / WOMM `climb` (a smooth sweep between notes). The key test (src/audio/sound-key.test.ts) checks every
+   * other game sound starts on a note.
+   */
+  unkeyed?: 'drum' | 'climb';
 }
 
 export interface FmVoiceOpts {
@@ -77,6 +88,8 @@ export interface FmVoiceOpts {
   toCarrierHz?: number;
   modRatio: number;
   modIndex: number;
+  /** Detune of the carrier in cents (the Race condition's sharp second copy). */
+  detune?: number;
   at: number;
   dur: number;
   gain?: number;
@@ -346,17 +359,22 @@ export class SoundEngine {
   }
 
   /** Event-driven micro-foley triggered by visible on-screen activity (rate-limited so it stays sparse & musical). */
-  playAmbientEvent(layer: LayerId) {
+  /** Returns whether it played (the rate limit and the layer's state decide). */
+  playAmbientEvent(layer: LayerId): boolean {
     const ctx = this.worldEventSlot(layer);
-    if (ctx) this.playAmbienceArtifact(ctx, layer);
+    if (!ctx || !LAYER_ART[layer].sound.artifact) return false;
+    this.playAmbienceArtifact(ctx, layer);
+    return true;
   }
 
   /** The layer's setpiece event sound (`sound.setpiece`), under the same rate limit as the other world sounds. */
-  playSetpieceEvent(layer: LayerId) {
+  playSetpieceEvent(layer: LayerId): boolean {
     const recipe = LAYER_ART[layer].sound.setpiece;
     enforce(recipe, `sound: layer ${layer} has a setpiece event but no sound.setpiece`);
     const ctx = this.worldEventSlot(layer);
-    if (ctx) recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
+    if (!ctx) return false;
+    recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
+    return true;
   }
 
   /** The audio context when a world sound may play now (one every 1.8 s at most), else null. */
@@ -770,6 +788,7 @@ export class SoundEngine {
     car.type = 'sine';
     mod.type = 'sine';
     car.frequency.setValueAtTime(opts.carrierHz, opts.at);
+    if (opts.detune && car.detune) car.detune.setValueAtTime(opts.detune, opts.at);
     if (opts.toCarrierHz !== undefined) {
       car.frequency.exponentialRampToValueAtTime(Math.max(30, opts.toCarrierHz), opts.at + opts.dur);
     }
@@ -919,7 +938,7 @@ export class SoundEngine {
 
   /** Punchy retro sub-thud (sine pitch drop + filtered body click). */
   private thud(ctx: BaseAudioContext, at: number, fromHz = 150, toHz = 44, dur = 0.22, gain = 0.48, track = false) {
-    this.voice(ctx, { freq: fromHz, toFreq: toHz, at, dur, wave: 'sine', gain, attack: 0.004, reverb: 0.3, track });
+    this.voice(ctx, { freq: fromHz, toFreq: toHz, at, dur, wave: 'sine', gain, attack: 0.004, reverb: 0.3, track, unkeyed: 'drum' });
     this.noiseBurst(ctx, { at, dur: 0.035, type: 'lowpass', filterHz: 480, gain: gain * 0.45, track });
   }
 
@@ -933,15 +952,15 @@ export class SoundEngine {
     const pan = (Math.random() - 0.5) * 0.9;
     switch (kind) {
       case 'mirror-flip':
-        this.fmVoice(ctx, { carrierHz: 520, toCarrierHz: 680, modRatio: 2, modIndex: 130, at: t, dur: 0.14, gain: 0.09, pan: -0.65, toPan: 0.65, swell: true });
-        this.fmVoice(ctx, { carrierHz: 680, toCarrierHz: 520, modRatio: 2, modIndex: 130, at: t + 0.04, dur: 0.14, gain: 0.08, pan: 0.65, toPan: -0.65, swell: true });
+        this.fmVoice(ctx, { carrierHz: N(0), toCarrierHz: N(3), modRatio: 2, modIndex: 130, at: t, dur: 0.14, gain: 0.09, pan: -0.65, toPan: 0.65, swell: true });
+        this.fmVoice(ctx, { carrierHz: N(3), toCarrierHz: N(0), modRatio: 2, modIndex: 130, at: t + 0.04, dur: 0.14, gain: 0.08, pan: 0.65, toPan: -0.65, swell: true });
         break;
       case 'bitflip':
-        this.voice(ctx, { freq: 980, toFreq: 1320, at: t, dur: 0.035, wave: 'square', gain: 0.08, pan, crush: true });
+        this.voice(ctx, { freq: N(6), toFreq: N(9), at: t, dur: 0.035, wave: 'square', gain: 0.08, pan, crush: true });
         break;
       case 'mini-ghosts':
       case 'stack-echo':
-        this.fmVoice(ctx, { carrierHz: 720, modRatio: 2.5, modIndex: 140, at: t, dur: 0.09, gain: 0.09, pan, toPan: -pan });
+        this.fmVoice(ctx, { carrierHz: N(3), modRatio: 2.5, modIndex: 140, at: t, dur: 0.09, gain: 0.09, pan, toPan: -pan });
         break;
       case 'heisenbug':
         this.noiseBurst(ctx, { at: t, dur: 0.05, type: 'bandpass', filterHz: 2600, toFilterHz: 900, gain: 0.09, pan, crush: true });
@@ -953,12 +972,12 @@ export class SoundEngine {
       case 'palette-drop':
       case 'null-zero':
       case 'binary-flash':
-        this.voice(ctx, { freq: 520, toFreq: 390, at: t, dur: 0.045, wave: 'pulse12', gain: 0.07, pan, crush: true });
+        this.voice(ctx, { freq: N(0), toFreq: N(-3), at: t, dur: 0.045, wave: 'pulse12', gain: 0.07, pan, crush: true });
         break;
       case 'cursor-blink':
       case 'bit-shift':
       case 'underline-link':
-        this.voice(ctx, { freq: 760, toFreq: 880, at: t, dur: 0.025, wave: 'triangle', gain: 0.06, pan });
+        this.voice(ctx, { freq: N(4), toFreq: N(5), at: t, dur: 0.025, wave: 'triangle', gain: 0.06, pan });
         break;
       default:
         this.noiseBurst(ctx, { at: t, dur: 0.02, type: 'highpass', filterHz: 3200, gain: 0.06, pan });
@@ -983,7 +1002,7 @@ export class SoundEngine {
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
-    const freqs = [440, 587.33, 740, 880];
+    const freqs = [N(0), N(2), N(4), N(7)];
     const freq = freqs[Math.max(0, Math.min(freqs.length - 1, Math.round(stop)))]!;
     this.noiseBurst(ctx, { at: t, dur: 0.011, type: 'bandpass', filterHz: 2800, gain: 0.13, reverb: 0 });
     this.voice(ctx, { freq, toFreq: freq * 1.06, at: t, dur: 0.032, wave: 'pulse25', filterHz: 2600, gain: 0.14, reverb: 0 });
@@ -996,10 +1015,10 @@ export class SoundEngine {
     const t = ctx.currentTime;
     const tm = timbreFor('application');
     this.noiseBurst(ctx, { at: t, dur: 0.3, type: 'bandpass', filterHz: 2000, toFilterHz: 280, q: 1.6, gain: 0.26 });
-    [587.33, 440, 293.66].forEach((f, i) => {
+    [N4(7), N4(4), N4(0)].forEach((f, i) => {
       this.layered(ctx, { freq: f, at: t + i * 0.055, dur: 0.18, tm, gain: 0.34, sub: i === 2, click: true });
     });
-    this.fmVoice(ctx, { carrierHz: 587.33, toCarrierHz: 293.66, modRatio: 2, modIndex: 180, at: t, dur: 0.24, gain: 0.18 });
+    this.fmVoice(ctx, { carrierHz: N4(7), toCarrierHz: N4(0), modRatio: 2, modIndex: 180, at: t, dur: 0.24, gain: 0.18 });
   }
 
   /** Pre-answer 3s → 2s → 1s countdown tick: tactile mechanical key-tick + soft pitched body. */
@@ -1008,7 +1027,7 @@ export class SoundEngine {
     if (!ctx) return;
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
-    const freq = secs === 1 ? 587.33 : secs === 2 ? 493.88 : 440;
+    const freq = N(secs === 1 ? 0 : secs === 2 ? -1 : -3); // G4 · B4 · C5, climbing home
     this.noiseBurst(ctx, { at: t, dur: 0.016, type: 'highpass', filterHz: 2600, gain: 0.16 });
     this.voice(ctx, {
       freq,
@@ -1027,9 +1046,9 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     const d = tm.short ? 0.04 : 0.12;
-    this.layered(ctx, { freq: 523.25, at: t, dur: d, tm, gain: 0.28, click: true });
-    this.layered(ctx, { freq: 783.99, at: t + 0.055, dur: d * 1.6, tm, gain: 0.32, sub: true });
-    this.fmVoice(ctx, { carrierHz: 783.99, modRatio: 3, modIndex: 160, at: t + 0.055, dur: 0.16, gain: 0.16 });
+    this.layered(ctx, { freq: N(0), at: t, dur: d, tm, gain: 0.28, click: true });
+    this.layered(ctx, { freq: N(4), at: t + 0.055, dur: d * 1.6, tm, gain: 0.32, sub: true });
+    this.fmVoice(ctx, { carrierHz: N(4), modRatio: 3, modIndex: 160, at: t + 0.055, dur: 0.16, gain: 0.16 });
   }
 
   /** Watchdog low-time warning tick (5s..1s). */
@@ -1039,7 +1058,7 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     this.noiseBurst(ctx, { at: t, dur: 0.018, type: 'bandpass', filterHz: 2200, gain: 0.22 });
-    this.voice(ctx, { freq: 330, toFreq: 280, at: t, dur: 0.055, wave: 'pulse25', filterHz: tm.filterHz * 0.7, gain: 0.24 });
+    this.voice(ctx, { freq: N(-9), toFreq: N(-10), at: t, dur: 0.055, wave: 'pulse25', filterHz: tm.filterHz * 0.7, gain: 0.24 });
   }
 
   /** Rejected guess: bit-crushed fault buzz + mechanical bonk. */
@@ -1049,7 +1068,7 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     this.thud(ctx, t, 140, 68, 0.12, 0.34);
-    this.voice(ctx, { freq: 175, toFreq: 112, at: t, dur: 0.14, wave: 'sawtooth', filterHz: 1100, toFilterHz: 320, q: 2.5, gain: 0.32 * tm.gainScale, crush: true });
+    this.voice(ctx, { freq: N(-11), toFreq: N(-16), at: t, dur: 0.14, wave: 'sawtooth', filterHz: 1100, toFilterHz: 320, q: 2.5, gain: 0.32 * tm.gainScale, crush: true });
   }
 
   /** Typo suggestion ("Corrected to ..."): crisp polite upward double-chirp. */
@@ -1058,8 +1077,8 @@ export class SoundEngine {
     if (!ctx) return;
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
-    this.layered(ctx, { freq: 493.88, at: t, dur: 0.07, tm, gain: 0.24, click: true });
-    this.layered(ctx, { freq: 659.25, at: t + 0.055, dur: 0.1, tm, gain: 0.28 });
+    this.layered(ctx, { freq: N(-1), at: t, dur: 0.07, tm, gain: 0.24, click: true });
+    this.layered(ctx, { freq: N(2), at: t + 0.055, dur: 0.1, tm, gain: 0.28 });
   }
 
   /** Watchdog timeout bark: heavy bit-crushed two-tone fault alarm + sub-drop. */
@@ -1068,8 +1087,8 @@ export class SoundEngine {
     if (!ctx) return;
     const t = ctx.currentTime;
     this.thud(ctx, t, 180, 60, 0.24, 0.46);
-    this.voice(ctx, { freq: 245, at: t, dur: 0.14, wave: 'sawtooth', filterHz: 1400, toFilterHz: 500, q: 2, gain: 0.36, crush: true });
-    this.voice(ctx, { freq: 155, toFreq: 86, at: t + 0.14, dur: 0.34, wave: 'sawtooth', filterHz: 1100, toFilterHz: 260, q: 2.5, gain: 0.4, crush: true });
+    this.voice(ctx, { freq: N(-8), at: t, dur: 0.14, wave: 'sawtooth', filterHz: 1400, toFilterHz: 500, q: 2, gain: 0.36, crush: true });
+    this.voice(ctx, { freq: N(-12), toFreq: N(-18), at: t + 0.14, dur: 0.34, wave: 'sawtooth', filterHz: 1100, toFilterHz: 260, q: 2.5, gain: 0.4, crush: true });
     this.noiseBurst(ctx, { at: t + 0.14, dur: 0.12, type: 'bandpass', filterHz: 600, gain: 0.26 });
   }
 
@@ -1080,7 +1099,7 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     this.noiseBurst(ctx, { at: t, dur: 0.02, type: 'highpass', filterHz: 3000, gain: 0.26 });
-    this.layered(ctx, { freq: 640, toFreq: 420, at: t, dur: 0.08, tm, gain: 0.28 });
+    this.layered(ctx, { freq: N(2), toFreq: N(-3), at: t, dur: 0.08, tm, gain: 0.28 });
   }
 
   /** End-of-day backtrace reveal: warm resolved FM + chiptune chord. */
@@ -1090,7 +1109,7 @@ export class SoundEngine {
     const t = ctx.currentTime;
     const tm = timbreFor('application');
     this.thud(ctx, t, 130, 65, 0.38, 0.36);
-    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+    [N4(7), N4(9), N4(11), N4(14)].forEach((f, i) => {
       const pan = -0.45 + i * 0.3;
       this.layered(ctx, { freq: f, at: t + i * 0.08, dur: 0.45, tm, gain: 0.28, sub: i === 0, pan });
       this.fmVoice(ctx, { carrierHz: f, modRatio: 2, modIndex: 110, at: t + i * 0.08, dur: 0.42, gain: 0.14, pan });
@@ -1107,7 +1126,7 @@ export class SoundEngine {
     const t = ctx.currentTime;
     const dur = Math.min(1.4, Math.max(0.22, durMs / 1000));
     if (tier === 'womm' || frames <= 1) {
-      this.voice(ctx, { freq: 310, toFreq: 190, at: t, dur: Math.min(0.28, dur), wave: 'triangle', filterHz: 1100, gain: 0.24 });
+      this.voice(ctx, { freq: N(-9), toFreq: N(-12), at: t, dur: Math.min(0.28, dur), wave: 'triangle', filterHz: 1100, gain: 0.24 });
       return;
     }
     const big = frames >= 5;
@@ -1124,8 +1143,8 @@ export class SoundEngine {
     });
     const tm = timbreFor(layer);
     this.voice(ctx, {
-      freq: big ? 320 : 260,
-      toFreq: big ? 72 : 110,
+      freq: big ? N(-9) : N(-10),
+      toFreq: big ? N(-21) : N(-16),
       at: t,
       dur: dur * 0.9,
       wave: tm.wave,
@@ -1142,7 +1161,7 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     this.noiseBurst(ctx, { at: t, dur: 0.03, type: 'highpass', filterHz: 3200, gain: 0.2 });
-    this.fmVoice(ctx, { carrierHz: 660, toCarrierHz: 1040, modRatio: 3.5, modIndex: 220, at: t, dur: 0.14, gain: 0.22 * tm.gainScale });
+    this.fmVoice(ctx, { carrierHz: N(1), toCarrierHz: N(5), modRatio: 3.5, modIndex: 220, at: t, dur: 0.14, gain: 0.22 * tm.gainScale });
   }
 
   // -------------------------------------------------------------------------------------------
@@ -1158,14 +1177,15 @@ export class SoundEngine {
 
     switch (tier) {
       case 'off-by-one': {
-        this.layered(ctx, { freq: 440, at: t, dur: 0.11, tm, gain: 0.34, click: true, pan: -0.25, track: true });
-        this.layered(ctx, { freq: 415.3, at: t + 0.11, dur: 0.18, tm, gain: 0.3, sub: true, pan: 0.25, track: true });
+        // A half step slip down, on C major's own half step: F4 → E4.
+        this.layered(ctx, { freq: N(-4), at: t, dur: 0.11, tm, gain: 0.34, click: true, pan: -0.25, track: true });
+        this.layered(ctx, { freq: N(-5), at: t + 0.11, dur: 0.18, tm, gain: 0.3, sub: true, pan: 0.25, track: true });
         break;
       }
       case 'npe': {
         // Bit-crushed glitch crunch + downward void sweep + heavy sub-thud
         this.noiseBurst(ctx, { at: t, dur: 0.045, type: 'highpass', filterHz: 2800, gain: 0.34, crush: true, track: true });
-        this.voice(ctx, { freq: 680, toFreq: 55, at: t, dur: 0.28, wave: 'pulse25', filterHz: 2600, toFilterHz: 180, q: 3, gain: 0.38, crush: true, track: true });
+        this.voice(ctx, { freq: N(1), toFreq: N(-21), at: t, dur: 0.28, wave: 'pulse25', filterHz: 2600, toFilterHz: 180, q: 3, gain: 0.38, crush: true, track: true });
         this.thud(ctx, t + 0.22, 130, 38, 0.24, 0.54, true);
         this.noiseBurst(ctx, { at: t + 0.22, dur: 0.12, type: 'bandpass', filterHz: 320, gain: 0.28, track: true });
         break;
@@ -1174,11 +1194,12 @@ export class SoundEngine {
         // 4 cascading echoes drifting across the stereo field (-0.7 → +0.7) with volume swells!
         const pans = [-0.7, -0.22, 0.26, 0.72];
         [0, 0.16, 0.34, 0.54].forEach((dt, i) => {
-          const f = 587.33 * Math.pow(0.91, i);
+          // Drips down the scale from D5, each sagging 3% as it falls.
+          const f = N(1 - i);
           const pan = pans[i]!;
           this.layered(ctx, {
             freq: f,
-            toFreq: f * 0.95,
+            toFreq: f * 0.97,
             at: t + dt,
             dur: 0.22,
             tm,
@@ -1206,16 +1227,17 @@ export class SoundEngine {
       }
       case 'race': {
         // Two competing FM + pulse voices hard-panned left (-0.75) and right (+0.75), surging in volume as they pass each other!
-        const motif = [392, 523.25, 659.25, 587.33];
+        // G4 C5 E5 D5, the second copy half a semitone sharp and 42 ms late.
+        const motif = [N(-3), N(0), N(2), N(1)];
         motif.forEach((f, i) => {
           const atA = t + i * 0.095;
           const atB = atA + 0.042;
           const surgeA = i % 2 === 0 ? 0.36 : 0.22;
           const surgeB = i % 2 === 0 ? 0.22 : 0.36;
           this.fmVoice(ctx, { carrierHz: f, modRatio: 2.75, modIndex: 280, at: atA, dur: 0.12, gain: surgeA, pan: -0.75, toPan: 0.25, swell: true, track: true });
-          this.fmVoice(ctx, { carrierHz: f * 1.03, modRatio: 3.1, modIndex: 310, at: atB, dur: 0.12, gain: surgeB, pan: 0.75, toPan: -0.25, swell: true, track: true });
+          this.fmVoice(ctx, { carrierHz: f, detune: 51, modRatio: 3.1, modIndex: 310, at: atB, dur: 0.12, gain: surgeB, pan: 0.75, toPan: -0.25, swell: true, track: true });
           this.voice(ctx, { freq: f, at: atA, dur: 0.1, wave: 'pulse25', filterHz: 3000, gain: surgeA * 0.75, pan: -0.65, track: true });
-          this.voice(ctx, { freq: f * 1.03, at: atB, dur: 0.1, wave: 'pulse12', filterHz: 2600, gain: surgeB * 0.75, pan: 0.65, track: true });
+          this.voice(ctx, { freq: f, detune: 51, at: atB, dur: 0.1, wave: 'pulse12', filterHz: 2600, gain: surgeB * 0.75, pan: 0.65, track: true });
         });
         this.thud(ctx, t, 150, 70, 0.18, 0.36, true);
         break;
@@ -1223,10 +1245,10 @@ export class SoundEngine {
       case 'heisenbug': {
         // Glassy FM shimmer cloud sweeping across the stereo field (-0.75 → +0.75) with matching volume swell peaking at TEASE_AT!
         const swellAt = t + TEASE_AT / 1000;
-        this.fmVoice(ctx, { carrierHz: 440, toCarrierHz: 659.25, modRatio: 2.41, modIndex: 260, at: t, dur: 0.62, gain: 0.3, swell: true, pan: -0.75, toPan: 0.75, track: true });
-        this.fmVoice(ctx, { carrierHz: 659.25, toCarrierHz: 987.77, modRatio: 1.41, modIndex: 220, at: t + 0.08, dur: 0.64, gain: 0.24, swell: true, pan: 0.75, toPan: -0.75, track: true });
+        this.fmVoice(ctx, { carrierHz: N(-2), toCarrierHz: N(2), modRatio: 2.41, modIndex: 260, at: t, dur: 0.62, gain: 0.3, swell: true, pan: -0.75, toPan: 0.75, track: true });
+        this.fmVoice(ctx, { carrierHz: N(2), toCarrierHz: N(6), modRatio: 1.41, modIndex: 220, at: t + 0.08, dur: 0.64, gain: 0.24, swell: true, pan: 0.75, toPan: -0.75, track: true });
         this.noiseBurst(ctx, { at: swellAt, dur: 0.5, type: 'bandpass', filterHz: 2800, toFilterHz: 700, q: 3.5, gain: 0.26, attack: 0.12, pan: -0.6, toPan: 0.6, track: true });
-        [783.99, 987.77, 1174.66].forEach((f, i) => {
+        [N(4), N(6), N(8)].forEach((f, i) => {
           this.fmVoice(ctx, {
             carrierHz: f,
             toCarrierHz: f * 0.94,
@@ -1249,7 +1271,7 @@ export class SoundEngine {
         const inv = t + CASCADE.invert[0] / 1000;
         this.thud(ctx, inv, 165, 40, 0.44, 0.6, true);
         this.noiseBurst(ctx, { at: inv, dur: 0.24, type: 'highpass', filterHz: 2400, gain: 0.3, crush: true, track: true });
-        const chord = [261.63, 523.25, 659.25, 783.99, 1046.5];
+        const chord = [N4(0), N4(7), N4(9), N4(11), N4(14)];
         chord.forEach((f, i) => {
           const pan = -0.6 + i * 0.3;
           this.voice(ctx, {
@@ -1267,7 +1289,7 @@ export class SoundEngine {
           });
         });
         // Crystalline FM bell overtone crowning the Bit Flip inversion!
-        this.fmVoice(ctx, { carrierHz: 1046.5, modRatio: 3, modIndex: 320, at: inv + 0.02, dur: 0.85, gain: 0.24, track: true });
+        this.fmVoice(ctx, { carrierHz: N4(14), modRatio: 3, modIndex: 320, at: inv + 0.02, dur: 0.85, gain: 0.24, track: true });
         break;
       }
       case 'womm': {
@@ -1277,10 +1299,10 @@ export class SoundEngine {
         const grayAt = t + WOMM.gray / 1000;
         const hgAt = t + WOMM.hourglass / 1000;
         this.thud(ctx, grayAt, 115, 48, 0.26, 0.5, true);
-        this.voice(ctx, { freq: 148, toFreq: 112, at: grayAt, dur: 0.24, wave: 'triangle', filterHz: 420, gain: 0.34, reverb: 0, track: true });
+        this.voice(ctx, { freq: N4(-6), toFreq: N4(-10), at: grayAt, dur: 0.24, wave: 'triangle', filterHz: 420, gain: 0.34, reverb: 0, track: true });
         this.noiseBurst(ctx, { at: hgAt, dur: 0.022, type: 'bandpass', filterHz: 2000, gain: 0.26, reverb: 0, track: true });
-        this.voice(ctx, { freq: 360, at: hgAt, dur: 0.045, wave: 'square', filterHz: 1200, gain: 0.22, reverb: 0, track: true });
-        this.voice(ctx, { freq: 290, at: hgAt + 0.06, dur: 0.05, wave: 'square', filterHz: 1000, gain: 0.18, reverb: 0, track: true });
+        this.voice(ctx, { freq: N4(4), at: hgAt, dur: 0.045, wave: 'square', filterHz: 1200, gain: 0.22, reverb: 0, track: true });
+        this.voice(ctx, { freq: N4(2), at: hgAt + 0.06, dur: 0.05, wave: 'square', filterHz: 1000, gain: 0.18, reverb: 0, track: true });
         break;
       }
     }
@@ -1288,15 +1310,17 @@ export class SoundEngine {
 
   private playBitflipBuildup(ctx: BaseAudioContext, t: number) {
     this.noiseBurst(ctx, { at: t, dur: 0.025, type: 'highpass', filterHz: 2800, gain: 0.24, track: true });
-    this.voice(ctx, { freq: 110, toFreq: 102, at: t, dur: 0.4, wave: 'pulse25', filterHz: 750, q: 2, gain: 0.32, crush: true, track: true });
-    this.voice(ctx, { freq: 55, at: t, dur: 0.42, wave: 'triangle', gain: 0.34, track: true });
+    this.voice(ctx, { freq: N4(-7), toFreq: N4(-7) * 0.93, at: t, dur: 0.4, wave: 'pulse25', filterHz: 750, q: 2, gain: 0.32, crush: true, track: true });
+    this.voice(ctx, { freq: N4(-14), at: t, dur: 0.42, wave: 'triangle', gain: 0.34, track: true });
 
     this.thud(ctx, t + 0.3, 150, 52, 0.22, 0.44, true);
     this.noiseBurst(ctx, { at: t + 0.3, dur: 0.18, type: 'bandpass', filterHz: 680, toFilterHz: 180, q: 2, gain: 0.34, crush: true, track: true });
 
-    this.fmVoice(ctx, { carrierHz: 523.25, toCarrierHz: 698.46, modRatio: 2.5, modIndex: 200, at: t + 0.55, dur: 0.18, gain: 0.26, track: true });
+    this.fmVoice(ctx, { carrierHz: N4(0), toCarrierHz: N4(3), modRatio: 2.5, modIndex: 200, at: t + 0.55, dur: 0.18, gain: 0.26, track: true });
 
-    // Shared 18-step crescendo climbing right up to 2170ms (30ms shy of the high note / freeze fork).
+    // Shared 18-step crescendo climbing right up to 2170ms (30ms shy of the high note / freeze fork): a smooth
+    // exponential sweep from C4 to G5, every step higher than the last (owner kept this shape, 2026-12-06), so the
+    // steps between its ends are deliberately not notes. Bit Flip's chord lands as the arrival; WOMM freezes on G.
     const endMs = WOMM.freeze - 30;
     const span = (endMs - 700) / 1000;
     this.noiseBurst(ctx, {
@@ -1311,11 +1335,13 @@ export class SoundEngine {
       crush: true,
       track: true,
     });
+    const from = N4(0);
+    const to = N4(11);
     const steps = 18;
     for (let i = 0; i < steps; i++) {
       const p = i / Math.max(1, steps - 1);
       const at = t + 0.7 + p * span;
-      const freq = 261.63 * Math.pow(2.8, p);
+      const freq = from * Math.pow(to / from, p);
       const dur = Math.min(0.11, endMs / 1000 - (at - t));
       if (dur <= 0.015) break;
       const pan = (i % 2 === 0 ? -1 : 1) * (0.2 + p * 0.5);
@@ -1330,6 +1356,7 @@ export class SoundEngine {
         pan,
         crush: p > 0.5,
         track: true,
+        unkeyed: 'climb',
       });
       if (p > 0.45) {
         this.voice(ctx, {
@@ -1343,6 +1370,7 @@ export class SoundEngine {
           pan: -pan,
           crush: true,
           track: true,
+          unkeyed: 'climb',
         });
       }
     }
@@ -1355,14 +1383,14 @@ export class SoundEngine {
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
     if (tier === 'womm' || frames <= 1) {
-      this.layered(ctx, { freq: 300, toFreq: 215, at: t, dur: 0.1, tm, gain: 0.26, click: true });
+      this.layered(ctx, { freq: N(-9), toFreq: N(-11), at: t, dur: 0.1, tm, gain: 0.26, click: true });
     } else if (frames >= 5) {
       this.thud(ctx, t, frames >= 10 ? 180 : 150, 40, frames >= 10 ? 0.34 : 0.24, frames >= 10 ? 0.6 : 0.48);
-      this.layered(ctx, { freq: frames >= 10 ? 783.99 : 587.33, at: t + 0.015, dur: 0.24, tm, gain: 0.34, sub: true });
-      this.fmVoice(ctx, { carrierHz: frames >= 10 ? 783.99 : 587.33, modRatio: 2, modIndex: 180, at: t + 0.015, dur: 0.26, gain: 0.2 });
+      this.layered(ctx, { freq: frames >= 10 ? N(4) : N(1), at: t + 0.015, dur: 0.24, tm, gain: 0.34, sub: true });
+      this.fmVoice(ctx, { carrierHz: frames >= 10 ? N(4) : N(1), modRatio: 2, modIndex: 180, at: t + 0.015, dur: 0.26, gain: 0.2 });
     } else {
       this.thud(ctx, t, 130, 58, 0.16, 0.34);
-      this.layered(ctx, { freq: 349.23, toFreq: 261.63, at: t, dur: 0.14, tm, gain: 0.28 });
+      this.layered(ctx, { freq: N(-4), toFreq: N(-7), at: t, dur: 0.14, tm, gain: 0.28 });
     }
   }
 
@@ -1387,7 +1415,7 @@ export class SoundEngine {
     const t = ctx.currentTime;
     const cross = LAYER_ART[layer].sound.cross;
     if (cross) cross(this.kit(ctx), t);
-    else this.layered(ctx, { freq: 392, toFreq: 493.88, at: t, dur: 0.12, tm: timbreFor(layer), gain: 0.24, click: true });
+    else this.layered(ctx, { freq: N(-3), toFreq: N(-1), at: t, dur: 0.12, tm: timbreFor(layer), gain: 0.24, click: true });
   }
 
   /**
