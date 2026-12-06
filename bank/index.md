@@ -63,7 +63,7 @@
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | approved | 60 | 59 | 1 |
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 37 | 36 | 4 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 58 | 56 | 1 |
-| typeface | Name a font or typeface | data-graphics-algorithms | approved | 2730 | 2728 | 3 |
+| typeface | Name a font or typeface | data-graphics-algorithms | approved | 2730 | 2728 | 50 |
 | video-codec | Name a video codec | data-graphics-algorithms | approved | 110 | 109 | 0 |
 | assistive-technology | Name an assistive or accessibility technology | everyday-computing | approved | 102 | 101 | 1 |
 | character-encoding | Name a character encoding | everyday-computing | approved | 423 | 422 | 17 |
@@ -148,9 +148,9 @@
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | retired | 0 | 0 | 7 |
-| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 35 | 31 | 0 |
+| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 35 | 31 | 4 |
 | web-attack | Name a web attack | hardware-security-history | approved | 86 | 84 | 1 |
-| win32-api-function | Name a Windows API function | hardware-security-history | approved | 122 | 120 | 0 |
+| win32-api-function | Name a Windows API function | hardware-security-history | approved | 122 | 120 | 373 |
 | woman-in-computing | Name a woman in computing | hardware-security-history | approved | 85 | 84 | 3 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 85 | 84 | 0 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1045 | 1043 | 32 |
@@ -159,7 +159,7 @@
 | bug | Name a type of bug | languages-tools | approved | 120 | 96 | 2 |
 | bug-tracker | Name a bug tracker | languages-tools | approved | 61 | 60 | 1 |
 | build-tool | Name a build tool | languages-tools | approved | 79 | 78 | 0 |
-| ci-service | Name a continuous integration service | languages-tools | approved | 61 | 60 | 2 |
+| ci-service | Name a continuous integration service | languages-tools | approved | 61 | 60 | 17 |
 | cms | Name a CMS or website builder | languages-tools | approved | 157 | 156 | 47 |
 | code-formatter | Name a code formatter | languages-tools | approved | 150 | 149 | 3 |
 | code-smell | Name a code smell | languages-tools | approved | 112 | 111 | 4 |
