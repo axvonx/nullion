@@ -6,29 +6,29 @@
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
-| 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 73 | 72 | 3 |
+| 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 73 | 72 | 80 |
 | 3d-modeling-software | Name a 3D modeling or animation program | data-graphics-algorithms | draft | 68 | 67 | 10 |
-| approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | approved | 61 | 59 | 1 |
-| cad-software | Name a CAD program | data-graphics-algorithms | approved | 129 | 128 | 51 |
+| approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | approved | 61 | 59 | 36 |
+| cad-software | Name a CAD program | data-graphics-algorithms | approved | 129 | 128 | 91 |
 | chart-type | Name a type of chart or plot | data-graphics-algorithms | draft | 180 | 178 | 33 |
-| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 68 | 67 | 2 |
+| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 68 | 67 | 14 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | approved | 48 | 47 | 1 |
-| color-space | Name a color space | data-graphics-algorithms | approved | 74 | 73 | 0 |
-| column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 51 | 50 | 1 |
+| color-space | Name a color space | data-graphics-algorithms | approved | 74 | 73 | 50 |
+| column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 51 | 50 | 7 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | approved | 84 | 82 | 0 |
-| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 193 | 191 | 13 |
-| computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | approved | 78 | 77 | 0 |
+| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 193 | 191 | 251 |
+| computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | approved | 78 | 77 | 6 |
 | computational-model | Name a computational model | data-graphics-algorithms | approved | 187 | 185 | 2 |
-| concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | approved | 62 | 61 | 0 |
-| conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | approved | 32 | 31 | 1 |
-| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | approved | 68 | 67 | 0 |
-| cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | approved | 63 | 62 | 1 |
+| concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | approved | 62 | 61 | 4 |
+| conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | approved | 32 | 31 | 11 |
+| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | approved | 68 | 67 | 12 |
+| cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | approved | 63 | 62 | 9 |
 | cs-theorem | Name a theorem from computer science | data-graphics-algorithms | retired | 58 | 56 | 52 |
-| data-structure | Name a data structure | data-graphics-algorithms | approved | 334 | 160 | 5 |
-| database | Name a database | data-graphics-algorithms | approved | 247 | 245 | 2 |
-| distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | approved | 60 | 59 | 3 |
+| data-structure | Name a data structure | data-graphics-algorithms | approved | 334 | 160 | 88 |
+| database | Name a database | data-graphics-algorithms | approved | 247 | 245 | 280 |
+| distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | approved | 60 | 59 | 17 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | approved | 61 | 59 | 4 |
-| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 56 | 55 | 0 |
+| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 56 | 55 | 9 |
 | fractal | Name a fractal | data-graphics-algorithms | draft | 65 | 63 | 23 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | approved | 95 | 93 | 11 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 171 | 169 | 5 |
