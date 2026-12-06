@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.12.0-alpha — 2026-12-06
+
 - **Settled tier names idle:** once a reveal's name finishes acting out its bug, it keeps a light loop of it instead of freezing: Works on my machine's sheen sweeps across now and then under a soft glow (it used to stop mid-word, which read as an artifact), Null pointer flips one more letter to 0 and back, Bit Flip's inverted letter hops, the leak's drops stretch, Race condition's copies twitch, Heisenbug's ghosts drift, Off-by-one's last letter wobbles. Reduced motion keeps the still pose, with the sheen off the text.
 - **Every sound effect is in C major** (home note C5 on every layer): the countdown, round open, reject, tier
   reactions, dives and landings all play real notes of one key now. Bit Flip and Works on my machine keep their
