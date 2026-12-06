@@ -112,17 +112,31 @@ const PROPS: EntityDef[] = [
 ];
 
 const ANCHORS: EntityDef[] = [
-  ent('kv-superblock', [[22, 16]], (p) => {
-    // struct super_block: a heavy stone plinth with a brass plaque, the filesystem's root record
-    p.r(2, 2, 18, 11, C.d);
-    p.r(2, 2, 18, 1, C.l);
-    p.r(2, 2, 1, 11, C.l);
-    p.r(0, 13, 22, 3, C.d);
-    p.r(0, 13, 22, 1, C.l);
-    p.r(6, 5, 10, 5, C.n);
-    p.r(6, 5, 10, 1, C.Y);
-    p.r(8, 7, 6, 1, C.k);
-    p.r(1, 0, 20, 2, C.l);
+  ent('kv-superblock', [[50, 42]], (p) => {
+    // struct super_block: a stepped stone plinth with a brass plaque, the filesystem's root record, and the root
+    // directory's '/' standing on top of it as a monument
+    p.r(0, 37, 50, 5, C.d);
+    p.r(0, 37, 50, 1, C.l);
+    p.r(4, 32, 42, 5, C.d);
+    p.r(4, 32, 42, 1, C.l);
+    p.r(8, 12, 34, 20, C.d);
+    p.r(8, 12, 34, 1, C.l);
+    p.r(8, 12, 1, 20, C.l);
+    for (let y = 18; y < 32; y += 6) p.r(9, y, 33, 1, C.k);
+    p.r(6, 10, 38, 2, C.l);
+    p.r(6, 10, 38, 1, C.W);
+    // the brass plaque: magic number, block size, inode count
+    p.r(13, 15, 24, 14, C.n);
+    p.r(13, 15, 24, 1, C.Y);
+    for (const [y, w] of [[18, 16], [21, 12], [24, 18]] as const) p.r(16, y, w, 1, C.k);
+    for (const x of [14, 35]) {
+      p.p(x, 16, C.Y);
+      p.p(x, 27, C.Y);
+    }
+    // the '/' on top
+    p.r(18, 8, 14, 2, C.d);
+    for (let k = 0; k < 8; k++) p.r(28 - k * 1.5, k, 3, 1, C.W);
+    for (let k = 0; k < 8; k++) p.p(30 - k * 1.5, k, C.l);
   }),
 ];
 

@@ -77,16 +77,34 @@ const PROPS: EntityDef[] = [
 ];
 
 const ANCHORS: EntityDef[] = [
-  ent('mc-camshaft', [[26, 16]], (p) => {
-    // the microsequencer: a camshaft whose lobes step a long instruction through its μops
-    p.r(0, 10, 3, 6, RD);
-    p.r(23, 10, 3, 6, RD);
-    p.r(0, 9, 26, 2, RM);
-    for (let k = 0; k < 4; k++) {
-      p.disc(5 + k * 6, 9, 2 + (k % 2), RM);
-      p.r(4 + k * 6, k % 2 ? 2 : 4, 2, k % 2 ? 4 : 2, RL);
-      p.r(3 + k * 6, 0, 4, 2, RD);
+  ent('mc-camshaft', [[56, 38]], (p) => {
+    // the microsequencer: a camshaft on three bearing blocks whose lobes lift a row of followers, stepping a long
+    // instruction through its μops one lobe at a time; a flywheel on the end
+    for (const x of [2, 24, 44]) {
+      p.r(x, 26, 8, 12, RD);
+      p.r(x, 26, 8, 1, RM);
+      p.r(x + 2, 23, 4, 3, RD);
     }
+    p.r(0, 37, 56, 1, RD);
+    p.r(0, 22, 52, 3, RM);
+    p.r(0, 22, 52, 1, RL);
+    // lobes and the followers they lift (raised over a lobe's nose)
+    for (let k = 0; k < 6; k++) {
+      const x = 4 + k * 8;
+      const up = k % 3 === 0;
+      p.disc(x + 2, 23, up ? 4 : 3, RM);
+      p.p(x + 2, up ? 19 : 20, RL);
+      p.r(x + 1, 18 - (up ? 2 : 0), 3, 4, RL);
+      p.r(x + 2, 4 - (up ? 2 : 0), 1, 14, RD);
+      p.r(x, 2 - (up ? 2 : 0), 5, 2, RM);
+    }
+    // the rocker rail the followers ride in
+    p.r(0, 8, 52, 2, RD);
+    p.r(0, 8, 52, 1, RM);
+    // flywheel
+    p.disc(52, 23, 4, RD);
+    p.disc(52, 23, 2, RM);
+    p.p(52, 23, RL);
   }),
 ];
 

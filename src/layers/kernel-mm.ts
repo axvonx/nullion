@@ -7,7 +7,6 @@ import { text, variants } from '../text';
 import { kernel } from './kernel';
 import { plainBed } from './shared/bed';
 import { mod } from './shared/draw-kit';
-import { feet } from './shared/kernel-room';
 import { C } from './shared/mid-props';
 import type { LayerArt } from './types';
 
@@ -73,18 +72,36 @@ const PROPS: EntityDef[] = [
 ];
 
 const ANCHORS: EntityDef[] = [
-  ent('km-swaptank', [[14, 22]], (p) => {
-    // swap: a riveted tank with a sight glass showing how full it is
-    p.r(1, 2, 12, 17, C.d);
-    p.r(1, 2, 1, 17, C.l);
-    p.r(3, 0, 8, 2, C.d);
-    p.r(5, 5, 3, 11, C.k);
-    p.r(5, 11, 3, 5, C.c);
-    for (const y of [3, 9, 16]) {
-      p.p(2, y, C.l);
-      p.p(11, y, C.l);
+  ent('km-swaptank', [[44, 46]], (p) => {
+    // swap: a big riveted tank on legs, a sight glass showing how full it is, a pressure gauge, and the pipe that
+    // pages leave the page cache by
+    p.r(6, 4, 30, 34, C.d);
+    p.r(6, 4, 2, 34, C.l);
+    p.r(10, 1, 22, 3, C.d);
+    p.r(10, 1, 22, 1, C.l);
+    p.r(6, 37, 30, 1, C.k);
+    for (const y of [6, 20, 34]) {
+      p.r(8, y, 28, 1, C.k);
+      for (let x = 10; x < 36; x += 5) p.p(x, y + 1, C.l);
     }
-    for (let y = 19; y < 22; y++) feet(p, 1, 12, y, C.d);
+    // sight glass, two-thirds full
+    p.r(12, 9, 6, 24, C.k);
+    p.r(13, 17, 4, 16, C.c);
+    p.r(13, 17, 4, 1, C.C);
+    for (let y = 11; y < 32; y += 5) p.p(18, y, C.l);
+    // pressure gauge
+    p.disc(28, 13, 5, C.l);
+    p.disc(28, 13, 4, C.W);
+    p.l(28, 13, 31, 11, C.r);
+    p.p(28, 13, C.k);
+    // the inlet pipe and its valve
+    p.r(36, 24, 8, 4, C.d);
+    p.r(36, 24, 8, 1, C.l);
+    p.r(38, 20, 4, 3, C.r);
+    p.r(39, 23, 2, 1, C.d);
+    // legs
+    for (const x of [8, 32]) p.r(x, 38, 3, 8, C.d);
+    p.r(4, 45, 36, 1, C.d);
   }),
 ];
 

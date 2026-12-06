@@ -77,17 +77,33 @@ const PROPS: EntityDef[] = [
 ];
 
 const ANCHORS: EntityDef[] = [
-  ent('kb-pallet', [[26, 16]], (p) => {
-    // struct request: crates strapped together on a pallet, bios merged into one request
-    for (let k = 0; k < 3; k++) {
-      p.r(1 + k * 8, 3, 7, 9, C.n);
-      p.r(1 + k * 8, 3, 7, 1, C.Y);
-      p.r(1 + k * 8, 7, 7, 1, C.k);
-    }
-    p.r(0, 5, 26, 1, C.r);
-    p.r(0, 9, 26, 1, C.r);
-    p.r(0, 12, 26, 2, C.l);
-    for (const x of [1, 11, 22]) p.r(x, 14, 3, 2, C.d);
+  ent('kb-pallet', [[52, 40]], (p) => {
+    // struct request: bio crates stacked two high on a pallet and strapped into one load, a shipping label on the
+    // front (the sector and length the disk will see)
+    const crate = (x: number, y: number, w: number, h: number) => {
+      p.r(x, y, w, h, C.n);
+      p.r(x, y, w, 1, C.Y);
+      p.r(x, y, 1, h, C.Y);
+      p.r(x, y + R(h / 2), w, 1, C.k);
+      p.r(x + w - 1, y, 1, h, C.k);
+    };
+    for (let k = 0; k < 3; k++) crate(2 + k * 16, 18, 15, 15);
+    crate(6, 4, 15, 14);
+    crate(22, 4, 15, 14);
+    crate(38, 8, 11, 10);
+    // the straps
+    for (const x of [12, 30, 44]) p.r(x, 4, 2, 29, C.r);
+    p.r(2, 25, 47, 1, C.r);
+    // the shipping label
+    p.r(20, 22, 10, 7, C.W);
+    p.r(21, 24, 7, 1, C.k);
+    p.r(21, 26, 5, 1, C.k);
+    // the pallet: deck boards, blocks and the gaps a forklift's tines go into
+    p.r(0, 33, 52, 2, C.l);
+    p.r(0, 33, 52, 1, C.W);
+    p.r(0, 35, 52, 5, C.d);
+    for (const x of [6, 30]) p.r(x, 36, 14, 3, C.k);
+    p.r(0, 39, 52, 1, C.l);
   }),
 ];
 
