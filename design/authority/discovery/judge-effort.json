@@ -1,0 +1,4030 @@
+{
+ "default": {
+  "ci-service": {
+   "14-day Trial": {
+    "member": false,
+    "tier": null
+   },
+   "Actions": {
+    "member": false,
+    "tier": null
+   },
+   "Actions CI/CD and automation": {
+    "member": false,
+    "tier": null
+   },
+   "Agola CI": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Build & Ship Actions CI/CD and automation": {
+    "member": false,
+    "tier": null
+   },
+   "Build with Copilot": {
+    "member": false,
+    "tier": null
+   },
+   "CONTRIBUTING.md": {
+    "member": false,
+    "tier": null
+   },
+   "Capawesome Cloud": {
+    "member": false,
+    "tier": null
+   },
+   "Changelog": {
+    "member": false,
+    "tier": null
+   },
+   "Chrono CI": {
+    "member": false,
+    "tier": null
+   },
+   "CodeFresh": {
+    "member": true,
+    "tier": "race"
+   },
+   "Completely Free": {
+    "member": false,
+    "tier": null
+   },
+   "Developer articles": {
+    "member": false,
+    "tier": null
+   },
+   "Developers Learn Documentation": {
+    "member": false,
+    "tier": null
+   },
+   "Evaluate GitHub Why GitHub": {
+    "member": false,
+    "tier": null
+   },
+   "Evergreen": {
+    "member": false,
+    "tier": null
+   },
+   "Free": {
+    "member": false,
+    "tier": null
+   },
+   "Free ebook": {
+    "member": false,
+    "tier": null
+   },
+   "Free with limitations": {
+    "member": false,
+    "tier": null
+   },
+   "Gerrit CI": {
+    "member": false,
+    "tier": null
+   },
+   "GitHub Repository hosting": {
+    "member": false,
+    "tier": null
+   },
+   "GitHub Sponsors": {
+    "member": false,
+    "tier": null
+   },
+   "GitLab": {
+    "member": false,
+    "tier": null
+   },
+   "Government": {
+    "member": false,
+    "tier": null
+   },
+   "Integrations": {
+    "member": false,
+    "tier": null
+   },
+   "Issues 6": {
+    "member": false,
+    "tier": ""
+   },
+   "Kraken CI": {
+    "member": false,
+    "tier": ""
+   },
+   "LayerCI": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Netlify CI": {
+    "member": false,
+    "tier": ""
+   },
+   "Premium Support Enterprise-grade 24/7 support": {
+    "member": false,
+    "tier": ""
+   },
+   "Pull requests 31": {
+    "member": false,
+    "tier": ""
+   },
+   "ReleaseHub": {
+    "member": false,
+    "tier": ""
+   },
+   "Resource center": {
+    "member": false,
+    "tier": ""
+   },
+   "Resources Learn & Connect Documentation": {
+    "member": false,
+    "tier": ""
+   },
+   "See triggers-examples": {
+    "member": false,
+    "tier": ""
+   },
+   "Sergey Bronnikov": {
+    "member": false,
+    "tier": ""
+   },
+   "Skip to content": {
+    "member": false,
+    "tier": ""
+   },
+   "Status": {
+    "member": false,
+    "tier": ""
+   },
+   "Subscribe": {
+    "member": false,
+    "tier": ""
+   },
+   "TeamCity by JetBrains": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Terms": {
+    "member": false,
+    "tier": ""
+   },
+   "Trust Center": {
+    "member": false,
+    "tier": ""
+   },
+   "Vela": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "View all files": {
+    "member": false,
+    "tier": ""
+   },
+   "ci-info Public Sponsor": {
+    "member": false,
+    "tier": ""
+   },
+   "gitlab-ci-local": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "documentation-generator": {
+   "API Blueprint": {
+    "member": false,
+    "tier": null
+   },
+   "APIGateway": {
+    "member": false,
+    "tier": null
+   },
+   "About": {
+    "member": false,
+    "tier": null
+   },
+   "Accessibility 6": {
+    "member": false,
+    "tier": null
+   },
+   "Actions": {
+    "member": false,
+    "tier": null
+   },
+   "Apicurio Studio": {
+    "member": false,
+    "tier": null
+   },
+   "Awesome README": {
+    "member": false,
+    "tier": null
+   },
+   "CasePolice": {
+    "member": false,
+    "tier": null
+   },
+   "Chakram": {
+    "member": false,
+    "tier": null
+   },
+   "Code Hike": {
+    "member": false,
+    "tier": null
+   },
+   "Commercial": {
+    "member": false,
+    "tier": null
+   },
+   "Company About": {
+    "member": false,
+    "tier": null
+   },
+   "Courses": {
+    "member": false,
+    "tier": null
+   },
+   "Courses 2": {
+    "member": false,
+    "tier": null
+   },
+   "Dashboards": {
+    "member": false,
+    "tier": null
+   },
+   "Discussions": {
+    "member": false,
+    "tier": null
+   },
+   "DocOps": {
+    "member": false,
+    "tier": null
+   },
+   "Docker": {
+    "member": false,
+    "tier": null
+   },
+   "Docs": {
+    "member": false,
+    "tier": null
+   },
+   "Docstring AI": {
+    "member": false,
+    "tier": null
+   },
+   "DokuWiki": {
+    "member": false,
+    "tier": null
+   },
+   "Dredd": {
+    "member": false,
+    "tier": null
+   },
+   "Ecosyste.ms": {
+    "member": false,
+    "tier": null
+   },
+   "Funds": {
+    "member": false,
+    "tier": null
+   },
+   "GitBook": {
+    "member": false,
+    "tier": null
+   },
+   "GitBook AI": {
+    "member": false,
+    "tier": ""
+   },
+   "GitHub Sponsors": {
+    "member": false,
+    "tier": ""
+   },
+   "Glow": {
+    "member": false,
+    "tier": ""
+   },
+   "GraphDoc": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "GraphQLDocs": {
+    "member": false,
+    "tier": ""
+   },
+   "Guidelines 9": {
+    "member": false,
+    "tier": ""
+   },
+   "Heroku": {
+    "member": false,
+    "tier": ""
+   },
+   "Hoppscotch": {
+    "member": false,
+    "tier": ""
+   },
+   "Hugo": {
+    "member": false,
+    "tier": ""
+   },
+   "Hypereal AI": {
+    "member": false,
+    "tier": ""
+   },
+   "Insights": {
+    "member": false,
+    "tier": ""
+   },
+   "Integrations": {
+    "member": false,
+    "tier": ""
+   },
+   "Jamdesk": {
+    "member": false,
+    "tier": ""
+   },
+   "JavaScript 9": {
+    "member": false,
+    "tier": ""
+   },
+   "Jekyll": {
+    "member": false,
+    "tier": ""
+   },
+   "Kapa.ai": {
+    "member": false,
+    "tier": ""
+   },
+   "Kotlin Dokka": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Magidoc": {
+    "member": true,
+    "tier": "race"
+   },
+   "Markdown 1": {
+    "member": false,
+    "tier": ""
+   },
+   "Markdown-it": {
+    "member": false,
+    "tier": ""
+   },
+   "Mermaid": {
+    "member": false,
+    "tier": ""
+   },
+   "MockServer": {
+    "member": false,
+    "tier": ""
+   },
+   "Mockoon": {
+    "member": false,
+    "tier": ""
+   },
+   "Moesif": {
+    "member": false,
+    "tier": ""
+   },
+   "NERD Commenter": {
+    "member": false,
+    "tier": ""
+   },
+   "Netlify": {
+    "member": false,
+    "tier": ""
+   },
+   "Notula": {
+    "member": false,
+    "tier": ""
+   },
+   "Open Collective": {
+    "member": false,
+    "tier": ""
+   },
+   "OpenRPC": {
+    "member": true,
+    "tier": "race"
+   },
+   "Postman": {
+    "member": false,
+    "tier": ""
+   },
+   "Pricing": {
+    "member": false,
+    "tier": ""
+   },
+   "Prism": {
+    "member": false,
+    "tier": ""
+   },
+   "Projects": {
+    "member": false,
+    "tier": ""
+   },
+   "RAML to HTML": {
+    "member": true,
+    "tier": "race"
+   },
+   "README template": {
+    "member": false,
+    "tier": ""
+   },
+   "README_zh.md": {
+    "member": false,
+    "tier": ""
+   },
+   "REST-Assured": {
+    "member": false,
+    "tier": ""
+   },
+   "ReadMe": {
+    "member": false,
+    "tier": ""
+   },
+   "Readme AI": {
+    "member": false,
+    "tier": ""
+   },
+   "Redocly": {
+    "member": true,
+    "tier": "race"
+   },
+   "Sabledocs": {
+    "member": false,
+    "tier": ""
+   },
+   "Security": {
+    "member": false,
+    "tier": ""
+   },
+   "Shepherd": {
+    "member": false,
+    "tier": ""
+   },
+   "Site Builder 17": {
+    "member": false,
+    "tier": ""
+   },
+   "Sourcey": {
+    "member": false,
+    "tier": ""
+   },
+   "SpectaQL": {
+    "member": true,
+    "tier": "race"
+   },
+   "Starlight": {
+    "member": true,
+    "tier": "race"
+   },
+   "TSDoc": {
+    "member": false,
+    "tier": ""
+   },
+   "Tenacity": {
+    "member": false,
+    "tier": ""
+   },
+   "TomDoc for Ruby": {
+    "member": false,
+    "tier": ""
+   },
+   "Vercel": {
+    "member": false,
+    "tier": ""
+   },
+   "View all files": {
+    "member": false,
+    "tier": ""
+   },
+   "docToolchain": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "drf-yasg": {
+    "member": true,
+    "tier": "race"
+   },
+   "furudo-erika": {
+    "member": false,
+    "tier": ""
+   },
+   "iScribby": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "historical-cipher": {
+   "Category": {
+    "member": false,
+    "tier": null
+   },
+   "Classical ciphers": {
+    "member": false,
+    "tier": null
+   },
+   "Classical cryptography": {
+    "member": false,
+    "tier": null
+   },
+   "Code talker": {
+    "member": false,
+    "tier": null
+   },
+   "Codes": {
+    "member": false,
+    "tier": null
+   },
+   "Codetext": {
+    "member": false,
+    "tier": null
+   },
+   "England's Civil War": {
+    "member": false,
+    "tier": null
+   },
+   "General": {
+    "member": false,
+    "tier": null
+   },
+   "Information leakage": {
+    "member": false,
+    "tier": null
+   },
+   "Key generator": {
+    "member": false,
+    "tier": null
+   },
+   "Key stretching": {
+    "member": false,
+    "tier": null
+   },
+   "Key-based routing": {
+    "member": false,
+    "tier": null
+   },
+   "Kleptography": {
+    "member": false,
+    "tier": null
+   },
+   "Other": {
+    "member": false,
+    "tier": null
+   },
+   "Polyalphabetic": {
+    "member": false,
+    "tier": null
+   },
+   "Quantum cryptography": {
+    "member": false,
+    "tier": null
+   },
+   "Random numbers": {
+    "member": false,
+    "tier": null
+   },
+   "Secure channel": {
+    "member": false,
+    "tier": null
+   },
+   "Solitaire": {
+    "member": false,
+    "tier": null
+   },
+   "Square": {
+    "member": false,
+    "tier": null
+   },
+   "Steganography": {
+    "member": false,
+    "tier": null
+   },
+   "Wadsworth's cipher": {
+    "member": false,
+    "tier": null
+   },
+   "cipher alphabet": {
+    "member": false,
+    "tier": null
+   },
+   "product cipher": {
+    "member": false,
+    "tier": null
+   },
+   "v t e Cryptography": {
+    "member": false,
+    "tier": null
+   }
+  },
+  "typeface": {
+   "Antique Olive and derivatives like Incised 901": {
+    "member": true,
+    "tier": "race"
+   },
+   "Aurora and derivatives like News 706": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Bastarda": {
+    "member": false,
+    "tier": ""
+   },
+   "Benguiat Gothic": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Bold": {
+    "member": false,
+    "tier": ""
+   },
+   "Bézier curves": {
+    "member": false,
+    "tier": ""
+   },
+   "Cloister Black": {
+    "member": true,
+    "tier": "race"
+   },
+   "Coronet and derivatives like Ribbon 131": {
+    "member": true,
+    "tier": "race"
+   },
+   "Digital typography": {
+    "member": false,
+    "tier": ""
+   },
+   "Display typeface script": {
+    "member": false,
+    "tier": ""
+   },
+   "Droid Serif": {
+    "member": true,
+    "tier": "race"
+   },
+   "East Asian": {
+    "member": false,
+    "tier": ""
+   },
+   "Etaoin shrdlu": {
+    "member": false,
+    "tier": ""
+   },
+   "Eurostile and derivatives like Square 721": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Even working": {
+    "member": false,
+    "tier": ""
+   },
+   "Fira Sans and variants": {
+    "member": true,
+    "tier": "race"
+   },
+   "Font family": {
+    "member": false,
+    "tier": ""
+   },
+   "For position only": {
+    "member": false,
+    "tier": ""
+   },
+   "Gill Sans * Gill Sans Schoolbook": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Grasset": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Helvetica and derivatives like Helvetica Neue and Swiss 721": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "IBM Plex Serif *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Insular": {
+    "member": false,
+    "tier": ""
+   },
+   "Intellectual property protection of typefaces": {
+    "member": false,
+    "tier": ""
+   },
+   "Japanese Gothic": {
+    "member": false,
+    "tier": ""
+   },
+   "Lettering": {
+    "member": false,
+    "tier": ""
+   },
+   "Letterpress": {
+    "member": false,
+    "tier": ""
+   },
+   "Lexia": {
+    "member": false,
+    "tier": ""
+   },
+   "Liberation Serif": {
+    "member": true,
+    "tier": "race"
+   },
+   "List of Apple typefaces": {
+    "member": false,
+    "tier": ""
+   },
+   "List of typefaces designed by Frederic Goudy": {
+    "member": false,
+    "tier": ""
+   },
+   "List of typefaces included with macOS": {
+    "member": false,
+    "tier": ""
+   },
+   "Lucida Bright *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Ludwig & Mayer": {
+    "member": false,
+    "tier": ""
+   },
+   "Mac OS 8": {
+    "member": false,
+    "tier": ""
+   },
+   "Margin": {
+    "member": false,
+    "tier": ""
+   },
+   "Melior and derivatives like Zapf Elliptical 711": {
+    "member": true,
+    "tier": "race"
+   },
+   "Minchō": {
+    "member": true,
+    "tier": "race"
+   },
+   "Monospaced font": {
+    "member": false,
+    "tier": ""
+   },
+   "Monotype Corsiva": {
+    "member": true,
+    "tier": "race"
+   },
+   "Mrs Eaves *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Noto Sans [ 2 ]": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Old English Text MT and clones like Cloister Black": {
+    "member": true,
+    "tier": "race"
+   },
+   "Optima Zapf Humanist 601": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Pangram": {
+    "member": false,
+    "tier": ""
+   },
+   "Paris": {
+    "member": false,
+    "tier": ""
+   },
+   "Plantin and derivatives like Aldine 721": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Point traditional point-size names": {
+    "member": false,
+    "tier": ""
+   },
+   "Proxima Nova": {
+    "member": true,
+    "tier": "race"
+   },
+   "Rasterization": {
+    "member": false,
+    "tier": ""
+   },
+   "Reversing type": {
+    "member": false,
+    "tier": ""
+   },
+   "Rockwell and clones like Geometric Slabserif 712": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SST Typewriter": {
+    "member": true,
+    "tier": "race"
+   },
+   "Sans-serif": {
+    "member": false,
+    "tier": ""
+   },
+   "Schadow": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Serif": {
+    "member": false,
+    "tier": ""
+   },
+   "Serif Antiqua": {
+    "member": false,
+    "tier": ""
+   },
+   "Snake case": {
+    "member": false,
+    "tier": ""
+   },
+   "Specialist": {
+    "member": false,
+    "tier": ""
+   },
+   "Technical lettering": {
+    "member": false,
+    "tier": ""
+   },
+   "Thesis Sans *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Thin space": {
+    "member": false,
+    "tier": ""
+   },
+   "Type foundry": {
+    "member": false,
+    "tier": ""
+   },
+   "Typeface classifications": {
+    "member": false,
+    "tier": ""
+   },
+   "Typeface list": {
+    "member": false,
+    "tier": ""
+   },
+   "Typographic features": {
+    "member": false,
+    "tier": ""
+   },
+   "Vera Serif": {
+    "member": true,
+    "tier": "race"
+   },
+   "Vertical aspects": {
+    "member": false,
+    "tier": ""
+   },
+   "Vertical bar": {
+    "member": false,
+    "tier": ""
+   },
+   "Web typography": {
+    "member": false,
+    "tier": ""
+   },
+   "Windows 3.x": {
+    "member": false,
+    "tier": ""
+   },
+   "Wingdings Wingdings 2": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "Zapf Humanist 601": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Zurich": {
+    "member": true,
+    "tier": "race"
+   }
+  },
+  "video-game-console-1990s": {
+   "16‑bit PCM sampling": {
+    "member": false,
+    "tier": ""
+   },
+   "2A03": {
+    "member": false,
+    "tier": ""
+   },
+   "AAA": {
+    "member": false,
+    "tier": ""
+   },
+   "APF": {
+    "member": false,
+    "tier": ""
+   },
+   "APF Imagination Machine": {
+    "member": false,
+    "tier": ""
+   },
+   "Arcade video games": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2600": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2600 / Video Computer System": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2700": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari Jaguar CD": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari XEGS": {
+    "member": false,
+    "tier": ""
+   },
+   "Auto battler": {
+    "member": false,
+    "tier": ""
+   },
+   "Background": {
+    "member": false,
+    "tier": ""
+   },
+   "Bally Astrocade": {
+    "member": false,
+    "tier": ""
+   },
+   "Beat 'em up Hack and slash": {
+    "member": false,
+    "tier": ""
+   },
+   "Belgium": {
+    "member": false,
+    "tier": ""
+   },
+   "Business": {
+    "member": false,
+    "tier": ""
+   },
+   "CD-ROMs": {
+    "member": false,
+    "tier": ""
+   },
+   "CDTV": {
+    "member": true,
+    "tier": "race"
+   },
+   "CPS Changer": {
+    "member": false,
+    "tier": ""
+   },
+   "CT510": {
+    "member": false,
+    "tier": ""
+   },
+   "China": {
+    "member": false,
+    "tier": ""
+   },
+   "Cloud": {
+    "member": false,
+    "tier": ""
+   },
+   "Coleco": {
+    "member": false,
+    "tier": ""
+   },
+   "Colors on screen": {
+    "member": false,
+    "tier": ""
+   },
+   "Connor Electronics": {
+    "member": false,
+    "tier": ""
+   },
+   "DISCover": {
+    "member": false,
+    "tier": ""
+   },
+   "Early history of video games": {
+    "member": false,
+    "tier": ""
+   },
+   "Educational": {
+    "member": false,
+    "tier": ""
+   },
+   "Emergent": {
+    "member": false,
+    "tier": ""
+   },
+   "Emerson Radio": {
+    "member": false,
+    "tier": ""
+   },
+   "Emulator": {
+    "member": false,
+    "tier": ""
+   },
+   "FM synthesis on all 32 SCSP channels": {
+    "member": false,
+    "tier": ""
+   },
+   "Fairchild Channel F": {
+    "member": false,
+    "tier": ""
+   },
+   "Family Computer": {
+    "member": false,
+    "tier": ""
+   },
+   "Family Computer Disk System [ c ]": {
+    "member": false,
+    "tier": ""
+   },
+   "Fan game": {
+    "member": false,
+    "tier": ""
+   },
+   "Friendslop": {
+    "member": false,
+    "tier": ""
+   },
+   "Game Boy Light JP": {
+    "member": false,
+    "tier": ""
+   },
+   "Game Pak": {
+    "member": false,
+    "tier": ""
+   },
+   "Genesis Nomad": {
+    "member": true,
+    "tier": "race"
+   },
+   "Girls": {
+    "member": false,
+    "tier": ""
+   },
+   "God": {
+    "member": false,
+    "tier": ""
+   },
+   "Hero": {
+    "member": false,
+    "tier": ""
+   },
+   "History of arcade video games": {
+    "member": false,
+    "tier": ""
+   },
+   "History of mobile games": {
+    "member": false,
+    "tier": ""
+   },
+   "History of multiplayer video games": {
+    "member": false,
+    "tier": ""
+   },
+   "History of tactical role-playing games": {
+    "member": false,
+    "tier": ""
+   },
+   "History of video games": {
+    "member": false,
+    "tier": ""
+   },
+   "Home video game consoles Microconsoles": {
+    "member": false,
+    "tier": ""
+   },
+   "Horror": {
+    "member": false,
+    "tier": null
+   },
+   "HuC6271": {
+    "member": false,
+    "tier": null
+   },
+   "HuCard": {
+    "member": false,
+    "tier": null
+   },
+   "Impact of COVID-19": {
+    "member": false,
+    "tier": null
+   },
+   "Interactive film": {
+    "member": false,
+    "tier": null
+   },
+   "Interton VC 4000 / 1292 Advanced Programmable Video System": {
+    "member": false,
+    "tier": null
+   },
+   "Ireland": {
+    "member": false,
+    "tier": null
+   },
+   "Jaguar JagLink Interface": {
+    "member": false,
+    "tier": null
+   },
+   "Jaguar MemoryTrack Cartridge": {
+    "member": false,
+    "tier": null
+   },
+   "Jerry chip": {
+    "member": false,
+    "tier": null
+   },
+   "Konami Justifier": {
+    "member": false,
+    "tier": null
+   },
+   "LeapTV": {
+    "member": false,
+    "tier": null
+   },
+   "Light guns": {
+    "member": false,
+    "tier": null
+   },
+   "Link Cable": {
+    "member": false,
+    "tier": null
+   },
+   "Lists of video games": {
+    "member": false,
+    "tier": null
+   },
+   "Looter": {
+    "member": false,
+    "tier": null
+   },
+   "MOS Technology 6502C": {
+    "member": false,
+    "tier": null
+   },
+   "MOS Technology 8500": {
+    "member": false,
+    "tier": null
+   },
+   "MPEG cards": {
+    "member": false,
+    "tier": null
+   },
+   "Mainframe": {
+    "member": false,
+    "tier": null
+   },
+   "Master System": {
+    "member": false,
+    "tier": null
+   },
+   "Milton Bradley Company": {
+    "member": false,
+    "tier": null
+   },
+   "Minigame": {
+    "member": false,
+    "tier": null
+   },
+   "Motorola 68000": {
+    "member": false,
+    "tier": null
+   },
+   "Music Rhythm": {
+    "member": false,
+    "tier": null
+   },
+   "NA": {
+    "member": false,
+    "tier": null
+   },
+   "Netherlands": {
+    "member": false,
+    "tier": null
+   },
+   "News": {
+    "member": false,
+    "tier": null
+   },
+   "Nex Playground": {
+    "member": false,
+    "tier": null
+   },
+   "Nichibutsu": {
+    "member": false,
+    "tier": null
+   },
+   "Nintendo Switch [ f ]": {
+    "member": false,
+    "tier": null
+   },
+   "Ninth": {
+    "member": false,
+    "tier": null
+   },
+   "Nonlinear Open world": {
+    "member": false,
+    "tier": null
+   },
+   "Nonviolent": {
+    "member": false,
+    "tier": null
+   },
+   "North Korea": {
+    "member": false,
+    "tier": null
+   },
+   "One programmable waveform channel": {
+    "member": false,
+    "tier": null
+   },
+   "One waveform channel": {
+    "member": false,
+    "tier": null
+   },
+   "Optional streaming of samples through any channel": {
+    "member": false,
+    "tier": null
+   },
+   "PC Engine GT/TurboExpress JP": {
+    "member": true,
+    "tier": "race"
+   },
+   "PC Engine/TurboGrafx-16": {
+    "member": false,
+    "tier": null
+   },
+   "PC-FX SCSI Adapter": {
+    "member": false,
+    "tier": null
+   },
+   "Panther": {
+    "member": false,
+    "tier": null
+   },
+   "Personal computer": {
+    "member": false,
+    "tier": null
+   },
+   "Philippines": {
+    "member": false,
+    "tier": null
+   },
+   "Platformer Endless runner": {
+    "member": false,
+    "tier": null
+   },
+   "PlayStation 5": {
+    "member": false,
+    "tier": null
+   },
+   "Polygons": {
+    "member": false,
+    "tier": null
+   },
+   "Polymega": {
+    "member": false,
+    "tier": null
+   },
+   "Pong": {
+    "member": false,
+    "tier": null
+   },
+   "RCA Nuon": {
+    "member": false,
+    "tier": null
+   },
+   "ROM cartridge": {
+    "member": false,
+    "tier": null
+   },
+   "RTS": {
+    "member": false,
+    "tier": null
+   },
+   "Rail": {
+    "member": false,
+    "tier": null
+   },
+   "Ralph H. Baer": {
+    "member": false,
+    "tier": null
+   },
+   "Remake": {
+    "member": false,
+    "tier": null
+   },
+   "Retro style video game consoles": {
+    "member": false,
+    "tier": null
+   },
+   "Ricoh 5A22": {
+    "member": false,
+    "tier": null
+   },
+   "Ricoh RF5c164": {
+    "member": false,
+    "tier": null
+   },
+   "Rockwell 6502": {
+    "member": false,
+    "tier": null
+   },
+   "Saturn digital gamepad": {
+    "member": false,
+    "tier": null
+   },
+   "Second model Genesis and Sega CD": {
+    "member": false,
+    "tier": null
+   },
+   "Sega ASIC coprocessor": {
+    "member": false,
+    "tier": null
+   },
+   "Sexual Eroge": {
+    "member": false,
+    "tier": null
+   },
+   "Shoot 'em up Bullet hell": {
+    "member": false,
+    "tier": null
+   },
+   "Signetics 2650": {
+    "member": false,
+    "tier": null
+   },
+   "Sine wave LFO": {
+    "member": false,
+    "tier": null
+   },
+   "Single-player": {
+    "member": false,
+    "tier": null
+   },
+   "Space": {
+    "member": false,
+    "tier": null
+   },
+   "Sprites / textures": {
+    "member": false,
+    "tier": null
+   },
+   "Square": {
+    "member": false,
+    "tier": null
+   },
+   "Stereoscopic LED display": {
+    "member": false,
+    "tier": null
+   },
+   "Super Cassette Vision": {
+    "member": false,
+    "tier": null
+   },
+   "Super FX 2": {
+    "member": false,
+    "tier": null
+   },
+   "Super Famicom Naizou TV SF1": {
+    "member": false,
+    "tier": null
+   },
+   "Super Multitap": {
+    "member": false,
+    "tier": null
+   },
+   "Super NES/Super Famicom": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "TBT Artillery": {
+    "member": false,
+    "tier": ""
+   },
+   "Tampere": {
+    "member": false,
+    "tier": ""
+   },
+   "The Finnish Museum of Games": {
+    "member": false,
+    "tier": ""
+   },
+   "Three square wave channels": {
+    "member": false,
+    "tier": ""
+   },
+   "Timeline of arcade video game history": {
+    "member": false,
+    "tier": ""
+   },
+   "TurboGrafx-16": {
+    "member": false,
+    "tier": ""
+   },
+   "TurboTap": {
+    "member": false,
+    "tier": ""
+   },
+   "Turn-based": {
+    "member": false,
+    "tier": ""
+   },
+   "Typing": {
+    "member": false,
+    "tier": ""
+   },
+   "VTech CreatiVision": {
+    "member": false,
+    "tier": ""
+   },
+   "Variable number of channels": {
+    "member": false,
+    "tier": ""
+   },
+   "Vector math unit": {
+    "member": false,
+    "tier": ""
+   },
+   "Video Arcade System": {
+    "member": false,
+    "tier": ""
+   },
+   "Video Information System by Tandy Released in 1992": {
+    "member": true,
+    "tier": "race"
+   },
+   "Video game crash of 1983": {
+    "member": false,
+    "tier": ""
+   },
+   "Voice Recognition Unit": {
+    "member": false,
+    "tier": ""
+   },
+   "Xavix": {
+    "member": false,
+    "tier": ""
+   },
+   "Xbox Series X/S": {
+    "member": false,
+    "tier": ""
+   },
+   "Yamaha VDP PSG": {
+    "member": false,
+    "tier": ""
+   },
+   "Z80A": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "win32-api-function": {
+   "AcquireStateLock": {
+    "member": false,
+    "tier": ""
+   },
+   "AddConsoleAliasA": {
+    "member": true,
+    "tier": "race"
+   },
+   "AddRefActCtx": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AllocateUserPhysicalPages": {
+    "member": true,
+    "tier": "leak"
+   },
+   "AllocateUserPhysicalPagesNuma": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AppContainerFreeMemory": {
+    "member": false,
+    "tier": ""
+   },
+   "AppXFreeMemory": {
+    "member": false,
+    "tier": ""
+   },
+   "ApplicationRecoveryFinished": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "ApplicationRecoveryInProgress": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BackupRead": {
+    "member": true,
+    "tier": "race"
+   },
+   "BaseCleanupAppcompatCacheSupportWorker": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseDumpAppcompatCacheWorker": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseFlushAppcompatCache": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseFormatObjectAttributes": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseInitAppcompatCache": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseSetLastNTError": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepAnsiStringToDynamicUnicodeString": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepAppCompatHookDLL": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepGetExeArchType": {
+    "member": false,
+    "tier": ""
+   },
+   "BindIoCompletionCallback": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBAndTimeoutsA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBAndTimeoutsW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CStdAsyncStubBuffer_AddRef": {
+    "member": false,
+    "tier": ""
+   },
+   "CStdStubBuffer2_Connect": {
+    "member": false,
+    "tier": ""
+   },
+   "CStdStubBuffer2_QueryInterface": {
+    "member": false,
+    "tier": null
+   },
+   "CallNamedPipeW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Callback28": {
+    "member": false,
+    "tier": null
+   },
+   "Callback32": {
+    "member": false,
+    "tier": null
+   },
+   "Callback44": {
+    "member": false,
+    "tier": null
+   },
+   "Callback52": {
+    "member": false,
+    "tier": null
+   },
+   "Callback64": {
+    "member": false,
+    "tier": null
+   },
+   "CancelSynchronousIo": {
+    "member": true,
+    "tier": "race"
+   },
+   "CheckForReadOnlyResource": {
+    "member": false,
+    "tier": null
+   },
+   "CloseState": {
+    "member": false,
+    "tier": null
+   },
+   "CloseStateAtom": {
+    "member": false,
+    "tier": null
+   },
+   "CloseThreadpoolCleanupGroup": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CloseThreadpoolCleanupGroupMembers": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CloseThreadpoolWork": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoCreateFreeThreadedMarshaler": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoCreateGuid": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CoMarshalInterThreadInterfaceInStream": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoRevokeClassObject": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoSwitchCallContext": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CoTaskMemAlloc": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CompareCalendarDates": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CompareStringEx": {
+    "member": true,
+    "tier": "race"
+   },
+   "Consult": {
+    "member": false,
+    "tier": null
+   },
+   "Contribute": {
+    "member": false,
+    "tier": null
+   },
+   "ConvertNLSDayOfWeekToWin32DayOfWeek": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CopyContext": {
+    "member": false,
+    "tier": ""
+   },
+   "CopyFile2": {
+    "member": true,
+    "tier": "race"
+   },
+   "CopyFileA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "CopyFileExA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CopyFileExW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CopyLZFile": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateDirectoryA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "CreateDirectoryTransactedW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateEventW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "CreateFiberEx": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateHardLinkA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateHardLinkTransactedW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateJobSet": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateMemoryResourceNotification": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateMutexExW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateNamedPipeA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreatePrivateNamespaceA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateProcessAsUserW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateStateLock": {
+    "member": false,
+    "tier": ""
+   },
+   "CreateStreamOnHGlobal": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateThreadpoolIo": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateThreadpoolTimer": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateThreadpoolWait": {
+    "member": true,
+    "tier": "race"
+   },
+   "DeleteFiber": {
+    "member": true,
+    "tier": "race"
+   },
+   "DeleteFileW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "EnumDateFormatsExEx": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "EnumSystemGeoID": {
+    "member": true,
+    "tier": "race"
+   },
+   "Feedback": {
+    "member": false,
+    "tier": ""
+   },
+   "FindFirstFileExA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "FindFirstFileW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "FindNLSStringEx": {
+    "member": true,
+    "tier": "race"
+   },
+   "FindNextFileA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "FlsGetValue": {
+    "member": true,
+    "tier": "race"
+   },
+   "FmtIdToPropStgName": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "FormatMessageW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetDiskFreeSpaceExW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFileAttributesExA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFileSizeEx": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFinalPathNameByHandleA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFullPathNameW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetHGlobalFromILockBytes": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "GetQueuedCompletionStatus": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetStringTypeExA": {
+    "member": true,
+    "tier": "race"
+   },
+   "HeapDestroy": {
+    "member": true,
+    "tier": "npe"
+   },
+   "HeapSize": {
+    "member": true,
+    "tier": "leak"
+   },
+   "IIDFromString": {
+    "member": true,
+    "tier": "race"
+   },
+   "InterlockedPopEntrySList": {
+    "member": true,
+    "tier": "race"
+   },
+   "IsThreadAFiber": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "LCIDToLocaleName": {
+    "member": true,
+    "tier": "race"
+   },
+   "Light": {
+    "member": false,
+    "tier": ""
+   },
+   "NdrProxyForwardingFunction12": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction13": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction26": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction28": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction5": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient10": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient20": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient24": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient28": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient30": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient32": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient5": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient9": {
+    "member": false,
+    "tier": null
+   },
+   "PropStgNameToFmtId": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "QueryDepthSList": {
+    "member": true,
+    "tier": "race"
+   },
+   "RemoveDirectoryW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "RoGetAgileReference": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "SetFileAttributesW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SetFileInformationByHandle": {
+    "member": true,
+    "tier": "leak"
+   },
+   "SetLastError": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SetProcessValidCallTargets": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "StgCreateStorageEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "StgOpenStorageEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "SwitchToFiber": {
+    "member": true,
+    "tier": "race"
+   },
+   "UnmapViewOfFileEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "VirtualFree": {
+    "member": true,
+    "tier": "leak"
+   },
+   "WriteClassStg": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "WriteClassStm": {
+    "member": true,
+    "tier": "heisenbug"
+   }
+  }
+ },
+ "low": {
+  "ci-service": {
+   "14-day Trial": {
+    "member": false,
+    "tier": ""
+   },
+   "Actions": {
+    "member": false,
+    "tier": ""
+   },
+   "Actions CI/CD and automation": {
+    "member": false,
+    "tier": ""
+   },
+   "Agola CI": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Build & Ship Actions CI/CD and automation": {
+    "member": false,
+    "tier": ""
+   },
+   "Build with Copilot": {
+    "member": false,
+    "tier": ""
+   },
+   "CONTRIBUTING.md": {
+    "member": false,
+    "tier": ""
+   },
+   "Capawesome Cloud": {
+    "member": false,
+    "tier": ""
+   },
+   "Changelog": {
+    "member": false,
+    "tier": ""
+   },
+   "Chrono CI": {
+    "member": false,
+    "tier": ""
+   },
+   "CodeFresh": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Completely Free": {
+    "member": false,
+    "tier": ""
+   },
+   "Developer articles": {
+    "member": false,
+    "tier": ""
+   },
+   "Developers Learn Documentation": {
+    "member": false,
+    "tier": ""
+   },
+   "Evaluate GitHub Why GitHub": {
+    "member": false,
+    "tier": ""
+   },
+   "Evergreen": {
+    "member": false,
+    "tier": ""
+   },
+   "Free": {
+    "member": false,
+    "tier": ""
+   },
+   "Free ebook": {
+    "member": false,
+    "tier": ""
+   },
+   "Free with limitations": {
+    "member": false,
+    "tier": ""
+   },
+   "Gerrit CI": {
+    "member": false,
+    "tier": ""
+   },
+   "GitHub Repository hosting": {
+    "member": false,
+    "tier": ""
+   },
+   "GitHub Sponsors": {
+    "member": false,
+    "tier": ""
+   },
+   "GitLab": {
+    "member": false,
+    "tier": ""
+   },
+   "Government": {
+    "member": false,
+    "tier": ""
+   },
+   "Integrations": {
+    "member": false,
+    "tier": ""
+   },
+   "Issues 6": {
+    "member": false,
+    "tier": ""
+   },
+   "Kraken CI": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "LayerCI": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Netlify CI": {
+    "member": false,
+    "tier": ""
+   },
+   "Premium Support Enterprise-grade 24/7 support": {
+    "member": false,
+    "tier": ""
+   },
+   "Pull requests 31": {
+    "member": false,
+    "tier": ""
+   },
+   "ReleaseHub": {
+    "member": false,
+    "tier": ""
+   },
+   "Resource center": {
+    "member": false,
+    "tier": ""
+   },
+   "Resources Learn & Connect Documentation": {
+    "member": false,
+    "tier": ""
+   },
+   "See triggers-examples": {
+    "member": false,
+    "tier": ""
+   },
+   "Sergey Bronnikov": {
+    "member": false,
+    "tier": ""
+   },
+   "Skip to content": {
+    "member": false,
+    "tier": ""
+   },
+   "Status": {
+    "member": false,
+    "tier": ""
+   },
+   "Subscribe": {
+    "member": false,
+    "tier": ""
+   },
+   "TeamCity by JetBrains": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Terms": {
+    "member": false,
+    "tier": ""
+   },
+   "Trust Center": {
+    "member": false,
+    "tier": ""
+   },
+   "Vela": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "View all files": {
+    "member": false,
+    "tier": ""
+   },
+   "ci-info Public Sponsor": {
+    "member": false,
+    "tier": ""
+   },
+   "gitlab-ci-local": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "documentation-generator": {
+   "API Blueprint": {
+    "member": false,
+    "tier": ""
+   },
+   "APIGateway": {
+    "member": false,
+    "tier": ""
+   },
+   "About": {
+    "member": false,
+    "tier": ""
+   },
+   "Accessibility 6": {
+    "member": false,
+    "tier": ""
+   },
+   "Actions": {
+    "member": false,
+    "tier": ""
+   },
+   "Apicurio Studio": {
+    "member": false,
+    "tier": ""
+   },
+   "Awesome README": {
+    "member": false,
+    "tier": ""
+   },
+   "CasePolice": {
+    "member": false,
+    "tier": ""
+   },
+   "Chakram": {
+    "member": false,
+    "tier": ""
+   },
+   "Code Hike": {
+    "member": false,
+    "tier": ""
+   },
+   "Commercial": {
+    "member": false,
+    "tier": ""
+   },
+   "Company About": {
+    "member": false,
+    "tier": ""
+   },
+   "Courses": {
+    "member": false,
+    "tier": ""
+   },
+   "Courses 2": {
+    "member": false,
+    "tier": ""
+   },
+   "Dashboards": {
+    "member": false,
+    "tier": ""
+   },
+   "Discussions": {
+    "member": false,
+    "tier": ""
+   },
+   "DocOps": {
+    "member": false,
+    "tier": ""
+   },
+   "Docker": {
+    "member": false,
+    "tier": ""
+   },
+   "Docs": {
+    "member": false,
+    "tier": ""
+   },
+   "Docstring AI": {
+    "member": false,
+    "tier": ""
+   },
+   "DokuWiki": {
+    "member": false,
+    "tier": ""
+   },
+   "Dredd": {
+    "member": false,
+    "tier": ""
+   },
+   "Ecosyste.ms": {
+    "member": false,
+    "tier": ""
+   },
+   "Funds": {
+    "member": false,
+    "tier": ""
+   },
+   "GitBook": {
+    "member": false,
+    "tier": ""
+   },
+   "GitBook AI": {
+    "member": false,
+    "tier": ""
+   },
+   "GitHub Sponsors": {
+    "member": false,
+    "tier": ""
+   },
+   "Glow": {
+    "member": false,
+    "tier": ""
+   },
+   "GraphDoc": {
+    "member": true,
+    "tier": "race"
+   },
+   "GraphQLDocs": {
+    "member": false,
+    "tier": ""
+   },
+   "Guidelines 9": {
+    "member": false,
+    "tier": ""
+   },
+   "Heroku": {
+    "member": false,
+    "tier": ""
+   },
+   "Hoppscotch": {
+    "member": false,
+    "tier": ""
+   },
+   "Hugo": {
+    "member": false,
+    "tier": ""
+   },
+   "Hypereal AI": {
+    "member": false,
+    "tier": ""
+   },
+   "Insights": {
+    "member": false,
+    "tier": ""
+   },
+   "Integrations": {
+    "member": false,
+    "tier": ""
+   },
+   "Jamdesk": {
+    "member": false,
+    "tier": ""
+   },
+   "JavaScript 9": {
+    "member": false,
+    "tier": ""
+   },
+   "Jekyll": {
+    "member": false,
+    "tier": ""
+   },
+   "Kapa.ai": {
+    "member": false,
+    "tier": ""
+   },
+   "Kotlin Dokka": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Magidoc": {
+    "member": true,
+    "tier": "race"
+   },
+   "Markdown 1": {
+    "member": false,
+    "tier": ""
+   },
+   "Markdown-it": {
+    "member": false,
+    "tier": ""
+   },
+   "Mermaid": {
+    "member": false,
+    "tier": ""
+   },
+   "MockServer": {
+    "member": false,
+    "tier": ""
+   },
+   "Mockoon": {
+    "member": false,
+    "tier": ""
+   },
+   "Moesif": {
+    "member": false,
+    "tier": ""
+   },
+   "NERD Commenter": {
+    "member": false,
+    "tier": ""
+   },
+   "Netlify": {
+    "member": false,
+    "tier": null
+   },
+   "Notula": {
+    "member": false,
+    "tier": null
+   },
+   "Open Collective": {
+    "member": false,
+    "tier": null
+   },
+   "OpenRPC": {
+    "member": false,
+    "tier": null
+   },
+   "Postman": {
+    "member": false,
+    "tier": null
+   },
+   "Pricing": {
+    "member": false,
+    "tier": null
+   },
+   "Prism": {
+    "member": false,
+    "tier": null
+   },
+   "Projects": {
+    "member": false,
+    "tier": null
+   },
+   "RAML to HTML": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "README template": {
+    "member": false,
+    "tier": null
+   },
+   "README_zh.md": {
+    "member": false,
+    "tier": null
+   },
+   "REST-Assured": {
+    "member": false,
+    "tier": null
+   },
+   "ReadMe": {
+    "member": false,
+    "tier": null
+   },
+   "Readme AI": {
+    "member": false,
+    "tier": null
+   },
+   "Redocly": {
+    "member": true,
+    "tier": "race"
+   },
+   "Sabledocs": {
+    "member": false,
+    "tier": null
+   },
+   "Security": {
+    "member": false,
+    "tier": null
+   },
+   "Shepherd": {
+    "member": false,
+    "tier": null
+   },
+   "Site Builder 17": {
+    "member": false,
+    "tier": null
+   },
+   "Sourcey": {
+    "member": false,
+    "tier": null
+   },
+   "SpectaQL": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Starlight": {
+    "member": true,
+    "tier": "race"
+   },
+   "TSDoc": {
+    "member": false,
+    "tier": null
+   },
+   "Tenacity": {
+    "member": false,
+    "tier": null
+   },
+   "TomDoc for Ruby": {
+    "member": false,
+    "tier": null
+   },
+   "Vercel": {
+    "member": false,
+    "tier": ""
+   },
+   "View all files": {
+    "member": false,
+    "tier": ""
+   },
+   "docToolchain": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "drf-yasg": {
+    "member": true,
+    "tier": "race"
+   },
+   "furudo-erika": {
+    "member": false,
+    "tier": ""
+   },
+   "iScribby": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "historical-cipher": {
+   "Category": {
+    "member": false,
+    "tier": null
+   },
+   "Classical ciphers": {
+    "member": false,
+    "tier": null
+   },
+   "Classical cryptography": {
+    "member": false,
+    "tier": null
+   },
+   "Code talker": {
+    "member": false,
+    "tier": null
+   },
+   "Codes": {
+    "member": false,
+    "tier": null
+   },
+   "Codetext": {
+    "member": false,
+    "tier": null
+   },
+   "England's Civil War": {
+    "member": false,
+    "tier": null
+   },
+   "General": {
+    "member": false,
+    "tier": null
+   },
+   "Information leakage": {
+    "member": false,
+    "tier": null
+   },
+   "Key generator": {
+    "member": false,
+    "tier": null
+   },
+   "Key stretching": {
+    "member": false,
+    "tier": null
+   },
+   "Key-based routing": {
+    "member": false,
+    "tier": null
+   },
+   "Kleptography": {
+    "member": false,
+    "tier": null
+   },
+   "Other": {
+    "member": false,
+    "tier": null
+   },
+   "Polyalphabetic": {
+    "member": false,
+    "tier": null
+   },
+   "Quantum cryptography": {
+    "member": false,
+    "tier": null
+   },
+   "Random numbers": {
+    "member": false,
+    "tier": null
+   },
+   "Secure channel": {
+    "member": false,
+    "tier": null
+   },
+   "Solitaire": {
+    "member": false,
+    "tier": null
+   },
+   "Square": {
+    "member": false,
+    "tier": null
+   },
+   "Steganography": {
+    "member": false,
+    "tier": null
+   },
+   "Wadsworth's cipher": {
+    "member": false,
+    "tier": null
+   },
+   "cipher alphabet": {
+    "member": false,
+    "tier": null
+   },
+   "product cipher": {
+    "member": false,
+    "tier": null
+   },
+   "v t e Cryptography": {
+    "member": false,
+    "tier": null
+   }
+  },
+  "typeface": {
+   "Antique Olive and derivatives like Incised 901": {
+    "member": true,
+    "tier": "race"
+   },
+   "Aurora and derivatives like News 706": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Bastarda": {
+    "member": false,
+    "tier": ""
+   },
+   "Benguiat Gothic": {
+    "member": true,
+    "tier": "race"
+   },
+   "Bold": {
+    "member": false,
+    "tier": ""
+   },
+   "Bézier curves": {
+    "member": false,
+    "tier": ""
+   },
+   "Cloister Black": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Coronet and derivatives like Ribbon 131": {
+    "member": true,
+    "tier": "race"
+   },
+   "Digital typography": {
+    "member": false,
+    "tier": ""
+   },
+   "Display typeface script": {
+    "member": false,
+    "tier": ""
+   },
+   "Droid Serif": {
+    "member": true,
+    "tier": "race"
+   },
+   "East Asian": {
+    "member": false,
+    "tier": ""
+   },
+   "Etaoin shrdlu": {
+    "member": false,
+    "tier": ""
+   },
+   "Eurostile and derivatives like Square 721": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Even working": {
+    "member": false,
+    "tier": ""
+   },
+   "Fira Sans and variants": {
+    "member": true,
+    "tier": "race"
+   },
+   "Font family": {
+    "member": false,
+    "tier": ""
+   },
+   "For position only": {
+    "member": false,
+    "tier": ""
+   },
+   "Gill Sans * Gill Sans Schoolbook": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Grasset": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Helvetica and derivatives like Helvetica Neue and Swiss 721": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "IBM Plex Serif *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Insular": {
+    "member": false,
+    "tier": ""
+   },
+   "Intellectual property protection of typefaces": {
+    "member": false,
+    "tier": ""
+   },
+   "Japanese Gothic": {
+    "member": false,
+    "tier": ""
+   },
+   "Lettering": {
+    "member": false,
+    "tier": ""
+   },
+   "Letterpress": {
+    "member": false,
+    "tier": ""
+   },
+   "Lexia": {
+    "member": false,
+    "tier": ""
+   },
+   "Liberation Serif": {
+    "member": true,
+    "tier": "leak"
+   },
+   "List of Apple typefaces": {
+    "member": false,
+    "tier": ""
+   },
+   "List of typefaces designed by Frederic Goudy": {
+    "member": false,
+    "tier": ""
+   },
+   "List of typefaces included with macOS": {
+    "member": false,
+    "tier": ""
+   },
+   "Lucida Bright *": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Ludwig & Mayer": {
+    "member": false,
+    "tier": ""
+   },
+   "Mac OS 8": {
+    "member": false,
+    "tier": ""
+   },
+   "Margin": {
+    "member": false,
+    "tier": ""
+   },
+   "Melior and derivatives like Zapf Elliptical 711": {
+    "member": true,
+    "tier": "race"
+   },
+   "Minchō": {
+    "member": false,
+    "tier": ""
+   },
+   "Monospaced font": {
+    "member": false,
+    "tier": ""
+   },
+   "Monotype Corsiva": {
+    "member": true,
+    "tier": "race"
+   },
+   "Mrs Eaves *": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Noto Sans [ 2 ]": {
+    "member": true,
+    "tier": "npe"
+   },
+   "Old English Text MT and clones like Cloister Black": {
+    "member": true,
+    "tier": "race"
+   },
+   "Optima Zapf Humanist 601": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Pangram": {
+    "member": false,
+    "tier": ""
+   },
+   "Paris": {
+    "member": false,
+    "tier": ""
+   },
+   "Plantin and derivatives like Aldine 721": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Point traditional point-size names": {
+    "member": false,
+    "tier": ""
+   },
+   "Proxima Nova": {
+    "member": true,
+    "tier": "race"
+   },
+   "Rasterization": {
+    "member": false,
+    "tier": ""
+   },
+   "Reversing type": {
+    "member": false,
+    "tier": ""
+   },
+   "Rockwell and clones like Geometric Slabserif 712": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SST Typewriter": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Sans-serif": {
+    "member": false,
+    "tier": ""
+   },
+   "Schadow": {
+    "member": true,
+    "tier": "race"
+   },
+   "Serif": {
+    "member": false,
+    "tier": ""
+   },
+   "Serif Antiqua": {
+    "member": false,
+    "tier": ""
+   },
+   "Snake case": {
+    "member": false,
+    "tier": ""
+   },
+   "Specialist": {
+    "member": false,
+    "tier": ""
+   },
+   "Technical lettering": {
+    "member": false,
+    "tier": ""
+   },
+   "Thesis Sans *": {
+    "member": true,
+    "tier": "race"
+   },
+   "Thin space": {
+    "member": false,
+    "tier": ""
+   },
+   "Type foundry": {
+    "member": false,
+    "tier": ""
+   },
+   "Typeface classifications": {
+    "member": false,
+    "tier": ""
+   },
+   "Typeface list": {
+    "member": false,
+    "tier": ""
+   },
+   "Typographic features": {
+    "member": false,
+    "tier": ""
+   },
+   "Vera Serif": {
+    "member": true,
+    "tier": "race"
+   },
+   "Vertical aspects": {
+    "member": false,
+    "tier": ""
+   },
+   "Vertical bar": {
+    "member": false,
+    "tier": ""
+   },
+   "Web typography": {
+    "member": false,
+    "tier": ""
+   },
+   "Windows 3.x": {
+    "member": false,
+    "tier": ""
+   },
+   "Wingdings Wingdings 2": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Zapf Humanist 601": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Zurich": {
+    "member": true,
+    "tier": "race"
+   }
+  },
+  "video-game-console-1990s": {
+   "16‑bit PCM sampling": {
+    "member": false,
+    "tier": ""
+   },
+   "2A03": {
+    "member": false,
+    "tier": ""
+   },
+   "AAA": {
+    "member": false,
+    "tier": ""
+   },
+   "APF": {
+    "member": false,
+    "tier": ""
+   },
+   "APF Imagination Machine": {
+    "member": false,
+    "tier": ""
+   },
+   "Arcade video games": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2600": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2600 / Video Computer System": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari 2700": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari Jaguar CD": {
+    "member": false,
+    "tier": ""
+   },
+   "Atari XEGS": {
+    "member": false,
+    "tier": ""
+   },
+   "Auto battler": {
+    "member": false,
+    "tier": ""
+   },
+   "Background": {
+    "member": false,
+    "tier": ""
+   },
+   "Bally Astrocade": {
+    "member": false,
+    "tier": ""
+   },
+   "Beat 'em up Hack and slash": {
+    "member": false,
+    "tier": ""
+   },
+   "Belgium": {
+    "member": false,
+    "tier": ""
+   },
+   "Business": {
+    "member": false,
+    "tier": ""
+   },
+   "CD-ROMs": {
+    "member": false,
+    "tier": ""
+   },
+   "CDTV": {
+    "member": true,
+    "tier": "race"
+   },
+   "CPS Changer": {
+    "member": false,
+    "tier": ""
+   },
+   "CT510": {
+    "member": false,
+    "tier": ""
+   },
+   "China": {
+    "member": false,
+    "tier": ""
+   },
+   "Cloud": {
+    "member": false,
+    "tier": ""
+   },
+   "Coleco": {
+    "member": false,
+    "tier": ""
+   },
+   "Colors on screen": {
+    "member": false,
+    "tier": ""
+   },
+   "Connor Electronics": {
+    "member": false,
+    "tier": null
+   },
+   "DISCover": {
+    "member": false,
+    "tier": null
+   },
+   "Early history of video games": {
+    "member": false,
+    "tier": null
+   },
+   "Educational": {
+    "member": false,
+    "tier": null
+   },
+   "Emergent": {
+    "member": false,
+    "tier": null
+   },
+   "Emerson Radio": {
+    "member": false,
+    "tier": null
+   },
+   "Emulator": {
+    "member": false,
+    "tier": null
+   },
+   "FM synthesis on all 32 SCSP channels": {
+    "member": false,
+    "tier": null
+   },
+   "Fairchild Channel F": {
+    "member": false,
+    "tier": null
+   },
+   "Family Computer": {
+    "member": false,
+    "tier": null
+   },
+   "Family Computer Disk System [ c ]": {
+    "member": false,
+    "tier": null
+   },
+   "Fan game": {
+    "member": false,
+    "tier": null
+   },
+   "Friendslop": {
+    "member": false,
+    "tier": null
+   },
+   "Game Boy Light JP": {
+    "member": false,
+    "tier": null
+   },
+   "Game Pak": {
+    "member": false,
+    "tier": null
+   },
+   "Genesis Nomad": {
+    "member": true,
+    "tier": "race"
+   },
+   "Girls": {
+    "member": false,
+    "tier": null
+   },
+   "God": {
+    "member": false,
+    "tier": null
+   },
+   "Hero": {
+    "member": false,
+    "tier": null
+   },
+   "History of arcade video games": {
+    "member": false,
+    "tier": null
+   },
+   "History of mobile games": {
+    "member": false,
+    "tier": null
+   },
+   "History of multiplayer video games": {
+    "member": false,
+    "tier": null
+   },
+   "History of tactical role-playing games": {
+    "member": false,
+    "tier": null
+   },
+   "History of video games": {
+    "member": false,
+    "tier": null
+   },
+   "Home video game consoles Microconsoles": {
+    "member": false,
+    "tier": null
+   },
+   "Horror": {
+    "member": false,
+    "tier": null
+   },
+   "HuC6271": {
+    "member": false,
+    "tier": null
+   },
+   "HuCard": {
+    "member": false,
+    "tier": null
+   },
+   "Impact of COVID-19": {
+    "member": false,
+    "tier": null
+   },
+   "Interactive film": {
+    "member": false,
+    "tier": null
+   },
+   "Interton VC 4000 / 1292 Advanced Programmable Video System": {
+    "member": false,
+    "tier": null
+   },
+   "Ireland": {
+    "member": false,
+    "tier": null
+   },
+   "Jaguar JagLink Interface": {
+    "member": false,
+    "tier": null
+   },
+   "Jaguar MemoryTrack Cartridge": {
+    "member": false,
+    "tier": null
+   },
+   "Jerry chip": {
+    "member": false,
+    "tier": null
+   },
+   "Konami Justifier": {
+    "member": false,
+    "tier": null
+   },
+   "LeapTV": {
+    "member": false,
+    "tier": null
+   },
+   "Light guns": {
+    "member": false,
+    "tier": null
+   },
+   "Link Cable": {
+    "member": false,
+    "tier": null
+   },
+   "Lists of video games": {
+    "member": false,
+    "tier": null
+   },
+   "Looter": {
+    "member": false,
+    "tier": null
+   },
+   "MOS Technology 6502C": {
+    "member": false,
+    "tier": null
+   },
+   "MOS Technology 8500": {
+    "member": false,
+    "tier": null
+   },
+   "MPEG cards": {
+    "member": false,
+    "tier": null
+   },
+   "Mainframe": {
+    "member": false,
+    "tier": null
+   },
+   "Master System": {
+    "member": false,
+    "tier": null
+   },
+   "Milton Bradley Company": {
+    "member": false,
+    "tier": null
+   },
+   "Minigame": {
+    "member": false,
+    "tier": null
+   },
+   "Motorola 68000": {
+    "member": false,
+    "tier": null
+   },
+   "Music Rhythm": {
+    "member": false,
+    "tier": null
+   },
+   "NA": {
+    "member": false,
+    "tier": ""
+   },
+   "Netherlands": {
+    "member": false,
+    "tier": ""
+   },
+   "News": {
+    "member": false,
+    "tier": ""
+   },
+   "Nex Playground": {
+    "member": false,
+    "tier": ""
+   },
+   "Nichibutsu": {
+    "member": false,
+    "tier": ""
+   },
+   "Nintendo Switch [ f ]": {
+    "member": false,
+    "tier": ""
+   },
+   "Ninth": {
+    "member": false,
+    "tier": ""
+   },
+   "Nonlinear Open world": {
+    "member": false,
+    "tier": ""
+   },
+   "Nonviolent": {
+    "member": false,
+    "tier": ""
+   },
+   "North Korea": {
+    "member": false,
+    "tier": ""
+   },
+   "One programmable waveform channel": {
+    "member": false,
+    "tier": ""
+   },
+   "One waveform channel": {
+    "member": false,
+    "tier": ""
+   },
+   "Optional streaming of samples through any channel": {
+    "member": false,
+    "tier": ""
+   },
+   "PC Engine GT/TurboExpress JP": {
+    "member": true,
+    "tier": "race"
+   },
+   "PC Engine/TurboGrafx-16": {
+    "member": false,
+    "tier": ""
+   },
+   "PC-FX SCSI Adapter": {
+    "member": false,
+    "tier": ""
+   },
+   "Panther": {
+    "member": false,
+    "tier": ""
+   },
+   "Personal computer": {
+    "member": false,
+    "tier": ""
+   },
+   "Philippines": {
+    "member": false,
+    "tier": ""
+   },
+   "Platformer Endless runner": {
+    "member": false,
+    "tier": ""
+   },
+   "PlayStation 5": {
+    "member": false,
+    "tier": ""
+   },
+   "Polygons": {
+    "member": false,
+    "tier": ""
+   },
+   "Polymega": {
+    "member": false,
+    "tier": ""
+   },
+   "Pong": {
+    "member": false,
+    "tier": ""
+   },
+   "RCA Nuon": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "ROM cartridge": {
+    "member": false,
+    "tier": null
+   },
+   "RTS": {
+    "member": false,
+    "tier": null
+   },
+   "Rail": {
+    "member": false,
+    "tier": null
+   },
+   "Ralph H. Baer": {
+    "member": false,
+    "tier": null
+   },
+   "Remake": {
+    "member": false,
+    "tier": null
+   },
+   "Retro style video game consoles": {
+    "member": false,
+    "tier": null
+   },
+   "Ricoh 5A22": {
+    "member": false,
+    "tier": null
+   },
+   "Ricoh RF5c164": {
+    "member": false,
+    "tier": null
+   },
+   "Rockwell 6502": {
+    "member": false,
+    "tier": null
+   },
+   "Saturn digital gamepad": {
+    "member": false,
+    "tier": null
+   },
+   "Second model Genesis and Sega CD": {
+    "member": false,
+    "tier": null
+   },
+   "Sega ASIC coprocessor": {
+    "member": false,
+    "tier": null
+   },
+   "Sexual Eroge": {
+    "member": false,
+    "tier": null
+   },
+   "Shoot 'em up Bullet hell": {
+    "member": false,
+    "tier": null
+   },
+   "Signetics 2650": {
+    "member": false,
+    "tier": null
+   },
+   "Sine wave LFO": {
+    "member": false,
+    "tier": null
+   },
+   "Single-player": {
+    "member": false,
+    "tier": null
+   },
+   "Space": {
+    "member": false,
+    "tier": null
+   },
+   "Sprites / textures": {
+    "member": false,
+    "tier": null
+   },
+   "Square": {
+    "member": false,
+    "tier": null
+   },
+   "Stereoscopic LED display": {
+    "member": false,
+    "tier": null
+   },
+   "Super Cassette Vision": {
+    "member": false,
+    "tier": null
+   },
+   "Super FX 2": {
+    "member": false,
+    "tier": null
+   },
+   "Super Famicom Naizou TV SF1": {
+    "member": false,
+    "tier": null
+   },
+   "Super Multitap": {
+    "member": false,
+    "tier": null
+   },
+   "Super NES/Super Famicom": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "TBT Artillery": {
+    "member": false,
+    "tier": ""
+   },
+   "Tampere": {
+    "member": false,
+    "tier": ""
+   },
+   "The Finnish Museum of Games": {
+    "member": false,
+    "tier": ""
+   },
+   "Three square wave channels": {
+    "member": false,
+    "tier": ""
+   },
+   "Timeline of arcade video game history": {
+    "member": false,
+    "tier": ""
+   },
+   "TurboGrafx-16": {
+    "member": false,
+    "tier": ""
+   },
+   "TurboTap": {
+    "member": false,
+    "tier": ""
+   },
+   "Turn-based": {
+    "member": false,
+    "tier": ""
+   },
+   "Typing": {
+    "member": false,
+    "tier": ""
+   },
+   "VTech CreatiVision": {
+    "member": false,
+    "tier": ""
+   },
+   "Variable number of channels": {
+    "member": false,
+    "tier": ""
+   },
+   "Vector math unit": {
+    "member": false,
+    "tier": ""
+   },
+   "Video Arcade System": {
+    "member": false,
+    "tier": ""
+   },
+   "Video Information System by Tandy Released in 1992": {
+    "member": true,
+    "tier": "race"
+   },
+   "Video game crash of 1983": {
+    "member": false,
+    "tier": ""
+   },
+   "Voice Recognition Unit": {
+    "member": false,
+    "tier": ""
+   },
+   "Xavix": {
+    "member": false,
+    "tier": ""
+   },
+   "Xbox Series X/S": {
+    "member": false,
+    "tier": ""
+   },
+   "Yamaha VDP PSG": {
+    "member": false,
+    "tier": ""
+   },
+   "Z80A": {
+    "member": false,
+    "tier": ""
+   }
+  },
+  "win32-api-function": {
+   "AcquireStateLock": {
+    "member": false,
+    "tier": ""
+   },
+   "AddConsoleAliasA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AddRefActCtx": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AllocateUserPhysicalPages": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AllocateUserPhysicalPagesNuma": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "AppContainerFreeMemory": {
+    "member": false,
+    "tier": ""
+   },
+   "AppXFreeMemory": {
+    "member": false,
+    "tier": ""
+   },
+   "ApplicationRecoveryFinished": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "ApplicationRecoveryInProgress": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BackupRead": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BaseCleanupAppcompatCacheSupportWorker": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseDumpAppcompatCacheWorker": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseFlushAppcompatCache": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseFormatObjectAttributes": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseInitAppcompatCache": {
+    "member": false,
+    "tier": ""
+   },
+   "BaseSetLastNTError": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepAnsiStringToDynamicUnicodeString": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepAppCompatHookDLL": {
+    "member": false,
+    "tier": ""
+   },
+   "BasepGetExeArchType": {
+    "member": false,
+    "tier": ""
+   },
+   "BindIoCompletionCallback": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBAndTimeoutsA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBAndTimeoutsW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "BuildCommDCBW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CStdAsyncStubBuffer_AddRef": {
+    "member": false,
+    "tier": ""
+   },
+   "CStdStubBuffer2_Connect": {
+    "member": false,
+    "tier": ""
+   },
+   "CStdStubBuffer2_QueryInterface": {
+    "member": false,
+    "tier": ""
+   },
+   "CallNamedPipeW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Callback28": {
+    "member": false,
+    "tier": ""
+   },
+   "Callback32": {
+    "member": false,
+    "tier": ""
+   },
+   "Callback44": {
+    "member": false,
+    "tier": ""
+   },
+   "Callback52": {
+    "member": false,
+    "tier": ""
+   },
+   "Callback64": {
+    "member": false,
+    "tier": ""
+   },
+   "CancelSynchronousIo": {
+    "member": true,
+    "tier": "race"
+   },
+   "CheckForReadOnlyResource": {
+    "member": false,
+    "tier": ""
+   },
+   "CloseState": {
+    "member": false,
+    "tier": ""
+   },
+   "CloseStateAtom": {
+    "member": false,
+    "tier": ""
+   },
+   "CloseThreadpoolCleanupGroup": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CloseThreadpoolCleanupGroupMembers": {
+    "member": true,
+    "tier": "race"
+   },
+   "CloseThreadpoolWork": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CoCreateFreeThreadedMarshaler": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoCreateGuid": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CoMarshalInterThreadInterfaceInStream": {
+    "member": true,
+    "tier": "race"
+   },
+   "CoRevokeClassObject": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CoSwitchCallContext": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CoTaskMemAlloc": {
+    "member": true,
+    "tier": "npe"
+   },
+   "CompareCalendarDates": {
+    "member": true,
+    "tier": "race"
+   },
+   "CompareStringEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Consult": {
+    "member": false,
+    "tier": ""
+   },
+   "Contribute": {
+    "member": false,
+    "tier": ""
+   },
+   "ConvertNLSDayOfWeekToWin32DayOfWeek": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CopyContext": {
+    "member": false,
+    "tier": ""
+   },
+   "CopyFile2": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CopyFileA": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "CopyFileExA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CopyFileExW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CopyLZFile": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateDirectoryA": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "CreateDirectoryTransactedW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateEventW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "CreateFiberEx": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateHardLinkA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateHardLinkTransactedW": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateJobSet": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateMemoryResourceNotification": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateMutexExW": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateNamedPipeA": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreatePrivateNamespaceA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateProcessAsUserW": {
+    "member": true,
+    "tier": "leak"
+   },
+   "CreateStateLock": {
+    "member": false,
+    "tier": ""
+   },
+   "CreateStreamOnHGlobal": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateThreadpoolIo": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "CreateThreadpoolTimer": {
+    "member": true,
+    "tier": "race"
+   },
+   "CreateThreadpoolWait": {
+    "member": true,
+    "tier": "race"
+   },
+   "DeleteFiber": {
+    "member": true,
+    "tier": "race"
+   },
+   "DeleteFileW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "EnumDateFormatsExEx": {
+    "member": false,
+    "tier": ""
+   },
+   "EnumSystemGeoID": {
+    "member": true,
+    "tier": "leak"
+   },
+   "Feedback": {
+    "member": false,
+    "tier": ""
+   },
+   "FindFirstFileExA": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "FindFirstFileW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "FindNLSStringEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "FindNextFileA": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "FlsGetValue": {
+    "member": true,
+    "tier": "race"
+   },
+   "FmtIdToPropStgName": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "FormatMessageW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "GetDiskFreeSpaceExW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFileAttributesExA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFileSizeEx": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFinalPathNameByHandleA": {
+    "member": true,
+    "tier": "npe"
+   },
+   "GetFullPathNameW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "GetHGlobalFromILockBytes": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "GetQueuedCompletionStatus": {
+    "member": true,
+    "tier": "race"
+   },
+   "GetStringTypeExA": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "HeapDestroy": {
+    "member": true,
+    "tier": "leak"
+   },
+   "HeapSize": {
+    "member": true,
+    "tier": "leak"
+   },
+   "IIDFromString": {
+    "member": true,
+    "tier": "race"
+   },
+   "InterlockedPopEntrySList": {
+    "member": true,
+    "tier": "race"
+   },
+   "IsThreadAFiber": {
+    "member": true,
+    "tier": "race"
+   },
+   "LCIDToLocaleName": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "Light": {
+    "member": false,
+    "tier": ""
+   },
+   "NdrProxyForwardingFunction12": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction13": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction26": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction28": {
+    "member": false,
+    "tier": null
+   },
+   "NdrProxyForwardingFunction5": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient10": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient20": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient24": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient28": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient30": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient32": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient5": {
+    "member": false,
+    "tier": null
+   },
+   "ObjectStublessClient9": {
+    "member": false,
+    "tier": null
+   },
+   "PropStgNameToFmtId": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "QueryDepthSList": {
+    "member": true,
+    "tier": "race"
+   },
+   "RemoveDirectoryW": {
+    "member": true,
+    "tier": "off-by-one"
+   },
+   "RoGetAgileReference": {
+    "member": true,
+    "tier": "race"
+   },
+   "SetFileAttributesW": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SetFileInformationByHandle": {
+    "member": true,
+    "tier": "leak"
+   },
+   "SetLastError": {
+    "member": true,
+    "tier": "npe"
+   },
+   "SetProcessValidCallTargets": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "StgCreateStorageEx": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "StgOpenStorageEx": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "SwitchToFiber": {
+    "member": true,
+    "tier": "race"
+   },
+   "UnmapViewOfFileEx": {
+    "member": true,
+    "tier": "leak"
+   },
+   "VirtualFree": {
+    "member": true,
+    "tier": "npe"
+   },
+   "WriteClassStg": {
+    "member": true,
+    "tier": "heisenbug"
+   },
+   "WriteClassStm": {
+    "member": true,
+    "tier": "heisenbug"
+   }
+  }
+ }
+}

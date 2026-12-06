@@ -94,6 +94,13 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   206 of them win32 functions). Small sample: two categories carry the difference, and four (sysctl keys, logging
   libraries, shading techniques, software metrics) got no list page from any model, so a stronger searcher does not
   help a category with no list to find. Report: `design/authority/discovery/compare.md`. Opus is the default since (owner, 2026-12-05).
+  Its finds reach the Inbox by `scripts/bank/authority-finds.py <out.md> <id>...` (every candidate page's new items as
+  a missed-guesses paste), then `misses.py <out.md>` (judged, real ones to the Inbox). Approved categories run in
+  batches of 20 per usage window (owner, 2026-12-06); files `design/misses/<date>-authority-opus-bNN.md`.
+- **Judge effort (2026-12-06, `scripts/research/judge-effort.py`):** 500 judged items again at the default and at
+  `--effort low`: membership agreed with the first run 97.8% vs 98.0% (a rerun's noise), tiers 63% vs 58%, output
+  tokens 2.7k vs 2.4k a call (−13%). Low effort barely saves: most of the judge's output is the JSON itself, not
+  thinking. The judge stays at the default. Report: `design/authority/discovery/judge-effort.md`.
 - **Why a find was missed (2026-12-05, `scripts/bank/miss-cause.py <gap report>...`):** no model calls; each real
   answer a gap or triage report sent to the Inbox is traced through the category's harvest record
   (`scripts/bank/mined/<id>/`): not mined (no harvested line is it), mentioned (inside a longer line), filtered, lost
