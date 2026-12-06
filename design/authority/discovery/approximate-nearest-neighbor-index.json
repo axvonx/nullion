@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://github.com/erikbern/ann-benchmarks",
+   "why": "The README lists every ANN library and algorithm that is benchmarked, such as Annoy, FAISS, hnswlib, NMSLIB, NGT, ScaNN, PyNNDescent, DiskANN, MRPT, PUFFINN, SPTAG, Vearch, Weaviate, Milvus and pgvector. Each one also has a wrapper in ann_benchmarks/algorithms."
+  },
+  {
+   "url": "https://ann-benchmarks.com/",
+   "why": "The official results site names every benchmarked ANN algorithm and index variant in its per-dataset plots and legends."
+  },
+  {
+   "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "why": "The official Faiss wiki has a summary table of all index types, such as IndexFlatL2, IndexHNSWFlat, IndexIVFFlat, IndexIVFPQ, IndexLSH, IndexPQ, IndexScalarQuantizer and IndexNSG. It also gives their index_factory strings."
+  },
+  {
+   "url": "https://github.com/currentslab/awesome-vector-search",
+   "why": "A curated list of vector search libraries, services and research papers. Examples include NGT, PyNNDescent, SPTAG, MRPT, RPForest, NearPy, PUFFINN, HNSW, Annoy and ScaNN."
+  },
+  {
+   "url": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "why": "A curated list of high-dimensional and vector search libraries and papers on ANN algorithms, such as graph-based, quantization, LSH and tree methods."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+   "why": "Wikipedia's overview of approximate nearest neighbor methods. It lists the main families and named algorithms, such as LSH, k-d trees, HNSW, NSW, vector quantization, product quantization and cover trees, with links to articles on each."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+   "why": "Wikipedia category listing named concurrency-control algorithm articles (Optimistic, Multiversion, Timestamp-based, Two-phase locking and others). It also includes lock primitives such as Spinlock and Ticket lock, which should be filtered out. URL normalized from a DBpedia snapshot link (dbpedia.org/page/Category:Concurrency_control_algorithms)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+   "why": "Parent Wikipedia category, about 75 pages, including the algorithms subcategory and protocol articles such as Strict 2PL, Snapshot isolation, Commitment ordering, Wait-die and Wound-wait. Needs filtering. URL normalized from the search result (Www.Wikipedia.org/wiki/Category:Concurrency_control)."
+  },
+  {
+   "url": "https://dsf.berkeley.edu/cs286/papers/bernstein-csur1981.pdf",
+   "why": "Bernstein & Goodman 1981 ACM Computing Surveys paper. Reviews 48 principal concurrency control methods built from 2PL and timestamp-ordering variants (basic, conservative, primary-copy, Thomas write rule, etc.)."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2009.11558",
+   "why": "CCBench analysis of modern in-memory CC protocols: Silo, TicToc, MOCC, Cicada, ERMIA, SI, 2PL variants (wait-die, no-wait) and others."
+  },
+  {
+   "url": "https://www-db.cs.tum.edu/teaching/ss25/transactions/pdf/chapter4.pdf",
+   "why": "TUM transaction-systems chapter with a taxonomy of protocols: conservative/strict/rigorous 2PL, O2PL, altruistic locking, WTL/RWTL, TO, SGT, optimistic and multiversion schemes."
+  },
+  {
+   "url": "https://www.cs.purdue.edu/homes/bb/cs542-20Spr/slides/lecture/15.1_CCAlgorithms.pdf",
+   "why": "Purdue lecture slides cataloguing CC algorithms by category (locking, timestamp ordering, optimistic, multiversion)."
+  }
+ ]
+}

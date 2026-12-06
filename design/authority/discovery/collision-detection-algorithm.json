@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.realtimerendering.com/intersections.html",
+   "why": "A maintained table of object-to-object intersection tests (ray, AABB, OBB, sphere, triangle, convex polyhedron and others), with the named method or source for each pair. This is the most complete list for harvesting."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Collision_detection",
+   "why": "The main Wikipedia article. It lists broad-phase and narrow-phase methods, including sweep and prune, bounding volume hierarchies, GJK, Lin\u2013Canny, V-Clip, the separating axis theorem and I-COLLIDE, with links to each algorithm's page."
+  },
+  {
+   "url": "https://cs277.stanford.edu/resources/papers/Lin1998.pdf",
+   "why": "Lin and Gottschalk's 1998 survey of collision detection between geometric models. It lists the named algorithms for convex polytopes, polygonal meshes, BVHs and OBBTree, such as GJK, Lin\u2013Canny, V-Clip, I-COLLIDE, RAPID and Dobkin\u2013Kirkpatrick."
+  },
+  {
+   "url": "https://graphics.stanford.edu/~jgao/collision-detection.html",
+   "why": "A Stanford overview page. It lists collision detection methods including Lin\u2013Canny, V-Clip, GJK, I-Collide, OBB-tree and KDS."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Geometric_algorithms",
+   "why": "A Wikipedia category of geometric algorithms (about 83 pages). It includes the intersection and collision algorithms but needs filtering. The search showed this page on the Www.wikipedia.org domain, and I rewrote the link to the en.wikipedia.org form."
+  },
+  {
+   "url": "https://rosettacode.org/wiki/Category:Collision_detection",
+   "why": "A Rosetta Code category for collision detection tasks. It is small (4 pages) but has source code for basic intersection tests."
+  }
+ ]
+}

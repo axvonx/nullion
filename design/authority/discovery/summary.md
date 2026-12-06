@@ -3,6 +3,10 @@
 | category | candidates | best page (head, bank answers named) |
 |---|---|---|
 | [bug](bug.md) | 0 | https://www.nist.gov/itl/ai/ai-standards-and-guidelines-group/taxonomy-software-flaws (13/78, 8/109) |
+| [collision-detection-algorithm](collision-detection-algorithm.md) | 0 | https://en.wikipedia.org/wiki/Collision_detection (5/19, 8/48) |
+| [combinatorial-optimization-heuristic](combinatorial-optimization-heuristic.md) | 0 | https://en.wikipedia.org/wiki/Table_of_metaheuristics (13/29, 17/84) |
+| [computational-model](computational-model.md) | 0 | https://en.wikipedia.org/wiki/Category:Models_of_computation (23/52, 68/187) |
+| [dynamic-programming-problem](dynamic-programming-problem.md) | 0 | https://en.wikipedia.org/wiki/Category:Dynamic_programming (26/57, 21/61) |
 | [garbage-collection-algorithm](garbage-collection-algorithm.md) | 0 | https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html (16/47, 11/48) |
 | [it-outage](it-outage.md) | 0 | https://learn.g2.com/biggest-it-outages-in-history (14/59, 7/77) |
 | [linux-tracing-tool](linux-tracing-tool.md) | 0 | https://jvns.ca/blog/2017/07/05/linux-tracing-systems (27/59, 21/207) |
@@ -11,7 +15,10 @@
 | [shading-technique](shading-technique.md) | 0 | https://en.wikipedia.org/wiki/List_of_common_shading_algorithms (19/46, 12/81) |
 | [unix-daemon](unix-daemon.md) | 0 | https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md (63/180, 64/1208) |
 | [block-cipher](block-cipher.md) | 1 | https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html (28/37, 30/56) |
-| [data-structure](data-structure.md) | 1 | https://en.wikipedia.org/wiki/List_of_data_structures (79/97, 82/181) |
+| [computational-geometry-algorithm](computational-geometry-algorithm.md) | 1 | https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry (14/21, 25/78) |
+| [concurrency-control-protocol](concurrency-control-protocol.md) | 1 | https://en.wikipedia.org/wiki/Category:Concurrency_control (11/21, 10/62) |
+| [consensus-protocol](consensus-protocol.md) | 1 | https://arxiv.org/html/2407.19863v3 (19/39, 20/68) |
+| [distributed-hash-table](distributed-hash-table.md) | 1 | https://en.wikipedia.org/wiki/Distributed_hash_table (9/14, 12/60) |
 | [gradient-based-optimizer](gradient-based-optimizer.md) | 1 | https://optax.readthedocs.io/en/latest/api/optimizers.html (30/44, 31/58) |
 | [linux-device-node](linux-device-node.md) | 1 | https://docs.kernel.org/admin-guide/devices.html (71/74, 111/114) |
 | [lossless-compression-algorithm](lossless-compression-algorithm.md) | 1 | https://en.wikipedia.org/wiki/Lossless_compression (36/45, 28/49) |
@@ -20,9 +27,10 @@
 | [riscv-extension](riscv-extension.md) | 1 | https://sources.debian.org/src/llvm-toolchain-19/1%3A19.1.7-3/llvm/docs/RISCVUsage.rst (39/45, 75/86) |
 | [compiler](compiler.md) | 2 | https://en.wikipedia.org/wiki/List_of_compilers (38/71, 33/70) |
 | [compiler-optimization](compiler-optimization.md) | 2 | https://en.wikipedia.org/wiki/Optimizing_compiler (42/56, 28/90) |
+| [conflict-free-replicated-data-type](conflict-free-replicated-data-type.md) | 2 | https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type (19/21, 19/32) |
 | [cpu-side-channel-attack](cpu-side-channel-attack.md) | 2 | https://arxiv.org/html/2505.04896v1 (29/43, 30/59) |
 | [cryptographic-hash-function](cryptographic-hash-function.md) | 2 | https://en.wikipedia.org/wiki/Comparison_of_cryptographic_hash_functions (38/41, 41/53) |
-| [database](database.md) | 2 | https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index (76/103, 54/84) |
+| [fft-algorithm](fft-algorithm.md) | 2 | https://en.wikipedia.org/wiki/Fast_Fourier_transform (8/8, 14/56) |
 | [game-engine](game-engine.md) | 2 | https://en.wikipedia.org/wiki/List_of_game_engines (56/59, 41/64) |
 | [historical-cipher](historical-cipher.md) | 2 | https://www.wikipedia.com/wiki/Classical_cipher (34/45, 21/37) |
 | [non-cryptographic-hash-function](non-cryptographic-hash-function.md) | 2 | https://en.wikipedia.org/wiki/List_of_hash_functions (32/42, 32/75) |
@@ -32,10 +40,16 @@
 | [sorting-algorithm](sorting-algorithm.md) | 2 | https://en.wikipedia.org/wiki/List_of_sorting_algorithms (40/43, 42/51) |
 | [stream-cipher](stream-cipher.md) | 2 | https://en.wikipedia.org/wiki/ESTREAM (25/35, 36/56) |
 | [tcp-congestion-control-algorithm](tcp-congestion-control-algorithm.md) | 2 | https://en.wikipedia.org/wiki/TCP_congestion_control (30/36, 24/31) |
+| [3d-model-file-format](3d-model-file-format.md) | 3 | https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics (47/48, 50/73) |
+| [cad-software](cad-software.md) | 3 | https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software (20/20, 107/129) |
+| [color-space](color-space.md) | 3 | https://en.wikipedia.org/wiki/RGB_color_spaces (42/43, 37/74) |
+| [database](database.md) | 3 | https://dbdb.io/browse (133/148, 166/247) |
 | [linux-errno](linux-errno.md) | 3 | https://chromium.org/chromium-os/developer-library/reference/linux-constants/errnos (48/48, 131/152) |
 | [network-protocol](network-protocol.md) | 3 | https://www.ietf.org/rfc/rfc-index.txt (82/102, 88/156) |
 | [text-editor](text-editor.md) | 3 | https://en.wikipedia.org/wiki/List_of_text_editors (61/77, 84/150) |
-| [3d-model-file-format](3d-model-file-format.md) | 4 | https://docs.fileformat.com/3d/ (39/55, 26/60) |
+| [column-encoding-scheme](column-encoding-scheme.md) | 4 | https://parquet.apache.org/docs/file-format/data-pages/encodings (9/11, 12/51) |
+| [cryptographic-hardness-assumption](cryptographic-hardness-assumption.md) | 4 | https://en.wikipedia.org/wiki/Computational_hardness_assumption (10/13, 21/63) |
+| [data-structure](data-structure.md) | 4 | https://en.wikipedia.org/wiki/List_of_data_structures (99/120, 181/334) |
 | [filesystem](filesystem.md) | 4 | https://en.wikipedia.org/wiki/List_of_file_systems (68/69, 63/101) |
 | [git-subcommand](git-subcommand.md) | 4 | https://man7.org/linux/man-pages/man1/git.1.html (94/94, 161/161) |
 | [graph-algorithm](graph-algorithm.md) | 4 | https://en.wikipedia.org/wiki/List_of_algorithms (41/46, 31/56) |
@@ -43,8 +57,9 @@
 | [instruction-set-architecture](instruction-set-architecture.md) | 4 | https://en.everybodywiki.com/List_of_instruction_sets (48/53, 41/61) |
 | [python-stdlib-module](python-stdlib-module.md) | 4 | https://docs.python.org/py-modindex.html (180/180, 262/267) |
 | [unix-command](unix-command.md) | 4 | https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands (139/211, 162/419) |
-| [clustering-algorithm](clustering-algorithm.md) | 5 | https://en.wikipedia.org/wiki/Data_clustering (33/40, 29/52) |
-| [complexity-class](complexity-class.md) | 5 | https://satoshihada.github.io/complexity-zoo/welcome.html (46/46, 84/102) |
+| [approximate-nearest-neighbor-index](approximate-nearest-neighbor-index.md) | 5 | https://github.com/erikbern/ann-benchmarks (15/17, 18/61) |
+| [clustering-algorithm](clustering-algorithm.md) | 5 | https://en.wikipedia.org/wiki/Cluster_analysis (34/41, 34/68) |
+| [complexity-class](complexity-class.md) | 5 | https://satoshihada.github.io/complexity-zoo/welcome.html (36/36, 168/193) |
 | [kubernetes-resource-kind](kubernetes-resource-kind.md) | 5 | https://kubernetes.io/docs/reference/kubernetes-api/group-versions/ (56/56, 67/67) |
 | [map-projection](map-projection.md) | 5 | https://en.wikipedia.com/wiki/List_of_Map_Projections (41/44, 41/126) |
 | [dns-record-type](dns-record-type.md) | 6 | https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml (53/53, 68/68) |

@@ -2,13 +2,12 @@
 
 Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
 
-- ★ candidate https://docs.fileformat.com/3d/: head 39/55, bank 26/60, 106 list items. FileFormat.com 3D section with a list of popular 3D file extensions and their associated formats.
-  - new to the bank (examples): BHV, BIP, AC, F3D, MTL, POV, DBM, MP, DRC, E57, JT, 3D2, IPT, PRC, RVM, U3D
-- ★ candidate https://docs.mcneel.com/rhino/9/help/en-us/fileio/_index_of_import_export_file_types.htm: head 33/55, bank 21/60, 67 list items. Rhino 9 index of import and export file types, a vendor reference listing 3D geometry formats.
-  - new to the bank (examples): All Files, Skip To Main Content, Advanced settings, Rhino 3D Models, Rhino 3D Models Backup, Rhino Worksession, Adobe Illustrator, AutoCAD Drawing, AutoCAD Drawing Exchange, E57, Encapsulated PostScript, GHS Geometry, GTS, Geomview OFF, Portable Document Format, Raw Triangles, Scalable Vector Graphics, VDA, WAMIT, Rhino 2~8 3D Models
-- ★ candidate https://edutechwiki.unige.ch/en/3D_file_format: head 33/55, bank 23/60, 30 list items. Non-exhaustive list of 3D file formats with per-format entries that cite Wikipedia (3DS, DXF, glTF, OBJ, PLY, STL, and others).
+- ★ candidate https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics: head 47/48, bank 50/73, 2437 list items. Wikipedia's 'List of file formats', 3D graphics section: lists dozens of 3D model and scene formats by extension and name (also has CAD sections). This canonica
+  - new to the bank (examples): 7Z, ACE, ALZ, ARC, ARJ, BZ2, CPT, EGG, GZ, JAR, LBR, LZH, LZ, LZO, LZX, MBW, BIN, OAR, PAK, PAR
+- ★ candidate https://fileinfo.com/filetypes/3d_image: head 42/48, bank 41/73, 423 list items. FileInfo.com registry of 3D image and model file types: a large list of extensions with format names
+  - new to the bank (examples): VSJ, HIPNC, BBMODEL, CRZ, GH, VRM, MESH, PART, PPZ, MD5ANIM, BR7, DDP, IAVATAR, SHAPR, DUF, FSH, MCSG, DFF, IV, ZT
+- ★ candidate https://edutechwiki.unige.ch/en/3D_file_format: head 32/48, bank 25/73, 30 list items. EduTech Wiki index of 3D modeling and CAD file formats, with descriptions and links to Wikipedia format categories (the page says itself that it is incomplete)
   - new to the bank (examples): Okino, GITF, talk
-- ★ candidate https://www.file-extensions.org/file-types/3d-graphics-cad-cam-files: head 30/55, bank 25/60, 515 list items. Directory of 3D graphics and CAD/CAM/CAE file extensions, including scene and animation formats.
+- · https://en.wikipedia.org/wiki/Category:3D_graphics_file_formats: head 23/48, bank 16/73, 26 list items. Wikipedia category that indexes every article about a 3D graphics file format. Canonical URL from known Wikipedia structure; the searches did not return it dire
+- · https://docs.panda3d.org/1.11/cpp/pipeline/model-file-formats: head 20/48, bank 13/73, 2117 list items. Panda3D manual: list of supported 3D model formats (egg, bam, glTF, OBJ, FBX, etc. via loaders and Assimp)
 - ✗ https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md: HTTPError: HTTP Error 404: Not Found
-- ✗ https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md: HTTPError: HTTP Error 404: Not Found
-- ✗ https://mwestphal.github.io/f3d/doc/user/SUPPORTED_FORMATS.html: HTTPError: HTTP Error 404: Not Found

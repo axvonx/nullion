@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
+   "why": "Wikipedia's dated table of the basic metaheuristics (simulated annealing, tabu search, GA, PSO, DE, VNS, ILS, GRASP and others), with each one's name, abbreviation, category and year. Hybrid and multi-objective methods are left out."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics",
+   "why": "Wikipedia's 'List of' page of metaphor-based and swarm-intelligence metaheuristics, grouped by decade (ant colony, PSO, harmony search, cuckoo search and others). The page carries a 'multiple issues' maintenance banner."
+  },
+  {
+   "url": "https://github.com/fcampelo/EC-Bestiary",
+   "why": "Evolutionary Computation Bestiary, a maintained catalogue of metaphor-based metaheuristics from peer-reviewed papers. It had over 260 entries by late 2021. The search found this repo through secondary sources, not directly, so check that the URL works."
+  },
+  {
+   "url": "https://zenodo.org/record/1293035",
+   "why": "Zenodo archive of the EC-Bestiary v2.0.1 release (June 2018). It's a fixed snapshot that's easy to harvest."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Metaheuristics",
+   "why": "Wikipedia category listing metaheuristic algorithm articles, including local-search methods like tabu search and GRASP. The search didn't return this page, so the URL is my guess and needs checking."
+  },
+  {
+   "url": "https://www.mi.sanu.ac.rs/~luka/resources/phd/AppendixA.pdf",
+   "why": "Appendix A of a PhD thesis: a table of metaheuristics with authors, years and inspiration sources."
+  }
+ ]
+}

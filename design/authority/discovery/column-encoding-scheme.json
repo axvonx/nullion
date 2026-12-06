@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+   "why": "Official Apache Parquet spec page listing every Parquet encoding: PLAIN, PLAIN_DICTIONARY, RLE_DICTIONARY, RLE/bit-packing hybrid, BIT_PACKED, DELTA_BINARY_PACKED, DELTA_LENGTH_BYTE_ARRAY, DELTA_BYTE_ARRAY, BYTE_STREAM_SPLIT"
+  },
+  {
+   "url": "https://docs.rs/parquet/latest/parquet/format/struct.Encoding.html",
+   "why": "Source-code table of Parquet's Encoding enum with every constant and its numeric value, easy to parse"
+  },
+  {
+   "url": "https://orc.apache.org/specification/ORCv1",
+   "why": "Official ORC spec: column encoding kinds (DIRECT, DICTIONARY, DIRECT_V2, DICTIONARY_V2) plus RLEv1, RLEv2 sub-encodings (Short Repeat, Direct, Patched Base, Delta) and byte RLE"
+  },
+  {
+   "url": "https://apache.googlesource.com/orc/+/refs/tags/v1.7.5/proto/orc_proto.proto",
+   "why": "ORC protobuf source defining the ColumnEncoding Kind enum values"
+  },
+  {
+   "url": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+   "why": "ClickHouse column codec reference. Its specialized codecs are Delta, DoubleDelta, Gorilla, FPC and T64. Drop its general-purpose compressors such as LZ4 and ZSTD."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "why": "Amazon Redshift column compression encodings: RAW, AZ64, BYTEDICT, DELTA/DELTA32K, MOSTLY8/16/32, RUNLENGTH, TEXT255/TEXT32K, ZSTD/LZO (drop the byte compressors). Not found by search; the URL is from memory, so check it."
+  }
+ ]
+}

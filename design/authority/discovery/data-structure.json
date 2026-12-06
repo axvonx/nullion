@@ -2,19 +2,27 @@
  "pages": [
   {
    "url": "https://en.wikipedia.org/wiki/List_of_data_structures",
-   "why": "Wikipedia 'List of data structures', a categorized catalog of well-known data structures (linear, tree, hash, graph, and others)"
+   "why": "Wikipedia's main 'List of' page for data structures. It names hundreds of them, grouped into linear structures, trees, hashes, graphs and other families."
   },
   {
-   "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Databases_and_Data_Structures/Open_Data_Structures_-_An_Introduction_(Morin)/01%3A_Introduction/1.07%3A_List_of_Data_Structures",
-   "why": "Section '1.07: List of Data Structures' from Pat Morin's Open Data Structures, listing structures by interface (List, USet, SSet)"
+   "url": "https://xlinux.nist.gov/dads/termsType.html",
+   "why": "NIST's Dictionary of Algorithms and Data Structures, listed by entry type. Its 'data structure' section is an authoritative list of data structures. The URL comes from memory, not from search results."
+  },
+  {
+   "url": "https://xlinux.nist.gov/dads/terms.html",
+   "why": "The NIST dictionary's full alphabetical list of entries. It mixes data structures with algorithms, so the script needs to filter it."
+  },
+  {
+   "url": "https://www.nist.gov/dads/ui.html",
+   "why": "The NIST dictionary's combined index of all entries. It includes name variants and other spellings, which help match different ways of writing an answer."
   },
   {
    "url": "https://en.wikipedia.org/wiki/Category:Data_structures",
-   "why": "Wikipedia category page listing the articles filed under data structures"
+   "why": "Wikipedia's category of data structure articles, with 19 subcategories such as trees, hash-based, probabilistic and functional structures."
   },
   {
-   "url": "https://www.acm.org/publications/computing-classification-system/1998/e.1",
-   "why": ""
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_data_structures",
+   "why": "Wikipedia tables comparing common data structures by running time. A smaller set of well-known ones."
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
+   "why": "Wikipedia's 'List of algorithms' page has a Computational geometry section naming algorithms such as Graham scan, Gift wrapping, Quickhull, Chan's, Bentley\u2013Ottmann, Fortune's, Bowyer\u2013Watson, Shamos\u2013Hoey and point-in-polygon tests"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Geometric_algorithms",
+   "why": "Wikipedia category with about 85 articles on geometric algorithms, plus subcategories for convex hull algorithms, triangulation and digital geometry; good for harvesting by crawl"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
+   "why": "Dated list of named convex hull algorithms: Jarvis march, Graham scan, Quickhull, divide and conquer, monotone chain, Kirkpatrick\u2013Seidel, Chan's and others"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_combinatorial_computational_geometry_topics",
+   "why": "Wikipedia list of computational geometry problems and algorithms: closest pair, Delaunay/Voronoi, line segment intersection, polygon triangulation, art gallery and others"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Computational_geometry",
+   "why": "Main article with a 'List of algorithms' / problem sections covering hulls, intersections, triangulations, Voronoi diagrams, point location and range searching"
+  },
+  {
+   "url": "https://doc.cgal.org/latest/Manual/packages.html",
+   "why": "CGAL package overview: the main geometry library's index of implemented algorithms (hulls, triangulations, arrangements, sweep-line intersection, polygon partitioning, alpha shapes, Minkowski sums)"
+  }
+ ]
+}

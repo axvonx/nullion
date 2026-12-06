@@ -566,6 +566,35 @@ class TriageFailures(unittest.TestCase):
         self.assertFalse(issubclass(TR.TriageError, SystemExit))
 
 
+class MissesTriage(unittest.TestCase):
+    def test_guess_with_the_alias_bar_keeps_only_the_judged_name(self):
+        """2026-12-06: a scraped item "P ||NP" went to the Inbox as an alias as typed; bankedit refused the '|' and the
+        whole run stopped after 6 of 16 categories. The judged name (never '|', the judge validates it) still goes in."""
+        import misses as MS  # pyright: ignore[reportMissingImports]
+        verdict = [{"guess": "P ||NP", "member": True, "name": "P parallel-NP", "tier": "race", "why": "test"}]
+        with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
+                mock.patch.object(MS, "judge", lambda *a, **k: verdict), mock.patch.object(MS.BE, "REPO", sb.root), \
+                mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
+            _, added, _ = MS.triage("thing", "Name a test thing", [("P ||NP", 1)], False, sb.root / "log")
+            self.assertEqual(added, 1)
+            self.assertIn("- P parallel-NP (suggested: race)\n", sb.bank.read_text())
+
+    def test_a_guess_added_earlier_in_the_run_is_not_added_again(self):
+        """2026-12-06: "Planted clique" went in as an alias of "Planted Clique conjecture"; a later "planted clique",
+        judged as "Planted clique problem", passed (only the judged name was rechecked) and clashed in bankedit."""
+        import misses as MS  # pyright: ignore[reportMissingImports]
+        guesses = [("Planted clique", 1), ("planted clique", 1)]
+        verdicts = [{"guess": "Planted clique", "member": True, "name": "Planted Clique conjecture", "tier": "race", "why": "t"},
+                    {"guess": "planted clique", "member": True, "name": "Planted clique problem", "tier": "race", "why": "t"}]
+        with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
+                mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch.object(MS.BE, "REPO", sb.root), \
+                mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
+            report, added, _ = MS.triage("thing", "Name a test thing", guesses, False, sb.root / "log")
+            self.assertEqual(added, 1)
+            self.assertIn("- Planted Clique conjecture | Planted clique (suggested: race)\n", sb.bank.read_text())
+            self.assertTrue(any("planted clique (×1)" in r and "this run" in r for r in report), report)
+
+
 class BankEdit(unittest.TestCase):
     """scripts/bank/bankedit.py: the one gate for bank file edits (2026-11-30). Every writer used to hand-roll the
     links/search update; five of them got it wrong once."""

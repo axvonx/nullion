@@ -80,3 +80,11 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Inbox
 - Knapsack problem (suggested: race)
+- Decisional linear assumption | Decision linear (suggested: leak)
+- Diffie–Hellman assumption | Diffie-Hellman (suggested: off-by-one)
+- Planted clique (suggested: race)
+- RSA (suggested: off-by-one)
+- Unique Games Conjecture (suggested: race)
+- XDH (suggested: race)
+- All-Pairs Shortest Path hypothesis (suggested: heisenbug)
+- co-DDH (suggested: heisenbug)

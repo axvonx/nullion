@@ -1,0 +1,4977 @@
+# Missed-guess triage: 2026-12-06-authority-opus-b01.md (2026-12-06)
+
+## 3d-model-file-format · Name a 3D model file format
+
+- 3DMF (×1): **in the Inbox only: still rejected in play until promoted**
+- 3DXML (×1): **in the Inbox only: still rejected in play until promoted**
+- ANIM (×1): **in the Inbox only: still rejected in play until promoted**
+- ASM (×1): **in the Inbox only: still rejected in play until promoted**
+- BBMODEL (×1): **in the Inbox only: still rejected in play until promoted**
+- BR3 (×1): **in the Inbox only: still rejected in play until promoted**
+- BREP (×1): **in the Inbox only: still rejected in play until promoted**
+- C3D (×1): **in the Inbox only: still rejected in play until promoted**
+- CATPart (×1): **in the Inbox only: still rejected in play until promoted**
+- CGR (×1): **in the Inbox only: still rejected in play until promoted**
+- DFF (×1): **in the Inbox only: still rejected in play until promoted**
+- DGN (×1): **in the Inbox only: still rejected in play until promoted**
+- DSF (×1): **in the Inbox only: still rejected in play until promoted**
+- DUF (×1): **in the Inbox only: still rejected in play until promoted**
+- F3D (×1): **in the Inbox only: still rejected in play until promoted**
+- FACEFX (×1): **in the Inbox only: still rejected in play until promoted**
+- FCStd (×1): **in the Inbox only: still rejected in play until promoted**
+- FLT (×1): **in the Inbox only: still rejected in play until promoted**
+- GEO (×1): **in the Inbox only: still rejected in play until promoted**
+- HIP (×1): **in the Inbox only: still rejected in play until promoted**
+- HIPNC (×1): **in the Inbox only: still rejected in play until promoted**
+- IAM (×1): **in the Inbox only: still rejected in play until promoted**
+- IPN (×1): **in the Inbox only: still rejected in play until promoted**
+- IV (×1): **in the Inbox only: still rejected in play until promoted**
+- J3O (×1): **in the Inbox only: still rejected in play until promoted**
+- LXO (×1): **in the Inbox only: still rejected in play until promoted**
+- M3G (×1): **in the Inbox only: still rejected in play until promoted**
+- MD5ANIM (×1): **in the Inbox only: still rejected in play until promoted**
+- MDD (×1): **in the Inbox only: still rejected in play until promoted**
+- MDX (×1): **in the Inbox only: still rejected in play until promoted**
+- MESH (×1): **in the Inbox only: still rejected in play until promoted**
+- MQO (×1): **in the Inbox only: still rejected in play until promoted**
+- MRML (×1): **in the Inbox only: still rejected in play until promoted**
+- MSH (×1): **in the Inbox only: still rejected in play until promoted**
+- MTL (×1): **in the Inbox only: still rejected in play until promoted**
+- NIF (×1): **in the Inbox only: still rejected in play until promoted**
+- NSBTA (×1): **in the Inbox only: still rejected in play until promoted**
+- NXS (×1): **in the Inbox only: still rejected in play until promoted**
+- OGF (×1): **in the Inbox only: still rejected in play until promoted**
+- PDB (×1): **in the Inbox only: still rejected in play until promoted**
+- PHY (×1): **in the Inbox only: still rejected in play until promoted**
+- PSA (×1): **in the Inbox only: still rejected in play until promoted**
+- PSK (×1): **in the Inbox only: still rejected in play until promoted**
+- PSKX (×1): **in the Inbox only: still rejected in play until promoted**
+- RAD (×1): **in the Inbox only: still rejected in play until promoted**
+- RFA (×1): **in the Inbox only: still rejected in play until promoted**
+- RVT (×1): **in the Inbox only: still rejected in play until promoted**
+- S3O (×1): **in the Inbox only: still rejected in play until promoted**
+- SCAD (×1): **in the Inbox only: still rejected in play until promoted**
+- SCDOC (×1): **in the Inbox only: still rejected in play until promoted**
+- SDF (×1): **in the Inbox only: still rejected in play until promoted**
+- SH3D (×1): **in the Inbox only: still rejected in play until promoted**
+- SKP (×1): **in the Inbox only: still rejected in play until promoted**
+- SLA (×1): **in the Inbox only: still rejected in play until promoted**
+- SLDASM (×1): **in the Inbox only: still rejected in play until promoted**
+- SLDPRT (×1): **in the Inbox only: still rejected in play until promoted**
+- SVF (×1): **in the Inbox only: still rejected in play until promoted**
+- SVF2 (×1): **in the Inbox only: still rejected in play until promoted**
+- T3D (×1): **in the Inbox only: still rejected in play until promoted**
+- TILT (×1): **in the Inbox only: still rejected in play until promoted**
+- TMD (×1): **in the Inbox only: still rejected in play until promoted**
+- VMD (×1): **in the Inbox only: still rejected in play until promoted**
+- VOX (×1): **in the Inbox only: still rejected in play until promoted**
+- VPD (×1): **in the Inbox only: still rejected in play until promoted**
+- VRM (×1): **in the Inbox only: still rejected in play until promoted**
+- VROID (×1): **in the Inbox only: still rejected in play until promoted**
+- VTX (×1): **in the Inbox only: still rejected in play until promoted**
+- VUE (×1): **in the Inbox only: still rejected in play until promoted**
+- VVD (×1): **in the Inbox only: still rejected in play until promoted**
+- W3D (×1): **in the Inbox only: still rejected in play until promoted**
+- XOF (×1): **in the Inbox only: still rejected in play until promoted**
+- X_T (×1): **in the Inbox only: still rejected in play until promoted**
+- dotXSI (×1): **in the Inbox only: still rejected in play until promoted**
+- 3D2 (×1): not an answer: Not a recognised named 3D model file format.
+- 3D4 (×1): not an answer: Not a recognised named 3D model file format.
+- 3DA (×1): not an answer: Not a recognised named 3D model file format.
+- 3DC (×1): not an answer: 3Dc is a texture compression scheme, not a 3D geometry or scene format.
+- 3DF (×1): not an answer: Not a well-established named 3D model file format, so unsure.
+- 3DL (×1): not an answer: 3D LUT files store colour lookup tables, not geometry, scenes, or animation.
+- 3DMK (×1): not an answer: 3DMark is a benchmarking suite, not a model file format.
+- 3DP (×1): not an answer: Not a recognised named 3D model file format.
+- 3DX (×1): not an answer: Not a recognised named 3D model file format.
+- 4DB (×1): not an answer: Not a recognised named 3D model file format.
+- 4DC (×1): not an answer: Not a recognised named 3D model file format.
+- 4DD (×1): not an answer: Not a recognised named 3D model file format.
+- 4DIndx (×1): not an answer: Not a recognised named 3D model file format.
+- 4DIndy (×1): not an answer: Not a recognised named 3D model file format.
+- 4DR (×1): not an answer: Not a recognised named 3D model file format.
+- 7Z (×1): not an answer: 7z is a compressed archive format, not a 3D format.
+- A2C (×1): not an answer: Not a recognised named 3D model file format.
+- A3D (×1): not an answer: Not a recognised named 3D model file format, so unsure.
+- A8S (×1): not an answer: Not a recognised named 3D model file format.
+- ABF (×1): not an answer: Not a recognised named 3D model file format.
+- ABW (×1): not an answer: ABW is the AbiWord word-processing document format.
+- ACE (×1): not an answer: ACE is an archive format, not a 3D format.
+- ACL (×1): not an answer: Not a recognised named 3D model file format.
+- ACP (×1): not an answer: Not a recognised named 3D model file format.
+- ACT (×1): not an answer: Not a recognised named 3D model file format.
+- ADF (×1): not an answer: ADF is an Amiga disk image or unrelated format, not a 3D model format.
+- ADT (×1): not an answer: No 3D model format by this name is known.
+- ADZ (×1): not an answer: ADZ is a compressed archive variant, not a 3D model format.
+- AEC (×1): not an answer: AEC is an acronym for architecture, engineering and construction, not a file format.
+- AEDT (×1): not an answer: AEDT is an Ansys electronics project file, not a 3D model format.
+- AF (×1): not an answer: No 3D model format by this name is known.
+- AFM (×1): not an answer: AFM is Adobe Font Metrics, not a 3D model format.
+- AFP (×1): not an answer: AFP is IBM Advanced Function Presentation, a print format, not a 3D model format.
+- AI (×1): not an answer: Adobe Illustrator's AI is a 2D vector format, not a 3D model format.
+- ALBUM (×1): not an answer: ALBUM is not a 3D model format.
+- ALZ (×1): not an answer: ALZ is a compressed archive format, not a 3D model format.
+- AMI (×1): not an answer: AMI is not a known 3D model format; Amira uses .am files.
+- AN8 (×1): not an answer: No 3D model format by this name is known.
+- ANIMSET (×1): not an answer: No widely recognized named 3D format by this name is known.
+- ANM (×1): not an answer: ANM is not a clearly named, widely recognized 3D model format.
+- ANS (×1): not an answer: ANS is ANSI art text, not a 3D model format.
+- AOF (×1): not an answer: AOF is Acorn Object Format, an ARM object code format, not a 3D model format.
+- AOI (×1): not an answer: AOI is not a known 3D model format.
+- APPX (×1): not an answer: APPX is a Windows app package format, not a 3D model format.
+- APR (×1): not an answer: No 3D model format by this name is known.
+- AR (×1): not an answer: AR is an archive or augmented reality term, not a 3D model format.
+- ARC (×1): not an answer: ARC is a compressed archive format, not a 3D model format.
+- ARFX (×1): not an answer: No 3D model format by this name is known.
+- ARJ (×1): not an answer: ARJ is a compressed archive format, not a 3D model format.
+- ARM (×1): not an answer: ARM is a processor architecture, not a 3D model format.
+- ARPATCH (×1): not an answer: No known 3D model format by this name.
+- ART (×1): not an answer: ART is an image format, not a 3D model format.
+- ASC (×1): not an answer: ASC names generic ASCII or elevation-grid files, not a named 3D model format.
+- ATF (×1): not an answer: No known 3D model format by this name.
+- ATL (×1): not an answer: No known 3D model format by this name.
+- ATM (×1): not an answer: ATM is Adobe Type Manager, a font utility, not a 3D format.
+- AVE (×1): not an answer: No known 3D model format by this name.
+- AWW (×1): not an answer: AWW is a word-processor document format, not 3D.
+- B5T (×1): not an answer: No known 3D model format by this name.
+- B6T (×1): not an answer: No known 3D model format by this name.
+- BBeB (×1): not an answer: BBeB is an e-book format, not 3D.
+- BDF (×1): not an answer: BDF is the Glyph Bitmap Distribution Format for fonts, not 3D.
+- BIF (×1): not an answer: No known 3D model format by this name.
+- BIN (×1): not an answer: BIN is a generic binary extension, not a named 3D model format.
+- BIO (×1): not an answer: No known 3D model format by this name.
+- BLD (×1): not an answer: No known 3D model format by this name.
+- BLK (×1): not an answer: No known 3D model format by this name.
+- BMF (×1): not an answer: BMF is a bitmap font format, not a named 3D model format.
+- BOX (×1): not an answer: No known 3D model format by this name.
+- BR4 (×1): not an answer: No known 3D model format by this name.
+- BR5 (×1): not an answer: No known 3D model format by this name.
+- BR6 (×1): not an answer: No known 3D model format by this name.
+- BR7 (×1): not an answer: No known 3D model format by this name.
+- BRG (×1): not an answer: No known 3D model format by this name.
+- BRK (×1): not an answer: No known 3D model format by this name.
+- BRO (×1): not an answer: No 3D model format by this name is known.
+- BSDL (×1): not an answer: Boundary Scan Description Language describes chip test pins, not 3D geometry.
+- BSK (×1): not an answer: No 3D model format by this name is known.
+- BWT (×1): not an answer: BWT is a Burrows-Wheeler transform, a data transform rather than a 3D format.
+- BZ2 (×1): not an answer: BZ2 is a bzip2 compression extension, not a 3D model format.
+- C2D (×1): not an answer: No 3D model format by this name is known.
+- C3P (×1): not an answer: No 3D model format by this name is known.
+- C3Z (×1): not an answer: No 3D model format by this name is known.
+- CAD (×1): not an answer: CAD is a general category of software, not a specific named file format.
+- CAL (×1): not an answer: No 3D model format by this name is known.
+- CAS (×1): not an answer: No 3D model format by this name is known.
+- CCB (×1): not an answer: CCB is a Cocos Creator UI binary, not a 3D model format.
+- CCC (×1): not an answer: No 3D model format by this name is known.
+- CCF (×1): not an answer: No 3D model format by this name is known.
+- CCM (×1): not an answer: No 3D model format by this name is known.
+- CCP (×1): not an answer: No 3D model format by this name is known.
+- CCS (×1): not an answer: No 3D model format by this name is known.
+- CDI (×1): not an answer: CDI is a disc image or optical media standard, not a 3D model format.
+- CDL (×1): not an answer: No 3D model format by this name is known.
+- CDR (×1): not an answer: CDR is CorelDRAW's 2D vector graphics format, not a 3D model format.
+- CFG (×1): not an answer: CFG is a generic configuration file extension, not a 3D model format.
+- CG (×1): not an answer: CG means computer graphics in general, not a specific file format.
+- CG3 (×1): not an answer: No 3D model format by this name is known.
+- CGFX (×1): not an answer: CgFX is an NVIDIA shader effect file format, not a 3D model format.
+- CHR (×1): not an answer: No 3D model format by this name is known.
+- CIF (×1): not an answer: CIF is the Crystallographic Information File format for crystal structure data, not 3D geometry, scenes, or animation.
+- CKD (×1): not an answer: No known 3D model file format uses this extension.
+- CKT (×1): not an answer: No known 3D model file format uses this extension.
+- CLARA (×1): not an answer: Clara.io is a web 3D platform, not a named 3D model file format.
+- CM2 (×1): not an answer: No known 3D model file format uses this extension.
+- CMDB (×1): not an answer: No known 3D model file format uses this extension.
+- CMF (×1): not an answer: No well-known 3D model file format uses this extension.
+- CMOD (×1): not an answer: No known 3D model file format uses this extension.
+- CMS (×1): not an answer: CMS is a general term for content management systems, not a 3D model file format.
+- CMZ (×1): not an answer: No known 3D model file format uses this extension.
+- CPT (×1): not an answer: CPT is a Corel PhotoPaint image format, not a 3D model format.
+- CPY (×1): not an answer: No known 3D model file format uses this extension.
+- CR2 (×1): not an answer: CR2 is a Canon camera raw image format, not 3D.
+- CRF (×1): not an answer: No known 3D model file format uses this extension.
+- CRZ (×1): not an answer: No known 3D model file format uses this extension.
+- CSD (×1): not an answer: No known 3D model file format uses this extension.
+- CSO (×1): not an answer: No well-known 3D model file format uses this extension.
+- CUE (×1): not an answer: CUE is a cue sheet format for audio track layouts, not 3D.
+- CWK (×1): not an answer: CWK is an AppleWorks word processing document format, not 3D.
+- D3D (×1): not an answer: Direct3D is a graphics API, not a file format for storing 3D models.
+- D64 (×1): not an answer: D64 is a Commodore 64 floppy disk image format, not 3D.
+- DAA (×1): not an answer: No known 3D model file format uses this extension.
+- DAB (×1): not an answer: No known 3D model file format uses this extension.
+- DAF (×1): not an answer: No known 3D model file format uses this extension.
+- DAT (×1): not an answer: DAT is a generic data extension, not a specific 3D model format.
+- DAZ (×1): not an answer: DAZ is a software vendor's name; its 3D files use .duf and .dsf extensions.
+- DB (×1): not an answer: A generic term for database, not a 3D format.
+- DBC (×1): not an answer: Not a recognised 3D model format.
+- DBK (×1): not an answer: Not a recognised 3D model format.
+- DBM (×1): not an answer: Database file extension, not a 3D format.
+- DBS (×1): not an answer: Not a recognised 3D model format.
+- DDD (×1): not an answer: Not a recognised 3D model format.
+- DDP (×1): not an answer: Disc Description Protocol, an audio mastering format, not 3D.
+- DEB (×1): not an answer: Debian software package format, not 3D.
+- DEF (×1): not an answer: Generic definition file extension, not a 3D format.
+- DES (×1): not an answer: Data Encryption Standard, not a 3D format.
+- DFS (×1): not an answer: Distributed file system, not a 3D format.
+- DFT (×1): not an answer: Not a recognised 3D model format.
+- DGK (×1): not an answer: Not a recognised 3D model format.
+- DITA (×1): not an answer: Darwin Information Typing Architecture, an XML documentation standard, not 3D.
+- DJVU (×1): not an answer: Document image format for scanned pages, not 3D.
+- DMC (×1): not an answer: Not a recognised 3D model format.
+- DMG (×1): not an answer: Apple disk image format, not 3D.
+- DMS (×1): not an answer: Amiga disk image archive format, not 3D.
+- DMT (×1): not an answer: Not a recognised 3D model format.
+- DN (×1): not an answer: Not a recognised 3D model format.
+- DOC (×1): not an answer: Microsoft Word document format, not 3D.
+- DOCM (×1): not an answer: Macro-enabled Microsoft Word document format, not 3D.
+- DOT (×1): not an answer: Word template or graph description format, not 3D.
+- DOTX (×1): not an answer: Office Open XML Word template format, not 3D.
+- DRF (×1): not an answer: No known 3D model format uses this name.
+- DS (×1): not an answer: No known 3D model format uses this name.
+- DSA (×1): not an answer: No known 3D model format uses this name.
+- DSB (×1): not an answer: No known 3D model format uses this name.
+- DSE (×1): not an answer: No known 3D model format uses this name.
+- DSI (×1): not an answer: No known 3D model format uses this name.
+- DSV (×1): not an answer: No known 3D model format uses this name.
+- DTA (×1): not an answer: No known 3D model format uses this name.
+- DTP (×1): not an answer: No known 3D model format uses this name.
+- DWB (×1): not an answer: No known 3D model format uses this name.
+- DWD (×1): not an answer: No known 3D model format uses this name.
+- EAP (×1): not an answer: No known 3D model format uses this name.
+- EASM (×1): **to the Inbox** as eDrawings Assembly (EASM) (race): SolidWorks eDrawings assembly format storing 3D model data.
+- EDIF (×1): not an answer: EDIF is an electronic design (netlist) interchange format, not 3D.
+- EDRW (×1): not an answer: eDrawings drawing format for 2D sheets, not a 3D geometry format.
+- EGG (×1): not an answer: No known 3D model format uses this name.
+- EGT (×1): not an answer: No known 3D model format uses this name.
+- EMCAM (×1): not an answer: No known 3D model format uses this name.
+- EPRT (×1): **to the Inbox** as eDrawings Part (EPRT) (race): SolidWorks eDrawings part format storing 3D model data.
+- EPUB (×1): not an answer: EPUB is an ebook format, not 3D.
+- ESW (×1): not an answer: No known 3D model format uses this name.
+- EXP (×1): not an answer: No widely known 3D model format uses this name.
+- EZW (×1): not an answer: EZW is a wavelet image coding format, not 3D.
+- EscPcb (×1): not an answer: A PCB design file name, not a 3D model format.
+- EscSch (×1): not an answer: A schematic design file name, not a 3D model format.
+- FC2 (×1): not an answer: No known 3D model format uses this extension.
+- FCP (×1): not an answer: Final Cut Pro is video-editing software, not a 3D model format.
+- FCZ (×1): not an answer: No known 3D model format uses this extension.
+- FDB (×1): not an answer: FDB is a database file type (e.g., Firebird), not a 3D format.
+- FDX (×1): not an answer: FDX is the Final Draft screenplay format, not a 3D format.
+- FFPPKG (×1): not an answer: No known 3D model format uses this extension.
+- FG (×1): not an answer: No known 3D model format uses this extension.
+- FIG (×1): not an answer: FIG (XFig) is a 2D vector drawing format, not 3D.
+- FM (×1): not an answer: FM is not a recognised 3D model format.
+- FMZ (×1): not an answer: No known 3D model format uses this extension.
+- FNC (×1): not an answer: No known 3D model format uses this extension.
+- FNT (×1): not an answer: FNT is a font file format, not a 3D format.
+- FON (×1): not an answer: FON is a Windows bitmap font format, not a 3D format.
+- FP (×1): not an answer: FP is not a recognised 3D model format.
+- FP3 (×1): not an answer: No known 3D model format uses this extension.
+- FPF (×1): not an answer: No known 3D model format uses this extension.
+- FPJ (×1): not an answer: No known 3D model format uses this extension.
+- FRM (×1): not an answer: FRM is a 2D sprite and animation format (Fallout), not 3D geometry.
+- FRY (×1): not an answer: No known 3D model format uses this extension.
+- FSDB (×1): not an answer: FSDB is a Verdi/Synopsys waveform database, not a 3D format.
+- FSH (×1): not an answer: FSH is a 2D sprite/image format (EA games), not 3D.
+- FTM (×1): not an answer: No known 3D model format uses this extension.
+- FTX (×1): not an answer: No known 3D model format uses this extension.
+- FUN (×1): not an answer: No known 3D model format uses this extension.
+- FX (×1): not an answer: FX is not a recognised 3D model format.
+- FXA (×1): not an answer: No known 3D model format uses this name.
+- FXL (×1): not an answer: No known 3D model format uses this name.
+- FXM (×1): not an answer: No known 3D model format uses this name.
+- FXS (×1): not an answer: No known 3D model format uses this name.
+- FXT (×1): not an answer: No known 3D model format uses this name.
+- G (×1): not an answer: A single letter is not a named file format.
+- GBR (×1): not an answer: Gerber is a PCB/2D layout format, not a 3D model format.
+- GDB (×1): not an answer: GDB is a debugger, not a 3D file format.
+- GDOC (×1): not an answer: Not a 3D model format.
+- GDRAW (×1): not an answer: No known 3D model format uses this name.
+- GDSII (×1): not an answer: GDSII stores 2D IC layout polygons, not 3D models or scenes.
+- GH (×1): not an answer: Not a recognised 3D model format.
+- GHO (×1): not an answer: Not a recognised 3D model format.
+- GHX (×1): not an answer: Not a recognised 3D model format.
+- GITF (×1): the model's name 'glTF' is already in the bank: Khronos's open 3D scene and model format; GITF is a typo of it.
+- GLF (×1): not an answer: Not a recognised 3D model format.
+- GLM (×1): not an answer: GLM is a C++ maths library, not a file format.
+- GLSL (×1): not an answer: GLSL is a shader language, not a 3D model file format.
+- GMF (×1): not an answer: No known 3D model format uses this name.
+- GMMOD (×1): not an answer: No known 3D model format uses this name.
+- GMT (×1): not an answer: GMT is a mapping toolkit or time standard, not a 3D model format.
+- GOO (×1): not an answer: Not a recognised 3D model format.
+- GRB (×1): not an answer: Not a recognised 3D model format; too far from GLB to count as a typo.
+- GRN (×1): not an answer: Not a recognised 3D model format.
+- GRS (×1): not an answer: Not a recognised 3D model format.
+- GTABLE (×1): not an answer: Not a 3D model format; no known 3D geometry, scene, or animation format by this name.
+- GUIDE (×1): not an answer: Not a 3D model format; the name is generic and matches no known 3D file type.
+- GZ (×1): not an answer: A gzip compression extension, not a 3D model format.
+- HDZ (×1): not an answer: Not a recognised 3D model format.
+- HEX (×1): not an answer: Intel HEX is a firmware text format, not a 3D model format.
+- HLSL (×1): not an answer: High-Level Shading Language is a shader language, not a file format for 3D models.
+- HPKG (×1): not an answer: Haiku OS package format, not a 3D model format.
+- HR2 (×1): not an answer: Not a recognised 3D model format.
+- HRZ (×1): not an answer: Not a recognised 3D model format.
+- HTML (×1): not an answer: Markup for web pages, not a 3D model format.
+- HWP (×1): not an answer: Hangul Word Processor document format, not a 3D model format.
+- HXN (×1): not an answer: Not a recognised 3D model format.
+- IAVATAR (×1): not an answer: Not a recognised 3D model format.
+- ICD (×1): not an answer: Not a recognised 3D model format.
+- IDW (×1): not an answer: Autodesk Inventor drawing format, which is 2D drawings rather than 3D models.
+- IGI (×1): not an answer: Not a recognised 3D model format; the IGES format is IGS, not IGI.
+- IK (×1): not an answer: Not a recognised 3D model format.
+- ILDOC (×1): not an answer: Not a recognised 3D model format.
+- INDD (×1): not an answer: Adobe InDesign document format, not a 3D model format.
+- INFO (×1): not an answer: Generic name, not a recognised 3D model format.
+- IO (×1): not an answer: Not a recognised 3D model format.
+- IPYNB (×1): not an answer: Jupyter notebook format, not a 3D model format.
+- IVE (×1): not an answer: Not a recognised 3D model format.
+- JAR (×1): not an answer: Java archive format, not a 3D model format.
+- JAS (×1): not an answer: Not a recognised 3D model format.
+- JCD (×1): not an answer: No known 3D model format uses this name.
+- KEXI (×1): not an answer: Kexi is a KDE database application, not a 3D format.
+- KEXIS (×1): not an answer: No known 3D model format uses this name.
+- KFM (×1): not an answer: KFM is a KDE file manager reference, not a 3D format.
+- KMC (×1): not an answer: No known 3D model format uses this name.
+- KMCOBJ (×1): not an answer: No known 3D model format uses this name.
+- KPUB (×1): not an answer: Publisher files use .pub, not a 3D format.
+- KTZ (×1): not an answer: No known 3D model format uses this name.
+- LBR (×1): not an answer: LBR denotes library files in EDA tools, not 3D geometry.
+- LDM (×1): not an answer: No known 3D model format uses this name; LDraw uses .ldr and .mpd.
+- LLM (×1): not an answer: LLM is a language model term, not a 3D format.
+- LND (×1): not an answer: No known 3D model format uses this name.
+- LOG (×1): not an answer: Log files store text records, not 3D data.
+- LP (×1): not an answer: LP is a printing or linear programming term, not a 3D format.
+- LTZ (×1): not an answer: No known 3D model format uses this name.
+- LWP (×1): not an answer: LWP usually means Lotus Word Pro; the LightWave project association is too uncertain.
+- LXF (×1): **to the Inbox** as LXF (race): LEGO Digital Designer's LXF format stores 3D brick models.
+- LZ (×1): not an answer: LZ is a compression algorithm family, not a 3D format.
+- LZH (×1): not an answer: LZH is an archive compression format, not a 3D format.
+- LZO (×1): not an answer: LZO is a compression library and format, not a 3D format.
+- LZX (×1): not an answer: LZX is an archive compression format, not a 3D format.
+- Liberty (×1): not an answer: Liberty is not a 3D model file format.
+- M3 (×1): not an answer: No known 3D model format uses this name.
+- MAT (×1): not an answer: MAT is MATLAB's data format; 3D material use is too vague to count.
+- MAXC (×1): not an answer: No known 3D model format uses this name.
+- MBP (×1): not an answer: Usually means MacBook Pro, not a 3D file format.
+- MBW (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MC (×1): not an answer: Too generic; no known 3D format is called MC.
+- MC5 (×1): not an answer: No known 3D format uses this name.
+- MC6 (×1): not an answer: No known 3D format uses this name.
+- MCD (×1): not an answer: No known 3D format uses this name.
+- MCF (×1): not an answer: No known 3D format uses this name.
+- MCSG (×1): not an answer: No known 3D format uses this name.
+- MCW (×1): not an answer: No known 3D format uses this name.
+- MCX-8 (×1): not an answer: No known 3D format uses this name.
+- MCZ (×1): not an answer: No known 3D format uses this name.
+- MD (×1): not an answer: Only versioned forms like MD2 and MD3 are 3D formats; bare MD is not.
+- MDA (×1): not an answer: No known 3D format uses this name.
+- MDB (×1): not an answer: This is the Microsoft Access database format, not 3D.
+- MDE (×1): not an answer: No known 3D format uses this name.
+- MDF (×1): not an answer: This is the SQL Server database file format, not 3D.
+- MDG (×1): not an answer: No known 3D format uses this name.
+- MEB (×1): not an answer: No known 3D format uses this name.
+- MGF (×1): not an answer: No known 3D format uses this name.
+- MHM (×1): not an answer: No known 3D format uses this name.
+- MIX (×1): not an answer: This is a Westwood game archive format, not 3D geometry or animation.
+- MNM (×1): not an answer: No known 3D format uses this name.
+- MP (×1): not an answer: Too generic; the media formats are MP3 and MP4, neither 3D.
+- MPJ (×1): not an answer: No known 3D format uses this name.
+- MS12 (×1): not an answer: No known 3D format uses this name.
+- MSI (×1): not an answer: MSI is a Windows installer package format, not a 3D model format.
+- MTX (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MTZ (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MU (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MUD (×1): not an answer: MUD refers to multi-user dungeon games, not a 3D file format.
+- MXM (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MXS (×1): not an answer: MXS is a 3ds Max script extension, not a model storage format.
+- MYD (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MYI (×1): not an answer: MYI is a MySQL index file, not a 3D format.
+- MYO (×1): not an answer: No known 3D geometry or scene format uses this name.
+- MYOB (×1): not an answer: MYOB is accounting software, not a 3D format.
+- Mobi (×1): not an answer: Mobi is an e-book format, not a 3D format.
+- N2 (×1): not an answer: No known 3D geometry or scene format uses this name.
+- N3D (×1): not an answer: N3D is an ambisonics audio format, not a 3D model format.
+- NB (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NBP (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NCF (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NM (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NQ (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NSF (×1): not an answer: NSF is a Lotus Notes storage format, not a 3D format.
+- NT (×1): not an answer: NT refers to Windows NT, not a 3D file format.
+- NTF (×1): not an answer: No known 3D geometry or scene format uses this name.
+- NV2 (×1): not an answer: No known 3D geometry or scene format uses this name.
+- OAR (×1): not an answer: No known 3D geometry or scene format uses this name.
+- OASIS (×1): not an answer: OASIS is a standards consortium and a chip-layout format, not a 3D model format.
+- OBP (×1): not an answer: No known 3D model file format uses this extension.
+- OBZ (×1): not an answer: No known 3D model file format uses this extension.
+- OCD (×1): not an answer: No known 3D model file format uses this extension.
+- OCT (×1): not an answer: No known 3D model file format uses this extension; OTOY's Octane uses .ocs/.orbx.
+- ODB (×1): not an answer: The .odb extension is OpenDocument database, not 3D geometry.
+- ODM (×1): not an answer: No well-documented 3D model file format uses this extension.
+- ODOC (×1): not an answer: No known 3D model file format uses this extension.
+- ODT (×1): not an answer: The .odt extension is OpenDocument text, not 3D data.
+- OL (×1): not an answer: No known 3D model file format uses this extension.
+- OMM (×1): not an answer: No known 3D model file format uses this extension.
+- OSHEET (×1): not an answer: Not a known 3D model file format; sounds like a spreadsheet term.
+- OTF (×1): not an answer: OpenType is a font format, not 3D data.
+- OTT (×1): not an answer: The .ott extension is OpenDocument text template, not 3D data.
+- Okino (×1): not an answer: Okino is a software company, not a file format.
+- P2Z (×1): not an answer: No known 3D model file format uses this extension.
+- P3D (×1): not an answer: No well-documented 3D model file format uses this name; Panda3D uses .egg and .bam.
+- P3L (×1): not an answer: No known 3D model file format uses this extension.
+- P3M (×1): not an answer: No known 3D model file format uses this extension.
+- P3R (×1): not an answer: No known 3D model file format uses this extension.
+- P4D (×1): not an answer: No known 3D model file format uses this extension.
+- P5D (×1): not an answer: No known 3D model file format uses this extension.
+- PAF (×1): not an answer: No known 3D model file format uses this extension.
+- PAGES (×1): not an answer: Apple Pages is a word processor, not a 3D format.
+- PAK (×1): not an answer: PAK is a generic game asset archive, not a 3D model format itself.
+- PAP (×1): not an answer: No known 3D model file format uses this extension.
+- PAR (×1): not an answer: No known 3D model format uses this name.
+- PART (×1): not an answer: Not a recognised 3D format; CAD part files use extensions like .sldprt, .ipt, or .prt.
+- PCF (×1): not an answer: Valve's particle config format, not a 3D model format.
+- PDAX (×1): not an answer: No known 3D model format uses this name.
+- PDF (×1): not an answer: A document format; it can embed 3D data, but it is not a 3D geometry format itself.
+- PDI (×1): not an answer: No known 3D model format uses this name.
+- PDX (×1): not an answer: Paradox game-data format, not a 3D model format.
+- PEA (×1): not an answer: No known 3D model format uses this name.
+- PFA (×1): not an answer: PostScript font format, not 3D.
+- PFB (×1): not an answer: Type 1 font format, not 3D.
+- PGAL (×1): not an answer: No known 3D model format uses this name.
+- PIGS (×1): not an answer: No known 3D model format uses this name.
+- PIPE (×1): not an answer: A data-flow concept, not a 3D model format.
+- PIXIL (×1): not an answer: No known 3D model format uses this name.
+- PKG (×1): not an answer: Generic package/installer extension, not a 3D model format.
+- PL0 (×1): not an answer: No known 3D model format uses this name.
+- PL1 (×1): not an answer: No known 3D model format uses this name.
+- PL2 (×1): not an answer: No known 3D model format uses this name.
+- PLN (×1): not an answer: No known 3D model format uses this name.
+- PP2 (×1): not an answer: No known 3D model format uses this name.
+- PPP (×1): not an answer: No known 3D model format uses this name.
+- PPZ (×1): not an answer: No known 3D model format uses this name.
+- PREFAB (×1): not an answer: Unity's serialized object asset, not a standalone 3D interchange format.
+- PREVIZ (×1): not an answer: A production term for previsualisation, not a file format.
+- PRM (×1): not an answer: No known 3D model format uses this name.
+- PRO (×1): not an answer: No known 3D model format uses this name; it is not a recognized format.
+- PRV (×1): not an answer: No known 3D model format uses this name; it is not a recognized format.
+- PSD (×1): not an answer: PSD is Adobe Photoshop's raster image format, not a 3D format.
+- PSM (×1): not an answer: No well-known 3D model format uses this name, so I am unsure.
+- PSMODEL (×1): not an answer: No recognized 3D model format uses this name.
+- PTMD (×1): not an answer: No recognized 3D model format uses this name.
+- PUB (×1): not an answer: PUB is Microsoft Publisher's document format, not a 3D format.
+- PWI (×1): not an answer: No recognized 3D model format uses this name.
+- PYK (×1): not an answer: No recognized 3D model format uses this name.
+- PYT (×1): not an answer: No recognized 3D model format uses this name.
+- PZ2 (×1): not an answer: No recognized 3D model format uses this name.
+- PZ3 (×1): not an answer: No recognized 3D model format uses this name.
+- PZZ (×1): not an answer: No recognized 3D model format uses this name.
+- QC (×1): not an answer: Not a recognized 3D model format.
+- QFX (×1): not an answer: QFX is a Quicken financial data format, not a 3D format.
+- QXD (×1): not an answer: QXD is QuarkXPress's page layout document format, not a 3D format.
+- RCS (×1): not an answer: RCS is a revision control system, not a 3D model format.
+- REAL (×1): not an answer: Not a recognized 3D model format name.
+- REALITY (×1): not an answer: Not a recognized 3D model format name.
+- REC (×1): not an answer: Not a recognized 3D model format name.
+- REL (×1): not an answer: Not a recognized 3D model format name.
+- RFT (×1): not an answer: RFT is IBM Rational Functional Tester's test file format, not a 3D format.
+- RIN (×1): not an answer: Not a recognized 3D model format name.
+- RLF (×1): not an answer: Not a recognized 3D model format name.
+- RPT (×1): not an answer: RPT is a report file extension (e.g. Crystal Reports), not a 3D format.
+- RTF (×1): not an answer: Rich Text Format is a document format, not 3D data.
+- RaX (×1): not an answer: No known 3D file format by this name.
+- S (×1): not an answer: A single letter, not a named 3D format.
+- S12 (×1): not an answer: No known 3D file format by this name.
+- S3G (×1): not an answer: No known 3D file format by this name.
+- SBSAR (×1): not an answer: Substance archives store procedural material graphs and textures, not 3D geometry, scenes, or animation.
+- SDB (×1): not an answer: SDB is a database format, not 3D data.
+- SDI (×1): not an answer: No known 3D file format by this name.
+- SE (×1): not an answer: No known 3D file format by this name.
+- SESSION (×1): not an answer: A generic word, not a named 3D file format.
+- SGN (×1): not an answer: No known 3D file format by this name.
+- SH3F (×1): not an answer: No known 3D file format by this name.
+- SHAPR (×1): not an answer: No known 3D file format by this name.
+- SHP (×1): not an answer: Shapefile is a GIS vector format, not a 3D model format.
+- SI (×1): not an answer: No known 3D file format by this name.
+- SIS (×1): not an answer: No known 3D file format by this name.
+- SITX (×1): not an answer: No known 3D file format by this name.
+- SKB (×1): not an answer: No known 3D file format by this name.
+- SKL (×1): **to the Inbox** as SKL (race): SKL is League of Legends' skeleton file format for rigging and animation data.
+- SLDDRW (×1): not an answer: SolidWorks drawings are 2D documents, not 3D model files.
+- SM (×1): not an answer: No known 3D file format by this name.
+- SMC (×1): not an answer: No known 3D file format by this name.
+- SPLINE (×1): not an answer: Spline is a curve concept, not a named file format.
+- SPV (×1): not an answer: No known 3D file format by this name.
+- SQL (×1): not an answer: SQL is a database query language, not 3D data.
+- SQLITE (×1): not an answer: SQLite is a relational database engine, not a 3D model format.
+- SREC (×1): not an answer: S-record is a Motorola text format for binary data, not 3D geometry.
+- SRF (×1): not an answer: No recognised 3D model format uses this name.
+- STD (×1): not an answer: STD is not a recognised 3D model format; STL is the 3D format, not STD.
+- STEL (×1): not an answer: No recognised 3D model format uses this name.
+- STO (×1): not an answer: No recognised 3D model format uses this name.
+- STW (×1): not an answer: No recognised 3D model format uses this name.
+- SV (×1): not an answer: No recognised 3D model format uses this name.
+- Standard Test Data Format (×1): not an answer: STDF is a semiconductor test data format, not a 3D model format.
+- Sxw (×1): not an answer: SXW is the OpenOffice.org Writer document format, not a 3D format.
+- TAR (×1): not an answer: TAR is a file archive format, not a 3D geometry format.
+- TAX (×1): not an answer: No recognised 3D model format uses this name.
+- TCN (×1): not an answer: No recognised 3D model format uses this name.
+- TCT (×1): not an answer: No recognised 3D model format uses this name.
+- TCW (×1): not an answer: No recognised 3D model format uses this name.
+- THING (×1): not an answer: No recognised 3D model format uses this name.
+- THL (×1): not an answer: No recognised 3D model format uses this name.
+- TIB (×1): not an answer: No recognised 3D model format uses this name.
+- TMDX (×1): not an answer: No recognised 3D model format uses this name.
+- TME (×1): not an answer: No recognised 3D model format uses this name.
+- TPS (×1): not an answer: No recognised 3D model format uses this name.
+- TRACE (×1): not an answer: TRACE is a generic word or tool name, not a 3D model format.
+- TRI (×1): not an answer: No recognised 3D model format uses this name.
+- TS1 (×1): not an answer: No recognised 3D model format uses this name.
+- TVM (×1): not an answer: No recognised 3D model format uses this name.
+- TWP (×1): not an answer: No 3D model file format is known by this name.
+- TXT (×1): not an answer: Plain-text extension, not a 3D geometry or animation format.
+- Tax2010 (×1): not an answer: Not a 3D model format; it does not match any known one.
+- TeX (×1): not an answer: A typesetting language, not a 3D format.
+- Troff (×1): not an answer: A text-formatting system, not a 3D format.
+- UDL (×1): not an answer: Unsure of any 3D model format by this name.
+- UMS (×1): not an answer: Unsure of any 3D model format by this name.
+- UOF (×1): not an answer: Unified Office Format is a document format, not a 3D format.
+- UOML (×1): not an answer: Unsure of any 3D model format by this name.
+- V (×1): not an answer: A single letter, not a named file format.
+- V3D (×1): not an answer: Unsure of any 3D model format by this name.
+- V3O (×1): not an answer: Unsure of any 3D model format by this name.
+- V3V (×1): not an answer: Unsure of any 3D model format by this name.
+- VC6 (×1): not an answer: Refers to Visual C++ 6 project files, not a 3D format.
+- VCD (×1): not an answer: Video CD format, not a 3D format.
+- VEG (×1): not an answer: A Vegas video project extension, not a 3D format.
+- VHD (×1): not an answer: VHDL hardware description files, not 3D models.
+- VIA (×1): not an answer: Not a 3D model format; it does not match any known one.
+- VISUAL (×1): not an answer: Generic word, not a named 3D format.
+- VOB (×1): not an answer: DVD video container, not a 3D format.
+- VP (×1): not an answer: Not a 3D model format; it does not match any known one.
+- VRL (×1): not an answer: Not a recognised 3D format; VRML uses .wrl, not .vrl.
+- VS (×1): not an answer: Visual Studio solution files, not 3D formats.
+- VSH (×1): not an answer: Not a 3D model format; it does not match any known one.
+- VSJ (×1): not an answer: Not a 3D model format; it does not match any known one.
+- WDB (×1): not an answer: A database or document file extension, not a 3D model format.
+- WFT (×1): not an answer: No known 3D model format uses this extension.
+- WOW (×1): not an answer: Not a known 3D model format.
+- WPD (×1): not an answer: A WordPerfect document extension, not a 3D model format.
+- WPS (×1): not an answer: A Microsoft Works word-processing format, not a 3D model format.
+- WPT (×1): not an answer: A WordPerfect template extension, not a 3D model format.
+- WRD (×1): not an answer: Not a known 3D model format.
+- WRF (×1): not an answer: Not a known 3D model format.
+- WRI (×1): not an answer: The Windows Write document format, not a 3D model format.
+- WRIX (×1): not an answer: Not a known 3D model format.
+- WRP (×1): not an answer: Uncertain; not confidently identified as a named 3D model format.
+- X (×1): the model's name 'DirectX .x' is already in the bank: The DirectX .x format stores 3D meshes, scenes, and animation data.
+- X3G (×1): not an answer: Uncertain; not confidently a named Web3D or X3D format.
+- XAF (×1): not an answer: Not confidently identified as a 3D model format.
+- XAP (×1): not an answer: A Silverlight application package, not a 3D model format.
+- XCF (×1): not an answer: The GIMP image format, not a 3D model format.
+- XE (×1): not an answer: Not a known 3D model format.
+- XHTML (×1): not an answer: A web markup language, not a 3D model format.
+- XMF (×1): not an answer: The Extensible Music File format, not a 3D model format.
+- XML (×1): not an answer: A general markup language, not a 3D model format, though some 3D formats are built on it.
+- XMM (×1): not an answer: Not a known 3D model format.
+- XPR (×1): not an answer: Not a known 3D model format.
+- XPS (×1): not an answer: The XML Paper Specification document format, not a 3D model format.
+- XR (×1): not an answer: Not a known 3D model format.
+- XRF (×1): not an answer: Not a known 3D model format.
+- XZ (×1): not an answer: XZ is a compression format, not a 3D model format.
+- X_B (×1): not an answer: I can't identify a named 3D model format with this name.
+- YDL (×1): not an answer: I can't identify a named 3D model format with this name.
+- YNAB (×1): not an answer: YNAB is a budgeting app, not a 3D format.
+- Z (×1): not an answer: A single letter is not a named 3D model format.
+- Z3D (×1): not an answer: I can't confirm a named 3D model format with this name.
+- ZMBX (×1): not an answer: I can't identify a named 3D model format with this name.
+- ZOO (×1): not an answer: ZOO is an archiving/compression format, not a 3D model format.
+- ZT (×1): not an answer: I can't identify a named 3D model format with this name.
+- talk (×1): not an answer: Not a 3D model format; it is a word or a chat/communication tool.
+- waData (×1): not an answer: I can't identify a named 3D model format with this name.
+- waIndx (×1): not an answer: I can't identify a named 3D model format with this name.
+- waModel (×1): not an answer: I can't identify a named 3D model format with this name.
+
+## approximate-nearest-neighbor-index · Name an approximate nearest neighbor index
+
+- CPU Faiss Intel SVS ‐ Overview (×1): **in the Inbox only: still rejected in play until promoted**
+- IVF and scalar quantizer (×1): **in the Inbox only: still rejected in play until promoted**
+- IndexLSH and its relationship with cell-probe methods (×1): **in the Inbox only: still rejected in play until promoted**
+- Indexes based on a residual quantizer (×1): **in the Inbox only: still rejected in play until promoted**
+- Inverted file with PQ refinement (×1): **in the Inbox only: still rejected in play until promoted**
+- LEANN (×1): **in the Inbox only: still rejected in play until promoted**
+- LeanVec (×1): **in the Inbox only: still rejected in play until promoted**
+- MRPT (×1): **in the Inbox only: still rejected in play until promoted**
+- Milvus (×1): **in the Inbox only: still rejected in play until promoted**
+- N2 (×1): **in the Inbox only: still rejected in play until promoted**
+- NGT-onng (×1): **in the Inbox only: still rejected in play until promoted**
+- NGT-panng (×1): **in the Inbox only: still rejected in play until promoted**
+- NearPy (×1): **in the Inbox only: still rejected in play until promoted**
+- OasysDB (×1): **in the Inbox only: still rejected in play until promoted**
+- PDX (×1): **in the Inbox only: still rejected in play until promoted**
+- Qdrant (×1): **in the Inbox only: still rejected in play until promoted**
+- RAFT (×1): **in the Inbox only: still rejected in play until promoted**
+- SW-graph (×1): **in the Inbox only: still rejected in play until promoted**
+- Vald (×1): **in the Inbox only: still rejected in play until promoted**
+- Vearch (×1): **in the Inbox only: still rejected in play until promoted**
+- Vespa (×1): **in the Inbox only: still rejected in play until promoted**
+- Voyager (×1): **in the Inbox only: still rejected in play until promoted**
+- arroy (×1): **in the Inbox only: still rejected in play until promoted**
+- ckdtree (×1): **in the Inbox only: still rejected in play until promoted**
+- cuVS (×1): **in the Inbox only: still rejected in play until promoted**
+- glass (×1): **in the Inbox only: still rejected in play until promoted**
+- hora (×1): **in the Inbox only: still rejected in play until promoted**
+- jvector (×1): **in the Inbox only: still rejected in play until promoted**
+- marqo (×1): **in the Inbox only: still rejected in play until promoted**
+- milvus (×1): **in the Inbox only: still rejected in play until promoted**
+- mrpt (×1): **in the Inbox only: still rejected in play until promoted**
+- n2 (×1): **in the Inbox only: still rejected in play until promoted**
+- nanopq (×1): **in the Inbox only: still rejected in play until promoted**
+- pg_embedding (×1): **in the Inbox only: still rejected in play until promoted**
+- pgvecto.rs (×1): **in the Inbox only: still rejected in play until promoted**
+- pgvector (×1): **in the Inbox only: still rejected in play until promoted**
+- qdrant (×1): **in the Inbox only: still rejected in play until promoted**
+- txtai (×1): **in the Inbox only: still rejected in play until promoted**
+- vald (×1): **in the Inbox only: still rejected in play until promoted**
+- vearch (×1): **in the Inbox only: still rejected in play until promoted**
+- vsag (×1): **in the Inbox only: still rejected in play until promoted**
+- About (×1): not an answer: A website navigation label, not an ANN index or algorithm.
+- Actions (×1): not an answer: A GitHub product feature, not an ANN index or algorithm.
+- Actions CI/CD and automation (×1): not an answer: A GitHub marketing phrase, not an ANN index or algorithm.
+- Adanns (×1): not an answer: Not a recognizable named ANN index or a clear misspelling of one.
+- Algorithms (×1): not an answer: A generic category word, not a named ANN index or algorithm.
+- BEIR (×1): not an answer: A retrieval benchmark suite, not an ANN index.
+- Binary hashing index benchmark (×1): not an answer: A generic description of a benchmark, not a named ANN index.
+- Blog (×1): not an answer: A website section, not an ANN index or algorithm.
+- Brute force search without an index (×1): not an answer: Exact search with no index, so not approximate nearest neighbor search.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A GitHub marketing phrase, not an ANN index or algorithm.
+- Build Build with Copilot (×1): not an answer: A GitHub product phrase, not an ANN index or algorithm.
+- Businesses By Stage Enterprises (×1): not an answer: A GitHub navigation label, not an ANN index or algorithm.
+- CPU Faiss Intel SVS ‐ Usage (×1): the model's name 'Intel SVS' is **in the Inbox only: still rejected in play**: A Faiss documentation page on Intel's Scalable Vector Search (SVS) graph index, which is a real named ANN index.
+- Cell probe method with a flat index as coarse quantizer (×1): the model's name 'IVF-Flat' is already in the bank: This describes the inverted file (IVF) index with a flat coarse quantizer, a named ANN index from the Jégou et al. work.
+- Chroma (×1): not an answer: A vector database product rather than a named index or algorithm, though it uses HNSW internally.
+- Code (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Code Quality Quality analysis (×1): not an answer: A GitHub feature description, not an ANN index or algorithm.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub security feature, not an ANN index or algorithm.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product, not an ANN index or algorithm.
+- Compiling and developing for Faiss (×1): not an answer: A documentation page about a library, not an ANN index itself.
+- Contact (×1): not an answer: A website navigation label, not an ANN index or algorithm.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub product description, not an ANN index or algorithm.
+- DEEP1B (×1): not an answer: A dataset of vectors, not an ANN index or algorithm.
+- Dataset (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Datasets (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not an ANN index or algorithm.
+- Do not share my personal information (×1): not an answer: Unrelated privacy text, not an ANN index or algorithm.
+- Docs (×1): not an answer: Generic word for documentation, not an ANN index or algorithm.
+- EIVF (×1): not an answer: Not a recognised ANN index or algorithm; unsure.
+- Encoding of vectors in an IndexIVF (×1): not an answer: Descriptive phrase from Faiss docs, not a named index.
+- Epsilla (×1): not an answer: A vector database product, not a named index or algorithm; unsure.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not an ANN index or algorithm.
+- Exact Search for Inner Product (×1): not an answer: Exact (not approximate) search, and a Faiss docs heading rather than a named index.
+- ExpANN (×1): not an answer: Not a recognised ANN index or algorithm; unsure.
+- Fast accumulation of PQ and AQ codes (×1): not an answer: Descriptive Faiss docs heading for a technique, not a named index.
+- GIST (×1): not an answer: A benchmark image descriptor dataset, not an index or algorithm.
+- GPU Faiss with cuVS usage (×1): not an answer: Descriptive usage phrase, not a named index.
+- GTS (×1): not an answer: Not a recognised ANN index or algorithm; unsure.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, unrelated to ANN search.
+- GitHub Repository hosting (×1): not an answer: Describes GitHub's hosting service, unrelated to ANN search.
+- Github (×1): not an answer: A code hosting platform, not an ANN index or algorithm.
+- GloVe (×1): not an answer: A word embedding model and dataset, not an ANN index or algorithm.
+- Guidelines to choose an index (×1): not an answer: Faiss docs heading, not a named index.
+- HDF5 (×1): not an answer: A data file format, not an ANN index or algorithm.
+- HUAWEI (×1): not an answer: A company name, not an ANN index or algorithm.
+- Hierarchical Navigable Small World graph exploration (×1): the model's name 'HNSW' is already in the bank: Expansion of HNSW, the most widely known graph-based ANN index.
+- How to make Faiss run faster (×1): not an answer: Question about performance, not a named index.
+- Hybrid CPU GPU search and multiple GPUs (×1): not an answer: Descriptive Faiss docs phrase, not a named index.
+- Hybrid CPU/GPU and multiple GPUs (×1): not an answer: Descriptive Faiss docs phrase, not a named index.
+- Indexes based on Product Quantization codes (×1): not an answer: A category description, not a named index.
+- Indexes that do not fit in RAM (×1): not an answer: This is a section heading from Faiss documentation, not a named index or algorithm.
+- Inverted file with exact post-verification (×1): not an answer: This is a descriptive phrase from Faiss documentation, not a named index.
+- Inverted list objects and scanners (×1): not an answer: This is a Faiss documentation heading, not a named index or algorithm.
+- KBD.AI (×1): not an answer: I cannot identify it as a named ANN index or algorithm.
+- Kosarak (×1): not an answer: It is a click-stream dataset for itemset mining, not an ANN index.
+- LICENSE (×1): not an answer: It is a file name, not an ANN index.
+- Last.fm (×1): not an answer: It is a music service, not an ANN index.
+- Loading Faiss indexes Summary of methods (×1): not an answer: This is a Faiss documentation heading, not a named index.
+- MNIST (×1): not an answer: It is a handwritten-digit dataset, not an ANN index.
+- MetricType and distances (×1): not an answer: This is a Faiss documentation heading about distance metrics, not an index.
+- MuopDB (×1): not an answer: I cannot confirm it as a named ANN index or algorithm.
+- MyScale (×1): not an answer: It is a vector database product, not a named index or algorithm.
+- NYTimes (×1): not an answer: It is a text dataset used in benchmarks, not an ANN index.
+- Name (×1): not an answer: It is a generic word, not an ANN index.
+- Other types of coarse quantizers (×1): not an answer: This is a Faiss documentation heading, not a named index.
+- PANNS (×1): not an answer: I cannot confirm it as a named ANN index or algorithm.
+- PDF (×1): not an answer: It is a file format, not an ANN index.
+- PISA (×1): not an answer: It is a search engine for information retrieval, not an ANN index.
+- Paper (×1): not an answer: It is a generic word, not an ANN index.
+- PiPNN (×1): not an answer: I cannot confirm it as a named ANN index or algorithm.
+- Pre- and post-processing (×1): not an answer: This is a Faiss documentation heading, not a named index.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is vendor marketing text, not an ANN index.
+- Pricing (×1): not an answer: It is a generic word, not an ANN index.
+- Privacy (×1): not an answer: It is a generic word, not an ANN index.
+- Project (×1): not an answer: It is a generic word, not an ANN index.
+- Python/C++ code snippets (×1): not an answer: A generic phrase about code examples, not an index or algorithm.
+- README (×1): not an answer: A documentation file name, not an ANN index.
+- Readme (×1): not an answer: A documentation file name, not an ANN index.
+- Reload (×1): not an answer: A general action word, not an ANN index.
+- ResidualQuantizer object (×1): not an answer: A quantizer component used inside some indexes, not a standalone ANN index or algorithm.
+- Resources Learn & Connect Documentation (×1): not an answer: A website navigation label, not an ANN index.
+- SIFT (×1): not an answer: A image feature descriptor and benchmark dataset, not an ANN index or search algorithm.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A GitHub security feature description, not an ANN index.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: A security product description, not an ANN index.
+- Setting search parameters for one query (×1): not an answer: A documentation section heading, not an ANN index.
+- SimSIMD (×1): not an answer: A SIMD distance-metrics library, not an ANN index, though other indexes use it.
+- Slides (×1): not an answer: A generic presentation term, not an ANN index.
+- Special operations on indexes (×1): not an answer: A documentation section heading, not an ANN index.
+- Status (×1): not an answer: A generic word, not an ANN index.
+- Storing IVF indexes on disk (×1): not an answer: A documentation topic heading, not a named index.
+- Support Customer support (×1): not an answer: A website navigation label, not an ANN index.
+- Tags (×1): not an answer: A generic word, not an ANN index.
+- Tantivy (×1): not an answer: A Rust full-text search engine that does not provide vector ANN search.
+- Terms (×1): not an answer: A generic word, not an ANN index.
+- The feature space is partitioned into nlist cells (×1): not an answer: A description of IVF partitioning, not a named index.
+- Threads and asynchronous calls (×1): not an answer: A documentation topic heading, not an ANN index.
+- VIBE (×1): not an answer: Not a recognized ANN index or algorithm.
+- VLDB (×1): not an answer: A database conference, not an ANN index.
+- VelesDB (×1): not an answer: Not confidently recognized as a named ANN index or library, so treated as unsure.
+- Video (×1): not an answer: A generic media term, not an ANN index.
+- Website (×1): not an answer: A generic word, not a named ANN index or algorithm.
+- Wiki (×1): not an answer: A generic word, not a named ANN index or algorithm.
+- Zilliz (×1): not an answer: A company that builds Milvus, not an ANN index or algorithm itself.
+- algolia (×1): not an answer: A commercial search service, not a named ANN index or algorithm.
+- ann-benchmarks (×1): not an answer: A benchmarking suite for ANN algorithms, not an index or algorithm.
+- ann_benchmarks (×1): not an answer: A benchmarking suite for ANN algorithms, not an index or algorithm.
+- bench_all_ivf_logs bigann100M (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs bigann10M (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs bigann1B (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs deep100M (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs deep10M (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs deep1B (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- bench_all_ivf_logs deep1M (×1): not an answer: A log or dataset name, not an ANN index or algorithm.
+- benchmark (×1): not an answer: A generic word, not a named ANN index or algorithm.
+- bf (×1): not an answer: Brute force is exact search, not approximate, and the abbreviation is ambiguous.
+- bleve (×1): not an answer: A Go full-text search library, not an ANN index or algorithm.
+- data_export.py (×1): not an answer: A script filename, not an ANN index or algorithm.
+- docker (×1): not an answer: A container platform, not an ANN index or algorithm.
+- dockerignore (×1): not an answer: A Docker config file, not an ANN index or algorithm.
+- efConstruction is the depth of exploration at add time (×1): not an answer: A description of an HNSW parameter, not a named index or algorithm.
+- efSearch is the depth of exploration of the search (×1): not an answer: A description of an HNSW parameter, not a named index or algorithm.
+- erikbern (×1): not an answer: A GitHub username (Erik Bernhardsson), not an index or algorithm.
+- gitignore (×1): not an answer: A Git config file, not an ANN index or algorithm.
+- infino (×1): not an answer: An observability and search engine, not a named ANN index or algorithm.
+- install.py (×1): not an answer: A script filename, not an ANN index or algorithm.
+- kd (×1): the model's name 'k-d tree' is already in the bank: The k-d tree is a named space-partitioning index, and variants such as FLANN's randomized kd-trees are used for approximate nearest neighbor search.
+- kgn (×1): not an answer: No known ANN index or library goes by this name.
+- logging.conf (×1): not an answer: This is a configuration filename, not an ANN index.
+- paper (×1): not an answer: This is a generic word, not a named index.
+- plot.py (×1): not an answer: This is a script filename, not an ANN index.
+- puck (×1): not an answer: No known ANN index or library goes by this name.
+- pyproject.toml (×1): not an answer: This is a configuration filename, not an ANN index.
+- qsgngt (×1): not an answer: This is gibberish with no known referent.
+- results (×1): not an answer: This is a generic word, not a named index.
+- run.py (×1): not an answer: This is a script filename, not an ANN index.
+- scikit-learn (×1): not an answer: It is a general ML library whose nearest-neighbor search is exact, so it is not a named ANN index.
+- scipy (×1): not an answer: It is a general scientific library; its KD-tree queries are exact unless given an eps parameter, so it is not a named ANN index.
+- seekdb (×1): not an answer: I am unsure this is a named ANN index.
+- slides (×1): not an answer: This is a generic word, not a named index.
+- sonic (×1): not an answer: Sonic is a search backend for text, not a vector ANN index.
+- templates (×1): not an answer: This is a generic word, not a named index.
+- test (×1): not an answer: This is a generic word, not a named index.
+- tinyknn (×1): not an answer: I am unsure this is a named ANN index.
+- vectara (×1): not an answer: Vectara is a company and RAG platform, not an ANN index or algorithm.
+- video (×1): not an answer: This is a generic word, not a named index.
+- zilliz (×1): not an answer: Zilliz is a company, the maker of Milvus, not an ANN index itself.
+
+## cad-software · Name a CAD program
+
+- ADEM (×1): **in the Inbox only: still rejected in play until promoted**
+- ASM (×1): **in the Inbox only: still rejected in play until promoted**
+- Ashlar (×1): **in the Inbox only: still rejected in play until promoted**
+- AutoCAD Electrical (×1): **in the Inbox only: still rejected in play until promoted**
+- AutoTURN (×1): **in the Inbox only: still rejected in play until promoted**
+- BAZIS System (×1): **in the Inbox only: still rejected in play until promoted**
+- BoardStation (×1): **in the Inbox only: still rejected in play until promoted**
+- BrickLink Studio (×1): **in the Inbox only: still rejected in play until promoted**
+- C3D Modeler (×1): **in the Inbox only: still rejected in play until promoted**
+- CAESES (×1): **in the Inbox only: still rejected in play until promoted**
+- Clo3D (×1): **in the Inbox only: still rejected in play until promoted**
+- Creo Elements (×1): **in the Inbox only: still rejected in play until promoted**
+- FASTGEN (×1): **in the Inbox only: still rejected in play until promoted**
+- FREE!ship (×1): **in the Inbox only: still rejected in play until promoted**
+- GRAITEC (×1): **in the Inbox only: still rejected in play until promoted**
+- Glodon (×1): **in the Inbox only: still rejected in play until promoted**
+- IRIT modeling environment (×1): **in the Inbox only: still rejected in play until promoted**
+- K3 kernel (×1): **in the Inbox only: still rejected in play until promoted**
+- K3 kernel [ 10 ] is developed by Center GeoS (×1): **in the Inbox only: still rejected in play until promoted**
+- K3-Furniture (×1): **in the Inbox only: still rejected in play until promoted**
+- KOMPAS-Builder (×1): **in the Inbox only: still rejected in play until promoted**
+- Kubotek Kosmos (×1): **in the Inbox only: still rejected in play until promoted**
+- LIRA (×1): **in the Inbox only: still rejected in play until promoted**
+- LIRA [ uk ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Lego Digital Designer (×1): **in the Inbox only: still rejected in play until promoted**
+- Micro-Cap (×1): **in the Inbox only: still rejected in play until promoted**
+- NTP Truboprovod (×1): **in the Inbox only: still rejected in play until promoted**
+- Oregano (×1): **in the Inbox only: still rejected in play until promoted**
+- PSpice (×1): **in the Inbox only: still rejected in play until promoted**
+- Protel (×1): **in the Inbox only: still rejected in play until promoted**
+- QUCS (×1): **in the Inbox only: still rejected in play until promoted**
+- Renga Architecture (×1): **in the Inbox only: still rejected in play until promoted**
+- SOLIDS++ [ 11 ] is developed by IntegrityWare (×1): **in the Inbox only: still rejected in play until promoted**
+- SolidWorks Electrical (×1): **in the Inbox only: still rejected in play until promoted**
+- Valentina (×1): **in the Inbox only: still rejected in play until promoted**
+- XTrackCAD (×1): **in the Inbox only: still rejected in play until promoted**
+- ZW3D (×1): **in the Inbox only: still rejected in play until promoted**
+- asm (×1): **in the Inbox only: still rejected in play until promoted**
+- gCAD3D (×1): **in the Inbox only: still rejected in play until promoted**
+- kTechLab (×1): **in the Inbox only: still rejected in play until promoted**
+- nanoCAD Plus (×1): **in the Inbox only: still rejected in play until promoted**
+- & Machiner (×1): not an answer: Not a recognised CAD program.
+- /doc (×1): not an answer: A path-like string, not a CAD program.
+- 2D (×1): not an answer: A dimensionality term, not a program.
+- 2D/3D (×1): not an answer: A dimensionality term, not a program.
+- 3D (×1): not an answer: A dimensionality term, not a program.
+- 3D Printing (×1): not an answer: A manufacturing process, not a program.
+- 3D Studio (×1): not an answer: Primarily a 3D modelling and rendering tool, not a precise CAD design program.
+- 3D Systems (×1): not an answer: A company, not a program.
+- 3DS (×1): not an answer: Refers to 3D Studio/3ds Max, a modelling and animation tool rather than a precise CAD program.
+- 3DXML (×1): not an answer: A file format, which is excluded.
+- 3MF (×1): not an answer: A file format, which is excluded.
+- 4MCAD IntelliCAD (×1): the model's name 'IntelliCAD' is already in the bank: IntelliCAD is a real AutoCAD-compatible CAD program; the 4MCAD prefix is extra.
+- ACO (×1): not an answer: Not a recognised CAD program.
+- ADEM Group (×1): the model's name 'ADEM' is **in the Inbox only: still rejected in play**: ADEM was a real CAD/CAM system; the guess names the vendor rather than the product.
+- ADINA Modeler (×1): not an answer: A pre-processor for finite element simulation, which is CAE rather than CAD.
+- ADINA R&D Inc (×1): not an answer: A company, not a program.
+- AEC (×1): not an answer: An industry acronym, not a program.
+- AI (×1): not an answer: Adobe Illustrator is an art tool, which is excluded.
+- AMF (×1): not an answer: A file format, which is excluded.
+- ANSYS Inc (×1): not an answer: A company, not a program.
+- APM (×1): not an answer: Not a recognised CAD program.
+- APM Engine (×1): not an answer: Not a recognised CAD program.
+- APM Engine [ 12 ] [ 13 ] [ 14 ] is developed by RSDC APM (×1): not an answer: Pasted citation text, not a program name.
+- APM Studio (×1): not an answer: Not a recognised CAD program.
+- ASCII Text (×1): not an answer: A text encoding, not a program.
+- ASCON Group (×1): not an answer: It is a company, not a program, though it makes KOMPAS-3D.
+- ATMOS (×1): not an answer: No CAD program by this name is known to me.
+- AVI (×1): not an answer: It is a video file format, not a program.
+- Aber (×1): not an answer: No CAD program by this name is known to me.
+- Adams (×1): not an answer: MSC Adams is a multibody dynamics simulation tool, not CAD.
+- Android (×1): not an answer: It is a mobile operating system.
+- Architectural (×1): not an answer: It is an adjective, not a named program.
+- Archived (×1): not an answer: It is an ordinary word, not a program.
+- Assembly modelling (×1): not an answer: It is a modelling technique, not a named program.
+- Assembly modelling and Digital mockup (×1): not an answer: It is a description of techniques, not a named program.
+- AutoCAD DXF (×1): not an answer: DXF is a file format; AutoCAD alone would be the program.
+- Autodesk (×1): not an answer: It is a company, not a program.
+- BAZIS Center (×1): not an answer: I am unsure this is a recognised program name; BAZIS may be a Russian CAD product.
+- BIM (×1): not an answer: Building Information Modelling is a methodology, not a program.
+- BIM Collaboration Format (×1): not an answer: It is an exchange file format, not a program.
+- BIM Task Group (×1): not an answer: It is an organisation, not a program.
+- BMP (×1): not an answer: It is a bitmap image file format.
+- BRep (×1): not an answer: Boundary representation is a modelling representation, not a program or kernel.
+- Bentley Systems (×1): not an answer: It is a company, not a program.
+- Blender (×1): not an answer: It is a 3D art and animation tool, which the prompt excludes.
+- Blender Foundation (×1): not an answer: It is the organisation behind Blender, not a program.
+- Blender by Blender Foundation (×1): not an answer: Blender is an art tool, which the prompt excludes.
+- Brazil (×1): not an answer: It is a country.
+- Bricsys (×1): not an answer: It is a company, not a program; its product is BricsCAD.
+- BuildingSMART (×1): not an answer: It is an organisation that develops standards, not a program.
+- CAD (×1): not an answer: This is the general category name, not a specific named program.
+- CAD Optimization (×1): not an answer: This describes a technique, not a named program.
+- CAD software (×1): not an answer: This is a generic category, not a named instance.
+- CAD/CAM in the footwear industry (×1): not an answer: This is an application domain, not a named program.
+- CAE (×1): not an answer: Computer-aided engineering is a category, not a named CAD program.
+- CAE software (×1): not an answer: This is a generic category, not a named instance.
+- CAL (×1): not an answer: Not a recognised CAD program.
+- CAM (×1): not an answer: Computer-aided manufacturing is a category and is not a CAD design tool.
+- CAM software (×1): not an answer: This is a generic category, not a named instance.
+- CAPP (×1): not an answer: Computer-aided process planning is a category, not a named CAD program.
+- CATIA V4/V5 (×1): the model's name 'CATIA' is already in the bank: CATIA is Dassault Systèmes' well-known CAD program, with V4 and V5 being versions of it.
+- CATIA v4 (×1): the model's name 'CATIA' is already in the bank: CATIA is Dassault Systèmes' well-known CAD program, and V4 is one of its versions.
+- CCAD (×1): not an answer: Not a recognised CAD program.
+- CKD (×1): not an answer: Not a CAD program; it is an unrelated term.
+- COBie (×1): not an answer: This is a data exchange format, which the prompt excludes.
+- COLLADA (×1): not an answer: This is a 3D interchange file format, which the prompt excludes.
+- CR-2000 (×1): not an answer: I cannot identify this as a real CAD program.
+- Cadwork informatik AG (×1): not an answer: This is a company name, not a program; its product Cadwork is the CAD program.
+- Center GeoS (×1): not an answer: I cannot identify this as a real CAD program.
+- Centre for Digital Built Britain (×1): not an answer: This is an organisation, not a program.
+- Class A surfaces (×1): not an answer: This is a surface quality term, not a program.
+- CodeBook (×1): not an answer: Not a recognised CAD program.
+- Coin3D (×1): not an answer: It is a 3D scene-graph toolkit, not a program or kernel for precise design modelling.
+- Companies (×1): not an answer: This is a generic plural noun, not a named program.
+- Comparison (×1): not an answer: This is a generic word, not a named program.
+- Comparison of 3D computer graphics software (×1): not an answer: This is a Wikipedia list article, not a single program.
+- Comparison of CAD (×1): not an answer: This is a Wikipedia list article, not a single program.
+- Comparison of EDA software (×1): not an answer: This is a Wikipedia list article, and EDA is not CAD for physical things in the prompt's sense.
+- Comparison of free software for audio (×1): not an answer: This is a list article about audio software, not CAD.
+- Computational fluid dynamics (×1): not an answer: This is a field of study, not a program.
+- Computer-aided design (×1): not an answer: This is the general concept, not a named program.
+- Computer-aided engineering (×1): not an answer: This is a general discipline, not a named program.
+- Computer-aided industrial design (×1): not an answer: This is a general discipline, not a named program.
+- Computer-aided manufacturing (×1): not an answer: This is a general discipline, not a named program.
+- Creo Elements/Direct Drafting Creo Parametric (×1): not an answer: This merges two real PTC product names into one string, so it is not a single named instance.
+- Current (×1): not an answer: This is not a named CAD program.
+- DAE (×1): not an answer: This is COLLADA, a file format, which the prompt excludes.
+- DGN (×1): not an answer: This is a design file format, which the prompt excludes.
+- DSN (×1): not an answer: This is a design file format, which the prompt excludes.
+- DWF (×1): not an answer: This is a file format, which the prompt excludes.
+- DWFX (×1): not an answer: This is a file format, which the prompt excludes.
+- DWG (×1): not an answer: This is a file format, which the prompt excludes.
+- DWG 2.5 to 2013 (×1): not an answer: This refers to file format versions, which the prompt excludes.
+- DWG/DXF (×1): not an answer: These are file formats, which the prompt excludes.
+- DXF (×1): not an answer: This is a file format, which the prompt excludes.
+- Dassault Systèmes (×1): not an answer: This is a company, not a program, project, or kernel.
+- Delta Design (×1): not an answer: This is not a recognised CAD program, and I am unsure of any CAD product by this name.
+- Digital mockup (×1): not an answer: This is a process concept, not a named program.
+- ECAD (×1): not an answer: This is an abbreviation for the concept of electronic CAD, not a named program.
+- EMF (×1): not an answer: This is Enhanced Metafile, a file format, which the prompt excludes.
+- EPS (×1): not an answer: Encapsulated PostScript is a file format, which the prompt excludes.
+- EPX (×1): not an answer: Not a CAD program I can identify.
+- ESPRIT Extra CAD (×1): not an answer: ESPRIT is a CAM system, and I cannot confirm an 'Extra CAD' product.
+- Electrical (×1): not an answer: Generic term, not a named program.
+- Electrical wiring (×1): not an answer: Generic subject, not a named program.
+- Electronic design automation (×1): not an answer: A category of tools, not a named instance.
+- Elysium Neutral Facetted (×1): not an answer: A neutral facetted geometry format, not a CAD program.
+- Embird (×1): not an answer: Embroidery design software, not CAD for precise models of physical things.
+- Engineering drawing (×1): not an answer: A type of document, not a program.
+- Engineering portal (×1): not an answer: Not a CAD program I can identify.
+- European Solid Modeller ESM (×1): not an answer: I cannot confirm a named CAD product by this name.
+- FACT (×1): not an answer: Not a CAD program I can identify.
+- FBX (×1): not an answer: FBX is a 3D interchange file format, which is excluded.
+- FINE (×1): not an answer: Not a CAD program I can identify.
+- FREE!ship [ uk ] (×1): the model's name 'FREE!ship' is **in the Inbox only: still rejected in play**: FREE!ship is a free naval architecture tool for designing ship hulls; the '[ uk ]' is a stray suffix.
+- FeatureScript (×1): not an answer: It is Onshape's scripting language, not a CAD program.
+- Fedora (×1): not an answer: A Linux distribution, not a CAD program.
+- File formats (×1): not an answer: A category of file types, which the prompt excludes.
+- Finite element method (×1): not an answer: A numerical method, not a program.
+- Free and open-source (×1): not an answer: A licensing category, not a program.
+- FreeBSD (×1): not an answer: An operating system, not a CAD program.
+- FreeBSD [ 61 ] (×1): not an answer: An operating system with a stray citation marker, not a CAD program.
+- FreeCAD#Optics Workbench (×1): the model's name 'FreeCAD' is already in the bank: FreeCAD is a well-known open-source parametric CAD program; the '#Optics Workbench' is a wiki anchor.
+- FreeStyle (×1): not an answer: Uncertain whether this named product fits the CAD definition, so not counted.
+- Freeform surface modelling (×1): not an answer: A modelling technique, not a named program.
+- Friendship Systems (×1): not an answer: Not a known CAD program, project, or geometry kernel.
+- GIF (×1): not an answer: An image file format, not a CAD program.
+- GIS (×1): not an answer: A geographic information system category, not a CAD program.
+- GRANITE (×1): not an answer: Not a known CAD program, project, or geometry kernel.
+- Garment (×1): not an answer: Not a CAD program; a generic word.
+- Gehry Technologies (×1): not an answer: A company, not a program; its product Digital Project is the CAD program.
+- Geometric modeling kernel (×1): not an answer: A generic category, not a named instance.
+- Geometry Kernel (×1): not an answer: A generic category, not a named instance.
+- Geometry Kernel web site (×1): not an answer: A website reference, not a named CAD program or kernel.
+- Geopter (×1): not an answer: Not a known CAD program, project, or geometry kernel.
+- Glossary of terms (×1): not an answer: A generic reference document, not a CAD program.
+- Graphisoft (×1): not an answer: A company, not a program; its product ArchiCAD is the CAD program.
+- HP-UX (×1): not an answer: An operating system, not a CAD program.
+- HPGL (×1): not an answer: A plotter command language, not a CAD program.
+- HSF (×1): not an answer: A file format, not a CAD program.
+- Historic (×1): not an answer: A generic word, not a named CAD program.
+- IAM (×1): not an answer: A file extension for Inventor assemblies, not a program.
+- IDF (×1): not an answer: An interchange file format, not a CAD program.
+- IFC (×1): not an answer: A data exchange file format, not a CAD program.
+- IFCEngine (×1): not an answer: An IFC toolkit library, not a CAD program or geometry kernel.
+- IGES (×1): not an answer: An exchange file format, not a CAD program.
+- IGS (×1): not an answer: A file extension for IGES files, not a program.
+- IPT (×1): not an answer: A file extension for Inventor parts, not a program.
+- IRIX (×1): not an answer: An operating system, not a CAD program.
+- ISD Group (×1): not an answer: Not a known CAD program, project, or geometry kernel.
+- Illustrator (×1): not an answer: Adobe Illustrator is a vector art and illustration tool, which the prompt excludes.
+- Industry Foundation Classes (×1): not an answer: IFC is a building data model and file format, not a program.
+- Inkscape#Ray Optics (×1): not an answer: Inkscape is a vector art editor, and Ray Optics is one of its extensions, not a CAD program.
+- JP2 (×1): not an answer: JP2 is a JPEG 2000 image file format.
+- JPEG (×1): not an answer: JPEG is an image file format.
+- JPG (×1): not an answer: JPG is a file extension for JPEG images.
+- Jack (×1): not an answer: No CAD program by this name is known.
+- KCM (×1): not an answer: KCM is not a known CAD program.
+- Keyhole Markup Language (×1): not an answer: KML is a geographic data file format.
+- Kinematics (×1): not an answer: Kinematics is a branch of physics, not a program.
+- Knowledge Reuse including Knowledge-based engineering (×1): not an answer: This is a design methodology topic, not a program.
+- Knowledge-based engineering (×1): not an answer: Knowledge-based engineering is a methodology, not a named program.
+- LGPL-2.1-only (×1): not an answer: This is a software license identifier.
+- LO CNITI (×1): not an answer: This is not a recognisable CAD program.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia maintenance boilerplate, not a program.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a program.
+- Lightwave (×1): not an answer: LightWave 3D is an animation and rendering tool rather than a precise CAD program.
+- Linux (×1): not an answer: Linux is an operating system kernel family, not a CAD program.
+- List of 3D computer graphics software (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of 3D modeling software (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of 3D rendering software (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of building information modeling software (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of computer-aided engineering software (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of free and open-source software packages (×1): not an answer: This is a Wikipedia list page, not a program.
+- List of video editing software (×1): not an answer: This is a Wikipedia list page, not a program.
+- MCAD (×1): not an answer: A generic term for mechanical CAD, not a named program.
+- MOV (×1): not an answer: A QuickTime movie file format, not a CAD program.
+- MSC Software (×1): not an answer: A company name, not a program; its products are CAE tools.
+- Mac (×1): not an answer: A computer platform, not a CAD program.
+- Mechanical (×1): not an answer: A generic adjective, not a named program.
+- Modeling kernels (×1): not an answer: A generic category, not a named instance.
+- NASTRAN (×1): not an answer: A structural finite-element analysis solver, not a design CAD program.
+- NIP-Informatic (×1): not an answer: Not a recognised CAD program; unsure.
+- NURBS (×1): not an answer: A mathematical curve and surface representation, not a program.
+- NanoSoft (×1): not an answer: Not a recognised CAD program; unsure.
+- Navisworks (×1): not an answer: A project review and coordination tool, not a design-authoring CAD program.
+- Nemetschek Graphisoft (×1): not an answer: A company name; its CAD product is ArchiCAD, not the company itself.
+- Numerical analysis software (×1): not an answer: A generic category, not a named program.
+- Numerical control (×1): not an answer: A machine-control concept (CNC), not a CAD program.
+- OBJ (×1): not an answer: A 3D model file format, excluded by the rules.
+- OSLO (×1): not an answer: An optical lens design program, not a CAD program.
+- Open CASCADE is an open-source modeling kernel (×1): the model's name 'Open CASCADE Technology' is already in the bank: A real open-source geometry modeling kernel, which the prompt explicitly accepts, though it is niche.
+- Open Design Alliance (×1): not an answer: A standards and software consortium, not a program.
+- OpenDWG (×1): not an answer: A name for an open DWG file format, which is excluded.
+- OpenGL (×1): not an answer: A graphics API, not a CAD program.
+- OpenRocket (×1): not an answer: A model rocket flight simulator, not a CAD program.
+- OpenStudio (×1): not an answer: A building energy modeling tool, not a CAD program.
+- Optical (×1): not an answer: A generic adjective, not a named program.
+- Other systems dropped (×1): not an answer: Not a name for any program.
+- Others (×1): not an answer: Not a name for any program.
+- Others with OpenGL as a prerequisite [ 30 ] (×1): not an answer: Not a program name; looks like a copied list fragment.
+- Overdrive (×1): not an answer: Not a known CAD program.
+- PAR (×1): not an answer: Not a known CAD program.
+- PASSAT (×1): not an answer: Not a known CAD program; unsure.
+- PCD (×1): not an answer: Not a known CAD program.
+- PCX (×1): not an answer: File format, not a program.
+- PDF (×1): not an answer: File format, not a program.
+- PICT (×1): not an answer: Image file format, not a program.
+- PLY (×1): not an answer: 3D file format, not a program.
+- PNG (×1): not an answer: Image file format, not a program.
+- POSIX (×1): not an answer: OS interface standard, not a CAD program.
+- PRN (×1): not an answer: Print file format, not a program.
+- PRT (×1): not an answer: Part file format, not a program.
+- PSD (×1): not an answer: Photoshop file format, not a CAD program.
+- PSM (×1): not an answer: Not a known CAD program.
+- Packages (×1): not an answer: Generic word, not a program name.
+- Parametric Technology Corporation (×1): not an answer: A company, not a program, project, or kernel.
+- Parasolid is developed and licensed by Siemens (×1): the model's name 'Parasolid' is already in the bank: Siemens' geometry kernel used inside many commercial CAD systems.
+- Piping (×1): not an answer: Generic word, not a CAD program.
+- Piranesi (×1): not an answer: Mainly an illustration and rendering tool, closer to an art tool.
+- Plastic Software (×1): not an answer: A company, not a CAD program.
+- Platforms (×1): not an answer: Generic word, not a program name.
+- Product and manufacturing information (×1): not an answer: A concept, not a program.
+- Product lifecycle management (×1): not an answer: A concept or category, not a program.
+- Proprietary (×1): not an answer: Generic word, not a program name.
+- QTVR (×1): not an answer: QuickTime VR is a panoramic media format, not a CAD program.
+- RAY (×1): not an answer: Not a recognised CAD program.
+- RDF (×1): not an answer: RDF is a data format or metadata framework, not a CAD program.
+- RFEM (×1): not an answer: Structural analysis software, not clearly a design tool for drawing or modelling physical things.
+- RIB (×1): not an answer: RIB is a construction management and BIM suite, not clearly CAD, and I am unsure of its status.
+- RS Components (×1): not an answer: A component distributor, not a CAD program.
+- RSDC APM (×1): not an answer: Not a recognised CAD program.
+- Raster image processor (×1): not an answer: A printing pipeline component, not a CAD program.
+- Red Hat Linux (×1): not an answer: An operating system, not a CAD program.
+- Related topics (×1): not an answer: Not a program at all.
+- Reporting and Analytics (×1): not an answer: A generic category, not a CAD program.
+- Reverse Engineering (×1): not an answer: A process, not a program.
+- Reverse engineering (×1): not an answer: A process, not a program.
+- Rhino 3DM (×1): the model's name 'Rhinoceros 3D' is already in the bank: Rhino is the Rhinoceros 3D modeller; 3DM is only its native file format.
+- Rhinoceros 3D Grasshopper 3D (×1): the model's name 'Rhinoceros 3D' is already in the bank: Rhinoceros 3D is the modeller; Grasshopper is only a plugin for it.
+- Robert McNeel and Associates (×1): not an answer: The company behind Rhino, not a program.
+- Romulus was a predecessor to Parasolid (×1): the model's name 'Romulus' is already in the bank: Romulus was an earlier geometry kernel that preceded Parasolid.
+- Routing (×1): not an answer: A generic term, not a program.
+- Routing for Electrical wiring and Mechanical Piping (×1): not an answer: A feature description, not a program name.
+- Rubius (×1): not an answer: Not a recognised CAD program.
+- SAT (×1): not an answer: SAT is the ACIS file format, which is excluded.
+- SDNF (×1): not an answer: A neutral file format, which is excluded.
+- SES (×1): not an answer: Not a recognised CAD program.
+- SGI (×1): not an answer: A hardware company, not a CAD program.
+- SKP (×1): not an answer: SKP is the SketchUp file extension, which is excluded.
+- SMLib is developed by Solid Modeling Solutions . [ 3 ] (×1): not an answer: This is a sentence fragment with a citation marker, not a program name.
+- SPICE (×1): not an answer: SPICE is a circuit simulator rather than a tool for designing models or drawings, so it falls outside the accepted scope.
+- STE (×1): not an answer: No CAD program by this name is known to me.
+- STEP (×1): not an answer: STEP is a file format, which is excluded.
+- STEPEngine (×1): not an answer: No CAD program by this name is known to me.
+- STL (×1): not an answer: STL is a file format, which is excluded.
+- STP (×1): not an answer: STP is a file format extension for STEP, which is excluded.
+- SUSE Linux [ 41 ] (×1): not an answer: SUSE Linux is an operating system, not a CAD program.
+- SVG (×1): not an answer: SVG is a file format, which is excluded.
+- SaaS (×1): not an answer: SaaS is a software delivery model, not a CAD program.
+- Sheet metal (×1): not an answer: Sheet metal is a manufacturing material and a CAD feature, not a program.
+- Sheet metal design (×1): not an answer: This is a CAD feature or workflow, not a named program.
+- Shockwave 3D (×1): not an answer: Shockwave 3D is a Macromedia 3D content format for the web, not a CAD program.
+- Siemens (×1): not an answer: Siemens is a company, not a named program, project, or geometry kernel.
+- Siemens Digital Industries Software (×1): not an answer: This is a company division, not a named program, project, or geometry kernel.
+- Simulation (×1): not an answer: Simulation is a generic category, not a named program.
+- Software (×1): not an answer: Software is a generic term, not a named program.
+- Solaris (×1): not an answer: Solaris is an operating system, not a CAD program.
+- Solid Modeler (×1): not an answer: Solid Modeler is a generic term for a type of tool, not a named program.
+- Solid Modeling Solutions (×1): not an answer: This is a company name, not a program, project, or geometry kernel.
+- Solid modeling (×1): not an answer: Solid modeling is a technique, not a named program.
+- SolidFace (×1): not an answer: No CAD program by this name is known to me.
+- Spatial Corporation (×1): not an answer: Spatial Corporation is a company; its ACIS kernel is the product, not the company itself.
+- SteamCAD (×1): not an answer: No CAD program by this name is known to me.
+- Stress analysis (×1): not an answer: Stress analysis is an engineering technique, not a named program.
+- Styling (×1): not an answer: A styling concept or design process, not a CAD program.
+- Styling and Computer-aided industrial design (×1): not an answer: A subject or article title, not a named program.
+- Subpages of this template (×1): not an answer: A wiki navigation phrase, not a program.
+- T-FLEX (×1): the model's name 'T-FLEX CAD' is already in the bank: A real parametric CAD system from Top Systems, though fairly few players would recall it.
+- TGA (×1): not an answer: The Truevision Graphics Adapter image file format, not a CAD program.
+- TGA/Targa (×1): not an answer: Refers to the Targa image file format, not a CAD program.
+- TIF (×1): not an answer: An image file format, not a CAD program.
+- TIFF (×1): not an answer: An image file format, not a CAD program.
+- TXT (×1): not an answer: A plain-text file extension, not a CAD program.
+- Targa (×1): not an answer: The Targa image file format, not a CAD program.
+- Teigha Platform (×1): not an answer: A DWG file-handling SDK rather than a program used to design models or drawings.
+- Tekla BIMsight (×1): not an answer: A BIM model viewing and coordination tool, not an authoring design program.
+- Template:CAD software/doc (×1): not an answer: A wiki template page name, not a program.
+- Thermal analysis (×1): not an answer: A general engineering analysis method, not a program.
+- Title and developer (×1): not an answer: A wiki infobox field label, not a program.
+- Top Systems (×1): not an answer: A software company, not a program.
+- Trimble Tekla (×1): the model's name 'Tekla Structures' is already in the bank: Trimble's Tekla Structures is a real BIM and CAD modelling program for structural design, though a player would need to know the product name.
+- U3D (×1): not an answer: The Universal 3D file format, not a CAD program.
+- Ubuntu (×1): not an answer: An operating system, not a CAD program.
+- Uniclass (×1): not an answer: A construction classification system, not a program.
+- United States Army Research Laboratory (×1): not an answer: A research organisation, not a program.
+- Unix (×1): not an answer: An operating system family, not a CAD program.
+- Unix-like (×1): not an answer: A category of operating systems, not a CAD program.
+- V4 runs on mainframe (×1): not an answer: Not a recognisable named CAD program.
+- VDA (×1): not an answer: The VDA-FS surface data file format, not a CAD program.
+- VRML (×1): not an answer: A 3D scene file format, not a CAD program.
+- Version (×1): not an answer: Not a program name.
+- Viewpoint Datalabs Format (×1): not an answer: A file format, not a program.
+- WMF (×1): not an answer: Windows Metafile, a file format.
+- WRL (×1): not an answer: A file extension for VRML files, not a program.
+- Wayback Machine (×1): not an answer: A web archive service, not CAD.
+- Web browser (×1): not an answer: A generic category, not CAD.
+- Windows (×1): not an answer: An operating system, not CAD.
+- Windows 10 (×1): not an answer: An operating system, not CAD.
+- Windows XP (×1): not an answer: An operating system, not CAD.
+- Windows [ 3 ] (×1): not an answer: An operating system, not CAD.
+- Wine (×1): not an answer: A compatibility layer for running Windows programs, not CAD.
+- X3D (×1): not an answer: A 3D graphics file standard, not a program.
+- XAML (×1): not an answer: A markup language, not a CAD program.
+- XBM (×1): not an answer: The X BitMap image file format, not a program.
+- XFLR5 (×1): not an answer: Primarily an aerodynamic analysis tool, so unsure it counts as CAD.
+- XFLR5 [ uk ] (×1): not an answer: Primarily an aerodynamic analysis tool, so unsure it counts as CAD.
+- XLS (×1): not an answer: An Excel spreadsheet file format, not a CAD program.
+- XPM (×1): not an answer: The X PixMap image file format, not a program.
+- XTrackCAD [ uk ] (×1): the model's name 'XTrackCAD' is **in the Inbox only: still rejected in play**: A real CAD program for designing model railway track layouts.
+- ZEISS Industrial Metrology (×1): not an answer: A company division, not a program.
+- ZPR (×1): not an answer: Not a recognised CAD program.
+- ZWSoft (×1): not an answer: A software company, not a program (its product is ZWCAD).
+- Zeiss Reverse Engineering (×1): **to the Inbox** as ZEISS Reverse Engineering (heisenbug): A real commercial software for building CAD models from scanned physical parts.
+- Zemax (×1): not an answer: Optical design software, not generally classed as CAD.
+- af (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- android (×1): not an answer: A mobile operating system, not a design tool.
+- beta (×1): not an answer: A release stage, not a named CAD program.
+- bg (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- blend (×1): not an answer: Blender is a 3D creation suite, not a precise CAD tool, and 'blend' is only its file extension.
+- bmp (×1): not an answer: A raster image file format, not a program.
+- bre (×1): not an answer: Not a recognised CAD program.
+- catpart (×1): not an answer: A CATIA part file extension, not a program.
+- cn (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- create (×1): not an answer: Not a recognised CAD program; the related product is PTC Creo, which the guess does not match.
+- cs (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- cz (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- da (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- de (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- designs (×1): not an answer: A generic word, not a named CAD program.
+- dwf (×1): not an answer: An Autodesk design file format, not a program.
+- el (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- en (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- es (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- et (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- fi (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- fr (×1): not an answer: Not a CAD program; it is a bare two-letter string with no matching product.
+- g (×1): not an answer: Not a CAD program; it is a single letter, and BRL-CAD's '.g' is only a database file extension.
+- gif (×1): not an answer: A raster image file format, not a program.
+- glTF (×1): not an answer: A 3D asset transmission file format, not a CAD program.
+- gr (×1): not an answer: Not a CAD program or any recognised named tool.
+- he (×1): not an answer: Not a CAD program; it is an abbreviation for helium or a pronoun.
+- hr (×1): not an answer: Not a CAD program; it is an abbreviation for human resources.
+- hu (×1): not an answer: Not a CAD program; it is a language code for Hungarian.
+- iOS (×1): not an answer: A mobile operating system, not a CAD program.
+- iPad (×1): not an answer: A tablet device, not a CAD program.
+- iges (×1): not an answer: IGES is a CAD exchange file format, which the prompt excludes.
+- it (×1): not an answer: Not a CAD program; it is a pronoun or a language code for Italian.
+- ja (×1): not an answer: Not a CAD program; it is a language code for Japanese.
+- jp (×1): not an answer: Not a CAD program; it is a country code for Japan.
+- jpeg (×1): not an answer: An image file format, which the prompt excludes.
+- jt (×1): not an answer: JT is a 3D model file format, which the prompt excludes.
+- ko (×1): not an answer: Not a CAD program; it is a language code for Korean.
+- kr (×1): not an answer: Not a CAD program; it is a country code for Korea.
+- lt (×1): not an answer: Not a CAD program; it is a language code for Lithuanian or an abbreviation for less-than.
+- macOS (×1): not an answer: A desktop operating system, not a CAD program.
+- mirror (×1): not an answer: A generic operation or command, not a named CAD program.
+- neu (×1): not an answer: Not a recognised named CAD program.
+- ngspice (×1): not an answer: A circuit simulator rather than a design tool for drawings or models, so unsure whether it meets the criteria.
+- nl (×1): not an answer: Not a CAD program; it is a language code for Dutch.
+- no (×1): not an answer: Not a CAD program; it is a common word or a language code for Norwegian.
+- o2c (×1): not an answer: Not a recognised CAD program.
+- openSUSE (×1): not an answer: A Linux distribution, not a CAD program.
+- pdf (×1): not an answer: A document file format, which the prompt excludes.
+- pl (×1): not an answer: Not a CAD program; it is a language code for Polish or an abbreviation for programming language.
+- png (×1): not an answer: PNG is an image file format, which the prompt excludes.
+- pt (×1): not an answer: Not a recognisable CAD program; it reads as an abbreviation or locale code.
+- pt-BR (×1): not an answer: A locale code, not a CAD program.
+- purge (×1): not an answer: PURGE is an individual AutoCAD command, which the prompt excludes.
+- rattleCAD 4.0 (×1): the model's name 'rattleCAD' is already in the bank: An open-source parametric CAD program for designing bicycle frames.
+- relate (×1): not an answer: Not a known CAD program.
+- ru (×1): not an answer: A locale code, not a CAD program.
+- se (×1): not an answer: Not a known CAD program; reads as a locale or abbreviation.
+- sl (×1): not an answer: Not a known CAD program; reads as a locale or abbreviation.
+- stl (×1): not an answer: STL is a 3D model file format, which the prompt excludes.
+- sv (×1): not an answer: A locale code (Swedish), not a CAD program.
+- tiff (×1): not an answer: TIFF is an image file format, which the prompt excludes.
+- tr (×1): not an answer: A locale code (Turkish), not a CAD program.
+- ua (×1): not an answer: A locale or country code, not a CAD program.
+- uk (×1): not an answer: A locale code (Ukrainian), not a CAD program.
+- vi (×1): not an answer: The vi text editor, which is not a CAD program; also reads as a locale code.
+- view (×1): not an answer: A generic word or command, not a named CAD program.
+- wire (×1): not an answer: A generic word, not a named CAD program.
+- xgl (×1): not an answer: Not a known CAD program or geometry kernel.
+- zgl (×1): not an answer: Not a known CAD program or geometry kernel.
+- zh (×1): not an answer: A locale code (Chinese), not a CAD program.
+- zh-Hans (×1): not an answer: A locale/script code, not a CAD program.
+- zh-Hant (×1): not an answer: A locale/script code, not a CAD program.
+- zh-cn (×1): not an answer: A locale code, not a CAD program.
+- zh-tw (×1): not an answer: A locale code, not a CAD program.
+
+## clustering-algorithm · Name a clustering algorithm
+
+- A Dendrite Method for Cluster Analysis (×1): **in the Inbox only: still rejected in play until promoted**
+- Expectation–maximization algorithm (×1): **in the Inbox only: still rejected in play until promoted**
+- Grid-Based Clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- Information bottleneck method (×1): **in the Inbox only: still rejected in play until promoted**
+- Linkage clustering examples (×1): **in the Inbox only: still rejected in play until promoted**
+- Low-energy adaptive clustering hierarchy (×1): **in the Inbox only: still rejected in play until promoted**
+- Model-Based Clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- Multiclass spectral clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- Nearest-neighbor chain algorithm (×1): **in the Inbox only: still rejected in play until promoted**
+- Normalized cuts and image segmentation (×1): **in the Inbox only: still rejected in play until promoted**
+- Web Scale K-Means clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- 1. Supervised learning (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1. Supervised learning 1.1. Linear Models (×1): not an answer: Concatenated scikit-learn user-guide headings, not a clustering algorithm.
+- 1.1. Linear Models (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.10. Decision Trees (×1): not an answer: Section heading from scikit-learn's user guide; decision trees are not a clustering algorithm here.
+- 1.12. Multiclass and multioutput algorithms (×1): not an answer: Section heading from scikit-learn's user guide, not a named clustering algorithm.
+- 1.13. Feature selection (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.14. Semi-supervised learning (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.15. Isotonic regression (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.16. Probability calibration (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.17. Neural network models (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.2. Linear and Quadratic Discriminant Analysis (×1): not an answer: Section heading from scikit-learn's user guide; discriminant analysis is a classifier, not clustering.
+- 1.3. Kernel ridge regression (×1): not an answer: Section heading from scikit-learn's user guide; this is a regression method, not clustering.
+- 1.4. Support Vector Machines (×1): not an answer: Section heading from scikit-learn's user guide; SVMs are not clustering algorithms here.
+- 1.5. Stochastic Gradient Descent (×1): not an answer: Section heading from scikit-learn's user guide, an optimisation method rather than a clustering algorithm.
+- 1.6. Nearest Neighbors (×1): not an answer: Section heading from scikit-learn's user guide; nearest-neighbour methods are not named clustering algorithms here.
+- 1.7. Gaussian Processes (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.8. Cross decomposition (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 1.9. Naive Bayes (×1): not an answer: Section heading from scikit-learn's user guide; Naive Bayes is a classifier, not clustering.
+- 10. Computing with scikit-learn (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 10.1. Strategies to scale computationally (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 10.2. Computational Performance (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 10.3. Parallelism and resource management (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 11. Model persistence (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 12. Common pitfalls and recommended practices (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 13. Data Interoperability (×1): not an answer: Section heading from scikit-learn's user guide, not a clustering algorithm.
+- 13.2. Array API support (×1): not an answer: This is a documentation section heading, not a clustering algorithm.
+- 14. Choosing the right estimator (×1): not an answer: This is a documentation section heading, not a clustering algorithm.
+- 15. External Resources (×1): not an answer: This is a documentation section heading, not a clustering algorithm.
+- 2. Unsupervised learning (×1): not an answer: This is a category of methods, not a named clustering algorithm.
+- 2. Unsupervised learning 2.1. Gaussian mixture models (×1): not an answer: The string is a concatenation of section headings rather than a single algorithm name.
+- 2.1. Gaussian mixture models (×1): the model's name 'Gaussian mixture model' is already in the bank: Gaussian mixture models are a real probabilistic clustering method, though fairly few players would name them.
+- 2.2. Manifold learning (×1): not an answer: Manifold learning is a family of dimensionality-reduction methods, not a clustering algorithm.
+- 2.3.1. Overview of clustering methods (×1): not an answer: This is an overview section heading, not a named algorithm.
+- 2.3.11. Clustering performance evaluation (×1): not an answer: This is an evaluation section heading, not a clustering algorithm.
+- 2.3.11.1. Rand index (×1): not an answer: The Rand index is an evaluation metric for clusterings, not a clustering algorithm.
+- 2.3.11.2. Mutual Information based scores (×1): not an answer: These are evaluation scores for clusterings, not a clustering algorithm.
+- 2.3.11.3. Homogeneity (×1): not an answer: Homogeneity is an evaluation metric for clusterings, not a clustering algorithm.
+- 2.3.11.4. Fowlkes-Mallows scores (×1): not an answer: These are evaluation scores for clusterings, not a clustering algorithm.
+- 2.3.11.5. Silhouette Coefficient (×1): not an answer: The silhouette coefficient is an evaluation metric, not a clustering algorithm.
+- 2.3.11.6. Calinski-Harabasz Index (×1): not an answer: The Calinski-Harabasz index is an evaluation metric, not a clustering algorithm.
+- 2.3.11.7. Davies-Bouldin Index (×1): not an answer: The Davies-Bouldin index is an evaluation metric, not a clustering algorithm.
+- 2.3.11.8. Contingency Matrix (×1): not an answer: A contingency matrix is a comparison table for clusterings, not a clustering algorithm.
+- 2.3.11.9. Pair Confusion Matrix (×1): not an answer: A pair confusion matrix is an evaluation tool for clusterings, not a clustering algorithm.
+- 2.3.2. K-means 2.3.2.1. Low-level parallelism (×1): not an answer: The string is a concatenation of section headings rather than a single algorithm name.
+- 2.3.2.1. Low-level parallelism (×1): not an answer: This is an implementation topic heading, not a clustering algorithm.
+- 2.3.2.2. Mini Batch K-Means (×1): the model's name 'Mini-Batch K-Means' is already in the bank: Mini-Batch K-Means is a real scalable variant of k-means, though few players would name it.
+- 2.3.3. Affinity Propagation (×1): the model's name 'Affinity Propagation' is already in the bank: Affinity propagation is a real message-passing clustering algorithm that is rarely recalled by players.
+- 2.3.4. Mean Shift (×1): the model's name 'Mean shift' is already in the bank: Mean shift is a real mode-seeking clustering algorithm, though fairly uncommon among players.
+- 2.3.5. Spectral clustering (×1): the model's name 'Spectral clustering' is already in the bank: Spectral clustering is a real graph-based clustering method, fairly rare for players.
+- 2.3.5.1. Different label assignment strategies (×1): not an answer: This is a subsection heading about label assignment, not a named clustering algorithm.
+- 2.3.5.2. Spectral Clustering Graphs (×1): the model's name 'Spectral clustering' is already in the bank: Spectral clustering is a real named algorithm; the guess is a scikit-learn docs heading wrapped around it.
+- 2.3.6. Hierarchical clustering (×1): the model's name 'Hierarchical clustering' is already in the bank: Hierarchical clustering (agglomerative and divisive) is a real, widely used clustering method; the guess carries a docs section number.
+- 2.3.6.2. Visualization of cluster hierarchy (×1): not an answer: This is a docs heading about visualizing dendrograms, not a named clustering algorithm.
+- 2.3.6.3. Adding connectivity constraints (×1): not an answer: This describes a modification to hierarchical clustering, not a named algorithm.
+- 2.3.6.4. Varying the metric (×1): not an answer: This is a docs heading about choosing a distance metric, not a named algorithm.
+- 2.3.6.5. Bisecting K-Means (×1): the model's name 'Bisecting K-Means' is already in the bank: Bisecting K-Means is a real named divisive clustering algorithm, implemented in scikit-learn as BisectingKMeans.
+- 2.3.8. HDBSCAN 2.3.8.1. Mutual Reachability Graph (×1): the model's name 'HDBSCAN' is already in the bank: HDBSCAN is a real named density-based hierarchical clustering algorithm; the rest of the guess is a docs heading.
+- 2.3.8.1. Mutual Reachability Graph (×1): not an answer: Mutual reachability is a distance concept used by HDBSCAN, not a named clustering algorithm.
+- 2.3.8.2. Hierarchical Clustering (×1): the model's name 'Hierarchical clustering' is already in the bank: Hierarchical clustering is a real named clustering method; the guess carries a docs section number.
+- 2.4. Biclustering (×1): not an answer: Biclustering is a problem setting for clustering rows and columns together, not a single named algorithm.
+- 2.6. Covariance estimation (×1): not an answer: This is a docs heading for covariance estimation, which is not clustering.
+- 2.7. Novelty and Outlier Detection (×1): not an answer: This is a docs heading for outlier detection, not a clustering algorithm.
+- 2.8. Density Estimation (×1): not an answer: Density estimation is a separate task from clustering and is not a named algorithm here.
+- 2.9. Neural network models (×1): not an answer: This is a docs heading for neural network models, not a named clustering algorithm.
+- 3. Model selection and evaluation (×1): not an answer: This is a docs heading for model selection, not a clustering algorithm.
+- 3.1. Cross-validation (×1): not an answer: Cross-validation is an evaluation technique, not a clustering algorithm.
+- 3.2. Tuning the hyper-parameters of an estimator (×1): not an answer: This is a docs heading about hyperparameter tuning, not a clustering algorithm.
+- 3.3. Tuning the decision threshold for class prediction (×1): not an answer: This is a docs heading about classification thresholds, not a clustering algorithm.
+- 3.5. Validation curves (×1): not an answer: Validation curves are an evaluation tool, not a clustering algorithm.
+- 4. Metadata Routing (×1): not an answer: This is a docs heading about metadata routing, not a clustering algorithm.
+- 5.2. Permutation feature importance (×1): not an answer: Permutation feature importance is an inspection technique, not a clustering algorithm.
+- 6. Visualizations (×1): not an answer: This is a docs heading for visualizations, not a clustering algorithm.
+- 8. Dataset transformations (×1): not an answer: This is a docs heading for dataset transformations, not a clustering algorithm.
+- 8.1. Pipelines and composite estimators (×1): not an answer: This is a docs heading about pipelines, not a clustering algorithm.
+- 8.2. Feature extraction (×1): not an answer: This is a docs heading about feature extraction, not a clustering algorithm.
+- 8.3. Preprocessing data (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 8.4. Imputation of missing values (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 8.5. Unsupervised dimensionality reduction (×1): not an answer: This is a section heading from scikit-learn's user guide, and dimensionality reduction is not clustering.
+- 8.6. Random Projection (×1): not an answer: This is a section heading, and random projection is a dimensionality reduction technique, not a clustering algorithm.
+- 8.7. Kernel Approximation (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 8.8. Pairwise metrics (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 8.9. Transforming the prediction target (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9. Dataset loading utilities (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9. Dataset loading utilities 9.1. Toy datasets (×1): not an answer: This is a concatenated section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9.1. Toy datasets (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9.2. Real world datasets (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9.3. Generated datasets (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- 9.4. Loading other datasets (×1): not an answer: This is a section heading from scikit-learn's user guide, not a clustering algorithm.
+- A Cluster Separation Measure (×1): not an answer: This is the title of a paper (Davies-Bouldin), and it names a validity measure, not a clustering algorithm.
+- A Comparison of Document Clustering Techniques (×1): not an answer: This is the title of a paper, not a named clustering algorithm.
+- A Random Walks View of Spectral Segmentation (×1): not an answer: This is the title of a paper, not a named clustering algorithm.
+- A Tutorial on Spectral Clustering (×1): not an answer: This is the title of a tutorial paper, not a named clustering algorithm.
+- A Tutorial on Spectral Clustering” Ulrike von Luxburg (×1): not an answer: This is a citation to a tutorial paper, not a named clustering algorithm.
+- A demo of K-Means clustering on the handwritten digits data (×1): not an answer: This is a scikit-learn example title, not a named algorithm.
+- A demo of the mean-shift clustering algorithm (×1): not an answer: This is a scikit-learn example title, not a named algorithm.
+- AAAI (×1): not an answer: This is a conference name, not a clustering algorithm.
+- ACT-R (×1): not an answer: This is a cognitive architecture, not a clustering algorithm.
+- API (×1): not an answer: This is a generic term for an interface, not a clustering algorithm.
+- Accelerated Hierarchical Density Based Clustering (×1): the model's name 'HDBSCAN' is already in the bank: This is the descriptive name for HDBSCAN, a named density-based hierarchical clustering algorithm.
+- Action selection AutoGPT (×1): not an answer: This refers to an AI agent feature, not a clustering algorithm.
+- Activation Softmax (×1): not an answer: Softmax is an activation function, not a clustering algorithm.
+- Active learning (×1): not an answer: Active learning is a learning paradigm, not a clustering algorithm.
+- Actor-critic algorithm (×1): not an answer: Actor-critic is a reinforcement learning method, not a clustering algorithm.
+- Adjustment for chance in clustering performance evaluation (×1): not an answer: This describes an evaluation-metric adjustment (e.g. adjusted Rand index), not a clustering algorithm.
+- Adversary (×1): not an answer: An adversary is a concept in security and adversarial learning, not a clustering algorithm.
+- Agent2Agent protocol (×1): not an answer: Agent2Agent is a communication protocol for AI agents, not a clustering algorithm.
+- Aggarwal and Zhai (×1): not an answer: These are the editors of a clustering book, not an algorithm.
+- Agglomerative clustering with different metrics (×1): the model's name 'Agglomerative clustering' is already in the bank: Agglomerative (hierarchical) clustering is a real clustering algorithm; the guess names it with a linkage or metric variation.
+- Aidan Gomez (×1): not an answer: A person (co-author of the Transformer paper), not an algorithm.
+- Alan Turing (×1): not an answer: A person, not a clustering algorithm.
+- Alex Graves (×1): not an answer: A person, not a clustering algorithm.
+- Alex Krizhevsky (×1): not an answer: A person (AlexNet author), not a clustering algorithm.
+- Allen Newell (×1): not an answer: A person, not a clustering algorithm.
+- AlphaFold (×1): not an answer: AlphaFold is a protein structure prediction system, not a clustering algorithm.
+- AlphaZero (×1): not an answer: AlphaZero is a game-playing reinforcement learning system, not a clustering algorithm.
+- An example of K-Means++ initialization (×1): the model's name 'K-means++' is already in the bank: K-means++ is a named clustering algorithm variant, and the guess refers to its initialization scheme.
+- Andrej Karpathy (×1): not an answer: A person, not a clustering algorithm.
+- Andrew Ng (×1): not an answer: A person, not a clustering algorithm.
+- Anomaly detection (×1): not an answer: Anomaly detection is a task, not a clustering algorithm.
+- Apprenticeship learning (×1): not an answer: Apprenticeship learning is an imitation learning approach, not a clustering algorithm.
+- Area of Application (×1): not an answer: This is a generic phrase, not a clustering algorithm.
+- Artificial human companion (×1): not an answer: A science-fiction concept, not a clustering algorithm.
+- Artificial neural network (×1): not an answer: A neural network model, not a clustering algorithm.
+- Artificial neural network Deep learning (×1): not an answer: A neural network and deep learning topic, not a clustering algorithm.
+- Artificial neural networks (×1): not an answer: A family of neural network models, not a clustering algorithm.
+- Artificial superintelligence (×1): not an answer: A concept in AI, not a clustering algorithm.
+- Asante-Mensah et al (×1): not an answer: A citation of authors, not an algorithm.
+- Ashish Vaswani (×1): not an answer: A person's name (Transformer co-author), not an algorithm.
+- Association rules (×1): not an answer: Association rule learning is not clustering.
+- Attention (×1): not an answer: A neural network mechanism, not a clustering algorithm.
+- Autoencoder (×1): not an answer: A neural network architecture, not a clustering algorithm.
+- Automated planning (×1): not an answer: An AI field, not a clustering algorithm.
+- Automated reasoning (×1): not an answer: An AI field, not a clustering algorithm.
+- Automated theorem proving (×1): not an answer: A logic and AI task, not a clustering algorithm.
+- Automatic clustering algorithms (×1): not an answer: A generic category, not a single named algorithm.
+- Autoregression (×1): not an answer: A time-series modelling method, not a clustering algorithm.
+- B2011 (×1): not an answer: Not a recognised clustering algorithm.
+- Back to Abstract (×1): not an answer: A web page navigation phrase, not an algorithm.
+- Backpropagation (×1): not an answer: A neural network training method, not a clustering algorithm.
+- Balanced clustering (×1): not an answer: A generic constraint or problem type, not a single named algorithm.
+- Batch learning (×1): not an answer: A training regime, not a clustering algorithm.
+- Benkhalifa et al (×1): not an answer: A citation of authors, not an algorithm.
+- Bernard Widrow (×1): not an answer: A person's name (LMS algorithm author), not a clustering algorithm.
+- Bholowalia and Kumar (×1): not an answer: A citation of authors, not an algorithm.
+- Bias–variance tradeoff (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Bisecting K-Means and Regular K-Means Performance Comparison (×1): not an answer: A paper title, not an algorithm.
+- Blended AI (×1): not an answer: A general term, not a clustering algorithm.
+- Boltzmann machine Restricted (×1): not an answer: Restricted Boltzmann machine is a neural network, not a clustering algorithm.
+- Boosting (×1): not an answer: An ensemble learning technique, not a clustering algorithm.
+- CCA (×1): not an answer: Canonical correlation analysis is not a clustering algorithm.
+- CLARION (×1): not an answer: A cognitive architecture, not a clustering algorithm.
+- CM2013 (×1): not an answer: Not a recognised clustering algorithm.
+- CVPR (×1): not an answer: A computer vision conference, not an algorithm.
+- Calculate the density of all the neighbors of ‘c (×1): not an answer: A description of a computation step, not a named algorithm.
+- Calculate the density of ‘c (×1): not an answer: A description of a computation step, not a named algorithm.
+- Caliński and Harabasz (×1): not an answer: Names the authors of the Calinski-Harabasz index, which is a cluster validity measure, not a clustering algorithm.
+- Centroids (×1): not an answer: A concept used by algorithms like k-means, not a named algorithm.
+- Christopher D. Manning (×1): not an answer: A person, not an algorithm.
+- Classification (×1): not an answer: A supervised learning task, not clustering.
+- Claude Shannon (×1): not an answer: A person, not an algorithm.
+- Cliff Shaw (×1): not an answer: A person, not an algorithm.
+- Clustering (×1): not an answer: The general task, not a specific named algorithm.
+- Clustering high-dimensional data (×1): not an answer: A general topic, not a named algorithm.
+- Clustering text documents using k-means (×1): not an answer: A title describing an application, not a named algorithm.
+- Coefficient of determination (×1): not an answer: A regression statistic (R²), not a clustering algorithm.
+- Comaniciu and Meer (×1): not an answer: Names the authors associated with mean shift, not the algorithm itself.
+- Communications in Statistics-theory and Methods 3 (×1): not an answer: A journal reference, not an algorithm.
+- Community (×1): not an answer: A generic term, not a named algorithm.
+- Community detection (×1): not an answer: A task category; it names no specific algorithm.
+- Companies (×1): not an answer: Not an algorithm.
+- Comparing Partitions (×1): not an answer: A paper or topic about evaluating clusterings, not an algorithm.
+- Computational learning theory (×1): not an answer: A research field, not an algorithm.
+- Computer vision R-CNN (×1): not an answer: R-CNN is an object detection model, not a clustering algorithm.
+- ConceptNet (×1): not an answer: A semantic knowledge graph, not a clustering algorithm.
+- Conceptual clustering (×1): not an answer: A paradigm for clustering rather than one specific named algorithm.
+- Conditional random field (×1): not an answer: A probabilistic model for sequence labeling, not a clustering algorithm.
+- Confusion matrix (×1): not an answer: An evaluation table for classifiers, not a clustering algorithm.
+- Conjugate gradient method (×1): not an answer: A numerical optimization method for linear systems, not clustering.
+- Constrained clustering (×1): not an answer: A general family of methods rather than one named algorithm.
+- Constraint satisfaction (×1): not an answer: A problem class in AI, not a clustering algorithm.
+- Convolution (×1): not an answer: A mathematical operation, not a clustering algorithm.
+- Convolutional neural network U-Net (×1): not an answer: A segmentation architecture, not a clustering algorithm.
+- Curriculum learning (×1): not an answer: A training strategy for machine learning, not clustering.
+- Curse of dimensionality (×1): not an answer: A concept describing high-dimensional problems, not an algorithm.
+- DALL-E (×1): not an answer: An image generation model, not a clustering algorithm.
+- Daniel Kokotajlo (×1): not an answer: A person, not an algorithm.
+- Dark (×1): not an answer: Not a clustering algorithm.
+- Data cleaning (×1): not an answer: A data preparation process, not a clustering algorithm.
+- Data stream clustering (×1): not an answer: A category of clustering methods rather than one named algorithm.
+- Datasets Augmentation (×1): not an answer: A data expansion technique, not a clustering algorithm.
+- David Silver (×1): not an answer: A person, not an algorithm.
+- Decision trees (×1): not an answer: A supervised learning model, not a clustering algorithm.
+- Deductive classifiers (×1): not an answer: A description logic reasoning concept, not a clustering algorithm.
+- Deep learning (×1): not an answer: A broad family of neural network methods, not a clustering algorithm.
+- DeepDream (×1): not an answer: An image generation technique, not a clustering algorithm.
+- Demis Hassabis (×1): not an answer: A person, not an algorithm.
+- Demo of DBSCAN clustering algorithm (×1): the model's name 'DBSCAN' is already in the bank: A well-known density-based clustering algorithm that many players would recall.
+- Demo of HDBSCAN clustering algorithm (×1): the model's name 'HDBSCAN' is already in the bank: A hierarchical density-based clustering algorithm, fairly rare outside data science.
+- Demo of OPTICS clustering algorithm (×1): the model's name 'OPTICS' is already in the bank: A density-based ordering clustering algorithm, rare among general players.
+- Demo of affinity propagation clustering algorithm (×1): the model's name 'Affinity propagation' is already in the bank: A message-passing clustering algorithm, fairly rare but known in ML circles.
+- Demonstration of k-means assumptions (×1): not an answer: A descriptive phrase about k-means, not a named algorithm.
+- Density estimation (×1): not an answer: A general statistical technique, not a named clustering algorithm.
+- Density-based clustering examples (×1): not an answer: A generic phrase, not a named algorithm.
+- Density-based clustering with DBSCAN (×1): the model's name 'DBSCAN' is already in the bank: DBSCAN is a named density-based clustering algorithm that groups points by similarity without labels.
+- Determining the number of clusters in a data set (×1): not an answer: A problem description, not a named algorithm.
+- Development (×1): not an answer: Not an algorithm name.
+- Dhanachandra et al (×1): not an answer: An author citation, not a named algorithm, and not confidently identifiable as one.
+- Differentiable neural computer (×1): not an answer: A memory-augmented neural network, not a clustering algorithm.
+- Diffusion (×1): not an answer: A generative modelling concept, not a clustering algorithm.
+- Diffusion model (×1): not an answer: A generative model class, not a clustering algorithm.
+- Dimension reduction (×1): not an answer: A general category of techniques, not a clustering algorithm.
+- Dimensionality reduction (×1): not an answer: A general category of techniques, not a clustering algorithm.
+- Divide data space into a finite number of cells (×1): not an answer: A description of grid-based clustering, not a named algorithm.
+- Double descent (×1): not an answer: A phenomenon in generalisation, not a clustering algorithm.
+- ECCV (×1): not an answer: A computer vision conference, not an algorithm.
+- EMNLP (×1): not an answer: An NLP conference, not an algorithm.
+- ESN (×1): not an answer: Echo state network, a recurrent neural network, not a clustering algorithm.
+- El-Mandouh et al (×1): not an answer: An author citation, not a named algorithm, and not confidently identifiable as one.
+- Electrochemical RAM (×1): not an answer: A memory hardware technology, not a clustering algorithm.
+- ElevenLabs (×1): not an answer: A speech synthesis company, not a clustering algorithm.
+- Empirical evaluation of the impact of k-means initialization (×1): not an answer: A paper title, not a named algorithm.
+- Empirical risk minimization (×1): not an answer: A learning principle, not a clustering algorithm.
+- Ensembles Bagging (×1): not an answer: Bagging is an ensemble method for supervised learning, not a clustering algorithm.
+- Enterprise-grade solutions and services (×1): not an answer: A marketing phrase, not an algorithm.
+- Examples (×1): not an answer: Not an algorithm name.
+- Expert systems (×1): not an answer: A knowledge-based AI approach, not a clustering algorithm.
+- Extract the MST of \ (×1): not an answer: Incomplete and unclear; it does not name a clustering algorithm.
+- Facial recognition (×1): not an answer: An application area, not a clustering algorithm.
+- Factor analysis (×1): not an answer: A latent-variable dimensionality-reduction method, not clustering.
+- Feature agglomeration vs. univariate selection (×1): not an answer: A comparison of two feature-selection methods, not a single named clustering algorithm.
+- Feature engineering (×1): not an answer: A data-preparation practice, not a clustering algorithm.
+- Feature learning (×1): not an answer: A general representation-learning concept, not a clustering algorithm.
+- Feedforward neural network (×1): not an answer: A supervised neural network architecture, not a clustering algorithm.
+- Fei-Fei Li (×1): not an answer: A person, not an algorithm.
+- Few-shot learning (×1): not an answer: A learning paradigm, not a clustering algorithm.
+- Frank Rosenblatt (×1): not an answer: A person, not an algorithm.
+- François Chollet (×1): not an answer: A person, not an algorithm.
+- Fuzzy clustering (×1): not an answer: A general family of methods rather than one named algorithm; the specific named form would be fuzzy c-means.
+- GAN (×1): not an answer: Generative adversarial network, a generative model rather than a clustering algorithm.
+- GPT Image (×1): not an answer: An image-generation model, not a clustering algorithm.
+- GRU (×1): not an answer: Gated recurrent unit, a neural network cell, not a clustering algorithm.
+- Gaussian mixture model clustering examples (×1): not an answer: Requests examples rather than naming a single algorithm.
+- Gaussian mixtures (×1): the model's name 'Gaussian mixture model' is already in the bank: A probabilistic clustering algorithm fitted with EM, fairly rare among general players.
+- General game playing (×1): not an answer: An AI research area, not a clustering algorithm.
+- Generative AI (×1): not an answer: A broad category of AI models, not a clustering algorithm.
+- Generative modeling (×1): not an answer: A general modeling approach, not a clustering algorithm.
+- Geoffrey Hinton (×1): not an answer: A person, not an algorithm.
+- GitHub (×1): not an answer: A code hosting platform, not a clustering algorithm.
+- Glossary (×1): not an answer: A reference document type, not a clustering algorithm.
+- Glossary of artificial intelligence (×1): not an answer: A Wikipedia glossary page, not a clustering algorithm.
+- Governance (×1): not an answer: Not an algorithm; it is a term for organizational or AI policy oversight.
+- Gradient descent SGD (×1): not an answer: An optimization method for training models, not a clustering algorithm.
+- Grammar induction (×1): not an answer: Learning formal grammars from examples, not grouping data by similarity.
+- Graphical models Bayes net (×1): not an answer: A family of probabilistic models, not a clustering algorithm.
+- HWR (×1): not an answer: Handwriting recognition, a recognition task rather than a clustering algorithm.
+- Hailuo AI (×1): not an answer: A generative video AI product, unrelated to clustering.
+- Hallucination (×1): not an answer: A model failure mode, not an algorithm.
+- Hard clustering (×1): not an answer: A general concept (each point in exactly one cluster), not a named algorithm.
+- Herbert A. Simon (×1): not an answer: A person, not an algorithm.
+- Hidden Markov (×1): not an answer: A sequence model for labelled state inference, not a clustering algorithm.
+- Hierarchical clustering with and without structure (×1): the model's name 'Hierarchical clustering' is already in the bank: A named clustering family (agglomerative and divisive) that builds nested groups of similar points.
+- Hinneburg and Keim (×1): the model's name 'DENCLUE' is already in the bank: Authors of the DENCLUE density-based clustering algorithm (1998), so the guess refers to a real named algorithm.
+- History timeline (×1): not an answer: A chronological record, not a clustering algorithm.
+- Hoshen–Kopelman algorithm (×1): not an answer: A cluster-labelling method for lattice connectivity in percolation, not similarity-based clustering of data points.
+- Human image synthesis (×1): not an answer: A generative task, not a clustering algorithm.
+- Humanity's Last Exam (×1): not an answer: An AI benchmark, unrelated to clustering.
+- Hypothetical Artificial general intelligence (×1): not an answer: A hypothetical AI concept, not a clustering algorithm.
+- IBM Watson IBM Watsonx (×1): not an answer: A commercial AI platform, not a clustering algorithm.
+- ICA (×1): not an answer: Independent Component Analysis is a signal separation method, not a clustering algorithm.
+- ICCV (×1): not an answer: A computer vision conference, not an algorithm.
+- ICLR (×1): not an answer: A machine learning conference, not an algorithm.
+- ICML (×1): not an answer: A machine learning conference, not an algorithm.
+- IJCAI (×1): not an answer: An AI conference, not an algorithm.
+- Ian Goodfellow (×1): not an answer: A person, known for GANs rather than clustering.
+- Ideogram (×1): not an answer: An AI image generation product, unrelated to clustering.
+- Ilya Sutskever (×1): not an answer: A person, not a clustering algorithm.
+- Image reconstruction (×1): not an answer: A general task, not a named clustering algorithm.
+- Imitation (×1): not an answer: A learning paradigm, not a named clustering algorithm.
+- Inductive Clustering (×1): not an answer: A general concept, not a specific named algorithm.
+- Inference engines (×1): not an answer: A category of software, not a clustering algorithm.
+- Information Retrieval (×1): not an answer: A field of study, not a clustering algorithm.
+- Initialize a single cluster and label for the MST (×1): not an answer: A procedure description, not a named algorithm.
+- Install (×1): not an answer: Not a clustering algorithm.
+- Institutional support (×1): not an answer: Not a clustering algorithm.
+- Institutions (×1): not an answer: Not a clustering algorithm.
+- Intelligent agent AI agent (×1): not an answer: A general AI concept, not a clustering algorithm.
+- Isolation forest (×1): not an answer: A real algorithm, but for anomaly detection rather than clustering.
+- JMLR (×1): not an answer: A journal, not an algorithm.
+- James Goodnight (×1): not an answer: A person, not a clustering algorithm.
+- Jan Leike (×1): not an answer: A person, not a clustering algorithm.
+- John Hopfield (×1): not an answer: A person, not a clustering algorithm.
+- John McCarthy (×1): not an answer: A person, not a clustering algorithm.
+- John Schulman (×1): not an answer: A person, not a clustering algorithm.
+- John von Neumann (×1): not an answer: A person, not a clustering algorithm.
+- Joseph Weizenbaum (×1): not an answer: A person, not a clustering algorithm.
+- Jürgen Schmidhuber (×1): not an answer: A person, not a clustering algorithm.
+- K-SVD (×1): not an answer: A dictionary learning method, not a clustering algorithm.
+- Kaufman and Rousseeuw (×1): not an answer: Names authors, not an algorithm (their work includes PAM, but the guess is not that name).
+- Kernel machines (×1): not an answer: A general class of methods, not a named clustering algorithm.
+- Knowledge representation (×1): not an answer: A field of AI, not a clustering algorithm.
+- Knowledge-based systems (×1): not an answer: A broad class of AI systems, not a clustering algorithm.
+- Kolini and Janczewski (×1): not an answer: Unrecognised author pair, not a named clustering algorithm.
+- Krishnapuram and Keller (×1): the model's name 'Possibilistic c-means' is already in the bank: Author pair for the possibilistic c-means clustering algorithm they introduced in 1993.
+- Kunihiko Fukushima (×1): not an answer: Neural network researcher (Neocognitron), not an algorithm.
+- LDA (×1): not an answer: Usually a topic model or Linear Discriminant Analysis, not a clustering algorithm.
+- LIDA (×1): not an answer: Not a recognised clustering algorithm.
+- LJ2017 (×1): not an answer: Unrecognised identifier, not a clustering algorithm.
+- LLM post-training (×1): not an answer: A training stage for language models, not a clustering algorithm.
+- Langfelder et al (×1): not an answer: Author citation, not a named algorithm.
+- Language model Large (×1): not an answer: A model category, not a clustering algorithm.
+- Latent diffusion model (×1): not an answer: A generative image model, not a clustering algorithm.
+- Learning curve (×1): not an answer: A training-performance plot, not an algorithm.
+- Learning to rank (×1): not an answer: A ranking task in machine learning, not a clustering algorithm.
+- Lethal autonomous weapons (×1): not an answer: A category of military systems, not a computing algorithm.
+- Light (×1): not an answer: Not a clustering algorithm.
+- Linear regression (×1): not an answer: A supervised regression method, not a clustering algorithm.
+- Linear separability (×1): not an answer: A property of data, not an algorithm.
+- List of large language models (×1): not an answer: A list of models, not a clustering algorithm.
+- Lists Algorithms (×1): not an answer: Too generic to name a specific clustering algorithm.
+- Local outlier factor (×1): not an answer: An outlier detection algorithm, not a clustering algorithm.
+- Logic programs (×1): not an answer: A programming paradigm, not a clustering algorithm.
+- Logistic regression (×1): not an answer: A supervised classification method, not a clustering algorithm.
+- Loss functions (×1): not an answer: Optimisation objectives, not clustering algorithms.
+- Lotfi A. Zadeh (×1): not an answer: Person (fuzzy logic pioneer), not an algorithm.
+- ML (×1): not an answer: Abbreviation for machine learning, not a specific algorithm.
+- Machine learning In-context learning (×1): not an answer: A learning paradigm for language models, not a clustering algorithm.
+- Marvin Minsky (×1): not an answer: A person, not an algorithm.
+- Mechanistic interpretability (×1): not an answer: A research area for understanding neural networks, not a clustering method.
+- Memtransistor (×1): not an answer: A hardware device, not an algorithm.
+- Merge them into a single cluster (×1): not an answer: A phrase describing an outcome, not a named algorithm.
+- Meta-learning (×1): not an answer: A general learning-to-learn paradigm, not a clustering algorithm.
+- Midjourney (×1): not an answer: An image-generation product, not a clustering algorithm.
+- Model Context Protocol (×1): not an answer: A protocol for connecting AI models to tools, not a clustering algorithm.
+- More Getting Started (×1): not an answer: Not a recognised algorithm.
+- Multi-agent Self-play (×1): not an answer: A reinforcement learning training setup, not a clustering algorithm.
+- Multidimensional scaling (×1): not an answer: A dimensionality-reduction technique for visualising distances, not a partitioning or grouping method.
+- Multimodal learning (×1): not an answer: A general approach to learning from multiple data types, not a clustering algorithm.
+- Music generation Riffusion (×1): not an answer: A music-generation model, not a clustering algorithm.
+- Mustafa Suleyman (×1): not an answer: A person, not an algorithm.
+- NMF (×1): not an answer: Non-negative matrix factorisation is primarily a decomposition method, not a clustering algorithm.
+- NMI and MI are not adjusted against chance (×1): not an answer: A description of a metric limitation, not a clustering algorithm.
+- NMT (×1): not an answer: Neural machine translation, not a clustering algorithm.
+- Naive Bayes (×1): not an answer: A probabilistic classifier, not a clustering algorithm.
+- Nathaniel Rochester (×1): not an answer: A person, not an algorithm.
+- Nearest neighbor search (×1): not an answer: A search problem for finding close points, not a clustering algorithm.
+- Neighbourhood components analysis (×1): not an answer: A metric-learning and dimensionality-reduction method, not a clustering algorithm.
+- Network Analysis (×1): not an answer: A broad field of study, not a named clustering algorithm.
+- Neural Turing machine (×1): not an answer: A neural architecture with external memory, not a clustering algorithm.
+- Neural field Neural radiance field (×1): not an answer: A 3D scene representation method, not a clustering algorithm.
+- Neuro-symbolic AI (×1): not an answer: A hybrid AI paradigm, not a clustering algorithm.
+- Neuromorphic engineering (×1): not an answer: A field of hardware and system design, not a clustering algorithm.
+- Nielsen and Nielsen (×1): not an answer: A pair of surnames, not a named clustering algorithm.
+- Noam Shazeer (×1): not an answer: A person, not an algorithm.
+- Normalization Batchnorm (×1): not an answer: A neural-network normalization technique, not a clustering algorithm.
+- Number of samples in a subcluster (×1): not an answer: A BIRCH tuning parameter description, not a named algorithm.
+- OCR (×1): not an answer: Optical character recognition, not a clustering algorithm.
+- Occam learning (×1): not an answer: A learning-theory principle, not a clustering algorithm.
+- Ogbuabor and Ugwoke (×1): not an answer: Author names, not a named clustering algorithm, and unsure of any associated method.
+- Oliver Selfridge (×1): not an answer: A person, not an algorithm.
+- On Clustering Validation Techniques (×1): not an answer: A paper title about evaluating clusterings, not an algorithm.
+- On Spectral Clustering (×1): not an answer: A paper title, not the name of an algorithm.
+- Online learning (×1): not an answer: A learning paradigm, not a clustering algorithm.
+- Online learning of a dictionary of parts of faces (×1): not an answer: A paper title on dictionary learning, not a clustering algorithm.
+- Ontology learning (×1): not an answer: A knowledge-engineering task, not a clustering algorithm.
+- Open-source AI (×1): not an answer: A software-licensing concept, not an algorithm.
+- OpenAI Five (×1): not an answer: A Dota 2 game-playing system, not a clustering algorithm.
+- Operational Status (×1): not an answer: Not a computing algorithm.
+- Oriol Vinyals (×1): not an answer: A person, not an algorithm.
+- Outline of machine learning (×1): not an answer: A Wikipedia overview article, not an algorithm.
+- Overfitting (×1): not an answer: A modelling failure mode, not a clustering algorithm.
+- PAC learning (×1): not an answer: A learning-theory framework, not a clustering algorithm.
+- PCA (×1): not an answer: Principal component analysis is dimensionality reduction, not a clustering algorithm.
+- PGD (×1): not an answer: Projected gradient descent is an optimization method, not a clustering algorithm.
+- Parallel coordinates (×1): not an answer: A data visualization technique, not a clustering algorithm.
+- Parallelism (×1): not an answer: A general computing concept, not a clustering algorithm.
+- Parameter Hyperparameter (×1): not an answer: A term for model settings, not a named clustering algorithm.
+- Partition-Based Clustering (×1): not an answer: A family of clustering methods rather than one named algorithm.
+- Pattern Recognition (×1): not an answer: A broad field of study, not a specific algorithm.
+- Paul Werbos (×1): not an answer: A person known for backpropagation, not a clustering algorithm.
+- Perceptron (×1): not an answer: A linear classifier, not a clustering algorithm.
+- Physics-informed neural networks (×1): not an answer: A neural network approach for solving physics-based problems, not clustering.
+- Pitman–Yor process (×1): not an answer: A stochastic process used as a prior in clustering models, not itself a clustering algorithm.
+- Plot Hierarchical Clustering Dendrogram (×1): not an answer: A visualization of hierarchical clustering output, not an algorithm.
+- Policy gradient (×1): not an answer: A reinforcement learning method, not clustering.
+- Principal component analysis (×1): not an answer: A dimensionality reduction technique, not a clustering algorithm.
+- Procedural reasoning systems (×1): not an answer: An AI agent architecture, not a clustering algorithm.
+- Project Debater (×1): not an answer: An IBM debating AI system, not a clustering algorithm.
+- Projects (×1): not an answer: A generic word, not a named algorithm.
+- Prompt engineering (×1): not an answer: A practice for writing model inputs, not clustering.
+- Properties of the Hubert-Arabie adjusted Rand index (×1): not an answer: A cluster-comparison metric discussed in a paper, not a clustering algorithm.
+- Proprietary (×1): not an answer: An adjective, not a named algorithm.
+- Q-learning (×1): not an answer: A reinforcement learning method, not clustering.
+- Quantum machine learning (×1): not an answer: A broad field, not a specific clustering algorithm.
+- Quasi-Newton method (×1): not an answer: A numerical optimization method, not clustering.
+- Quoc V. Le (×1): not an answer: A researcher's name, not a clustering algorithm.
+- RAG (×1): not an answer: Retrieval-augmented generation, not clustering.
+- RANSAC (×1): not an answer: A robust model-fitting method for separating inliers from outliers, not primarily a clustering algorithm.
+- RLHF (×1): not an answer: Reinforcement learning from human feedback, not clustering.
+- ROC curve (×1): not an answer: A classifier evaluation plot, not a clustering algorithm.
+- Rabiner and Juang (×1): not an answer: Authors of a hidden Markov model tutorial, not a clustering algorithm.
+- Random forest (×1): not an answer: A supervised ensemble method for classification and regression, not a clustering algorithm.
+- Rdusseeun and Kaufman (×1): not an answer: Names two authors, not an algorithm; their clustering method is PAM, which the guess does not name.
+- Reasoning (×1): not an answer: A general cognitive process, not a named clustering algorithm.
+- Recalculate centroids (×1): not an answer: A step inside k-means, not a named algorithm.
+- Rectifier (×1): not an answer: An activation function (ReLU), not a clustering algorithm.
+- Recurrent neural network LSTM (×1): not an answer: A neural network architecture for sequence modelling, not clustering.
+- Recursive self-improvement (×1): not an answer: An AI-safety concept, not a clustering algorithm.
+- Reflection (×1): not an answer: A programming or language-runtime concept, not a clustering algorithm.
+- Regression (×1): not an answer: A supervised task category, not a clustering algorithm.
+- Regression Bias–variance tradeoff (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Regularization (×1): not an answer: A technique to prevent overfitting, not a clustering algorithm.
+- Reinforcement learning (×1): not an answer: A learning paradigm based on rewards, not a clustering algorithm.
+- Reinforcement learning Q-learning (×1): not an answer: Q-learning is a reinforcement learning algorithm, not a clustering one.
+- Related Projects (×1): not an answer: A documentation section heading, not an algorithm.
+- Relevance vector machine (×1): not an answer: A supervised sparse Bayesian method for regression and classification, not clustering.
+- Repeat 4-5 until there are no more connected components (×1): not an answer: A procedural instruction fragment, not a named algorithm.
+- Repeat steps 2 (×1): not an answer: A procedural instruction fragment, not a named algorithm.
+- Reservoir computing (×1): not an answer: A recurrent neural network paradigm, not a clustering algorithm.
+- Roadmap (×1): not an answer: A project planning document, not an algorithm.
+- Robot control (×1): not an answer: A robotics application area, not a clustering algorithm.
+- Rule-based learning (×1): not an answer: A family of learning approaches, not a named clustering algorithm.
+- Rule-based systems (×1): not an answer: A class of AI systems, not a clustering algorithm.
+- Runway Gen (×1): not an answer: A commercial generative video model, not a clustering algorithm.
+- SARSA (×1): not an answer: A reinforcement learning algorithm, not a clustering algorithm.
+- SDL (×1): not an answer: Simple DirectMedia Layer, a multimedia library, not a clustering algorithm.
+- Schubert and Rousseeuw (×1): not an answer: Names two authors rather than a specific algorithm; their FastPAM work is not identified by the pair alone.
+- Seedance (×1): not an answer: It is a video generation model, not a clustering algorithm.
+- Segmenting the picture of greek coins in regions (×1): not an answer: It is a task description, not a named algorithm.
+- Self-driving car (×1): not an answer: It is not a clustering algorithm.
+- Self-supervised learning (×1): not an answer: It is a learning paradigm, not a clustering algorithm.
+- Semantic analysis (×1): not an answer: It is a general NLP task, not a clustering algorithm.
+- Semantic reasoners (×1): not an answer: They are knowledge-representation tools, not clustering algorithms.
+- Semi-supervised learning (×1): not an answer: It is a learning paradigm, not a clustering algorithm.
+- Seppo Linnainmaa (×1): not an answer: He is known for automatic differentiation and backpropagation, not a clustering algorithm.
+- Seymour Papert (×1): not an answer: He is a researcher, not a named clustering algorithm.
+- Shahapure and Nicholas (×1): not an answer: Names authors of a cluster-quality analysis paper, not a named clustering algorithm.
+- Shirkhorshidi et al (×1): not an answer: Names survey authors, not a named clustering algorithm.
+- Shun'ichi Amari (×1): not an answer: He is known for information geometry, not a clustering algorithm.
+- Shutaywi and Kachouie (×1): not an answer: Names authors of a silhouette analysis paper, not a named clustering algorithm.
+- SimRank (×1): not an answer: It is a graph similarity measure, not a clustering algorithm.
+- Situated approach (×1): not an answer: It is a general AI design concept, not a clustering algorithm.
+- Skip to main content (×1): not an answer: It is website navigation text, not a clustering algorithm.
+- Sneath and Sokal (×1): not an answer: Names the authors of Numerical Taxonomy, not a specific clustering algorithm.
+- Software Open-source (×1): not an answer: It is a general software category, not a clustering algorithm.
+- Sovereign AI (×1): not an answer: It is a policy term, not a clustering algorithm.
+- Spectral clustering for image segmentation (×1): the model's name 'Spectral clustering' is already in the bank: Spectral clustering is a named algorithm that groups data by similarity, and the guess applies it to image segmentation.
+- Speech recognition Whisper (×1): not an answer: Whisper is a speech recognition model, not a clustering algorithm.
+- Speech synthesis 15.ai (×1): not an answer: It is a speech synthesis tool, not a clustering algorithm.
+- Spiking neural network (×1): not an answer: It is a neural network model, not a clustering algorithm.
+- Squared norm of the centroids (×1): not an answer: It is a mathematical quantity used in k-means computations, not a named algorithm.
+- Stable Diffusion (×1): not an answer: A text-to-image generative model, not a clustering algorithm.
+- Statistical learning (×1): not an answer: A broad field of study, not a named clustering algorithm.
+- Stephen Grossberg (×1): not an answer: A person; his adaptive resonance theory work is not named as a clustering algorithm here.
+- Structured data analysis (×1): not an answer: A generic description, not a named clustering algorithm.
+- Structured prediction (×1): not an answer: A supervised learning task, not a clustering algorithm.
+- Supervised learning (×1): not an answer: The opposite paradigm to clustering, and not a named algorithm.
+- Support (×1): not an answer: Not a named clustering algorithm.
+- Support vector machine (×1): not an answer: A supervised classifier, not usually considered a clustering algorithm.
+- Symbolic AI (×1): not an answer: A paradigm of AI, not a clustering algorithm.
+- Takeo Kanade (×1): not an answer: A computer vision researcher, not a clustering algorithm.
+- Temporal difference (×1): not an answer: A reinforcement learning method, not a clustering algorithm.
+- Text-to-image models Aurora (×1): not an answer: A generative image model, not a clustering algorithm.
+- Text-to-video models Dream Machine (×1): not an answer: A generative video model, not a clustering algorithm.
+- The score is fast to compute (×1): not an answer: A sentence about a property, not a named algorithm.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer, not an algorithm.
+- Tibshirani et al (×1): not an answer: A citation; the gap statistic is for choosing k, not a clustering algorithm.
+- To set n_clusters=None initially (×1): not an answer: A parameter setting instruction, not a named algorithm.
+- Topological deep learning (×1): not an answer: A deep learning research area, not a clustering algorithm.
+- Train all data by multiple calls to partial_fit (×1): not an answer: A description of an API usage pattern, not a named algorithm.
+- Transductive (×1): not an answer: A learning setting, not a named clustering algorithm.
+- Transfer learning (×1): not an answer: A machine learning technique, not a clustering algorithm.
+- Transformer Vision (×1): not an answer: A vision architecture family, not a clustering algorithm.
+- Uncanny valley (×1): not an answer: A concept from robotics and aesthetics, not a clustering algorithm.
+- Unsupervised dimensionality reduction (×1): not an answer: A category of techniques, not a named clustering algorithm.
+- Unsupervised learning (×1): not an answer: A broad paradigm, not a named clustering algorithm.
+- VC theory (×1): not an answer: VC theory is a statistical learning framework, not a clustering algorithm.
+- VEB2009 (×1): not an answer: This is not a recognised clustering algorithm name.
+- VEB2010 (×1): not an answer: This is not a recognised clustering algorithm name.
+- Various Agglomerative Clustering on a 2D embedding of digits (×1): not an answer: This is a scikit-learn example title, not a named algorithm.
+- Vibe coding (×1): not an answer: Vibe coding is a software-development practice, not a clustering algorithm.
+- Visualizing the stock market structure (×1): not an answer: This is a scikit-learn example title, not a named algorithm.
+- Voronoi diagrams (×1): not an answer: A Voronoi diagram is a geometric partition, not a named clustering algorithm.
+- Walter Pitts (×1): not an answer: A person, not a clustering algorithm.
+- Ward hierarchical clustering (×1): **to the Inbox** as Ward hierarchical clustering (leak): Ward's method is a named agglomerative clustering linkage that merges groups to minimise within-cluster variance.
+- Warren Sturgis McCulloch (×1): not an answer: A person, not a clustering algorithm.
+- Weight initialization (×1): not an answer: A neural network training technique, not a clustering algorithm.
+- Wikidata (×1): not an answer: Wikidata is a knowledge base, not a clustering algorithm.
+- Wikipedia entry for Davies-Bouldin index (×1): not an answer: The Davies-Bouldin index is a cluster evaluation metric, not an algorithm.
+- Wikipedia entry for contingency matrix (×1): not an answer: A contingency matrix is an evaluation structure, not a clustering algorithm.
+- Wikipedia entry for the (×1): not an answer: This is an incomplete phrase, not a clustering algorithm.
+- Wikipedia entry for the Adjusted Mutual Information (×1): not an answer: Adjusted Mutual Information is an evaluation metric, not a clustering algorithm.
+- Wikipedia entry for the Fowlkes-Mallows Index (×1): not an answer: The Fowlkes-Mallows index is an evaluation metric, not a clustering algorithm.
+- Wikipedia entry for the Rand index (×1): not an answer: The Rand index is an evaluation metric, not a clustering algorithm.
+- Word embedding (×1): not an answer: A word embedding is a representation technique, not a clustering algorithm.
+- World models Genie (×1): not an answer: Genie is a generative world model, not a clustering algorithm.
+- YAGO (×1): not an answer: YAGO is a knowledge base, not a clustering algorithm.
+- YAT2016 (×1): not an answer: This is not a recognised clustering algorithm name.
+- Yann LeCun (×1): not an answer: A person, not a clustering algorithm.
+- Yoshua Bengio (×1): not an answer: A person, not a clustering algorithm.
+- Zero-shot learning (×1): not an answer: Zero-shot learning is a learning paradigm, not a clustering algorithm.
+- inductive (×1): not an answer: An adjective describing a reasoning style, not a clustering algorithm.
+- k -means cannot represent density-based clusters (×1): not an answer: A statement about k-means limitations, not the name of an algorithm.
+- k -means clustering examples (×1): not an answer: A phrase requesting examples, not a named algorithm; the algorithm itself would be k-means.
+- next 2.4. Biclustering (×1): not an answer: Navigation text from a documentation page, not an algorithm name.
+- previous 2.2. Manifold learning (×1): not an answer: Navigation text from a documentation page, not an algorithm name.
+- rand_score (×1): not an answer: A scikit-learn function that evaluates clusterings against labels, not a clustering algorithm.
+- sklearn.cluster (×1): not an answer: A scikit-learn module that contains clustering algorithms, not an algorithm itself.
+- v_measure_score (×1): not an answer: A scikit-learn evaluation metric for clusterings, not a clustering algorithm.
+
+## color-space · Name a color space
+
+- ANPA (×1): **in the Inbox only: still rejected in play until promoted**
+- British Standard Colour (×1): **in the Inbox only: still rejected in play until promoted**
+- CAM (×1): **in the Inbox only: still rejected in play until promoted**
+- CAM16 (×1): **in the Inbox only: still rejected in play until promoted**
+- CIE 1931 color space (×1): **in the Inbox only: still rejected in play until promoted**
+- CIE 1964 color space (×1): **in the Inbox only: still rejected in play until promoted**
+- CMY color model (×1): **in the Inbox only: still rejected in play until promoted**
+- ColorADD (×1): **in the Inbox only: still rejected in play until promoted**
+- Coloroid (×1): **in the Inbox only: still rejected in play until promoted**
+- DIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Federal Standard 595 (×1): **in the Inbox only: still rejected in play until promoted**
+- HCL (×1): **in the Inbox only: still rejected in play until promoted**
+- HKS (×1): **in the Inbox only: still rejected in play until promoted**
+- HLG (×1): **in the Inbox only: still rejected in play until promoted**
+- HSL and HSV (×1): **in the Inbox only: still rejected in play until promoted**
+- HSLuv (×1): **in the Inbox only: still rejected in play until promoted**
+- ICC profile (×1): **in the Inbox only: still rejected in play until promoted**
+- LMS (×1): **in the Inbox only: still rejected in play until promoted**
+- M.A.C (×1): **in the Inbox only: still rejected in play until promoted**
+- MAC (×1): **in the Inbox only: still rejected in play until promoted**
+- MUSE (×1): **in the Inbox only: still rejected in play until promoted**
+- Munsell (×1): **in the Inbox only: still rejected in play until promoted**
+- Munsell color system (×1): **in the Inbox only: still rejected in play until promoted**
+- NCS (×1): **in the Inbox only: still rejected in play until promoted**
+- NTSC-J (×1): **in the Inbox only: still rejected in play until promoted**
+- Natural Color System (×1): **in the Inbox only: still rejected in play until promoted**
+- Ostwald (×1): **in the Inbox only: still rejected in play until promoted**
+- PAL (×1): **in the Inbox only: still rejected in play until promoted**
+- PAL-M (×1): **in the Inbox only: still rejected in play until promoted**
+- PCCS (×1): **in the Inbox only: still rejected in play until promoted**
+- PQ (×1): **in the Inbox only: still rejected in play until promoted**
+- Pantone (×1): **in the Inbox only: still rejected in play until promoted**
+- Pantone Matching System (×1): **in the Inbox only: still rejected in play until promoted**
+- Precise Color Communication (×1): **in the Inbox only: still rejected in play until promoted**
+- RAL (×1): **in the Inbox only: still rejected in play until promoted**
+- RYB (×1): **in the Inbox only: still rejected in play until promoted**
+- Rec. ITU-R BT.2100 (×1): **in the Inbox only: still rejected in play until promoted**
+- SECAM (×1): **in the Inbox only: still rejected in play until promoted**
+- TSL (×1): **in the Inbox only: still rejected in play until promoted**
+- TSL color space (×1): **in the Inbox only: still rejected in play until promoted**
+- UVW (×1): **in the Inbox only: still rejected in play until promoted**
+- Wide-gamut RGB color space (×1): **in the Inbox only: still rejected in play until promoted**
+- YCbCr Rec. 601 (×1): **in the Inbox only: still rejected in play until promoted**
+- YCoCg (×1): **in the Inbox only: still rejected in play until promoted**
+- YDbDr (×1): **in the Inbox only: still rejected in play until promoted**
+- YDbDr SECAM (×1): **in the Inbox only: still rejected in play until promoted**
+- Y′CoCg (×1): **in the Inbox only: still rejected in play until promoted**
+- eciRGB (×1): **in the Inbox only: still rejected in play until promoted**
+- iCAM (×1): **in the Inbox only: still rejected in play until promoted**
+- newer UCS (×1): **in the Inbox only: still rejected in play until promoted**
+- sYCC (×1): **in the Inbox only: still rejected in play until promoted**
+- xvYCC (×1): **in the Inbox only: still rejected in play until promoted**
+- Achromatic colors (×1): not an answer: Refers to colors lacking hue, not a named color space or encoding.
+- Achromatopsia (×1): not an answer: A vision condition, not a color space.
+- Adobe (×1): not an answer: A company, not a color space.
+- Adobe RGB color space (×1): the model's name 'Adobe RGB' is already in the bank: A named RGB-based color space widely used in photography and printing.
+- Adobe Systems (×1): not an answer: A software company, not a color space.
+- Afterimage (×1): not an answer: A visual perception effect, not a color space.
+- Alphabetical List of colors (×1): not an answer: A list of color names, not a color space.
+- Analogous colors (×1): not an answer: A color harmony concept, not a color space.
+- Animal coloration (×1): not an answer: A biology topic, not a color space.
+- Basic English terms (×1): not an answer: Refers to a vocabulary for color names, not a color space.
+- Black (×1): not an answer: A single color, not a color space.
+- Black and white (×1): not an answer: A pair of colors or imaging style, not a color space.
+- Black-and-white dualism (×1): not an answer: A philosophical concept, not a color space.
+- Blue (×1): not an answer: A single color, not a color space.
+- Blue in culture (×1): not an answer: A cultural topic, not a color space.
+- Blue–green distinction in language (×1): not an answer: A linguistics topic, not a color space.
+- Brightness (×1): not an answer: A perceptual property, not a color space.
+- Brown (×1): not an answer: A single color, not a color space.
+- CI list of dyes (×1): not an answer: A list of dyes from the Colour Index, not a color space.
+- CIE (×1): not an answer: Usually refers to the standards body, not a specific named color space.
+- CIELAB color space (×1): the model's name 'CIELAB' is already in the bank: A perceptually uniform CIE color space, also called CIE L*a*b*.
+- CMYK color model (×1): the model's name 'CMYK' is already in the bank: A subtractive color model and encoding used for process color printing.
+- Category (×1): not an answer: A generic term, not a color space.
+- Category Index (×1): not an answer: A generic term, not a color space.
+- CcMmYK (×1): not an answer: A garbled spelling of CMYK, not a recognized name.
+- Chromaticity (×1): not an answer: Chromaticity is a property or diagram concept, not a named color space.
+- Chromesthesia (×1): not an answer: Chromesthesia is a form of synesthesia, not a color space.
+- Chromesthesia Sonochromatism (×1): not an answer: This is a synesthesia-related term, not a color space.
+- Chromophobia (×1): not an answer: Chromophobia is a fear of color, not a color space.
+- Chromophore (×1): not an answer: A chromophore is a light-absorbing molecular group, not a color space.
+- Chromophore Structural coloration (×1): not an answer: This combines unrelated biological coloring concepts, not a color space.
+- Chromotherapy (×1): not an answer: Chromotherapy is an alternative therapy using colored light, not a color space.
+- Color (×1): not an answer: Color is a generic concept, not a named color space.
+- Color Association of the United States (×1): not an answer: This is an industry organization, not a color space.
+- Color Marketing Group (×1): not an answer: This is an industry organization, not a color space.
+- Color analysis (×1): not an answer: Color analysis is a process or practice, not a color space.
+- Color balance (×1): not an answer: Color balance is an image-adjustment operation, not a color space.
+- Color blindness (×1): not an answer: Color blindness is a vision condition, not a color space.
+- Color blindness Achromatopsia (×1): not an answer: These are vision conditions, not a color space.
+- Color calibration (×1): not an answer: Color calibration is a process, not a color space.
+- Color cast (×1): not an answer: A color cast is an unwanted tint in an image, not a color space.
+- Color chart (×1): not an answer: A color chart is a reference tool, not a color space.
+- Color code (×1): not an answer: Too generic to identify a specific named color space.
+- Color constancy (×1): not an answer: Color constancy is a perceptual phenomenon, not a color space.
+- Color dimensions (×1): not an answer: This describes attributes of color, not a named color space.
+- Color history Black-and-white dualism (×1): not an answer: This is a historical topic, not a color space.
+- Color in Chinese culture (×1): not an answer: This is a cultural topic, not a color space.
+- Color management (×1): not an answer: Color management is a process, not a color space.
+- Color mixing (×1): not an answer: Color mixing is a process, not a color space.
+- Color mixing Primary color (×1): not an answer: This refers to color-mixing concepts, not a named color space.
+- Color model (×1): not an answer: A color model is an abstract concept, not a named color space or encoding.
+- Color model additive RGB (×1): not an answer: Garbled phrase that is not a named color space.
+- Color model § Cylindrical-coordinate color models (×1): not an answer: A section reference to a category of models, not a named color space.
+- Color models (×1): not an answer: A general category of color models, not a named color space.
+- Color of chemicals (×1): not an answer: Refers to chemistry, not a color space.
+- Color of chemicals Water (×1): not an answer: Refers to the color of water in chemistry, not a color space.
+- Color organizations (×1): not an answer: Refers to bodies that work on color, not a color space.
+- Color perception (×1): not an answer: A perceptual topic, not a named color space.
+- Color philosophy (×1): not an answer: A field of study, not a color space.
+- Color photography (×1): not an answer: A photographic technique, not a color space.
+- Color photography Color balance (×1): not an answer: A photography topic, not a color space.
+- Color physics (×1): not an answer: A physics topic, not a color space.
+- Color preferences (×1): not an answer: A human-preference topic, not a color space.
+- Color printing (×1): not an answer: A printing process, not a color space.
+- Color printing Multi-primary color display (×1): not an answer: A printing and display topic, not a named color space.
+- Color psychology (×1): not an answer: A psychology topic, not a color space.
+- Color realism (×1): not an answer: An artistic style, not a color space.
+- Color reproduction (×1): not an answer: A general process, not a named color space.
+- Color scheme (×1): not an answer: A design concept, not a color space.
+- Color science (×1): not an answer: A field of study, not a color space.
+- Color solid (×1): not an answer: A geometric representation of color, not a named color space.
+- Color space (×1): not an answer: The generic term from the prompt, not a named instance.
+- Color symbolism (×1): not an answer: A cultural topic, not a color space.
+- Color systems and standards (×1): not an answer: A general category, not a named color space.
+- Color task (×1): not an answer: Not a color space.
+- Color task Color code (×1): not an answer: A pair of unrelated terms, not a named color space or encoding.
+- Color temperature (×1): not an answer: A concept describing light appearance, not a color space.
+- Color terms (×1): not an answer: A generic phrase for color vocabulary, not a color space.
+- Color theory (×1): not an answer: An art and design discipline, not a color space.
+- Color tool (×1): not an answer: A generic phrase for software, not a color space.
+- Color tool Monochromatic colors Black and white (×1): not an answer: A run-on phrase with no single named color space.
+- Color triangle (×1): not an answer: A diagram for visualizing colors, not a color space.
+- Color vision (×1): not an answer: A biological perception topic, not a color space.
+- Color vision test (×1): not an answer: A test for color perception, not a color space.
+- Color wheel (×1): not an answer: A visual arrangement of hues, not a color space.
+- Colorfulness (×1): not an answer: A perceptual attribute, not a color space.
+- Colorfulness Pastel colors (×1): not an answer: A run-on phrase with no single named color space.
+- Colorimetry (×1): not an answer: The science of color measurement, not a color space.
+- Colour Index International (×1): not an answer: A dye reference database, not a color space.
+- Colour Index International CI list of dyes (×1): not an answer: A dye reference list, not a color space.
+- Complementary colors (×1): not an answer: A color harmony concept, not a color space.
+- Contrast (×1): not an answer: A general visual property, not a color space.
+- Corel (×1): not an answer: A software company, not a color space.
+- Crayola crayons (×1): not an answer: A consumer product brand, not a color space.
+- Crayola crayons history (×1): not an answer: A history topic about a product, not a color space.
+- Cultural differences (×1): not an answer: A general topic about color perception, not a color space.
+- Cyan (×1): not an answer: A color, not a color space, though it is a CMYK primary.
+- D50 (×1): not an answer: A standard illuminant and white point, not a color space.
+- D65 (×1): not an answer: A standard illuminant and white point, not a color space.
+- D93 (×1): not an answer: Not a recognized standard illuminant or color space.
+- Darkness (×1): not an answer: A visual condition, not a color space.
+- Dichromacy (×1): not an answer: A type of color vision deficiency, not a color space.
+- Dichromatism (×1): not an answer: A color-vision or optical phenomenon, not a color space.
+- Digital image processing (×1): not an answer: A field of study, not a color space.
+- Dirac (×1): not an answer: A video codec, not a color space.
+- Display gamma (×1): not an answer: A transfer-curve parameter, not a named color space.
+- EBU (×1): not an answer: A broadcasting organization; not a specific named color space.
+- Electromagnetic spectrum (×1): not an answer: A physical range of radiation, not a color space.
+- Electromagnetic spectrum Light (×1): not an answer: A physical range of radiation, not a color space.
+- Evolution of color vision (×1): not an answer: A biological topic, not a color space.
+- Exif (×1): not an answer: An image metadata format, not a color space.
+- Fluorescence (×1): not an answer: A physical phenomenon, not a color space.
+- Full list (×1): not an answer: Not a color space.
+- GIMP (×1): not an answer: An image editor, not a color space.
+- Gamma correction (×1): not an answer: A technique for tone mapping, not a named color space.
+- Grassmann's law (×1): not an answer: A color-mixing principle, not a color space.
+- Green (×1): not an answer: A color, not a named color space.
+- Grisaille (×1): not an answer: A painting technique, not a color space.
+- G–M (×1): not an answer: Not a recognized named color space.
+- HDR (×1): not an answer: A dynamic-range concept, not a color space itself.
+- HDTV (×1): not an answer: A television standard, not a color space.
+- HEVC (×1): not an answer: A video codec, not a color space.
+- Hewlett-Packard (×1): not an answer: A company, not a color space.
+- Hexachrome (×1): **to the Inbox** as Hexachrome (race): A named six-ink print process that defines an extended color gamut and color separation.
+- Hue (×1): not an answer: A color attribute used within color models, not a color space.
+- Hue Dichromatism (×1): not an answer: A color-vision deficiency term, not a color space.
+- Human skin color (×1): not an answer: A subject of color, not a named color space or encoding.
+- ICtCp Rec. 2100 (×1): the model's name 'ICtCp' is already in the bank: ICtCp is a color encoding defined in ITU-R BT.2100 for HDR and WCG video.
+- ITU (×1): not an answer: An international standards body, not a color space.
+- ITU-R (×1): not an answer: A radiocommunication sector of the ITU, not a color space.
+- Image color transfer (×1): not an answer: A image-processing technique, not a named color space.
+- Imaginary color (×1): not an answer: A theoretical concept, not a color space.
+- Impossible colors (×1): not an answer: A concept about colors outside gamut, not a color space.
+- Intel (×1): not an answer: A company, not a color space.
+- International Color Consortium (×1): not an answer: An organization that publishes ICC profile specs, not a color space itself.
+- International Colour Association (×1): not an answer: An organization, not a color space.
+- International Colour Authority (×1): not an answer: Not a recognized color space or standard body.
+- International Commission on Illumination (×1): not an answer: The CIE, a standards organization, not a color space.
+- Internet (×1): not an answer: A computer network, not a color space.
+- Iridescence (×1): not an answer: An optical phenomenon, not a color space.
+- JIS Z8102 (×1): not an answer: A Japanese standard for color terms and names, not a color space.
+- JIS Z8102 [ ja ] (×1): not an answer: A Japanese standard for color terms and names, not a color space.
+- JPEG (×1): not an answer: An image file format that uses color spaces, not a color space itself.
+- JSTOR (×1): not an answer: A digital library, not a color space.
+- Kruithof curve (×1): not an answer: A lighting comfort curve, not a color space.
+- LCDs (×1): not an answer: A display technology, not a color space.
+- LMS color space (×1): the model's name 'LMS' is **in the Inbox only: still rejected in play**: LMS is a cone-response color space used in color science and chromatic adaptation.
+- Lab color space (×1): the model's name 'CIELAB' is already in the bank: CIELAB (L*a*b*) is a widely used perceptually uniform color space defined by the CIE.
+- Light (×1): not an answer: A physical phenomenon, not a color space.
+- Light-on-dark (×1): not an answer: A UI color scheme description, not a named color space.
+- Lighting (×1): not an answer: Lighting is a general concept, not a color space.
+- Lightness (×1): not an answer: Lightness is a perceptual attribute, not a color space.
+- Linguistic relativity and the color naming debate (×1): not an answer: This is a topic in linguistics and cognitive science, not a color space.
+- List of RAL colors (×1): not an answer: This is a list of colors, not a color space.
+- List of color palettes (×1): not an answer: This is a list of palettes, not a color space.
+- List of color spaces (×1): not an answer: This is a list article, not a single named color space.
+- List of color spaces Color models (×1): not an answer: This is a list article, not a single named color space.
+- List of colors (×1): not an answer: This is a list of colors, not a color space.
+- List of colors by shade (×1): not an answer: This is a list of colors, not a color space.
+- List of web colors (×1): not an answer: This is a list of colors, not a color space.
+- Lists (×1): not an answer: This is a generic term, not a color space.
+- Luminance (×1): not an answer: Luminance is a photometric quantity, not a color space.
+- Luminance Lightness (×1): not an answer: These are color attributes, not a color space.
+- Lüscher color test (×1): not an answer: This is a psychological test, not a color space.
+- MPEG (×1): not an answer: MPEG is a family of video compression standards, not a color space.
+- Magenta (×1): not an answer: Magenta is a single color, not a color space.
+- Metamerism (×1): not an answer: Metamerism is a color perception phenomenon, not a color space.
+- Microsoft (×1): not an answer: Microsoft is a company, not a color space.
+- Monochromatic colors (×1): not an answer: This refers to a set of colors, not a color space.
+- Multi-primary color display (×1): not an answer: This is a display technology, not a color space.
+- National colors (×1): not an answer: This refers to national color symbols, not a color space.
+- N–Z (×1): not an answer: This is an alphabetical range, not a color space.
+- OLED (×1): not an answer: OLED is a display technology, not a color space.
+- On Vision and Colours (×1): not an answer: This is a publication on color vision, not a color space.
+- Opponent process (×1): not an answer: Opponent process is a color vision theory, not a named color space.
+- Opponent process Afterimage (×1): not an answer: Opponent process is a color theory and afterimage is a perceptual effect, not a color space.
+- Orange (×1): not an answer: A single color, not a color space or encoding.
+- Other (×1): not an answer: Not a named color space.
+- Pastel colors (×1): not an answer: A descriptive category of colors, not a color space.
+- Pink (×1): not an answer: A single color, not a color space or encoding.
+- Political color (×1): not an answer: Refers to political color associations, not a color space.
+- Polychromatic colors (×1): not an answer: A descriptive term for multicolored light, not a named color space.
+- Precise Color Communication —Konica Minolta Sensing (×1): not an answer: A proprietary color communication/management method, and I am unsure it qualifies as a color space or encoding.
+- Primary color (×1): not an answer: A general concept, not a named color space.
+- ProPhoto RGB color space (×1): the model's name 'ProPhoto RGB' is already in the bank: A real, named wide-gamut RGB color space defined by Kodak.
+- Purple (×1): not an answer: A single color, not a color space or encoding.
+- Qualia (×1): not an answer: A philosophical term for subjective experience, not a color space.
+- Quattron (×1): not an answer: Sharp's four-subpixel display technology, not a color space or encoding.
+- RAL list (×1): the model's name 'RAL' is **in the Inbox only: still rejected in play**: The RAL color standard is a named, ordered color system that maps colors to codes.
+- RG (×1): not an answer: Too ambiguous to be a named color space as typed.
+- RG for Technicolor film (×1): not an answer: Not a recognized named color space.
+- RGB Color Chart (×1): not an answer: A chart or reference, not a color space itself.
+- RGB color model (×1): the model's name 'RGB' is already in the bank: RGB is the canonical named additive color model and encoding.
+- RGB color spaces (×1): the model's name 'RGB' is already in the bank: Refers to the RGB family of color spaces, the most common answer.
+- RGK (×1): not an answer: Not a recognized named color space.
+- RGK for color printing (×1): not an answer: Not a recognized named color space.
+- RIMM (×1): the model's name 'RIMM RGB' is already in the bank: RIMM RGB (Reference Input Medium Metric) is a named wide-gamut RGB encoding, equivalent to ROMM RGB.
+- Rainbow (×1): not an answer: A visual phenomenon, not a color space.
+- Red (×1): not an answer: A single color, not a color space or encoding.
+- Related (×1): not an answer: Not a color space; a vague word.
+- SDR (×1): not an answer: Standard dynamic range is a luminance category, not a named color space.
+- SDTV (×1): not an answer: Standard-definition television is a broadcast format; its colorimetry is BT.601, which is not named here.
+- SMPTE 240M/"C (×1): the model's name 'SMPTE 240M' is already in the bank: SMPTE 240M is a historical HD standard defining a color space (its primaries are the ancestor of Rec. 709); the trailing text is malformed.
+- SVG (×1): not an answer: Scalable Vector Graphics is a file format, not a color space.
+- Secondary color (×1): not an answer: A generic concept (cyan, magenta, yellow), not a named color space.
+- Shades of: (×1): not an answer: Incomplete and not a named color space.
+- Sonochromatism (×1): not an answer: Not a recognised color space or standard term; unsure it exists.
+- Spectral colors (×1): not an answer: A concept describing single-wavelength colors, not a named color space.
+- Spectral power distribution (×1): not an answer: A radiometric measurement concept, not a color space.
+- Spot Matching System (×1): the model's name 'Pantone Matching System' is **in the Inbox only: still rejected in play**: The intended name is the Pantone Matching System (PMS), a named proprietary color reference system.
+- Structural coloration (×1): not an answer: A physical optics phenomenon, not a color space.
+- TSL color space is used in face and skin detection (×1): the model's name 'TSL' is **in the Inbox only: still rejected in play**: TSL (Tint-Saturation-Lightness) is a named color space; the trailing text is an unnecessary description.
+- Technicolor (×1): not an answer: A film color process, not a color space.
+- Tetrachromacy (×1): not an answer: A biological vision trait, not a color space.
+- The dress (×1): not an answer: An internet meme about color perception, not a color space.
+- Theory of Colours (×1): not an answer: Goethe's book on color perception, not a color space.
+- Tinctures in heraldry (×1): not an answer: Heraldic color conventions, not a color space.
+- Tint (×1): not an answer: A generic term for a lightened color, not a named color space.
+- Traditional colors of Japan (×1): not an answer: A cultural palette, not a named color space.
+- UHDTV (×1): not an answer: Ultra-high-definition television is a broadcast format; its color space is BT.2020, which is not named here.
+- Uniform color spaces (×1): not an answer: A category of color spaces, not a specific named one.
+- Unique hues (×1): not an answer: A perception concept, not a color space.
+- VVC (×1): not an answer: Versatile Video Coding is a video codec, not a color space.
+- Violet (×1): not an answer: A single color, not a color space.
+- Visible (×1): not an answer: Not a named color space; 'visible' refers to the spectrum generally.
+- Vision (×1): not an answer: Not a named color space; the word alone names no color encoding.
+- Vision Contrast (×1): not an answer: Not a named color space or encoding.
+- W3C (×1): not an answer: The World Wide Web Consortium is a standards body, not a color space.
+- Water (×1): not an answer: Not a color space.
+- Web colors (×1): not an answer: A loose term for web palettes, not a specifically named color space.
+- White (×1): not an answer: A color, not a color space or encoding.
+- White point (×1): not an answer: A reference-white concept used by color spaces, not a color space itself.
+- Wide Gamut (×1): not an answer: A generic description of a gamut, not a named color space.
+- Wide-gamut (×1): not an answer: A generic description of a gamut, not a named color space.
+- World Wide Web (×1): not an answer: A network system, not a color space.
+- YIQ NTSC (×1): the model's name 'YIQ' is already in the bank: YIQ is the color encoding used by the NTSC analog color TV standard.
+- YJK (×1): **to the Inbox** as YJK (heisenbug): YJK is a luma-chroma color encoding mode of the MSX V9958 video chip.
+- YPbPr MAC (×1): the model's name 'YPbPr' is already in the bank: YPbPr is a named component color encoding; the MAC tag is an extra qualifier.
+- YUV PAL (×1): the model's name 'YUV' is already in the bank: YUV is a named color encoding, and PAL uses it for its color signal.
+- Yellow (×1): not an answer: A color, not a color space or encoding.
+- adobe1998 (×1): the model's name 'Adobe RGB (1998)' is already in the bank: Adobe RGB (1998) is a named RGB color space, referenced by this identifier in colour-science.
+- colour.convert (×1): not an answer: A colour-science library function, not a color space.
+- colour.eotf (×1): not an answer: A colour-science function for electro-optical transfer, not a color space.
+- colour.oetf (×1): not an answer: A colour-science function for opto-electronic transfer, not a color space.
+- colour.ootf (×1): not an answer: A colour-science function for opto-optical transfer, not a color space.
+- colour.sd_ones (×1): not an answer: A colour-science function producing a constant spectral distribution, not a color space.
+- colour.sd_zeros (×1): not an answer: A colour-science function producing a zero spectral distribution, not a color space.
+- subtractive CMYK (×1): the model's name 'CMYK' is already in the bank: CMYK is the standard subtractive color model used in print.
+
+## column-encoding-scheme · Name a column encoding scheme
+
+- DICTIONARY_V2 (×1): **in the Inbox only: still rejected in play until promoted**
+- DIRECT_V2 (×1): **in the Inbox only: still rejected in play until promoted**
+- ORC (×1): **in the Inbox only: still rejected in play until promoted**
+- Parquet (×1): **in the Inbox only: still rejected in play until promoted**
+- Variant Shredding (×1): **in the Inbox only: still rejected in play until promoted**
+- AES-256-GCM-SIV (×1): not an answer: An authenticated encryption cipher mode, not a column encoding scheme.
+- AES_128_GCM_SIV (×1): not an answer: An authenticated encryption cipher mode, not a column encoding scheme.
+- ALP Encoding (×1): the model's name 'ALP' is already in the bank: ALP (Adaptive Lossless floating-Point) is a named column encoding for floats used in Parquet, DuckDB, and Vortex.
+- ALTER (×1): not an answer: A SQL statement, not an encoding scheme.
+- ATTACH (×1): not an answer: A SQL statement, not an encoding scheme.
+- AlpEncoding.md (×1): not an answer: A filename, not an encoding scheme.
+- Apache License v2 (×1): not an answer: A software license, not an encoding scheme.
+- Arrow (×1): not an answer: Apache Arrow is an in-memory columnar format, not a named column encoding scheme.
+- Avro (×1): not an answer: A row-oriented serialization format, not a column encoding scheme.
+- BSONEachRow (×1): not an answer: A ClickHouse input/output format, not a column encoding scheme.
+- Blog (×1): not an answer: Not an encoding scheme.
+- Blog Posts (×1): not an answer: Not an encoding scheme.
+- Bloom Filter (×1): not an answer: A probabilistic index structure, not a column encoding scheme.
+- Blue (×1): not an answer: Not an encoding scheme.
+- Buffers (×1): not an answer: A generic term, not a named encoding scheme.
+- Building Parquet (×1): not an answer: A document title, not an encoding scheme.
+- CODEC (×1): not an answer: A generic term for encoder/decoder, not a named encoding scheme.
+- CREATE (×1): not an answer: A SQL statement, not an encoding scheme.
+- CSV (×1): not an answer: A row-oriented text format, not a column encoding scheme.
+- CapnProto (×1): not an answer: A row-oriented serialization format, not a column encoding scheme.
+- Checksumming (×1): not an answer: A generic integrity technique, not an encoding scheme.
+- ClickBench (×1): not an answer: A benchmark suite, not an encoding scheme.
+- Codec (×1): not an answer: A generic term for encoder/decoder, not a named encoding scheme.
+- Column Chunks (×1): not an answer: A Parquet storage structure, not an encoding scheme.
+- Community (×1): not an answer: Not an encoding scheme.
+- Compression (×1): not an answer: A generic concept, not a named column encoding scheme.
+- Concepts (×1): not an answer: A documentation heading, not an encoding scheme.
+- Configurations (×1): not an answer: A documentation heading, not an encoding scheme.
+- Create child page (×1): not an answer: A wiki UI label, not an encoding scheme.
+- CustomSeparated (×1): not an answer: A text row-format setting in ClickHouse, not a column encoding.
+- DATABASE (×1): not an answer: An SQL keyword, not an encoding scheme.
+- DELETE (×1): not an answer: An SQL keyword, not an encoding scheme.
+- DETACH (×1): not an answer: An SQL keyword, not an encoding scheme.
+- DOUBLE (×1): not an answer: A numeric data type, not an encoding scheme.
+- DROP (×1): not an answer: An SQL keyword, not an encoding scheme.
+- DWARF (×1): not an answer: A debugging information format, not a column encoding.
+- Data Pages (×1): not an answer: A Parquet storage component, not a named encoding scheme.
+- Data Pages Compression (×1): not an answer: A generic description, not a named encoding scheme.
+- Delta Strings (×1): not an answer: Not a standard name; the Parquet encodings are DELTA_BYTE_ARRAY and DELTA_LENGTH_BYTE_ARRAY.
+- Developer Guide (×1): not an answer: A documentation title, not an encoding scheme.
+- Dictionary indices (×1): not an answer: A description of dictionary encoding's output, not a named scheme.
+- Documentation (×1): not an answer: A generic word, not an encoding scheme.
+- EXCHANGE (×1): not an answer: An SQL keyword, not an encoding scheme.
+- EXISTS (×1): not an answer: An SQL keyword, not an encoding scheme.
+- EXPLAIN (×1): not an answer: An SQL keyword, not an encoding scheme.
+- Edit this page (×1): not an answer: A wiki UI label, not an encoding scheme.
+- Encoding type (×1): not an answer: A generic term for the concept, not a named scheme.
+- Encodings (×1): not an answer: A generic plural, not a named scheme.
+- Encryption (×1): not an answer: A security concept, not a column encoding scheme.
+- England (×1): not an answer: A country, not a computing term.
+- English (×1): not an answer: A natural language, not an encoding scheme.
+- Error Recovery (×1): not an answer: A general fault-handling concept, not a column encoding.
+- Extensibility (×1): not an answer: A general design property, not an encoding scheme.
+- FLOAT (×1): not an answer: A data type, not an encoding scheme.
+- FUNCTION (×1): not an answer: A SQL or programming construct, not an encoding scheme.
+- Features 4 (×1): not an answer: Not a recognised encoding scheme.
+- Features and Versions (×1): not an answer: Not a recognised encoding scheme.
+- File Format (×1): not an answer: A generic term for file layout, not a specific column encoding.
+- FirstApplicable (×1): not an answer: A generic selection rule, not an encoding scheme.
+- Form (×1): not an answer: Not an encoding scheme.
+- GCD (×1): not an answer: A mathematical function, not a named column encoding.
+- GDeflate (×1): not an answer: A GPU-oriented general-purpose byte compressor, which is excluded.
+- GRANT (×1): not an answer: An SQL keyword, not an encoding scheme.
+- GeoJSON (×1): not an answer: A text format for geographic data, not a column encoding.
+- Geospatial Type (×1): not an answer: A data type category, not an encoding scheme.
+- Green (×1): not an answer: A colour, not an encoding scheme.
+- HANDLER (×1): not an answer: A generic programming term, not an encoding scheme.
+- Hadoop Summit 2014 (×1): not an answer: A conference, not an encoding scheme.
+- Hash (×1): not an answer: A generic technique without a single named column encoding scheme.
+- HiveText (×1): not an answer: Hive's row-oriented text file format, not a column encoding.
+- Home (×1): not an answer: Not an encoding scheme.
+- IN (×1): not an answer: An SQL operator, not an encoding scheme.
+- INT32 (×1): not an answer: A physical data type, not an encoding scheme.
+- INT64 (×1): not an answer: A physical data type, not an encoding scheme.
+- INT96 (×1): not an answer: A deprecated Parquet physical type, not an encoding scheme.
+- Implementation Status (×1): not an answer: A project-status label, not an encoding scheme.
+- Implementation status (×1): not an answer: A project-status label, not an encoding scheme.
+- JSON (×1): not an answer: A general text data format, not a named column-store encoding scheme.
+- JSONBench (×1): not an answer: A benchmark suite, not an encoding scheme.
+- Japan (×1): not an answer: A country, not an encoding scheme.
+- Join (×1): not an answer: A relational operation, not an encoding scheme.
+- KILL (×1): not an answer: A SQL command or process signal, not an encoding scheme.
+- LZ4 (×1): not an answer: A general-purpose byte compressor, which the prompt excludes.
+- LZ4HC (×1): not an answer: A high-compression mode of the general-purpose byte compressor LZ4, which the prompt excludes.
+- LineAsString (×1): not an answer: A ClickHouse input format name, not a column encoding scheme.
+- Log (×1): not an answer: A generic term for logs, not an encoding scheme.
+- Logical Types (×1): not an answer: A Parquet type-annotation concept, not a column encoding scheme.
+- MOVE (×1): not an answer: A SQL or shell command, not an encoding scheme.
+- Markdown (×1): not an answer: A lightweight text markup language, not an encoding scheme.
+- MergeTree (×1): not an answer: A ClickHouse table engine, not an encoding scheme.
+- Metadata (×1): not an answer: A generic term for data about data, not an encoding scheme.
+- Motivation (×1): not an answer: Not a computing term for an encoding scheme.
+- MsgPack (×1): not an answer: A binary serialization format, not a column-store encoding scheme.
+- MySQLDump (×1): not an answer: A MySQL backup tool and output format, not an encoding scheme.
+- MySQLWire (×1): not an answer: The MySQL client-server wire protocol, not an encoding scheme.
+- NOAA (×1): not an answer: The US National Oceanic and Atmospheric Administration, not an encoding scheme.
+- NONE (×1): not an answer: Not a named encoding scheme.
+- Native (×1): not an answer: ClickHouse's Native wire format is column-oriented but is a data format rather than a named encoding scheme.
+- Nested Encoding (×1): not an answer: A generic concept for nested data, not a named encoding scheme.
+- Npy (×1): not an answer: The NumPy array file format, not a column-store encoding scheme.
+- Null (×1): not an answer: Null is a value concept, not a named column encoding scheme.
+- ODBCDriver2 (×1): not an answer: This is a database driver name, not a column encoding.
+- OPTIMIZE (×1): not an answer: This is a SQL maintenance command, not an encoding scheme.
+- Obsolete (×1): not an answer: This is not a named encoding scheme.
+- OnTime (×1): not an answer: OnTime is a benchmark dataset, not an encoding scheme.
+- One (×1): not an answer: One alone is not a named encoding; the relevant term would be one-hot encoding.
+- Operators (×1): not an answer: This is a generic term, not a named encoding scheme.
+- Overview (×1): not an answer: This is a generic word, not an encoding scheme.
+- PNG (×1): not an answer: PNG is an image format, not a column-store encoding.
+- Page Index (×1): not an answer: The Parquet page index is file metadata, not an encoding scheme.
+- PostgreSQLWire (×1): not an answer: This is a network protocol, not a column encoding.
+- Presentations (×1): not an answer: This is not a computing encoding scheme.
+- Pretty (×1): not an answer: This is a formatting term, not a column encoding.
+- Previous (×1): not an answer: This is a generic word, not an encoding scheme.
+- Print entire section (×1): not an answer: This is a documentation UI phrase, not an encoding.
+- Prometheus (×1): not an answer: Prometheus is a monitoring system, not a named column encoding.
+- Protobuf (×1): not an answer: Protocol Buffers is a serialization format, not a column-store encoding.
+- Puffin (×1): not an answer: Puffin is an Iceberg statistics file format, not a column encoding.
+- QUOTA (×1): not an answer: This is a resource-limit concept, not an encoding scheme.
+- Quantized (×1): not an answer: Quantization is a numeric approximation technique, not a named column encoding.
+- RENAME (×1): not an answer: This is a SQL statement keyword, not an encoding scheme.
+- RESOURCE (×1): not an answer: This is a generic word, not an encoding scheme.
+- REVOKE (×1): not an answer: This is a SQL privilege command, not an encoding scheme.
+- RLE/bit-packing (×1): the model's name 'RLE/Bit-Packing Hybrid' is already in the bank: This is the named hybrid encoding used in Parquet, combining run-length encoding and bit-packing for column data.
+- ROLE (×1): not an answer: This is an access-control concept, not an encoding scheme.
+- Raw (×1): **to the Inbox** as RAW (leak): Amazon Redshift's column encoding named RAW means no encoding applied to the column.
+- RawBLOB (×1): not an answer: No known column encoding by this name.
+- Regexp (×1): not an answer: ClickHouse input format for regex parsing, not a column encoding.
+- Releasing Parquet-Java (×1): not an answer: A release-process title, not an encoding scheme.
+- Resources (×1): not an answer: A generic word, not an encoding scheme.
+- Resources Blog Posts (×1): not an answer: A website section name, not an encoding scheme.
+- RowBinary (×1): not an answer: ClickHouse row-oriented wire format, not a column encoding.
+- SELECT (×1): not an answer: An SQL keyword, not an encoding scheme.
+- SET (×1): not an answer: An SQL keyword, not an encoding scheme.
+- SHOW (×1): not an answer: An SQL keyword, not an encoding scheme.
+- SQLInsert (×1): not an answer: ClickHouse output format for INSERT statements, not a column encoding.
+- SQLite (×1): not an answer: An embedded database engine, not a column encoding.
+- SYSTEM (×1): not an answer: An SQL keyword, not an encoding scheme.
+- SZ3 (×1): not an answer: A lossy error-bounded compressor for scientific data, not a column-store encoding.
+- Security (×1): not an answer: A generic word, not an encoding scheme.
+- Set (×1): not an answer: A generic word, not an encoding scheme.
+- Spark Summit 2020 (×1): not an answer: A conference name, not an encoding scheme.
+- Statements (×1): not an answer: A generic word, not an encoding scheme.
+- Strata 2013 (×1): not an answer: A conference name, not an encoding scheme.
+- Sub-Projects (×1): not an answer: A generic phrase, not an encoding scheme.
+- Syntax (×1): not an answer: A generic word, not an encoding scheme.
+- TABLE (×1): not an answer: An SQL keyword, not an encoding scheme.
+- TOKEN (×1): not an answer: A generic word, not an encoding scheme.
+- TRUNCATE (×1): not an answer: An SQL keyword, not an encoding scheme.
+- TabSeparated (×1): not an answer: ClickHouse row-based text format, not a column encoding.
+- Template (×1): not an answer: Not a column encoding scheme.
+- Text (×1): not an answer: Generic word, not a named column encoding scheme.
+- Total (×1): not an answer: Not a column encoding scheme.
+- Totals (×1): not an answer: Not a column encoding scheme.
+- Transactions (×1): not an answer: Not a column encoding scheme.
+- Types Geospatial Type (×1): not an answer: A data type, not a column encoding scheme.
+- UNDROP (×1): not an answer: A SQL keyword, not a column encoding scheme.
+- UPDATE (×1): not an answer: A SQL keyword, not a column encoding scheme.
+- USE (×1): not an answer: A SQL keyword, not a column encoding scheme.
+- USER (×1): not an answer: Not a column encoding scheme.
+- VIEW (×1): not an answer: A database object, not a column encoding scheme.
+- Values (×1): not an answer: Generic word, not a named column encoding scheme.
+- Variant Type (×1): not an answer: A data type, not a column encoding scheme.
+- Vertical (×1): not an answer: A data layout concept (vertical partitioning), not a named encoding scheme.
+- View page source (×1): not an answer: A browser command, not a column encoding scheme.
+- Vortex (×1): not an answer: A columnar file format rather than a named encoding scheme, so unsure.
+- WORKLOAD (×1): not an answer: Not a column encoding scheme.
+- Wallaby (×1): not an answer: Not a column encoding scheme.
+- XML (×1): not an answer: A markup format, not a column encoding scheme.
+- Yellow (×1): not an answer: Not a column encoding scheme.
+- ZSTD (×1): not an answer: A general-purpose byte compressor, which is excluded.
+- ZXC (×1): not an answer: Not a recognised column encoding scheme.
+- models (×1): not an answer: Not a column encoding scheme.
+- tANS (×1): not an answer: An entropy-coding method used inside general-purpose compressors, not a column encoding scheme.
+
+## complexity-class · Name a complexity class
+
+- #AC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- #L (×1): **in the Inbox only: still rejected in play until promoted**
+- #L/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- AC^0/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- AC^0[2] (×1): **in the Inbox only: still rejected in play until promoted**
+- AM EXP (×1): **in the Inbox only: still rejected in play until promoted**
+- AM_{EXP} (×1): **in the Inbox only: still rejected in play until promoted**
+- APX (×1): **in the Inbox only: still rejected in play until promoted**
+- BH_2 (×1): **in the Inbox only: still rejected in play until promoted**
+- BNQP (×1): **in the Inbox only: still rejected in play until promoted**
+- BP.PP (×1): **in the Inbox only: still rejected in play until promoted**
+- BPEXP (×1): **in the Inbox only: still rejected in play until promoted**
+- BPP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- BQL (×1): **in the Inbox only: still rejected in play until promoted**
+- EQP (×1): **in the Inbox only: still rejected in play until promoted**
+- EXP/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- EXPH (×1): **in the Inbox only: still rejected in play until promoted**
+- FNL (×1): **in the Inbox only: still rejected in play until promoted**
+- FNL/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- FNP (×1): **in the Inbox only: still rejected in play until promoted**
+- FO (×1): **in the Inbox only: still rejected in play until promoted**
+- FOLL (×1): **in the Inbox only: still rejected in play until promoted**
+- FP (×1): **in the Inbox only: still rejected in play until promoted**
+- FP NP (×1): **in the Inbox only: still rejected in play until promoted**
+- FP NP[log] (×1): **in the Inbox only: still rejected in play until promoted**
+- FPT (×1): **in the Inbox only: still rejected in play until promoted**
+- Few (×1): **in the Inbox only: still rejected in play until promoted**
+- FewEXP (×1): **in the Inbox only: still rejected in play until promoted**
+- FewL (×1): **in the Inbox only: still rejected in play until promoted**
+- FewP (×1): **in the Inbox only: still rejected in play until promoted**
+- FewUL (×1): **in the Inbox only: still rejected in play until promoted**
+- GI (×1): **in the Inbox only: still rejected in play until promoted**
+- GapAC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- GapL (×1): **in the Inbox only: still rejected in play until promoted**
+- GapP (×1): **in the Inbox only: still rejected in play until promoted**
+- HVPZK (×1): **in the Inbox only: still rejected in play until promoted**
+- HVSZK (×1): **in the Inbox only: still rejected in play until promoted**
+- HeurBPP (×1): **in the Inbox only: still rejected in play until promoted**
+- HeurDTIME δ (×1): **in the Inbox only: still rejected in play until promoted**
+- HeurNTIME δ (×1): **in the Inbox only: still rejected in play until promoted**
+- IOP (×1): **in the Inbox only: still rejected in play until promoted**
+- IP[polylog] (×1): **in the Inbox only: still rejected in play until promoted**
+- LFew (×1): **in the Inbox only: still rejected in play until promoted**
+- LH (×1): **in the Inbox only: still rejected in play until promoted**
+- LIN (×1): **in the Inbox only: still rejected in play until promoted**
+- LOGLOG (×1): **in the Inbox only: still rejected in play until promoted**
+- LOGSNP (×1): **in the Inbox only: still rejected in play until promoted**
+- LWPP (×1): **in the Inbox only: still rejected in play until promoted**
+- L^{DET} (×1): **in the Inbox only: still rejected in play until promoted**
+- LogFew (×1): **in the Inbox only: still rejected in play until promoted**
+- LogFewNL (×1): **in the Inbox only: still rejected in play until promoted**
+- MAC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- MAC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- MMSNP (×1): **in the Inbox only: still rejected in play until promoted**
+- MaxNP (×1): **in the Inbox only: still rejected in play until promoted**
+- MaxSNP (×1): **in the Inbox only: still rejected in play until promoted**
+- MaxSNP 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- Mod k L (×1): **in the Inbox only: still rejected in play until promoted**
+- Mod k P (×1): **in the Inbox only: still rejected in play until promoted**
+- ModP (×1): **in the Inbox only: still rejected in play until promoted**
+- ModPH (×1): **in the Inbox only: still rejected in play until promoted**
+- Mod_3P (×1): **in the Inbox only: still rejected in play until promoted**
+- Mod_5P (×1): **in the Inbox only: still rejected in play until promoted**
+- NAuxPDA p (×1): **in the Inbox only: still rejected in play until promoted**
+- NC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- NC 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- NC 2 (×1): **in the Inbox only: still rejected in play until promoted**
+- NC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- NC^1 (×1): **in the Inbox only: still rejected in play until promoted**
+- NC^2 (×1): **in the Inbox only: still rejected in play until promoted**
+- NE/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- NEE (×1): **in the Inbox only: still rejected in play until promoted**
+- NEEE (×1): **in the Inbox only: still rejected in play until promoted**
+- NEEXP (×1): **in the Inbox only: still rejected in play until promoted**
+- NEXPSPACE (×1): **in the Inbox only: still rejected in play until promoted**
+- NEXP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- NIPZK (×1): **in the Inbox only: still rejected in play until promoted**
+- NL/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- NLINSPACE (×1): **in the Inbox only: still rejected in play until promoted**
+- NP ∩ coNP (×1): **in the Inbox only: still rejected in play until promoted**
+- NP/log (×1): **in the Inbox only: still rejected in play until promoted**
+- NP/one (×1): **in the Inbox only: still rejected in play until promoted**
+- O 2 P (×1): **in the Inbox only: still rejected in play until promoted**
+- OptP (×1): **in the Inbox only: still rejected in play until promoted**
+- P #P[1] (×1): **in the Inbox only: still rejected in play until promoted**
+- P CTC (×1): **in the Inbox only: still rejected in play until promoted**
+- P NP (×1): **in the Inbox only: still rejected in play until promoted**
+- P NP[k] (×1): **in the Inbox only: still rejected in play until promoted**
+- P NP[log] (×1): **in the Inbox only: still rejected in play until promoted**
+- P NP[log^2] (×1): **in the Inbox only: still rejected in play until promoted**
+- P QMA[log] (×1): **in the Inbox only: still rejected in play until promoted**
+- P ||NP (×1): **in the Inbox only: still rejected in play until promoted**
+- P ||QMA (×1): **in the Inbox only: still rejected in play until promoted**
+- P-LOCAL (×1): **in the Inbox only: still rejected in play until promoted**
+- P-RLOCAL (×1): **in the Inbox only: still rejected in play until promoted**
+- P-Sel (×1): **in the Inbox only: still rejected in play until promoted**
+- P/log (×1): **in the Inbox only: still rejected in play until promoted**
+- PCP (×1): **in the Inbox only: still rejected in play until promoted**
+- PLS (×1): **in the Inbox only: still rejected in play until promoted**
+- PPA (×1): **in the Inbox only: still rejected in play until promoted**
+- PPADS (×1): **in the Inbox only: still rejected in play until promoted**
+- PZK (×1): **in the Inbox only: still rejected in play until promoted**
+- P^{#P[1]} (×1): **in the Inbox only: still rejected in play until promoted**
+- P^{FewP} (×1): **in the Inbox only: still rejected in play until promoted**
+- P^{NP[log]} (×1): **in the Inbox only: still rejected in play until promoted**
+- P^{NP[log^2]} (×1): **in the Inbox only: still rejected in play until promoted**
+- P^{QMA} (×1): **in the Inbox only: still rejected in play until promoted**
+- PromiseBPP (×1): **in the Inbox only: still rejected in play until promoted**
+- PromiseBQP (×1): **in the Inbox only: still rejected in play until promoted**
+- PromiseP (×1): **in the Inbox only: still rejected in play until promoted**
+- PromiseRP (×1): **in the Inbox only: still rejected in play until promoted**
+- PromiseUP (×1): **in the Inbox only: still rejected in play until promoted**
+- QAC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QAC f 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QACC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QACC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QAC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QL (×1): **in the Inbox only: still rejected in play until promoted**
+- QMA + (×1): **in the Inbox only: still rejected in play until promoted**
+- QMA 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- QMA log (×1): **in the Inbox only: still rejected in play until promoted**
+- QMA-plus (×1): **in the Inbox only: still rejected in play until promoted**
+- QMAM (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC 0 /qpoly (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC f 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC^1 (×1): **in the Inbox only: still rejected in play until promoted**
+- QNC_f^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- QPSPACE (×1): **in the Inbox only: still rejected in play until promoted**
+- REG (×1): **in the Inbox only: still rejected in play until promoted**
+- RNC (×1): **in the Inbox only: still rejected in play until promoted**
+- RNC 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- RP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- S 2 E (×1): **in the Inbox only: still rejected in play until promoted**
+- SAC (×1): **in the Inbox only: still rejected in play until promoted**
+- SIZE (×1): **in the Inbox only: still rejected in play until promoted**
+- SNP (×1): **in the Inbox only: still rejected in play until promoted**
+- SPARSE (×1): **in the Inbox only: still rejected in play until promoted**
+- Sigma_3P (×1): **in the Inbox only: still rejected in play until promoted**
+- TALLY (×1): **in the Inbox only: still rejected in play until promoted**
+- TC 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- TC^0/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- TOWER (×1): **in the Inbox only: still rejected in play until promoted**
+- TreeBQP (×1): **in the Inbox only: still rejected in play until promoted**
+- UE (×1): **in the Inbox only: still rejected in play until promoted**
+- UL (×1): **in the Inbox only: still rejected in play until promoted**
+- UL/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- UP cc (×1): **in the Inbox only: still rejected in play until promoted**
+- US (×1): **in the Inbox only: still rejected in play until promoted**
+- W * [t] (×1): **in the Inbox only: still rejected in play until promoted**
+- W[*] (×1): **in the Inbox only: still rejected in play until promoted**
+- W[1] (×1): **in the Inbox only: still rejected in play until promoted**
+- W[P] (×1): **in the Inbox only: still rejected in play until promoted**
+- W[SAT] (×1): **in the Inbox only: still rejected in play until promoted**
+- W[t] (×1): **in the Inbox only: still rejected in play until promoted**
+- XL (×1): **in the Inbox only: still rejected in play until promoted**
+- XNL (×1): **in the Inbox only: still rejected in play until promoted**
+- XP (×1): **in the Inbox only: still rejected in play until promoted**
+- ZPP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- ZQP (×1): **in the Inbox only: still rejected in play until promoted**
+- betaP (×1): **in the Inbox only: still rejected in play until promoted**
+- beta_2P (×1): **in the Inbox only: still rejected in play until promoted**
+- co.AM_{EXP} (×1): **in the Inbox only: still rejected in play until promoted**
+- co.A_0PP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.CFL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.CSL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.CZK (×1): **in the Inbox only: still rejected in play until promoted**
+- co.C_=L (×1): **in the Inbox only: still rejected in play until promoted**
+- co.FewL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.FewP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.FewUL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.MA_E (×1): **in the Inbox only: still rejected in play until promoted**
+- co.MIP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.MIP* (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NEE (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NEEE (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NEEXP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NEXP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NISZK (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NLIN (×1): **in the Inbox only: still rejected in play until promoted**
+- co.NP/log (×1): **in the Inbox only: still rejected in play until promoted**
+- co.PZK (×1): **in the Inbox only: still rejected in play until promoted**
+- co.QMA (×1): **in the Inbox only: still rejected in play until promoted**
+- co.QMIP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.QMIP_{ne} (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RBQP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RNC (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RPE (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RP^{NP} (×1): **in the Inbox only: still rejected in play until promoted**
+- co.RQP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.SAC^0 (×1): **in the Inbox only: still rejected in play until promoted**
+- co.SBP (×1): **in the Inbox only: still rejected in play until promoted**
+- co.Sigma_2P (×1): **in the Inbox only: still rejected in play until promoted**
+- co.Sigma_3P (×1): **in the Inbox only: still rejected in play until promoted**
+- co.UL (×1): **in the Inbox only: still rejected in play until promoted**
+- co.beta_2P (×1): **in the Inbox only: still rejected in play until promoted**
+- coRNC (×1): **in the Inbox only: still rejected in play until promoted**
+- cocap.Sigma_2P (×1): **in the Inbox only: still rejected in play until promoted**
+- cocap.UE (×1): **in the Inbox only: still rejected in play until promoted**
+- cocap.US (×1): **in the Inbox only: still rejected in play until promoted**
+- frIP (×1): **in the Inbox only: still rejected in play until promoted**
+- k-EQBP (×1): **in the Inbox only: still rejected in play until promoted**
+- k-PBP (×1): **in the Inbox only: still rejected in play until promoted**
+- mNC 1 (×1): **in the Inbox only: still rejected in play until promoted**
+- mNL (×1): **in the Inbox only: still rejected in play until promoted**
+- mNP (×1): **in the Inbox only: still rejected in play until promoted**
+- mP/poly (×1): **in the Inbox only: still rejected in play until promoted**
+- mTC 0 (×1): **in the Inbox only: still rejected in play until promoted**
+- para-NL (×1): **in the Inbox only: still rejected in play until promoted**
+- para-NL[f log] (×1): **in the Inbox only: still rejected in play until promoted**
+- Θ 2 P (×1): **in the Inbox only: still rejected in play until promoted**
+- Π 2 P (×1): **in the Inbox only: still rejected in play until promoted**
+- Σ 2 P (×1): **in the Inbox only: still rejected in play until promoted**
+- Φ 2 P (×1): **in the Inbox only: still rejected in play until promoted**
+- βP (×1): **in the Inbox only: still rejected in play until promoted**
+- #GA (×1): not an answer: Not a recognised complexity class.
+- #W[t] (×1): not an answer: Not a standard named class; the counting W-hierarchy uses specific levels such as #W[1].
+- +L (×1): the model's name '⊕L' is already in the bank: Plain-ASCII form of ⊕L (parity logarithmic space), a named class in the Complexity Zoo.
+- +L/poly (×1): the model's name '⊕L/poly' is already in the bank: Plain-ASCII form of ⊕L/poly, the parity logspace class with polynomial advice, in the Zoo.
+- +SAC^0 (×1): not an answer: No standard named class ⊕SAC^0 is known to me.
+- +SAC^1 (×1): not an answer: No standard named class ⊕SAC^1 is known to me.
+- 2-PBP (×1): not an answer: Not a recognised named class; branching-program classes use different notation.
+- 3-PBP (×1): not an answer: Not a recognised named class; branching-program classes use different notation.
+- 3SUM-hard (×1): not an answer: A hardness notion for a problem, not a complexity class.
+- 4-PBP (×1): not an answer: Not a recognised named class; branching-program classes use different notation.
+- AM cc (×1): not an answer: Not a recognised named class.
+- APP (×1): **to the Inbox** as APP (heisenbug): APP is a probabilistic approximate-counting class listed in the Complexity Zoo.
+- AUC-SPACE (×1): not an answer: Not a recognised named class.
+- AW[t] (×1): not an answer: Not a standard class; the named ones are AW[*] and AW[P].
+- Ack (×1): not an answer: Not a complexity class; it is an acknowledgment.
+- Acknowledgments (×1): not an answer: Not a complexity class; it is a section heading.
+- AlgP/poly (×1): not an answer: Not a recognised named class.
+- Almost-PSPACE (×1): not an answer: Not a recognised named class.
+- AmpMP (×1): not an answer: Not a recognised named class.
+- AmpP-BQP (×1): not an answer: Not a recognised named class.
+- An alternative (×1): not an answer: A phrase, not a complexity class.
+- AxP (×1): not an answer: Not a recognised named class.
+- AxPP (×1): not an answer: Not a recognised named class.
+- BC = P (×1): not an answer: An equality statement, not a named class.
+- BLQP (×1): not an answer: Not a recognised named class.
+- BP d (×1): not an answer: No standard complexity class by this name; the BP·C notation uses a different operator and class.
+- BPP KT (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- BPP cc (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- BPP k cc (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- BQP tt /poly (×1): not an answer: BQP/poly is real, but the 'tt' qualifier does not correspond to a standard named class.
+- BQTIME (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- CLOG (×1): not an answer: Not a recognized named complexity class; LOGCFL and similar are the standard names.
+- CSIZE (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- CSP (×1): not an answer: CSP is a family of computational problems, not a named complexity class.
+- CSPACE (×1): not an answer: Not a recognized named complexity class; the standard names are PSPACE and related classes.
+- Catalytic computing (×1): **to the Inbox** as CL (Catalytic Logspace) (race): Catalytic computing is a model whose named class is catalytic logspace (CL).
+- Check (×1): not an answer: Not a named complexity class; it is a generic word.
+- Coh (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- Complexity Dojo (×1): not an answer: A joke or unrelated name, not a complexity class.
+- Complexity Zoo (×1): not an answer: This is the catalogue website, not a complexity class.
+- Complexity class (×1): not an answer: A generic term, not a named class.
+- DOCL (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- DP or D p (×1): the model's name 'DP' is already in the bank: DP (differences of NP problems, Papadimitriou and Yannakakis) is a real named class.
+- DistributionPH (×1): not an answer: Not a standard named class; distributional complexity classes use different names.
+- EL k P (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- EP (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- EPTAS (×1): not an answer: An approximation-scheme class for optimization problems, not a class of decision problems.
+- EQP K (×1): not an answer: EQP is a real class, but the trailing 'K' does not form a named class.
+- EQTIME (×1): not an answer: Not a recognized named complexity class in the Zoo or standard literature.
+- Exponential hierarchy (×1): not an answer: A hierarchy of classes rather than a single named class, so it does not fit the prompt.
+- F-TAPE (×1): not an answer: No standard complexity class by this name; unsure.
+- F-TIME (×1): **to the Inbox** as FTIME (race): Hyphenated spelling of FTIME, the function class of problems solvable in a given time bound.
+- FBPP (×1): **to the Inbox** as FBPP (heisenbug): Function-problem version of BPP in the Complexity Zoo.
+- FBQP (×1): **to the Inbox** as FBQP (race): Function-problem version of BQP in the Complexity Zoo.
+- FERT (×1): not an answer: No recognized complexity class by this name.
+- FH (×1): not an answer: No recognized complexity class by this name; unsure.
+- FIXP (×1): **to the Inbox** as FIXP (heisenbug): Class of fixed-point problems from the algorithmic game theory literature, tied to Nash equilibria.
+- FL (×1): **to the Inbox** as FL (race): Function version of L (logspace-computable functions) in the Complexity Zoo.
+- FO[ t (×1): not an answer: Malformed and not a recognized class.
+- FPERT (×1): not an answer: No recognized complexity class by this name.
+- FPL (×1): not an answer: No recognized complexity class by this name; unsure.
+- FPR (×1): not an answer: No recognized complexity class by this name; unsure.
+- FPRAS (×1): **to the Inbox** as FPRAS (race): Fully polynomial randomized approximation scheme, a named class of approximation problems in the literature.
+- FPT nu (×1): not an answer: Not a recognized class; appears to be a garbled FPT.
+- FPT su (×1): not an answer: Not a recognized class; appears to be a garbled FPT.
+- FPTAS (×1): **to the Inbox** as FPTAS (leak): Fully polynomial-time approximation scheme, a named class of approximation problems in the literature.
+- FQMA (×1): not an answer: Unsure whether this is a recognized class.
+- GA (×1): not an answer: Not a complexity class; typically refers to genetic algorithms.
+- GAN-SPACE (×1): not an answer: Not a recognized complexity class.
+- GC (×1): not an answer: Not a complexity class; typically refers to garbage collection.
+- GCSL (×1): not an answer: Not a recognized complexity class.
+- GLO (×1): not an answer: Not a recognized complexity class.
+- GPCD (×1): not an answer: Not a recognized complexity class.
+- G[t] (×1): not an answer: Not a recognized complexity class.
+- Glossary (×1): not an answer: A word for a list of terms, not a complexity class.
+- Greg Kuperberg (×1): not an answer: A person's name, not a complexity class.
+- H k P (×1): not an answer: Not a class I can confidently identify as a named complexity class.
+- HalfP (×1): not an answer: No such named complexity class exists.
+- HeurBPTIME (×1): **to the Inbox** as HeurBPTIME (race): Heuristic (distributional) bounded-probabilistic-time class from average-case complexity literature.
+- HeurP (×1): **to the Inbox** as HeurP (race): Heuristic polynomial-time class from Impagliazzo-Levin average-case complexity.
+- HeurPP (×1): not an answer: Not a recognised class; a malformed variant of HeurP.
+- Hierarchies (×1): not an answer: A general term for families of classes, not a single named class.
+- IC[log,poly] (×1): not an answer: Not a class I can confidently identify in the Zoo or literature.
+- IP_{EXP} (×1): not an answer: Not a standard named class; unsure of a definition.
+- JSTOR (×1): not an answer: A journal archive service, not a complexity class.
+- Kunal Marwaha (×1): not an answer: A person's name, not a complexity class.
+- L k P (×1): not an answer: Not a recognised named class.
+- LC 0 (×1): not an answer: Not a class I can confidently identify; unsure.
+- LOGNP (×1): not an answer: Not a recognised named class.
+- LessWrong (×1): not an answer: A community blog, not a complexity class.
+- MA E (×1): the model's name 'MA_EXP' is already in the bank: Merlin-Arthur class with an exponential-time verifier, a variant in the Complexity Zoo.
+- MA cc (×1): **to the Inbox** as MA^cc (heisenbug): Merlin-Arthur communication complexity class from communication complexity literature.
+- MAJORITY (×1): not an answer: A computational problem/function name, not a class.
+- MA_E (×1): the model's name 'MA_EXP' is already in the bank: Merlin-Arthur class with an exponential-time verifier, a variant in the Complexity Zoo.
+- MIP EXP (×1): not an answer: Not a standard named class; unsure of a definition.
+- MIP ns (×1): **to the Inbox** as MIP^ns (heisenbug): No-signalling multi-prover interactive proof class from the literature.
+- MIP_{EXP} (×1): not an answer: Not a standard named class; unsure of a definition.
+- MM (×1): not an answer: Usually refers to matrix multiplication, not a complexity class.
+- MPC (×1): **to the Inbox** as MPC (leak): Massively parallel computation model, with a class of problems solvable in it.
+- MP^{#P} (×1): not an answer: Not a recognised named class.
+- MaxPB (×1): not an answer: Max-PB is a pseudo-Boolean optimisation problem, not a named complexity class.
+- MinPB (×1): not an answer: Min-PB is a pseudo-Boolean optimisation problem, not a named complexity class.
+- ModL (×1): **to the Inbox** as ModL (race): Logspace machines with modular counting, studied by Buntrock, Damm, Hertrampf and Meinel (1992) and listed in the Complexity Zoo.
+- ModZ k L (×1): not an answer: I can't confirm this as a standard named class.
+- N.NISZK (×1): not an answer: Not a recognised class name.
+- NESPACE (×1): not an answer: I can't confirm this as a standard named class.
+- NISZK h (×1): not an answer: Not a recognised class name; the honest-verifier variant is usually written HVNISZK.
+- NISZK_h (×1): not an answer: Not a recognised class name; the honest-verifier variant is usually written HVNISZK.
+- NLO (×1): not an answer: Not a recognised class of decision problems.
+- NLOG (×1): the model's name 'NL' is already in the bank: NLOG is an alternative spelling of NL, nondeterministic logarithmic space.
+- NLT (×1): not an answer: Not a recognised class name; nondeterministic linear time is NLIN.
+- NMCL (×1): not an answer: Not a recognised class name.
+- NNC (×1): not an answer: Not a recognised class name.
+- NNLT (×1): not an answer: Not a recognised class name.
+- NONE (×1): not an answer: Not a class; it is a null answer.
+- NONELEMENTARY (×1): not an answer: A general category of problems, not a single named class.
+- NP C (×1): **to the Inbox** as NPC (off-by-one): Spacing variant of NPC, the class of NP-complete problems.
+- NP R (×1): not an answer: Not a recognised class name.
+- NP cc (×1): not an answer: Not a recognised class name.
+- NP k cc (×1): not an answer: Not a recognised class name.
+- NP-easy (×1): not an answer: Not a class; it is an informal description, not a named class.
+- NP-hard (×1): not an answer: Not a class; hardness is a property of problems, not a named class.
+- NPC (×1): already added to the Inbox earlier in this run: The class of NP-complete decision problems.
+- NPI (×1): **to the Inbox** as NPI (race): NP-intermediate, the class of problems in NP that are neither in P nor NP-complete (assuming P ≠ NP), listed in the Complexity Zoo.
+- NPMV (×1): not an answer: A real Zoo class, but it is a class of multivalued function problems, not decision problems.
+- NPMV t (×1): not an answer: NPMV is a class of multivalued function problems, not decision problems.
+- NPMV t -sel (×1): not an answer: A selector-based variant of a function class, not a class of decision problems.
+- NPMV-sel (×1): not an answer: Selman's selector-based NPMV is a class of function problems, not decision problems.
+- NPO (×1): not an answer: NPO is a class of optimization problems, not decision problems.
+- NPOPB (×1): not an answer: A subclass of optimization problems, not decision problems.
+- NPSV (×1): not an answer: NPSV is a class of single-valued function problems, not decision problems.
+- NPSV t (×1): not an answer: A total variant of a function class, not a class of decision problems.
+- NPSV t -sel (×1): not an answer: A selector-based total variant of a function class, not decision problems.
+- NPSV-sel (×1): not an answer: A selector-based variant of a function class, not decision problems.
+- NQL (×1): not an answer: Not confidently a named decision class in the Zoo or literature.
+- NT (×1): not an answer: Not a named complexity class.
+- NT* (×1): not an answer: Not a named complexity class.
+- Nearly-P (×1): not an answer: Informal phrase, not a named class.
+- Nonelementary problem (×1): not an answer: A descriptive term for problems beyond elementary time, not a named class.
+- Nonuniform (×1): not an answer: A computational model qualifier, not a named class on its own.
+- OCL (×1): not an answer: Not a recognized complexity class.
+- OIP (×1): not an answer: Not confidently a named complexity class.
+- OMA (×1): not an answer: Not a recognized complexity class.
+- ONP (×1): not an answer: Not a recognized complexity class.
+- Oliver Habryka (×1): not an answer: A person's name, not a complexity class.
+- Operators (×1): not an answer: Not a complexity class.
+- P C (×1): not an answer: Not a recognized complexity class.
+- P K (×1): not an answer: Not a recognized complexity class.
+- P NPcc (×1): not an answer: Not a recognized named class.
+- P cc (×1): **to the Inbox** as PCC (race): Polynomial communication complexity class from the communication complexity literature, rarely recalled by players.
+- P k cc (×1): not an answer: Not a recognized complexity class; the suffix looks like noise.
+- P-Close (×1): not an answer: I can't confirm this as a named class in the Zoo or literature.
+- P-OBDD (×1): not an answer: Not a recognized named class; unsure.
+- PAC 0 (×1): **to the Inbox** as PAC^0 (heisenbug): Probabilistic AC^0 class listed in the Complexity Zoo.
+- PARITY (×1): not an answer: PARITY is a problem (and its counting class is ⊕P), not a named class under that name.
+- PBP (×1): not an answer: Not confidently a named class; unsure.
+- PCD (×1): not an answer: No recognized complexity class by this name.
+- PDQP (×1): **to the Inbox** as PDQP (heisenbug): Polynomial-time dynamic quantum class from the quantum automata literature.
+- PF (×1): not an answer: Denotes a class of polynomial-time functions, not decision problems.
+- PFCHK (×1): not an answer: No recognized complexity class by this name.
+- PH cc (×1): the model's name 'PH' is already in the bank: The polynomial hierarchy, a named class; the suffix is noise.
+- PINC (×1): not an answer: No recognized complexity class by this name.
+- PIO (×1): not an answer: No recognized complexity class by this name.
+- PKC (×1): not an answer: Public-key cryptography, not a complexity class.
+- PL 1 (×1): not an answer: Not a recognized complexity class.
+- PLF (×1): not an answer: No recognized complexity class by this name.
+- PLL (×1): not an answer: No recognized complexity class by this name.
+- PL_1 (×1): not an answer: Not a recognized complexity class.
+- PL_{infty} (×1): not an answer: Not a recognized complexity class.
+- PODN (×1): not an answer: No recognized complexity class by this name.
+- PP cc (×1): the model's name 'PP' is already in the bank: Probabilistic polynomial time, a named class; the suffix is noise.
+- PQUERY (×1): not an answer: No recognized complexity class by this name.
+- PSK (×1): not an answer: Phase-shift keying, not a complexity class.
+- PSPACE cc (×1): the model's name 'PSPACE' is already in the bank: Polynomial space, a named class; the suffix is noise.
+- PT 1 (×1): not an answer: Not a recognized complexity class.
+- PT/WK (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- PTAPE (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- PTAS (×1): not an answer: A polynomial-time approximation scheme is a class of approximation algorithms for optimisation problems, not a class of decision problems.
+- PT_1 (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- PermUP (×1): not an answer: Unsure whether this is a recognised class, so marked false.
+- Petting Zoo (×1): not an answer: A joke on the Complexity Zoo name, not a complexity class.
+- PhP (×1): not an answer: Refers to the PHP programming language, not a complexity class.
+- PostBPP cc (×1): the model's name 'PostBPP' is already in the bank: PostBPP is a real class (BPP with postselection); the trailing 'cc' is noise.
+- Pr H SPACE (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- PrSPACE (×1): **to the Inbox** as PrSPACE (heisenbug): PrSPACE is a probabilistic space-bounded class listed in the Complexity Zoo.
+- Pseudo-polynomial time (×1): not an answer: A property of algorithms and running-time bounds, not a named class of decision problems.
+- PureSuperQMA (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- QAC 0 [m] (×1): **to the Inbox** as QAC0[m] (heisenbug): QAC0[m] is a real quantum analogue of AC0 with mod-m gates from the literature.
+- QCFL (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- QCPH (×1): not an answer: Not a recognised complexity class; the quantum polynomial hierarchy is QPH.
+- QEPH (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- QH (×1): not an answer: Too vague to be a recognised named class.
+- QPH (×1): **to the Inbox** as QPH (heisenbug): QPH is the quantum polynomial hierarchy, a named class in the literature.
+- QPLIN (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- QRL (×1): not an answer: Unsure whether this is a recognised class, so marked false.
+- QS_2P (×1): not an answer: Unsure whether this is a recognised class, so marked false.
+- R H L (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- RBQP (×1): not an answer: Unsure whether this is a recognised class, so marked false.
+- RP cc (×1): the model's name 'RP' is already in the bank: RP (randomised polynomial time) is a standard named class; the trailing 'cc' is noise.
+- RP k cc (×1): not an answer: Not a recognised complexity class in the Zoo or the literature.
+- RPE (×1): not an answer: No standard named complexity class by this name is known to me.
+- RPP (×1): not an answer: No standard named complexity class by this name is known to me.
+- RP^{PromiseUP} (×1): not an answer: Oracle-relativized RP over PromiseUP may appear in the literature, but I am not sure enough to accept it.
+- RQP (×1): **to the Inbox** as RQP (race): Randomized quasi-polynomial time, a named class in the Complexity Zoo.
+- RSPACE (×1): not an answer: Not a standard named class; the usual randomized space class is RL.
+- R_HL (×1): not an answer: No standard named complexity class by this name is known to me.
+- Rank (×1): not an answer: A rank is not a complexity class.
+- RevSPACE (×1): not an answer: Reversible space classes are named RevL and similar, not RevSPACE.
+- Ring star problem (×1): not an answer: This is a network design optimization problem, not a complexity class.
+- S ≠ (×1): not an answer: Not a meaningful complexity class; it is not a recognized name.
+- SAPTIME (×1): not an answer: No standard named complexity class by this name is known to me.
+- SBP cc (×1): not an answer: Not a recognized class name; SBP is a real class but the suffix is noise.
+- SE (×1): **to the Inbox** as SE (race): Symmetric exponential time, a named class in the Complexity Zoo.
+- SEH (×1): not an answer: I am not sure this is a recognized named class, so I do not accept it.
+- SF_2 (×1): not an answer: Not a recognized complexity class name.
+- SF_3 (×1): not an answer: Not a recognized complexity class name.
+- SF_4 (×1): not an answer: Not a recognized complexity class name.
+- SO (×1): not an answer: SO names a logic (second-order logic), not a complexity class by itself.
+- SO[LFP] (×1): not an answer: A descriptive-complexity logic rather than a clearly named class, and I am not sure of an accepted class by this name.
+- SO[TC] (×1): not an answer: A logic-based notation rather than a clearly named class, and I am not sure of an accepted class by this name.
+- SPL (×1): not an answer: I am not sure this is a recognized named class, so I do not accept it.
+- SQG (×1): not an answer: No standard named complexity class by this name is known to me.
+- SZK h (×1): not an answer: SZK is a real class (statistical zero knowledge), but the trailing 'h' makes this non-standard.
+- Satoshi Hada (×1): not an answer: A person's name, not a complexity class.
+- Scott Aaronson (×1): not an answer: A person's name, not a complexity class.
+- SelfNP (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- Special Exhibit (×1): not an answer: Not a complexity class; a phrase with no complexity-theory meaning.
+- Strong NP-completeness (×1): not an answer: A property of problems, not a class of decision problems.
+- Symbols (×1): not an answer: Not a complexity class.
+- TFNP (×1): **to the Inbox** as TFNP (race): Total Function NP, a named class of total search problems from Megiddo and Papadimitriou, though it covers function rather than decision problems.
+- UAP (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- UCC (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- UCFL (×1): **to the Inbox** as UCFL (race): Unambiguous context-free languages, a language class defined by an unambiguous pushdown-automaton model, though it is formal language theory rather than complexity theory.
+- UPP cc (×1): not an answer: Base class UPP is real, but the 'cc' variant is not confidently a defined class.
+- UPostBPP cc (×1): not an answer: The 'cc' variant is not confidently a defined class.
+- VC k (×1): not an answer: Not a recognised named complexity class.
+- VNC k (×1): not an answer: Not a recognised named complexity class.
+- VNP k (×1): not an answer: VNP is an algebraic class, but the 'k' indexed form is not confidently defined.
+- VP k (×1): not an answer: VP is an algebraic class, but the 'k' indexed form is not confidently defined.
+- VQP k (×1): not an answer: Not a recognised named complexity class.
+- W hierarchy (×1): **to the Inbox** as W hierarchy (race): The W-hierarchy of parameterized complexity classes (W[1], W[2], ...), though it names a family rather than a single class.
+- WAPP (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- WAPP cc (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- WHILE (×1): not an answer: A programming-language construct, not a complexity class.
+- WLC0 (×1): not an answer: Not a recognised named complexity class.
+- WPP (×1): not an answer: Not confidently a standard named class; treated as unsure.
+- Weak NP-completeness (×1): not an answer: A property of problems, not a class of decision problems.
+- XOR-MIP*[2,1] (×1): not an answer: Not a recognised named complexity class.
+- XP uniform (×1): not an answer: XP is real, but 'XP uniform' is not a standard named variant.
+- YP (×1): not an answer: Not a recognised named complexity class.
+- YP* (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- YPP (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- YQP (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- YQP* (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- ZBQP (×1): **to the Inbox** as ZBQP (heisenbug): Zero-error bounded-error quantum polynomial time, a named quantum class listed in the Complexity Zoo.
+- ZK (×1): not an answer: Usually refers to zero-knowledge as a property or protocol family, not a named class of decision problems.
+- ZPE (×1): not an answer: Zero-point energy is a physics term, not a complexity class.
+- ZPL (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- ZPP cc (×1): not an answer: Malformed; no standard class named ZPP with a 'cc' suffix is recognised.
+- ZP•L (×1): not an answer: Not a recognised complexity class; the symbol is not standard notation.
+- co.1NAuxPDA^p (×1): not an answer: Too uncertain to confirm as a named class in the Zoo or literature.
+- co.EP (×1): not an answer: Not confidently a recognised named class under this notation.
+- co.GCSL (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- co.HalfP (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- co.MIP_{EXP} (×1): not an answer: coMIP is real, but this subscripted variant is not confidently a named class.
+- co.N.NISZK (×1): not an answer: Malformed; coNISZK is real but the extra 'N.' is not standard notation.
+- co.NIQSZK (×1): **to the Inbox** as coNIQSZK (heisenbug): Complement of non-interactive quantum statistical zero-knowledge, discussed in the quantum zero-knowledge literature.
+- co.NISZK_h (×1): not an answer: Not a confidently recognised named class under this notation.
+- co.Q (×1): not an answer: Too vague to identify a named class.
+- co.QMIP_{le} (×1): not an answer: Not a confidently recognised named class under this notation.
+- co.R_HL (×1): not an answer: Not a recognised complexity class in the Zoo or standard literature.
+- co.SPARSE (×1): not an answer: SPARSE is a real class of sparse sets, but the complement form is not confidently a named class.
+- co.TALLY (×1): **to the Inbox** as coTALLY (race): Complements of tally sets, a named class in the Complexity Zoo.
+- co.UE (×1): not an answer: Not a confidently recognised named class under this notation.
+- co.US (×1): not an answer: Not a confidently recognised named class under this notation.
+- co.WAPP (×1): not an answer: I can't identify WAPP as a named complexity class, so I can't confirm it.
+- co.compNP (×1): not an answer: No standard complexity class called compNP is known.
+- co.frIP (×1): not an answer: I can't confirm frIP as a named class in the Zoo or literature.
+- coNP cc (×1): not an answer: Garbled input; 'cc' is not a class modifier.
+- coNPC (×1): not an answer: 'coNP-complete' describes a property of problems, not a named class.
+- coSPARSE (×1): not an answer: No standard class coSPARSE; SPARSE is a set property, not a named class here.
+- coUCC (×1): not an answer: No standard complexity class UCC is known.
+- cocap.AM (×1): the model's name 'coAM' is already in the bank: This is the complement of AM (Arthur-Merlin), a named class in the Complexity Zoo.
+- cocap.AM_{EXP} (×1): not an answer: I'm unsure AM_EXP is a standard named class.
+- cocap.A_0PP (×1): the model's name 'coA0PP' is **in the Inbox only: still rejected in play**: This is the complement of A0PP, an oracle-defined class in the Complexity Zoo.
+- cocap.CFL (×1): the model's name 'coCFL' is **in the Inbox only: still rejected in play**: This is the complement of CFL, the context-free languages defined by pushdown automata.
+- cocap.CSL (×1): the model's name 'coCSL' is **in the Inbox only: still rejected in play**: This is the complement of CSL, the context-sensitive languages defined by linear bounded automata.
+- cocap.CZK (×1): the model's name 'coCZK' is **in the Inbox only: still rejected in play**: This is the complement of CZK (computational zero-knowledge), a named class in the Complexity Zoo.
+- cocap.C_=L (×1): the model's name 'coC=L' is **in the Inbox only: still rejected in play**: This is the complement of C=L, a counting class in the Complexity Zoo.
+- cocap.C_=P (×1): the model's name 'coC=P' is already in the bank: This is the complement of C=P, a counting class in the Complexity Zoo.
+- cocap.EP (×1): not an answer: I'm unsure EP is a standard named class.
+- cocap.FewL (×1): the model's name 'coFewL' is **in the Inbox only: still rejected in play**: This is the complement of FewL, a named logspace class in the Complexity Zoo.
+- cocap.FewP (×1): the model's name 'coFewP' is **in the Inbox only: still rejected in play**: This is the complement of FewP, a named class in the Complexity Zoo.
+- cocap.FewUL (×1): the model's name 'coFewUL' is **in the Inbox only: still rejected in play**: This is the complement of FewUL, a named unambiguous-logspace class in the Complexity Zoo.
+- cocap.GCSL (×1): not an answer: I can't confirm GCSL as a named class.
+- cocap.HalfP (×1): not an answer: I can't confirm HalfP as a named class.
+- cocap.IP_{EXP} (×1): not an answer: I'm unsure IP_EXP is a standard named class.
+- cocap.MA (×1): the model's name 'coMA' is already in the bank: This is the complement of MA (Merlin-Arthur), a named class in the Complexity Zoo.
+- cocap.MA_E (×1): not an answer: I'm unsure MA_E is a standard named class.
+- cocap.MA_{EXP} (×1): not an answer: I'm unsure MA_EXP is a standard named class.
+- cocap.MIP* (×1): the model's name 'coMIP*' is **in the Inbox only: still rejected in play**: Read as the complement of MIP*, a real Zoo class; the cocap. prefix is non-standard.
+- cocap.MIP_{EXP} (×1): not an answer: Not a recognised named class, so unsure.
+- cocap.N.BPP (×1): not an answer: Not a recognised named class.
+- cocap.N.NISZK (×1): not an answer: Not a recognised named class.
+- cocap.NEE (×1): the model's name 'coNEE' is **in the Inbox only: still rejected in play**: Complement of NEE (nondeterministic elementary time), a real Zoo class.
+- cocap.NEEE (×1): the model's name 'coNEEE' is **in the Inbox only: still rejected in play**: Complement of NEEE, a real Zoo class.
+- cocap.NEEXP (×1): the model's name 'coNEEXP' is **in the Inbox only: still rejected in play**: Complement of NEEXP, a real Zoo class.
+- cocap.NEXP (×1): the model's name 'coNEXP' is already in the bank: Complement of NEXP, a standard Zoo class.
+- cocap.NEXP^{NP} (×1): the model's name 'coNEXP^NP' is **in the Inbox only: still rejected in play**: Complement of NEXP with an NP oracle, a real Zoo class.
+- cocap.NIQSZK (×1): the model's name 'coNIQSZK' is **in the Inbox only: still rejected in play**: Complement of NIQSZK, a real zero-knowledge class in the literature.
+- cocap.NISZK (×1): the model's name 'coNISZK' is **in the Inbox only: still rejected in play**: Complement of NISZK, a real statistical zero-knowledge class.
+- cocap.NISZK_h (×1): not an answer: Not a recognised named class, so unsure.
+- cocap.NLIN (×1): the model's name 'coNLIN' is **in the Inbox only: still rejected in play**: Complement of NLIN (nondeterministic linear time), a real Zoo class.
+- cocap.NP (×1): the model's name 'coNP' is already in the bank: Complement of NP, the standard class most players know.
+- cocap.NP/log (×1): the model's name 'coNP/log' is **in the Inbox only: still rejected in play**: Complement of the NP/log advice class, a real Zoo class.
+- cocap.NP/one (×1): **to the Inbox** as coNP/one (heisenbug): Complement of the NP/one advice class, a real Zoo class.
+- cocap.NP/poly (×1): the model's name 'coNP/poly' is already in the bank: Complement of the NP/poly advice class, a well-known Zoo class.
+- cocap.PZK (×1): the model's name 'coPZK' is **in the Inbox only: still rejected in play**: Complement of PZK (perfect zero knowledge), a real class.
+- cocap.Q (×1): not an answer: Not a recognised named class.
+- cocap.QAM (×1): **to the Inbox** as coQAM (race): Complement of QAM (Arthur-Merlin with quantum messages), a real class.
+- cocap.QCMA (×1): **to the Inbox** as coQCMA (heisenbug): Complement of QCMA, a real quantum class in the Zoo.
+- cocap.QIP[2] (×1): **to the Inbox** as coQIP[2] (heisenbug): Complement of QIP(2), a real interactive quantum class.
+- cocap.QMA (×1): the model's name 'coQMA' is **in the Inbox only: still rejected in play**: Complement of QMA, the quantum analogue of NP, a real class.
+- cocap.QMIP (×1): the model's name 'coQMIP' is **in the Inbox only: still rejected in play**: Complement of QMIP, a real multi-prover quantum class.
+- cocap.QMIP_{le} (×1): not an answer: Not a recognised named class, so unsure.
+- cocap.QMIP_{ne} (×1): not an answer: The cocap. prefix and the {ne} suffix are not a recognised class name, so I cannot confirm it.
+- cocap.RL (×1): the model's name 'coRL' is **in the Inbox only: still rejected in play**: This is the complement of RL, the randomized log-space class, and coRL is a named class in the Complexity Zoo.
+- cocap.RNC (×1): the model's name 'coRNC' is **in the Inbox only: still rejected in play**: This is the complement of RNC, the parallel randomized class, and coRNC is a named class in the literature.
+- cocap.R_HL (×1): not an answer: I cannot confirm R_HL as a named complexity class.
+- cocap.SAC^0 (×1): the model's name 'coSAC^0' is **in the Inbox only: still rejected in play**: This is the complement of SAC^0, a semi-unbounded circuit class, and it is a named class in the Zoo.
+- cocap.SBP (×1): the model's name 'coSBP' is **in the Inbox only: still rejected in play**: This is the complement of SBP, the small bounded-error probabilistic class, and it is named in the Zoo.
+- cocap.Sigma_3P (×1): **to the Inbox** as Π3P (race): The complement of Σ3P is the polynomial hierarchy level Π3P, which is its standard name.
+- cocap.UL (×1): the model's name 'coUL' is **in the Inbox only: still rejected in play**: This is the complement of UL, unambiguous log space, and coUL is a named class in the literature.
+- cocap.UP (×1): the model's name 'coUP' is already in the bank: This is the complement of UP, unambiguous polynomial time, and coUP is a named class in the Zoo.
+- cocap.WAPP (×1): not an answer: I cannot confirm WAPP as a named complexity class.
+- cocap.betaP (×1): **to the Inbox** as coβP (heisenbug): This is the complement of βP, a named class in the Zoo, so its complement is named too.
+- cocap.beta_2P (×1): the model's name 'coβ2P' is **in the Inbox only: still rejected in play**: This is the complement of β2P, a named class in the Zoo, so its complement is named too.
+- cocap.compIP (×1): **to the Inbox** as coIP (race): This is the complement of IP, the interactive proofs class, and coIP is its named form.
+- cocap.compNP (×1): the model's name 'coNP' is already in the bank: This is the complement of NP, which is the standard class coNP.
+- cocap.frIP (×1): not an answer: I cannot confirm frIP as a named complexity class.
+- cofrIP (×1): not an answer: I cannot confirm cofrIP as a named complexity class.
+- compIP (×1): the model's name 'coIP' is **in the Inbox only: still rejected in play**: This reads as the complement of IP, the interactive proofs class, and coIP is its named form.
+- compNP (×1): the model's name 'coNP' is already in the bank: This reads as the complement of NP, which is the standard class coNP.
+- complexity classes (×1): not an answer: This is a general term for the field, not a single named class.
+- context-free language (×1): not an answer: This is a Chomsky-hierarchy language class, not a complexity class.
+- cq-Σ 2 (×1): not an answer: I cannot confirm cq-Σ 2 as a named complexity class.
+- exponential hierarchy (×1): not an answer: This names a hierarchy of classes rather than a single named class.
+- function problems (×1): not an answer: This is a category of problems, not a named class of decision problems.
+- improve this article (×1): not an answer: This is a Wikipedia edit prompt, not a complexity class.
+- logarithmic space (×1): the model's name 'L' is already in the bank: Logarithmic space is the standard class L, also called LOGSPACE, defined by a space bound.
+- mAL (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- mL (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- mcoNL (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- more citations (×1): not an answer: This is a joke or a request, not a complexity class.
+- qq-QAM (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- quantum computer (×1): not an answer: This is a general device, not a named class of decision problems.
+- randomized algorithms (×1): not an answer: This is a general technique, not a named complexity class.
+- two-sided error (×1): not an answer: This describes an error model used by classes like BPP, not a named class itself.
+- βFOLL (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- βMAC 0 (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- δ-BPP (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- δ-RP (×1): not an answer: I can't confirm this as a named class in the Complexity Zoo or literature, so I'm treating it as unsure.
+- ⊕P cc (×1): not an answer: The notation is ambiguous, and I can't confirm a named class by this exact form, so I'm treating it as unsure.
+
+## computational-geometry-algorithm · Name a computational geometry algorithm
+
+- Beam tracing (×1): **in the Inbox only: still rejected in play until promoted**
+- Clipping Line clipping Cohen–Sutherland (×1): **in the Inbox only: still rejected in play until promoted**
+- Nearest neighbour algorithm (×1): **in the Inbox only: still rejected in play until promoted**
+- Nicholl–Lee–Nicholl (×1): **in the Inbox only: still rejected in play until promoted**
+- Warnock algorithm (×1): **in the Inbox only: still rejected in play until promoted**
+- Associative array (×1): not an answer: A data structure, not a geometry algorithm.
+- BHT algorithm (×1): not an answer: Not a recognised computational geometry algorithm.
+- Backtracking (×1): not an answer: A general search technique, not geometric.
+- Baillie–PSW primality test (×1): not an answer: A number-theory primality test.
+- Basin-hopping (×1): not an answer: A global optimisation method, not geometric.
+- Beam stack search (×1): not an answer: A general search algorithm, not geometric.
+- Binary search (×1): not an answer: A general search algorithm, not geometric.
+- Binary search tree (×1): not an answer: A data structure, not a geometry algorithm.
+- Blowfish (×1): not an answer: A block cipher.
+- Blum Blum Shub (×1): not an answer: A pseudorandom number generator.
+- Booth's multiplication algorithm (×1): not an answer: An arithmetic algorithm for binary multiplication.
+- Branch and bound (×1): not an answer: A general optimisation technique, not geometric.
+- Breadth-first search (×1): not an answer: A graph traversal algorithm, not geometric.
+- Bruss algorithm (×1): not an answer: An optimal stopping rule, not geometric.
+- Brute-force search (×1): not an answer: A generic search strategy, not geometric.
+- Bruun's FFT algorithm (×1): not an answer: A signal-processing transform algorithm.
+- Bucket sort (×1): not an answer: A sorting algorithm.
+- CHS conversion (×1): not an answer: A disk-addressing conversion, not geometric.
+- ChaCha20 updated variant of Salsa20 (×1): not an answer: A stream cipher.
+- Chain matrix multiplication (×1): not an answer: A dynamic-programming problem on matrices, not geometric.
+- Chinese whispers (×1): not an answer: A graph clustering algorithm, not geometric.
+- Cipolla's algorithm (×1): not an answer: A modular square-root algorithm.
+- Comb sort (×1): not an answer: A sorting algorithm.
+- Computer Vision Grabcut based on Graph cuts (×1): not an answer: An image segmentation method, not geometry on points, segments or polygons.
+- Cone tracing (×1): not an answer: A rendering technique, not a computational geometry algorithm.
+- Context tree weighting (×1): not an answer: A data compression and probability modelling method, not a geometry algorithm.
+- Cooley–Tukey FFT algorithm (×1): not an answer: A signal processing algorithm for the discrete Fourier transform, not geometric.
+- Counting sort (×1): not an answer: A sorting algorithm for integer keys, not geometric.
+- Cristian's algorithm (×1): not an answer: A clock synchronisation method for distributed systems, not geometric.
+- Cubic interpolation (×1): not an answer: A numerical interpolation technique, not a named algorithm for points, segments, polygons or subdivisions.
+- Cutting-plane method (×1): not an answer: An optimisation method for integer and convex programs, not geometric.
+- Cyclic redundancy check (×1): not an answer: An error-detecting code, not geometric.
+- Damm algorithm (×1): not an answer: A check-digit scheme, not geometric.
+- Dancing Links (×1): not an answer: A backtracking technique for exact cover problems, not geometric.
+- Decision Trees C4.5 algorithm (×1): not an answer: A machine learning classifier, not geometric.
+- Delayed column generation (×1): not an answer: A linear programming technique, not geometric.
+- Depth-first search (×1): not an answer: A graph traversal algorithm, not geometric.
+- Detection of Process Termination Dijkstra-Scholten algorithm (×1): not an answer: A distributed termination detection algorithm, not geometric.
+- Dictionary coders Byte pair encoding (×1): not an answer: A data compression method, not geometric.
+- Differential evolution (×1): not an answer: An evolutionary optimisation method, not geometric.
+- Discrete logarithm (×1): not an answer: A number-theoretic problem and its algorithms, not geometric.
+- Dithering and half-toning Error diffusion (×1): not an answer: An image rendering technique, not a geometric algorithm.
+- Divide and conquer (×1): not an answer: A general algorithm design paradigm, not a named geometry algorithm.
+- Dixon's algorithm (×1): not an answer: A integer factorisation method, not geometric.
+- Double Metaphone (×1): not an answer: A phonetic string matching algorithm, not geometric.
+- Double dabble (×1): not an answer: A binary-to-decimal conversion method, not geometric.
+- Dynamic programming (×1): not an answer: A general algorithm design paradigm, not a named geometry algorithm.
+- Eclat algorithm (×1): not an answer: A frequent itemset mining algorithm, not geometric.
+- Edmonds–Karp algorithm (×1): not an answer: A maximum flow algorithm on graphs, not geometric.
+- Elliptic curve cryptography (×1): not an answer: A public-key cryptosystem, not a geometric algorithm.
+- Elliptic-curve Diffie–Hellman (×1): not an answer: A public-key key-exchange protocol, not a geometry algorithm.
+- Embedded Zerotree Wavelet (×1): not an answer: An image-compression coding method, not a geometry algorithm.
+- Euclidean algorithm (×1): not an answer: Computes greatest common divisors; it is number theory, not geometry.
+- Euler method (×1): not an answer: A numerical method for ordinary differential equations.
+- Exact cover problem (×1): not an answer: A combinatorial search problem, not geometric.
+- Expectation-maximization algorithm (×1): not an answer: A statistical estimation method.
+- Exponential-Golomb coding (×1): not an answer: An entropy or integer coding scheme, not geometric.
+- FP-growth algorithm (×1): not an answer: A frequent-itemset mining algorithm from data mining.
+- Fair-share scheduling (×1): not an answer: An operating-system CPU scheduling policy.
+- Fast Fourier transform (×1): not an answer: A signal-processing algorithm, not geometric.
+- Fast-clipping (×1): not an answer: Not a recognised named algorithm; it is too vague to identify.
+- Fenwick tree (×1): not an answer: A data structure for prefix sums, not geometric.
+- Fermat primality test (×1): not an answer: A probabilistic primality test from number theory.
+- Fermat's factorization method (×1): not an answer: An integer factorisation method, not geometric.
+- Fibonacci coding (×1): not an answer: A universal integer coding scheme, not geometric.
+- Finite difference method (×1): not an answer: A numerical method for differential equations, not geometric.
+- Fletcher's checksum (×1): not an answer: An error-detection checksum, not geometric.
+- Floyd–Steinberg dithering (×1): not an answer: An image-halftoning algorithm, not geometric.
+- Forward error correction (×1): not an answer: A general class of error-correction techniques, not a geometry algorithm.
+- Further information (×1): not an answer: Not an algorithm at all.
+- Fuzzy c-means (×1): not an answer: A clustering algorithm, not geometric.
+- Gaussian elimination (×1): not an answer: A linear-algebra method for solving systems of equations.
+- Gauss–Legendre algorithm (×1): not an answer: A method for computing pi, not geometric.
+- Gene expression programming (×1): not an answer: An evolutionary programming technique, not geometric.
+- General number field sieve (×1): not an answer: An integer-factoring algorithm, not geometric.
+- Generalised Hough transform (×1): not an answer: The Hough transform is an image-processing and pattern-detection technique, not a standard computational geometry algorithm, and this is unclear.
+- Gift wrapping algorithm or Jarvis march (×1): the model's name 'Gift wrapping algorithm' is already in the bank: Jarvis march is the gift wrapping algorithm for computing a planar convex hull of a point set.
+- Gnome sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Gradient descent (×1): not an answer: A numerical optimization method, not a geometry algorithm.
+- Gram–Schmidt process (×1): not an answer: An orthogonalization procedure from linear algebra, not computational geometry.
+- Graph traversal (×1): not an answer: A general graph technique that is not specific to geometric problems.
+- Gray code (×1): not an answer: A binary encoding scheme, not a geometry algorithm.
+- Grid Search (×1): not an answer: A hyperparameter search method, not a geometry algorithm.
+- Ground state approximation Variational method Ritz method (×1): not an answer: A quantum-mechanics and numerical method, not a geometry algorithm.
+- Halley's method (×1): not an answer: A root-finding method from numerical analysis.
+- Hash function (×1): not an answer: A general data-structure primitive, not a geometry algorithm.
+- Hash join (×1): not an answer: A database join algorithm.
+- Hash table (×1): not an answer: A data structure, not a geometry algorithm.
+- Hermite interpolation (×1): not an answer: A numerical interpolation method, not a geometry algorithm.
+- Heuristic (×1): not an answer: A general problem-solving approach, not a named algorithm.
+- Hindley–Milner type inference algorithm (×1): not an answer: A programming-language type inference algorithm.
+- Hough transform (×1): not an answer: Primarily an image-processing feature-detection technique, and this is unclear as computational geometry.
+- Huang's algorithm (×1): not an answer: Known in image processing for median filtering, not computational geometry.
+- Hybrid Flashsort (×1): not an answer: A sorting algorithm.
+- Image-based lighting (×1): not an answer: A computer graphics rendering technique, not a geometry algorithm.
+- Index calculus algorithm (×1): not an answer: A number-theory method for discrete logarithms.
+- Interior-point method (×1): not an answer: A convex optimization method, not a geometry algorithm.
+- Intersection algorithm (×1): not an answer: Too generic to name a specific algorithm; the guess does not identify one.
+- Inverse iteration (×1): not an answer: A numerical linear algebra method for eigenvalues.
+- Jacobi method (×1): not an answer: A numerical linear algebra method, not a geometry algorithm.
+- Join algorithms Block nested loop (×1): not an answer: A database join technique, not a computational geometry algorithm.
+- Key exchange Diffie–Hellman key exchange (×1): not an answer: A cryptographic key-agreement protocol, not a geometry algorithm.
+- Kruskal's algorithm (×1): not an answer: A graph minimum-spanning-tree algorithm, not one defined on geometric objects.
+- Lagged Fibonacci generator (×1): not an answer: A pseudorandom number generator.
+- Lamport's Bakery algorithm (×1): not an answer: A mutual-exclusion algorithm for concurrent processes.
+- Lanczos iteration (×1): not an answer: A numerical linear algebra method for eigenvalues.
+- Lax–Wendroff for wave equations (×1): not an answer: A numerical scheme for partial differential equations, not geometry.
+- Least slack time scheduling (×1): not an answer: A real-time CPU scheduling policy.
+- Lempel–Ziv Jeff Bonwick (×1): not an answer: Not a recognised named algorithm; it mixes a compression family with an unrelated person.
+- Lempel–Ziv Ross Williams (×1): not an answer: Not a recognised named algorithm; Ross Williams is associated with the LZ family of compression methods, not a geometry algorithm.
+- Lempel–Ziv–Markov chain algorithm (×1): not an answer: A data compression algorithm.
+- Lempel–Ziv–Oberhumer (×1): not an answer: A data compression algorithm.
+- Lempel–Ziv–Stac (×1): not an answer: A data compression algorithm.
+- Lempel–Ziv–Welch (×1): not an answer: A data compression algorithm.
+- Lenstra elliptic curve factorization (×1): not an answer: A number-theoretic integer factorization method.
+- Levenshtein coding (×1): not an answer: A universal integer coding scheme, not geometric.
+- Lexical analysis (×1): not an answer: A compiler front-end phase, not a geometry algorithm.
+- Library sort (×1): not an answer: A sorting algorithm.
+- Line search (×1): not an answer: A numerical optimization technique, not a geometric algorithm.
+- Linear congruential generator (×1): not an answer: A pseudorandom number generator.
+- Linear multistep methods (×1): not an answer: A family of numerical methods for ordinary differential equations.
+- Linear search (×1): not an answer: A basic search algorithm over sequences, not geometric.
+- Linked list (×1): not an answer: A data structure, not an algorithm.
+- List of algorithm general topics (×1): not an answer: A Wikipedia index page, not a named algorithm.
+- List of algorithms (×1): not an answer: A Wikipedia index page, not a named algorithm.
+- List of artificial intelligence algorithms (×1): not an answer: A list page, not a single named algorithm.
+- List of data structures (×1): not an answer: A list page, not a single named algorithm.
+- List of machine learning algorithms (×1): not an answer: A list page, not a single named algorithm.
+- List of pathfinding algorithms (×1): not an answer: A list page, not a single named algorithm.
+- List scheduling (×1): not an answer: A scheduling heuristic, not a geometry algorithm.
+- LogitBoost (×1): not an answer: A machine learning boosting method, not geometric.
+- Long division (×1): not an answer: An arithmetic procedure, not geometric.
+- Longitudinal redundancy check (×1): not an answer: An error-detection technique, not geometric.
+- Lucas primality test (×1): not an answer: A number theory test, not geometric.
+- Maekawa's Algorithm (×1): not an answer: A distributed mutual exclusion algorithm, not geometric.
+- Main article (×1): not an answer: Wiki boilerplate, not an algorithm.
+- Manning Criteria for irritable bowel syndrome (×1): not an answer: A medical diagnostic criteria set, not an algorithm.
+- Marching tetrahedrons (×1): not an answer: An isosurface extraction method for 3D scalar fields, better classed as graphics than planar computational geometry.
+- Mark and sweep (×1): not an answer: A garbage collection algorithm, not geometric.
+- Marr–Hildreth algorithm (×1): not an answer: An image edge detection method, not geometric.
+- Marzullo's algorithm (×1): not an answer: A clock synchronization algorithm, not geometric.
+- Median filtering (×1): not an answer: An image and signal processing technique, not geometric.
+- Memetic algorithm (×1): not an answer: An evolutionary optimization method, not geometric.
+- Mersenne Twister (×1): not an answer: A pseudorandom number generator, not geometric.
+- Methods of computing square roots (×1): not an answer: A numerical methods overview, not a named geometric algorithm.
+- Metropolis light transport (×1): not an answer: A rendering technique, not geometric.
+- Miller–Rabin primality test (×1): not an answer: A number theory test, not geometric.
+- Minimax used in game programming (×1): not an answer: A game-tree search strategy, not geometric.
+- Minimum spanning tree Borůvka's algorithm (×1): not an answer: A generic graph MST algorithm, not specifically a geometric one.
+- Muller's method (×1): not an answer: A root-finding method, not geometric.
+- Multi level feedback queue (×1): not an answer: A CPU scheduling algorithm, not a geometry algorithm.
+- NTRUEncrypt (×1): not an answer: A public-key cryptosystem, not a geometry algorithm.
+- Naimi-Trehel's log (×1): not an answer: A distributed mutual exclusion algorithm, not a geometry algorithm.
+- Nearest-neighbor interpolation (×1): not an answer: A resampling or interpolation method for values, not a geometric algorithm on points, segments, or polygons.
+- Nested loop join (×1): not an answer: A database join method, not a geometry algorithm.
+- Network congestion Exponential backoff (×1): not an answer: A networking retry strategy, not a geometry algorithm.
+- Newton's method (×1): not an answer: A numerical root-finding method, not a geometry algorithm.
+- Newton's method in optimization (×1): not an answer: A numerical optimization method, not a geometry algorithm.
+- Non-comparison sorts Bead sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Non-restoring division (×1): not an answer: A binary division method, not a geometry algorithm.
+- Odd–even sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- One-attribute rule (×1): not an answer: A machine learning classification rule, not a geometry algorithm.
+- Operator-precedence parser (×1): not an answer: A parsing technique, not a geometry algorithm.
+- Ordered dithering (×1): not an answer: An image halftoning technique, not a geometry algorithm.
+- Other Bitonic sorter (×1): not an answer: Garbled text; the bitonic sorter is a sorting network, not a geometry algorithm.
+- Outline of algorithms (×1): not an answer: A list of algorithms, not a named algorithm.
+- PageRank (×1): not an answer: A link-analysis algorithm for graphs, not a geometry algorithm.
+- Pancake sorting (×1): not an answer: A sorting problem using prefix reversals, not a geometry algorithm.
+- Particle swarm (×1): not an answer: A metaheuristic optimization method, not a geometry algorithm.
+- Path tracing (×1): not an answer: A rendering technique, not a geometry algorithm on points, segments, or polygons.
+- Path-based strong component algorithm (×1): not an answer: A graph algorithm for strongly connected components, not a geometry algorithm.
+- Patience sorting (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Paxos algorithm (×1): not an answer: A distributed consensus algorithm, not a geometry algorithm.
+- Peterson's algorithm (×1): not an answer: A mutual exclusion algorithm, not a geometry algorithm.
+- Peterson–Gorenstein–Zierler algorithm (×1): not an answer: An error-correcting code decoding algorithm, not a geometry algorithm.
+- Photon mapping (×1): not an answer: A rendering technique for light transport, not a geometry algorithm on points, segments, or polygons.
+- Pigeonhole sort (×1): not an answer: A sorting algorithm with no geometric content.
+- Pohlig–Hellman algorithm (×1): not an answer: A discrete-logarithm algorithm from number theory.
+- Pollard's p − 1 algorithm (×1): not an answer: An integer factorization method from number theory.
+- Pollard's rho algorithm (×1): not an answer: An integer factorization method from number theory.
+- Pollard's rho algorithm for logarithms (×1): not an answer: A discrete-logarithm method from cryptography, not geometry.
+- Poly1305 (×1): not an answer: A message authentication code, not a geometry algorithm.
+- Polygon clipping Sutherland–Hodgman (×1): the model's name 'Sutherland–Hodgman algorithm' is already in the bank: A named polygon clipping algorithm that operates on polygons, which fits the prompt, though it is less commonly recalled.
+- Polynomial interpolation Neville's algorithm (×1): not an answer: A numerical method for polynomial interpolation, not a geometric algorithm.
+- Post-quantum cryptography (×1): not an answer: A field of cryptography, not a named geometry algorithm.
+- Power iteration (×1): not an answer: A linear algebra method for eigenvalues.
+- Pratt parser (×1): not an answer: A parsing technique with no geometric content.
+- Prim's algorithm (×1): not an answer: A minimum spanning tree algorithm for graphs, not a geometry-specific algorithm.
+- Prime-factor FFT algorithm (×1): not an answer: A signal-processing transform, not geometry.
+- Proof-of-work algorithms (×1): not an answer: A class of consensus mechanisms, not geometry.
+- Pulmonary embolism diagnostic algorithms (×1): not an answer: Clinical decision procedures, not computing or geometry.
+- Push–relabel algorithm (×1): not an answer: A maximum-flow algorithm on graphs, not geometry.
+- QR algorithm (×1): not an answer: A numerical method for eigenvalues.
+- Quadratic sieve (×1): not an answer: An integer factorization algorithm from number theory.
+- Quantum sort (×1): not an answer: Not a recognized named algorithm; not geometric.
+- Quantum walk (×1): not an answer: A quantum computing model, not a geometry algorithm.
+- Quasitriangulation (×1): not an answer: A structure concept in computational geometry rather than a named algorithm, so unsure.
+- Quickselect (×1): not an answer: A selection algorithm on arrays, not geometry.
+- Rader's FFT algorithm (×1): not an answer: A discrete Fourier transform algorithm, not geometry.
+- Radiosity (×1): not an answer: A rendering method for global illumination, not a geometry algorithm.
+- Radix sort (×1): not an answer: A non-comparison sorting algorithm, not a geometric one.
+- Random Search (×1): not an answer: A general optimization method, not a geometric algorithm.
+- Random forest (×1): not an answer: A machine-learning ensemble method.
+- Random walker algorithm (×1): not an answer: An image segmentation method, not a geometric algorithm.
+- Randomized (×1): not an answer: Too vague to name a specific algorithm.
+- Rate-monotonic scheduling (×1): not an answer: A real-time CPU scheduling policy.
+- Ray tracing (×1): not an answer: A rendering technique from graphics, not a named computational geometry algorithm.
+- Rayleigh quotient iteration (×1): not an answer: A numerical linear algebra eigenvalue method.
+- Raymond's Algorithm (×1): not an answer: A distributed mutual exclusion algorithm.
+- Recursion (×1): not an answer: A general programming technique, not a named algorithm.
+- Redundancy checks Adler-32 (×1): not an answer: A checksum function, not a geometric algorithm.
+- Reed–Solomon error correction (×1): not an answer: An error-correcting code, not a geometric algorithm.
+- Reference counting (×1): not an answer: A memory management technique.
+- Region growing (×1): not an answer: An image segmentation method, not a computational geometry algorithm.
+- Restoring division (×1): not an answer: A binary arithmetic division method.
+- Reverse-delete algorithm (×1): not an answer: A minimum spanning tree algorithm for graphs.
+- Ricart–Agrawala Algorithm (×1): not an answer: A distributed mutual exclusion algorithm.
+- Richardson–Lucy deconvolution (×1): not an answer: An image restoration method.
+- Ridder's method (×1): not an answer: A numerical root-finding method.
+- Riemersma dithering (×1): not an answer: An image halftoning method.
+- Root-finding (×1): not an answer: A general numerical task, not a specific geometric algorithm.
+- Round-robin scheduling (×1): not an answer: A CPU scheduling policy.
+- Rounding functions (×1): not an answer: Numeric operations, not a geometric algorithm.
+- Runge–Kutta methods Euler integration (×1): not an answer: Numerical methods for ordinary differential equations.
+- SMAWK Algorithm (×1): not an answer: A matrix searching algorithm, though it is sometimes used as a subroutine in geometric problems.
+- SRT division (×1): not an answer: A digit-recurrence division method for arithmetic, not a geometry algorithm.
+- Schönhage–Strassen algorithm (×1): not an answer: A fast integer multiplication algorithm, not geometric.
+- Seam carving (×1): not an answer: An image-resizing technique based on pixel energy, not a geometry algorithm on points, segments, or polygons.
+- Secant method (×1): not an answer: A numerical root-finding method.
+- Segment tree (×1): **to the Inbox** as Segment tree (leak): A classic computational geometry structure for stabbing and range queries over segments and intervals, though it is a data structure rather than a pure algorithm.
+- Semi-space collector (×1): not an answer: A garbage collection strategy, not geometric.
+- Set Partitioning in Hierarchical Trees (×1): not an answer: An image and wavelet compression algorithm, not geometric.
+- Shamir's secret sharing (×1): not an answer: A cryptographic scheme, not geometric.
+- Shannon–Fano coding (×1): not an answer: A data compression method, not geometric.
+- Shell sort (×1): not an answer: A comparison sorting algorithm, not geometric.
+- Shor's algorithm (×1): not an answer: A quantum factoring algorithm, not geometric.
+- Shortest job next (×1): not an answer: A CPU scheduling policy, not geometric.
+- Shortest remaining time (×1): not an answer: A CPU scheduling policy, not geometric.
+- Sieve of Atkin (×1): not an answer: A prime-finding algorithm, not geometric.
+- Sieve of Eratosthenes (×1): not an answer: A prime-finding algorithm, not geometric.
+- Sieve of Sundaram (×1): not an answer: A prime-finding algorithm, not geometric.
+- Simple LR parser (×1): not an answer: A parsing technique, not geometric.
+- Simple merge algorithm (×1): not an answer: Too generic to identify a named geometry algorithm.
+- Simple precedence parser (×1): not an answer: A parsing technique, not geometric.
+- Simulated annealing (×1): not an answer: A general optimization metaheuristic, not specifically geometric.
+- Slowsort (×1): not an answer: A deliberately inefficient joke sorting algorithm, not geometric.
+- Smith–Waterman algorithm (×1): not an answer: A sequence alignment algorithm, not geometric.
+- Smoothsort (×1): not an answer: A comparison sorting algorithm, not geometric.
+- Sort-Merge Join (×1): not an answer: A database join method, not geometric.
+- Spaghetti sort (×1): not an answer: A whimsical sorting analogy, not a real geometry algorithm.
+- Special number field sieve (×1): not an answer: A factoring algorithm from number theory, not computational geometry.
+- Spectral layout (×1): not an answer: A graph drawing technique based on eigenvectors, not a geometric algorithm on points, segments, polygons or subdivisions.
+- Stochastic tunneling (×1): not an answer: A global optimization method, not computational geometry.
+- Stochastic universal sampling (×1): not an answer: A selection method in evolutionary algorithms, not computational geometry.
+- Stooge sort (×1): not an answer: A sorting algorithm, not computational geometry.
+- Strand sort (×1): not an answer: A sorting algorithm, not computational geometry.
+- Strassen algorithm (×1): not an answer: A fast matrix multiplication algorithm, not computational geometry.
+- Streaming (×1): not an answer: A vague data-processing model rather than a named geometric algorithm.
+- String-searching (×1): not an answer: A string-matching problem, not computational geometry.
+- Strongly connected components Kosaraju's algorithm (×1): not an answer: A graph algorithm, not computational geometry.
+- Subgraph isomorphism problem (×1): not an answer: A graph problem, not computational geometry.
+- Subset sum algorithm (×1): not an answer: A combinatorial optimization problem, not computational geometry.
+- Swarm intelligence Ant colony optimization (×1): not an answer: A metaheuristic for optimization, not computational geometry.
+- Tabu search (×1): not an answer: A metaheuristic for optimization, not computational geometry.
+- Tarjan's strongly connected components algorithm (×1): not an answer: A graph algorithm, not computational geometry.
+- Temporal difference learning (×1): not an answer: A reinforcement learning method, not computational geometry.
+- Texas Medication Algorithm Project (×1): not an answer: A clinical treatment initiative, not a computing algorithm.
+- The Chase (×1): not an answer: A television quiz show, not an algorithm.
+- Threefish (×1): not an answer: A block cipher, not computational geometry.
+- Tiny Encryption Algorithm (×1): not an answer: A block cipher, not computational geometry.
+- Todd–Coxeter algorithm (×1): not an answer: A group theory coset enumeration algorithm, not computational geometry.
+- Tonelli–Shanks algorithm (×1): not an answer: A modular square root algorithm from number theory, not computational geometry.
+- Toom–Cook multiplication (×1): not an answer: An integer multiplication algorithm, not computational geometry.
+- Top-nodes algorithm (×1): not an answer: Not a recognised named computational geometry algorithm.
+- Topological sort (×1): not an answer: A graph ordering algorithm, not computational geometry.
+- Topological sorting (×1): not an answer: It is a graph ordering algorithm, not a computational geometry algorithm.
+- Tournament selection (×1): not an answer: It is a genetic-algorithm selection operator with no geometric problem.
+- Trapezoidal rule (×1): not an answer: It is a numerical integration method, not a geometric algorithm.
+- Traveling salesman problem Christofides algorithm (×1): not an answer: Christofides is a combinatorial approximation for metric TSP, not a computational geometry algorithm.
+- Trial division (×1): not an answer: It is an integer factorization method.
+- Trigonometric interpolation (×1): not an answer: It is a numerical analysis technique, not a geometric algorithm.
+- Truncated binary encoding (×1): not an answer: It is a variable-length integer coding scheme.
+- Truncated binary exponential backoff (×1): not an answer: It is a network contention retry protocol.
+- Truncation selection (×1): not an answer: It is a genetic-algorithm selection method with no geometry.
+- TrustRank (×1): not an answer: It is a web-graph link analysis algorithm.
+- Unicode collation algorithm (×1): not an answer: It is a text comparison and ordering standard.
+- Unknown class Samplesort (×1): not an answer: Samplesort is a sorting algorithm, and the guess is not a recognised geometric algorithm.
+- Unrestricted algorithm (×1): not an answer: It is not a named algorithm.
+- Vehicle routing problem Clarke and Wright Saving algorithm (×1): not an answer: The Clarke-Wright savings heuristic is for vehicle routing on graphs, not computational geometry.
+- Verhoeff algorithm (×1): not an answer: It is a decimal check-digit scheme.
+- Video compression (×1): not an answer: It is a media encoding category, not a named geometric algorithm.
+- Warped Linear Predictive Coding (×1): not an answer: It is an audio signal modelling technique.
+- Yarrow algorithm (×1): not an answer: It is a cryptographic pseudorandom number generator.
+- Zero-attribute rule (×1): not an answer: It is a machine learning baseline classifier.
+- n th root algorithm (×1): not an answer: It is a numerical root-finding method, not a geometric algorithm.
+
+## concurrency-control-protocol · Name a concurrency control protocol
+
+- Priority ceiling protocol (×1): **in the Inbox only: still rejected in play until promoted**
+- Priority inheritance (×1): **in the Inbox only: still rejected in play until promoted**
+- Transactional Synchronization Extensions (×1): **in the Inbox only: still rejected in play until promoted**
+- Transactional memory (×1): **in the Inbox only: still rejected in play until promoted**
+- Advanced Synchronization Facility (×1): not an answer: It is an AMD hardware facility for lock-free synchronization, not a transaction serialization protocol.
+- Asynchronous I/O (×1): not an answer: It is an I/O model, not a concurrency control protocol.
+- Atomic semantics (×1): not an answer: It is a memory-consistency concept, not a named transaction protocol.
+- Concurrency control (×1): not an answer: It is the general field, not a specific named protocol.
+- Concurrency control algorithms (×1): not an answer: It is a category of protocols, not a single named protocol.
+- Construction and Analysis of Distributed Processes (×1): not an answer: CADP is a process-algebra verification toolbox, not a concurrency control protocol.
+- Critical section (×1): not an answer: It is a programming concept for mutual exclusion, not a transaction protocol.
+- Database transaction schedule (×1): not an answer: A schedule is an interleaving of operations, not a protocol.
+- Distributed concurrency control (×1): not an answer: It is a category of techniques, not a named protocol.
+- Double compare-and-swap (×1): not an answer: It is a lock-free hardware primitive, not a transaction serialization protocol.
+- Double-checked locking (×1): not an answer: It is a locking idiom for lazy initialization, not a database protocol.
+- Global interpreter lock (×1): not an answer: It is a runtime lock in interpreters such as CPython, not a transaction protocol.
+- Global serializability (×1): not an answer: It is a correctness criterion, not a protocol.
+- Language of Temporal Ordering Specification (×1): not an answer: LOTOS is a process-algebra specification language, not a concurrency control protocol.
+- Modular concurrency control (×1): not an answer: I am not confident it is an established named protocol, so I cannot confirm it.
+- Modular serializability (×1): not an answer: I am not confident it is an established named protocol, so I cannot confirm it.
+- Mutual exclusion (×1): not an answer: It is a problem and property, not a named transaction protocol.
+- Non-blocking algorithm (×1): not an answer: It is a broad class of algorithms, not a named protocol.
+- Non-lock concurrency control (×1): not an answer: It is a general family description, not a single named protocol.
+- Operational transformation (×1): not an answer: It is a collaborative-editing consistency technique, not a database transaction protocol.
+- Priority inversion (×1): not an answer: It is a scheduling hazard, not a concurrency control protocol.
+- Readers–writer lock (×1): not an answer: It is a synchronization primitive, not a transaction serialization protocol.
+- Regular semantics (×1): not an answer: It is a register-consistency model, not a transaction protocol.
+- Room synchronization (×1): not an answer: It is a mutual-exclusion algorithm, not a database transaction protocol.
+- Serializing tokens (×1): not an answer: I cannot confirm it as a named protocol in the transaction literature.
+- Software lockout (×1): not an answer: Not a named serialization protocol in the database or transaction literature.
+- Speculative multithreading (×1): not an answer: A CPU/thread-level parallelism technique, not a protocol for serializing transactions.
+- Squatting attack (×1): not an answer: A security attack, not a concurrency control protocol.
+- Test and test-and-set (×1): not an answer: A spinlock primitive from multiprocessor synchronization, not from the database or transaction literature.
+- This list may not reflect recent changes (×1): not an answer: A note about the answer list, not a protocol guess.
+- Thundering herd problem (×1): not an answer: A performance problem in wakeup behavior, not a concurrency control protocol.
+- Transaction processing (×1): not an answer: A general field or workload category, not a named protocol.
+
+## conflict-free-replicated-data-type · Name a conflict-free replicated data type
+
+- CRDT.Cm.Counter (×1): **in the Inbox only: still rejected in play until promoted**
+- CRDT.Cv.Max (×1): **in the Inbox only: still rejected in play until promoted**
+- Add (×1): not an answer: A generic operation word, not a named CRDT.
+- AddAfter (×1): not an answer: An insertion operation name, not a named CRDT design.
+- AsEmpty (×1): not an answer: A generic constructor-style name, not a named CRDT.
+- CRDT.Cm (×1): the model's name 'CmRDT' is already in the bank: The operation-based CRDT family from Shapiro et al. 2011.
+- CRDT.Cm.GSet (×1): **to the Inbox** as CmRDT G-Set (npe): The operation-based grow-only set design.
+- CRDT.Cm.ORSet (×1): **to the Inbox** as CmRDT OR-Set (npe): The operation-based observed-remove set design.
+- CRDT.Cm.RGA (×1): **to the Inbox** as CmRDT RGA (leak): The Replicated Growable Array sequence CRDT, in its operation-based form.
+- CRDT.Cm.TwoPSet (×1): **to the Inbox** as CmRDT 2P-Set (leak): The operation-based two-phase set design.
+- CRDT.Cv (×1): the model's name 'CvRDT' is already in the bank: The state-based CRDT family from Shapiro et al. 2011.
+- CRDT.Cv.GSet (×1): **to the Inbox** as CvRDT G-Set (npe): The state-based grow-only set design.
+- CRDT.Cv.ORSet (×1): **to the Inbox** as CvRDT OR-Set (npe): The state-based observed-remove set design.
+- CRDT.Cv.RGA (×1): **to the Inbox** as CvRDT RGA (leak): The Replicated Growable Array sequence CRDT, in its state-based form.
+- CRDT.Cv.TwoPSet (×1): **to the Inbox** as CvRDT 2P-Set (leak): The state-based two-phase set design.
+- CausalOrd (×1): not an answer: Causal ordering is a concept, not a named CRDT.
+- Clock (×1): not an answer: A generic term, not a named CRDT.
+- Data.Empty (×1): not an answer: A module-style name with no CRDT referent.
+- Data.MultiMap (×1): not an answer: A general container type, not a named CRDT.
+- Decrement (×1): not an answer: A counter operation, not a named CRDT.
+- Haddock (×1): not an answer: A Haskell documentation tool, not a CRDT.
+- Increment (×1): not an answer: A counter operation, not a named CRDT.
+- Intent (×1): not an answer: An unrelated word, not a CRDT.
+- LES (×1): not an answer: Not a recognised CRDT name.
+- LWW (×1): the model's name 'LWW-Register' is already in the bank: Shorthand for the last-writer-wins register CRDT.
+- LamportClock (×1): not an answer: A logical clock used by CRDTs, not a CRDT itself.
+- LamportClockSim (×1): not an answer: A simulation of a Lamport clock, not a CRDT.
+- LamportTime (×1): not an answer: Lamport timestamps are a logical clock concept used by CRDTs, not a CRDT design.
+- LocalTime (×1): not an answer: A generic time notion, not a named CRDT.
+- Max (×1): not an answer: A join or merge function, not a named CRDT.
+- MultiMap (×1): not an answer: A generic data structure, not a named CRDT.
+- OpAdd (×1): not an answer: An operation name, not a CRDT design.
+- OpAddAfter (×1): not an answer: An operation name from sequence CRDTs, not a named design.
+- OpRemove (×1): not an answer: An operation name, not a CRDT design.
+- Payload (×1): not an answer: A generic term for the data held in a CRDT, not a named design.
+- Pid (×1): not an answer: A process identifier, unrelated to CRDTs.
+- Process (×1): not an answer: A generic term, not a named CRDT.
+- ProcessSim (×1): not an answer: Not a named CRDT from the literature or a known implementation.
+- ProcessSimT (×1): not an answer: Not a named CRDT from the literature or a known implementation.
+- Remove (×1): not an answer: An operation name, not a CRDT design.
+- RgaIntent (×1): not an answer: Not a named CRDT; it does not match the published RGA design.
+- RgaPacked (×1): not an answer: Not a named CRDT; it does not match the published RGA design.
+- RgaPayload (×1): not an answer: Not a named CRDT; it names a data field, not the RGA design.
+- RgaString (×1): not an answer: Not a named CRDT; RGA is the design, and this is an unclear implementation name.
+- Semilattice (×1): not an answer: The mathematical structure CRDTs rely on, not a CRDT itself.
+- Tag (×1): not an answer: A generic unique-identifier concept, not a named CRDT.
+- TwoPSet (×1): the model's name '2P-Set' is already in the bank: The two-phase set (2P-Set) is a named set CRDT from Shapiro et al.'s 2011 paper.
+- advanceFromLWW (×1): not an answer: A function-style name, not a named CRDT.
+- deleteMany (×1): not an answer: A database operation name, not a CRDT.
+- fromList (×1): not an answer: A constructor name, not a named CRDT.
+- fromString (×1): not an answer: A constructor name, not a named CRDT.
+- getMacAddress (×1): not an answer: A hardware-address lookup, unrelated to CRDTs.
+- getMax (×1): not an answer: A method name, not a named CRDT design.
+- getPid (×1): not an answer: A process-ID accessor, not a named CRDT design.
+- getTime (×1): not an answer: A time accessor, not a named CRDT design.
+- getTimes (×1): not an answer: A method name, not a named CRDT design.
+- isEmpty (×1): not an answer: A generic emptiness check, not a named CRDT design.
+- isKnown (×1): not an answer: A predicate name, not a named CRDT design.
+- isNotEmpty (×1): not an answer: A generic emptiness check, not a named CRDT design.
+- keysSet (×1): not an answer: A method name, not a named CRDT design.
+- makeAndApplyOp (×1): not an answer: A method name, not a named CRDT design.
+- makeAndApplyOps (×1): not an answer: A method name, not a named CRDT design.
+- makeOp (×1): not an answer: A method name, not a named CRDT design.
+- runLamportClock (×1): not an answer: Lamport clocks are a logical clock, not a CRDT, and this is a function name.
+- runProcessSim (×1): not an answer: A function name for a simulation, not a named CRDT design.
+- runProcessSimT (×1): not an answer: A function name for a simulation, not a named CRDT design.
+- toList (×1): not an answer: A conversion method, not a named CRDT design.
+- toString (×1): not an answer: A generic conversion method, not a named CRDT design.
+- toVector (×1): not an answer: A conversion method, not a named CRDT design.
+- vertexIxs (×1): not an answer: A variable-style identifier, not a named CRDT design.
+
+## consensus-protocol · Name a consensus protocol
+
+- ACS (×1): **in the Inbox only: still rejected in play until promoted**
+- BEAT (×1): **in the Inbox only: still rejected in play until promoted**
+- Bracha (×1): **in the Inbox only: still rejected in play until promoted**
+- CheapBFT (×1): **in the Inbox only: still rejected in play until promoted**
+- DAG-Rider (×1): **in the Inbox only: still rejected in play until promoted**
+- EZBFT (×1): **in the Inbox only: still rejected in play until promoted**
+- HQ (×1): **in the Inbox only: still rejected in play until promoted**
+- MinBFT (×1): **in the Inbox only: still rejected in play until promoted**
+- Nakamoto (×1): **in the Inbox only: still rejected in play until promoted**
+- Q/U (×1): **in the Inbox only: still rejected in play until promoted**
+- RBFT (×1): **in the Inbox only: still rejected in play until promoted**
+- A2M (×1): not an answer: Attested append-only memory is a trusted-hardware primitive used inside BFT protocols, not a consensus protocol itself.
+- About (×1): not an answer: Generic web page label, not a protocol.
+- Abstract (×1): not an answer: Generic word, not a protocol.
+- Accessibility (×1): not an answer: Generic concept, not a protocol.
+- Baird (×1): not an answer: Surname of a researcher, not a named protocol.
+- Ben-Or’s (×1): the model's name 'Ben-Or' is already in the bank: Ben-Or's randomized binary consensus protocol (1983) is a named protocol in the distributed computing literature.
+- CBASE (×1): not an answer: Unable to confirm it as a named consensus protocol.
+- CNV (×1): not an answer: Not a recognised named consensus protocol.
+- Canetti (×1): not an answer: Surname of a researcher; the protocol is Canetti-Rabin, so the bare name is not one.
+- Chandra (×1): not an answer: Surname of a researcher; Chandra-Toueg is a failure detector, not a consensus protocol by this name.
+- Chohan (×1): not an answer: Not a known consensus protocol.
+- Churyumov (×1): not an answer: Surname of an astronomer, not a protocol.
+- Contact (×1): not an answer: Generic word, not a protocol.
+- Copyright (×1): not an answer: Legal term, not a protocol.
+- Desmedt (×1): not an answer: Surname of a researcher, not a protocol.
+- Distler (×1): not an answer: Not a known consensus protocol.
+- Douceur (×1): not an answer: Surname of a researcher (Sybil attack paper), not a protocol.
+- Eve (×1): not an answer: Cryptographic eavesdropper persona, not a protocol.
+- FIPS (×1): not an answer: Standards publication series, not a consensus protocol.
+- Gramoli (×1): not an answer: Surname of a researcher, not a protocol.
+- Hopkins (×1): not an answer: Generic surname, not a protocol.
+- Hyperledger (×1): **to the Inbox** as Hyperledger Fabric (leak): Hyperledger Fabric is a distributed ledger platform whose ordering service agrees on a log via pluggable consensus such as Raft.
+- Kahn (×1): not an answer: Surname of a researcher; Kahn process networks are not a consensus protocol.
+- Kassen (×1): not an answer: Not a known consensus protocol.
+- Lamport (×1): not an answer: Surname of a researcher; the protocol is Paxos, so the bare name is not one.
+- License (×1): not an answer: A software-licensing term, not a consensus protocol.
+- Lynch (×1): not an answer: Nancy Lynch is an author of distributed-algorithms work, not a named protocol.
+- ME-BFT (×1): not an answer: Not a protocol I can confidently identify, so treated as unsure.
+- Malkhi (×1): not an answer: Dahlia Malkhi is a researcher, not a named protocol.
+- OpenIDL (×1): not an answer: An insurance data-sharing platform, not a consensus protocol.
+- Privacy (×1): not an answer: A generic concept, not a protocol.
+- Program (×1): not an answer: A generic word, not a protocol.
+- Protocol (×1): not an answer: A generic word, not a named protocol.
+- RippleNet (×1): not an answer: A payments network; the consensus algorithm is Ripple's, not RippleNet itself.
+- Rushby (×1): not an answer: John Rushby is a formal-methods researcher, not a protocol.
+- ScalableBA (×1): not an answer: Not a recognised named protocol, so treated as unsure.
+- Schneider (×1): not an answer: Fred Schneider is a researcher known for state-machine replication, not a protocol.
+- Shi (×1): not an answer: Elaine Shi is a researcher, not a named protocol.
+- Subscribe (×1): not an answer: A generic verb, not a protocol.
+- Technology (×1): not an answer: A generic word, not a protocol.
+- Wattenhofer (×1): not an answer: Roger Wattenhofer is a researcher, not a named protocol.
+- Wood (×1): not an answer: Gavin Wood is a person, not a protocol.
+
+## cryptographic-hardness-assumption · Name a cryptographic hardness assumption
+
+- Assumptions (×1): not an answer: Generic word, not a named computational or decisional problem.
+- Average-case complexity (×1): not an answer: A general complexity concept, not a named hardness assumption.
+- BLS digital signature (×1): not an answer: A signature scheme, not the hardness assumption it relies on.
+- Benaloh cryptosystem (×1): not an answer: A cryptosystem, not an assumption.
+- Best (×1): not an answer: Not a cryptographic term.
+- Blum Blum Shub generator (×1): not an answer: A pseudorandom generator, not an assumption.
+- Boneh-Franklin IBE (×1): not an answer: An identity-based encryption scheme, not an assumption.
+- Boneh-Franklin scheme (×1): not an answer: An identity-based encryption scheme, not an assumption.
+- Boolean satisfiability problem (×1): not an answer: A hard problem, but not typically assumed hard as the basis of a cryptographic security proof.
+- Commitment schemes (×1): not an answer: A cryptographic primitive class, not an assumption.
+- Computational hardness assumption (×1): not an answer: Generic category, not a named instance.
+- Computational hardness assumptions (×1): not an answer: Generic category, not a named instance.
+- DDH is hard in \ (×1): the model's name 'Decisional Diffie-Hellman assumption' is already in the bank: Intended answer is DDH, a named decisional assumption, though the text is a fragment.
+- DLog (×1): the model's name 'Discrete logarithm assumption' is already in the bank: Common shorthand for the discrete logarithm hardness assumption.
+- Decision linear (×1): **to the Inbox** as Decisional linear assumption (leak): A named decisional assumption used in pairing-based security proofs.
+- Diffie-Hellman (×1): **to the Inbox** as Diffie–Hellman assumption (off-by-one): The Diffie-Hellman assumption is the best-known hardness assumption in cryptography.
+- Diffie–Hellman (×1): already added to the Inbox earlier in this run: The Diffie-Hellman assumption is the best-known hardness assumption in cryptography.
+- Diffie–Hellman assumption (×1): already added to the Inbox earlier in this run: Named computational assumption underlying many cryptographic proofs.
+- Diffie–Hellman key exchange (×1): not an answer: A protocol, not the assumption it relies on.
+- Discrete logarithm records (×1): not an answer: Refers to computational records, not an assumption.
+- ElGamal encryption (×1): not an answer: An encryption scheme, not an assumption.
+- Encryption (×1): not an answer: Generic concept, not a named assumption.
+- Erdős–Rényi random graph (×1): not an answer: A random graph model, not a hardness assumption.
+- Euler's totient function (×1): not an answer: A number-theoretic function, not an assumed-hard problem.
+- Exponential time hypothesis (×1): not an answer: A complexity hypothesis rarely used as the basis of cryptographic security proofs.
+- Feige (×1): not an answer: Feige alone names no hardness assumption; Feige-Fiat-Shamir is an identification scheme.
+- General (×1): not an answer: A generic word, not a named problem or assumption.
+- Gentry-Wichs (×1): not an answer: Gentry and Wichs wrote a paper on falsifiable assumptions, but it does not name a hardness assumption.
+- Goldwasser–Micali cryptosystem (×1): not an answer: This is a cryptosystem, not an assumption; its security rests on the quadratic residuosity assumption.
+- Group theoretic (×1): not an answer: A broad category, not a specific named problem.
+- Knowledge assumptions (×1): not an answer: A plural category; it does not name one specific problem (the knowledge-of-exponent assumption would be).
+- Lattice Assumptions (×1): not an answer: A plural category of assumptions, not a single named problem.
+- Lattice problem (×1): not an answer: Too generic; it does not name a specific problem such as SVP or LWE.
+- Lattices (×1): not an answer: A mathematical structure, not a named hardness assumption.
+- List of Assumptions (×1): not an answer: A meta phrase, not an assumption.
+- Material for MkDocs (×1): not an answer: A documentation tool, unrelated to cryptography.
+- Most candidates for fully homomorphic encryption (×1): not an answer: A description of a class of schemes, not a named assumption.
+- Multi-Party Computation (×1): not an answer: A cryptographic task, not a hardness assumption.
+- NIZKs (×1): not an answer: Non-interactive zero-knowledge proofs are a primitive, not an assumption.
+- NP-hard (×1): not an answer: A complexity property, not a specific named problem assumed hard for a proof.
+- NTRUEncrypt (×1): not an answer: This is an encryption scheme; the underlying assumption is the NTRU problem.
+- NTRUSign (×1): not an answer: This is a signature scheme, not an assumption.
+- Naccache–Stern cryptosystem (×1): not an answer: This is a cryptosystem, not an assumption; it is based on higher residuosity.
+- Naor (×1): not an answer: A surname only, not an assumption.
+- Number theoretic (×1): not an answer: A broad category, not a specific named problem.
+- OMv conjecture (×1): not an answer: A named fine-grained complexity conjecture, but it is not established as a standard cryptographic hardness assumption.
+- OV conjecture (×1): not an answer: A named fine-grained complexity conjecture, but it is not established as a standard cryptographic hardness assumption.
+- Okamoto–Uchiyama cryptosystem (×1): not an answer: This is a cryptosystem, not an assumption; it rests on the p-subgroup assumption.
+- One-time signatures (×1): not an answer: A primitive, not an assumption.
+- Other (×1): not an answer: Not a named assumption.
+- PAKE (×1): not an answer: Password-authenticated key exchange is a protocol type, not a hardness assumption.
+- PPAD-hard (×1): not an answer: PPAD is a complexity class, not a specific named problem assumed hard for a security proof.
+- PRGs (×1): not an answer: Pseudorandom generators are a primitive, not an assumption.
+- PSPACE-hard (×1): not an answer: A complexity-class hardness statement, not a named problem used in cryptographic proofs.
+- Paillier cryptosystem (×1): not an answer: This names a encryption scheme; its assumption (DCR) is a different answer.
+- Pairings (×1): not an answer: Bilinear pairings are a mathematical tool, not an assumption.
+- Planted clique (×1): **to the Inbox** as Planted clique (race): The planted clique problem is a named problem whose hardness is assumed in cryptographic constructions.
+- Planted clique conjecture (×1): the model's name 'Planted clique' is **in the Inbox only: still rejected in play**: This is the planted clique hardness hypothesis, the same named assumption.
+- Provable security (×1): not an answer: This is a methodology for security proofs, not an assumption.
+- Public-key encryption (×1): not an answer: A cryptographic primitive, not a hardness assumption.
+- RSA (×1): **to the Inbox** as RSA (off-by-one): The RSA assumption (hardness of the RSA problem) is a standard named assumption.
+- RSA cryptosystem (×1): the model's name 'RSA' is **in the Inbox only: still rejected in play**: Refers to the RSA problem assumption underlying the RSA cryptosystem.
+- Rabin signature (×1): not an answer: A signature scheme, not an assumption; its security rests on factoring/square roots.
+- Satisfiability hypothesis (×1): not an answer: Not a named hardness assumption used as the basis of standard cryptographic proofs.
+- Schnorr signatures (×1): not an answer: A signature scheme, not an assumption; its security rests on discrete log.
+- Security level (×1): not an answer: A generic concept, not a named hardness assumption.
+- Signatures (×1): not an answer: A primitive, not a hardness assumption.
+- Small set expansion hypothesis (×1): not an answer: A hardness-of-approximation hypothesis, not a standard basis for cryptographic security proofs.
+- Standard Notation (×1): not an answer: Not an assumption.
+- Standard Techniques (×1): not an answer: Not an assumption.
+- Tate pairing (×1): not an answer: A pairing map, not a hardness assumption, though pairing-based assumptions exist.
+- This list may not reflect recent changes (×1): not an answer: Not an assumption.
+- Trapdoor functions (×1): not an answer: A cryptographic primitive, not an assumption.
+- Trapdoor one-way function (×1): not an answer: A primitive, not a named hardness assumption.
+- Types of Assumptions (×1): not an answer: A category heading, not an assumption.
+- Unique games conjecture (×1): **to the Inbox** as Unique Games Conjecture (race): Khot's named conjecture about the Unique Games problem, used as a hardness basis in some cryptographic and approximation results.
+- Weil pairing (×1): not an answer: The Weil pairing is a mathematical map used to build cryptosystems, not a named hardness assumption.
+- Wikipedia (×1): not an answer: Wikipedia is an encyclopedia, not a computational problem.
+- XDH (×1): **to the Inbox** as XDH (race): The External Diffie-Hellman assumption is a named decisional assumption used in pairing-based cryptographic proofs.
+- Zero-Knowledge (×1): not an answer: Zero-knowledge is a security property of proof systems, not a hardness assumption.
+- algorithm (×1): not an answer: An algorithm is a generic procedure, not a named problem.
+- all pairs shortest path hypothesis (×1): **to the Inbox** as All-Pairs Shortest Path hypothesis (heisenbug): A named fine-grained hardness hypothesis used as the basis for some cryptographic constructions.
+- are closely related (×1): not an answer: This is a phrase, not a named problem.
+- average-case (×1): not an answer: Average-case is a generic notion of hardness, not a named problem.
+- average-case assumption (×1): not an answer: This is a generic category, not a specific named assumption.
+- average-case hardness assumption (×1): not an answer: This is a generic category, not a specific named assumption.
+- bilinear map (×1): not an answer: A bilinear map is a cryptographic building block, not a hardness assumption.
+- bilinear maps (×1): not an answer: Bilinear maps are a cryptographic building block, not a hardness assumption.
+- certain groups (×1): not an answer: This is vague and names no specific problem.
+- co-DDH (×1): **to the Inbox** as co-DDH (heisenbug): The co-Decisional Diffie-Hellman assumption is a named decisional assumption in asymmetric pairing groups.
+- commitment (×1): not an answer: A commitment is a cryptographic primitive, not a hardness assumption.
+- complete (×1): not an answer: This is an adjective, not a named problem.
+- complexity class (×1): not an answer: A complexity class is a category of problems, not a specific named problem.
+- composite (×1): not an answer: Alone this names no specific problem; it is not a named assumption.
+- computational complexity theory (×1): not an answer: This is a field of study, not a named problem.
+- computational geometry (×1): not an answer: This is a field of study, not a named problem.
+- computer scientists (×1): not an answer: This refers to people, not a problem.
+- conjectured (×1): not an answer: This is an adjective, not a named problem.
+- converse (×1): not an answer: This is a logical term, not a named problem.
+- cryptographic primitives (×1): not an answer: This is a general category, not a specific named assumption.
+- cryptography (×1): not an answer: A broad field, not a named computational or decisional problem.
+- decisional composite residuosity problem (×1): the model's name 'Decisional Composite Residuosity' is already in the bank: A named decisional problem underlying the Paillier cryptosystem's security proof.
+- edge expansion (×1): not an answer: A graph property, not a named hardness assumption used in security proofs.
+- exact triangle hypothesis (×1): not an answer: A fine-grained complexity hypothesis, not normally used as a basis for cryptographic security proofs.
+- exponential time hypothesis (×1): not an answer: A complexity-theory hypothesis, not normally used as a basis for cryptographic security proofs.
+- falsifiability (×1): not an answer: A property of assumptions, not a named assumption itself.
+- fine-grained complexity (×1): not an answer: A field of complexity theory, not a named problem.
+- fully homomorphic encryption (×1): not an answer: A cryptographic primitive, not an assumption.
+- functional encryption (×1): not an answer: A cryptographic primitive, not an assumption.
+- generator (×1): not an answer: Too generic to name a hardness assumption.
+- if and only if (×1): not an answer: A logical phrase, not a computing term.
+- indistinguishability obfuscation (×1): not an answer: A cryptographic primitive; its security relies on assumptions rather than being one.
+- information theoretic security (×1): not an answer: A security notion that does not rely on computational hardness assumptions.
+- k-clique conjecture (×1): not an answer: A fine-grained complexity conjecture, not normally used as a basis for cryptographic proofs.
+- lattice problems (×1): not an answer: A broad family of problems, not one named assumption.
+- lattice-based cryptosystems (×1): not an answer: Cryptosystems built on assumptions, not assumptions themselves.
+- lattices (×1): not an answer: A mathematical structure, not a named problem.
+- linear algebra (×1): not an answer: A branch of mathematics, not a hardness assumption.
+- multilinear map (×1): not an answer: A cryptographic tool, not an assumption.
+- one-time pad (×1): not an answer: A cipher whose security is unconditional, not based on an assumption.
+- open problem (×1): not an answer: A generic status, not a named assumption.
+- parametrized complexity (×1): not an answer: A field of complexity theory, not a named problem.
+- planted clique (×1): already added to the Inbox earlier in this run: A named random-graph problem assumed hard and used as the basis of cryptographic security proofs.
+- planted clique conjecture (×1): the model's name 'Planted Clique' is **in the Inbox only: still rejected in play**: The planted clique assumption, a named problem used as the basis of cryptographic security proofs.
+- polynomial time (×1): not an answer: A complexity class property, not a named problem.
+- post-quantum cryptography (×1): not an answer: It names a research field, not a specific computational or decisional problem.
+- prime factors (×1): the model's name 'Integer Factorization' is already in the bank: The factoring problem is the standard hardness assumption behind RSA and related schemes.
+- probabilistic Turing machine (×1): not an answer: It is a computational model, not a problem assumed hard.
+- probability (×1): not an answer: It is a general mathematical concept, not a named hardness problem.
+- provable security (×1): not an answer: It describes a proof methodology, not an assumed-hard problem.
+- public key (×1): not an answer: It is a concept or key type, not a hardness assumption.
+- quadratic-time (×1): not an answer: It describes a running-time class, not a named problem.
+- quantum computers (×1): not an answer: They are hardware, not a computational problem.
+- quasi-polynomial time (×1): not an answer: It is a complexity class, not a named problem.
+- random graph (×1): not an answer: It is a random model, not a named hard problem used in security proofs.
+- reductions (×1): not an answer: It is a proof technique, not a problem.
+- residuosity problems (×1): the model's name 'Quadratic Residuosity' is already in the bank: The quadratic residuosity problem underlies the Goldwasser-Micali scheme and is a named decisional assumption.
+- semidefinite programming (×1): not an answer: It is an optimization framework, not a cryptographic hardness assumption.
+- signatures (×1): not an answer: It is a primitive, not a hardness problem.
+- strengthening (×1): not an answer: It is not a named computational problem.
+- strong exponential time hypothesis (×1): not an answer: It is a complexity hypothesis about SAT rather than a named problem used directly in security proofs; unsure.
+- type-2 pairings (×1): not an answer: Pairing types are group setups, not hardness assumptions.
+- type-3 pairings (×1): not an answer: Pairing types are group setups, not hardness assumptions.
+- unique games conjecture (×1): already added to the Inbox earlier in this run: It is a named conjecture about the Unique Games problem, which some cryptographic constructions rely on.
+- unique label cover (×1): not an answer: It is a PCP-side problem rarely used as a cryptographic assumption; unsure.
+- worst-case (×1): not an answer: It describes a hardness notion, not a named problem.
+- zero clique hypothesis (×1): not an answer: It is a fine-grained hypothesis with little use as a cryptographic basis; unsure.
+
+## data-structure · Name a data structure
+
+- 2-choice hashing (×1): not an answer: A load-balancing technique rather than a named data structure.
+- 2-left hashing (×1): **to the Inbox** as d-left hashing (race): Vöcking's d-left hashing is a named hash table scheme, here with d=2.
+- ABKU hashing (×1): not an answer: Refers to the Azar-Broder-Karlin-Upfal balanced allocation technique, not a standard data structure name.
+- ADT (×1): not an answer: An abstract data type is a specification, not a concrete data structure instance.
+- ANSI (×1): not an answer: A standards body, not a data structure.
+- Abstract (×1): not an answer: Not a named data structure.
+- Abstract data type (×1): not an answer: A conceptual model of data structures, not a specific instance.
+- Aho-Corasick (×1): **to the Inbox** as Aho-Corasick automaton (leak): A well-known multi-pattern string-matching automaton.
+- Algorithm V (×1): not an answer: An algorithm designation, not a data structure.
+- Algorithms (×1): not an answer: A general field, not a data structure.
+- Approximate Membership Query Filter Bloom filter (×1): the model's name 'Bloom filter' is already in the bank: The guess names the Bloom filter, a common probabilistic set structure.
+- Associative array Multimap (×1): the model's name 'Associative array' is already in the bank: Associative arrays and multimaps are both real data structures; the guess names them together.
+- BANG file (×1): **to the Inbox** as BANG file (heisenbug): A real multidimensional spatial index by Freeston.
+- BB (×1): not an answer: Too ambiguous to be a clear named data structure.
+- BBP algorithm (×1): not an answer: A spigot algorithm for computing pi digits, not a data structure.
+- BD-tree (×1): not an answer: Unsure whether this is a recognised named structure.
+- BDD (×1): the model's name 'Binary decision diagram' is already in the bank: A standard data structure for representing Boolean functions.
+- BFS (×1): not an answer: Breadth-first search is an algorithm, not a data structure.
+- BKP (×1): not an answer: Not a recognised data structure.
+- BP (×1): not an answer: Not a recognised data structure.
+- BPP (×1): not an answer: Not a recognised data structure.
+- BSS (×1): not an answer: Not a recognised data structure.
+- BV-tree (×1): **to the Inbox** as BV-tree (heisenbug): A real balanced spatial index tree by Freeston.
+- BWT (×1): not an answer: The Burrows-Wheeler transform is a reversible transform, not a data structure.
+- Batcher sort (×1): not an answer: A sorting network algorithm, not a data structure.
+- Batcher's sort (×1): not an answer: Batcher's odd-even merge sort is a sorting algorithm or network, not a data structure.
+- Bayer tree (×1): not an answer: No standard data structure goes by this name; the B-tree was introduced by Bayer and McCreight, so this is unsure.
+- Benford's law (×1): not an answer: It is a statistical observation about leading digits, not a data structure.
+- Bin (×1): not an answer: Bin is a generic term for a bucket or container, not a named data structure.
+- Binary search tree AA tree (×1): the model's name 'AA tree' is already in the bank: The AA tree is a balanced binary search tree variant by Arne Andersson; the guess also repeats the more common term 'Binary search tree'.
+- Blockchain (×1): **to the Inbox** as Blockchain (npe): A blockchain is a linked, hash-chained list of records, commonly described as a data structure.
+- Boolean (×1): not an answer: Boolean is a primitive data type, not a data structure.
+- Boyer-Moore (×1): not an answer: Boyer-Moore is a string-search algorithm, not a data structure.
+- Bradford's law (×1): not an answer: It is a bibliometric law about journal article distribution, not a data structure.
+- CBT (×1): not an answer: CBT is an ambiguous acronym with no standard name as a data structure, so this is unsure.
+- CCS (×1): not an answer: CCS is a process calculus, not a data structure.
+- CORDIC (×1): not an answer: CORDIC is an iterative algorithm for computing trigonometric functions, not a data structure.
+- CPP (×1): not an answer: CPP usually refers to the C++ language, not a data structure.
+- CRC (×1): not an answer: CRC is an error-detecting checksum method, not a data structure.
+- CRCW (×1): not an answer: CRCW is a PRAM concurrency model, not a data structure.
+- CREW (×1): not an answer: CREW is a PRAM concurrency model, not a data structure.
+- CSP (×1): not an answer: CSP is a process calculus or constraint satisfaction problem, not a data structure.
+- CTL (×1): not an answer: CTL is a temporal logic, not a data structure.
+- Caverphone (×1): not an answer: Caverphone is a phonetic matching algorithm, not a data structure.
+- Character (×1): not an answer: Character is a data type, not a data structure.
+- Collatz problem (×1): not an answer: The Collatz problem is an unsolved mathematical conjecture, not a data structure.
+- Collection (×1): **to the Inbox** as Collection (leak): Collection is the abstract data structure interface in Java's Collections Framework (java.util.Collection).
+- Colussi (×1): not an answer: Colussi is a string-matching algorithm, not a data structure.
+- Commentz-Walter (×1): not an answer: Commentz-Walter is a multiple-pattern string-matching algorithm, not a data structure.
+- Complex (×1): not an answer: Complex is a numeric data type, not a data structure.
+- Composite type (×1): not an answer: A general category of type, not a specific named data structure.
+- Container (×1): not an answer: A generic umbrella term, not a specific named data structure.
+- Control table (×1): not an answer: A database or telecom term, not a standard data structure.
+- Cook reduction (×1): not an answer: A complexity-theory concept, not a data structure.
+- Cook's theorem (×1): not an answer: A complexity-theory result, not a data structure.
+- D-adjacent (×1): not an answer: Not a recognised data structure.
+- D-tree (×1): not an answer: Not a recognised, named data structure I can confirm.
+- DFA (×1): not an answer: A deterministic finite automaton is a computational model, not a data structure.
+- DFS (×1): not an answer: Depth-first search is an algorithm, not a data structure.
+- DFS forest (×1): not an answer: A graph-theory output of DFS, not a named data structure.
+- DFTA (×1): not an answer: A deterministic finite tree automaton is a computational model, not a data structure.
+- Data Structures (×1): not an answer: The plural category itself, not a specific named data structure.
+- Data structures (×1): not an answer: The plural category itself, not a specific named data structure.
+- Decision tree Binary decision diagram (×1): the model's name 'Binary decision diagram' is already in the bank: A binary decision diagram is a real data structure for representing Boolean functions; the guess also names a decision tree, which is a tree structure.
+- Definitions (×1): not an answer: Not a data structure.
+- Dianna (×1): not an answer: A personal name, not a data structure.
+- Doomsday rule (×1): not an answer: A calendar algorithm, not a data structure.
+- Double hashing (×1): not an answer: A collision-resolution probing technique, not a data structure itself.
+- EXCELL (×1): **to the Inbox** as EXCELL (heisenbug): EXCELL is a real spatial data structure (an extendible-cell grid method) from database research.
+- Enumerated type (×1): not an answer: A data type concept, not a named data structure.
+- Euler cycle (×1): not an answer: A graph-theory concept, not a data structure.
+- Euler's formula (×1): not an answer: A mathematical result, not a data structure.
+- Eulerian graph (×1): not an answer: A graph class, not a data structure.
+- Expectiminimax tree (×1): not an answer: A game-search tree concept used in AI, not a named data structure.
+- Fibonacci tree (×1): **to the Inbox** as Fibonacci tree (race): A Fibonacci tree is a real balanced tree data structure whose subtree sizes follow Fibonacci numbers.
+- Fixed-point (×1): not an answer: Fixed-point is a number representation, not a data structure.
+- Fixed-point representation of the rationals (×1): not an answer: This describes a number encoding, not a data structure.
+- Floating-point (×1): not an answer: Floating-point is a number representation, not a data structure.
+- GBD-tree (×1): not an answer: No recognised data structure by this name.
+- HMM (×1): not an answer: A hidden Markov model is a statistical model, not a data structure.
+- Heap Binary heap (×1): the model's name 'Binary heap' is already in the bank: A binary heap is a common tree-based heap data structure.
+- IBLT (×1): **to the Inbox** as IBLT (heisenbug): Invertible Bloom lookup table is a real probabilistic set data structure, though obscure.
+- Image (×1): not an answer: An image is data, not a data structure.
+- Integer (×1): not an answer: Integer is a primitive data type, not a data structure.
+- Koorde (×1): not an answer: Koorde is a distributed lookup protocol, and I am unsure it counts as a data structure.
+- LDS (×1): not an answer: The acronym does not name a specific data structure.
+- Lightmap (×1): not an answer: A lightmap is a baked texture, not a data structure.
+- Linked (×1): the model's name 'Linked list' is already in the bank: Clearly a truncated form of linked list.
+- Linked list also known as a Singly linked list (×1): the model's name 'Linked list' is already in the bank: A singly linked list is a linked list, a basic data structure.
+- List of algorithms (×1): not an answer: This is a Wikipedia list title, not a data structure.
+- List of data structures (×1): not an answer: This is a Wikipedia list title, not a data structure.
+- Main article (×1): not an answer: This is Wikipedia boilerplate, not a data structure.
+- Markov chain (×1): not an answer: A Markov chain is a stochastic process, not a data structure.
+- P-tree (×1): **to the Inbox** as P-tree (heisenbug): P-tree is a named tree structure used in spatial data work, though obscure.
+- PLOP-hashing (×1): **to the Inbox** as PLOP-hashing (heisenbug): PLOP-hashing is a real dynamic hashing data structure, though very obscure.
+- PTAS (×1): not an answer: A PTAS is an approximation scheme, not a data structure.
+- Paul Black (×1): not an answer: This is a person's name, not a data structure.
+- Primitive type (×1): not an answer: A primitive type is a language type category, not a data structure.
+- Priority queue Double-ended priority queue (×1): the model's name 'Priority queue' is already in the bank: A priority queue is a common abstract data type; the double-ended variant is also a real structure.
+- Product type (×1): not an answer: A product type is a type-system concept, not a data structure.
+- Purely functional data structure (×1): not an answer: A design paradigm or category of structures, not one named instance.
+- R-file (×1): not an answer: Not a recognised data structure; unclear whether it means a register file.
+- R-tree R* tree (×1): the model's name 'R-tree' is already in the bank: The R-tree is a real spatial indexing structure; the R*-tree is a variant of it.
+- RBST (×1): the model's name 'Randomized binary search tree' is already in the bank: A real randomized balanced binary search tree, abbreviated RBST.
+- ROBDD (×1): **to the Inbox** as ROBDD (heisenbug): Reduced ordered binary decision diagram, a real canonical data structure for Boolean functions.
+- Rapidly exploring random tree (×1): **to the Inbox** as Rapidly-exploring random tree (heisenbug): A real motion-planning tree structure, usually abbreviated RRT.
+- Reference (×1): not an answer: A pointer or language concept, not a data structure.
+- Rolling hash (×1): not an answer: A hashing technique or function, not a data structure.
+- SBB tree (×1): **to the Inbox** as SBB tree (heisenbug): Symmetric binary B-tree, a real self-balancing binary search tree.
+- SSTable (×1): **to the Inbox** as SSTable (race): Sorted String Table, a real on-disk structure used in Bigtable and LevelDB.
+- Self-balancing tree (×1): not an answer: A general category of trees, not a named instance.
+- Set Multiset (×1): the model's name 'Set' is already in the bank: A set is a common abstract data type; the guess also names a multiset, but Set is the clearer match.
+- String (×1): not an answer: Usually treated as a data type rather than a data structure.
+- Structure (×1): not an answer: Too generic to name a specific data structure.
+- Symbol (×1): not an answer: Usually a language data type; a symbol table is a different thing.
+- TST (×1): the model's name 'Ternary search tree' is already in the bank: A real trie-like tree structure, abbreviated TST.
+- Tagged union (×1): not an answer: A type construct, not clearly a data structure.
+- Tommy Benchmarks (×1): not an answer: Not a data structure.
+- Tommy Benchmarks Comparison of several data structures (×1): not an answer: A joke or benchmark description, not a data structure.
+- Trie Hash tree (×1): the model's name 'Trie' is already in the bank: A trie is a real, common tree-based string structure; the guess also mentions a hash tree.
+- Types (×1): not an answer: Too generic and not a data structure.
+- Union (×1): not an answer: Ambiguous; union-find is a structure, but the bare word is not a named instance.
+- Z-order (×1): not an answer: A space-filling curve or encoding scheme, not a data structure.
+- absolute performance guarantee (×1): not an answer: A property of algorithms, not a data structure.
+- abstract data type (×1): not an answer: A general concept describing structures, not a specific instance.
+- accepting state (×1): not an answer: An automata-theory concept, not a data structure.
+- active data structure (×1): not an answer: A generic phrase, not a named data structure.
+- acyclic digraph (×1): the model's name 'directed acyclic graph' is already in the bank: A DAG is a named graph data structure used for ordering and dependencies.
+- acyclic directed graph (×1): the model's name 'directed acyclic graph' is already in the bank: A DAG is a named graph data structure used for ordering and dependencies.
+- acyclic graph (×1): not an answer: Too general a graph property; it names no specific structure (forests and DAGs are the named cases).
+- adaptive heap sort (×1): not an answer: A sorting algorithm, not a data structure.
+- adaptive heapsort (×1): not an answer: A sorting algorithm, not a data structure.
+- adaptive sort (×1): not an answer: A class of sorting algorithms, not a data structure.
+- address-calculation sort (×1): not an answer: A sorting algorithm, not a data structure.
+- adjacency-list representation (×1): the model's name 'adjacency list' is already in the bank: A standard graph storage structure that most CS players would recognize.
+- adjacency-matrix representation (×1): the model's name 'adjacency matrix' is already in the bank: A standard graph storage structure that most CS players would recognize.
+- adjacent (×1): not an answer: A relation between vertices, not a data structure.
+- admissible tree (×1): not an answer: Not a recognized named data structure.
+- admissible vertex (×1): not an answer: Not a recognized named data structure.
+- adversary (×1): not an answer: A concept from analysis or game theory, not a data structure.
+- aglorithm (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algarhythm (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algarithm (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algolrythm (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algorhythm (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algoritham (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algorithim (×1): not an answer: A misspelling of algorithm, which is not a data structure.
+- algorithm (×1): not an answer: An algorithm, not a data structure.
+- algorithm BSTW (×1): not an answer: An adaptive list-update algorithm, not a data structure.
+- algorithm FGK (×1): not an answer: An adaptive Huffman coding algorithm, not a data structure.
+- algorithmically solvable (×1): not an answer: A property of problems, not a data structure.
+- algorithms (×1): not an answer: A general category of procedures, not a data structure.
+- algorithum (×1): not an answer: Misspelling of 'algorithm', which is not a data structure.
+- algorithym (×1): not an answer: Misspelling of 'algorithm', which is not a data structure.
+- algorythm (×1): not an answer: Misspelling of 'algorithm', which is not a data structure.
+- all pairs shortest path (×1): not an answer: A graph problem, not a data structure.
+- all paths (×1): not an answer: A generic graph concept, not a named data structure.
+- all simple paths (×1): not an answer: A graph enumeration problem, not a data structure.
+- alphabet (×1): not an answer: A set of symbols, not a data structure.
+- alternating path (×1): not an answer: A matching concept in graph theory, not a data structure.
+- alternation (×1): not an answer: A regex or grammar operator, not a data structure.
+- always-go-left hashing (×1): **to the Inbox** as Always-go-left hashing (heisenbug): A named d-left hashing scheme by Vöcking that organizes items in hash tables.
+- amortized cost (×1): not an answer: An analysis concept, not a data structure.
+- amortized worst case (×1): not an answer: An analysis concept, not a data structure.
+- ancestor (×1): not an answer: A relationship in a tree, not a data structure.
+- and (×1): not an answer: A boolean operator, not a data structure.
+- antichain (×1): not an answer: An order-theory concept, not a data structure.
+- antisymmetric (×1): not an answer: A property of relations, not a data structure.
+- approximate string matching (×1): not an answer: A problem, not a data structure.
+- approximation algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- arborescence (×1): not an answer: A graph-theory concept; not clearly a named data structure, so unsure.
+- arc (×1): not an answer: A graph edge, not a data structure.
+- area (×1): not an answer: A geometric measure, not a data structure.
+- arithmetic coding (×1): not an answer: A compression algorithm, not a data structure.
+- arithmetic encoding (×1): not an answer: A compression method, not a data structure.
+- array index (×1): not an answer: An index into an array, not a data structure.
+- array merging (×1): not an answer: An operation on arrays, not a data structure.
+- array search (×1): not an answer: An operation on arrays, not a data structure.
+- articulation point (×1): not an answer: A graph concept (cut vertex), not a data structure.
+- articulation vertex (×1): not an answer: A graph concept (cut vertex), not a data structure.
+- assignment problem (×1): not an answer: An optimization problem, not a data structure.
+- assoc list (×1): the model's name 'Association list' is already in the bank: A real list-of-pairs data structure, long used in Lisp and Scheme, known as an association list.
+- associative (×1): not an answer: Too vague to name a specific data structure; the likely intent, associative array, is not stated.
+- asymptotic bound (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotic space complexity (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotic tight bound (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotic time complexity (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotic upper bound (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotically equal to (×1): not an answer: A complexity-analysis concept, not a data structure.
+- asymptotically tight bound (×1): not an answer: A complexity-analysis concept, not a data structure.
+- augmenting path (×1): not an answer: A graph-algorithm concept, not a data structure.
+- automaton (×1): not an answer: An abstract model of computation, not a data structure for storing or organizing data.
+- average case (×1): not an answer: A complexity-analysis concept, not a data structure.
+- average-case cost (×1): not an answer: A complexity-analysis concept, not a data structure.
+- axiomatic semantics (×1): not an answer: A program-verification concept, not a data structure.
+- backtracking (×1): not an answer: An algorithmic technique, not a data structure.
+- bag (×1): **to the Inbox** as Bag (leak): A real abstract data type (multiset) that stores elements with repetition, found in Smalltalk and Python's Counter.
+- balance (×1): not an answer: Not a named data structure.
+- balanced binary search tree (×1): **to the Inbox** as Balanced binary search tree (npe): A real family of self-balancing trees, such as AVL and red-black trees, that keeps search operations logarithmic.
+- balanced binary tree (×1): **to the Inbox** as Balanced binary tree (npe): A real binary tree whose subtree heights are kept nearly equal, a data structure in its own right, as in AVL trees.
+- balanced k-way merge sort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- balanced merge sort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- balanced multiway merge (×1): not an answer: This is an external sorting technique, not a data structure.
+- balanced multiway tree (×1): the model's name 'B-tree' is already in the bank: A balanced multiway tree is the B-tree, a common data structure for disk-based indexes.
+- balanced quicksort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- balanced tree (×1): **to the Inbox** as Balanced tree (npe): Self-balancing trees such as AVL and red-black trees are a common data structure family.
+- balanced two-way merge sort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- best case (×1): not an answer: This is an algorithm-analysis concept, not a data structure.
+- best-case cost (×1): not an answer: This is an algorithm-analysis concept, not a data structure.
+- best-first search (×1): not an answer: This is a search algorithm, not a data structure.
+- biconnected component (×1): not an answer: This is a graph-theory concept, not a data structure.
+- biconnected graph (×1): not an answer: This is a graph-theory property, not a data structure.
+- bidirectional bubble sort (×1): not an answer: This is a sorting algorithm (cocktail shaker sort), not a data structure.
+- big-O notation (×1): not an answer: This is a notation for complexity analysis, not a data structure.
+- bin packing problem (×1): not an answer: This is an optimization problem, not a data structure.
+- bin sort (×1): not an answer: This is a sorting algorithm (a bucket sort variant), not a data structure.
+- binary GCD (×1): not an answer: This is an algorithm for computing greatest common divisors, not a data structure.
+- binary function (×1): not an answer: This is a mathematical or programming concept, not a data structure.
+- binary insertion sort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- binary knapsack problem (×1): not an answer: This is an optimization problem, not a data structure.
+- binary priority queue (×1): the model's name 'Binary heap' is already in the bank: A binary priority queue is usually implemented as a binary heap, a common data structure.
+- binary relation (×1): not an answer: This is a mathematical concept, not a data structure.
+- binary search (×1): not an answer: This is a search algorithm, not a data structure.
+- binary tree representation of trees (×1): not an answer: This describes a representation technique, not a named data structure.
+- bingo sort (×1): not an answer: This is a sorting algorithm variant, not a data structure.
+- binomial queue (×1): **to the Inbox** as Binomial queue (race): A priority-queue structure built from a collection of binomial trees, described in Vuillemin's 1978 paper.
+- binomial tree (×1): **to the Inbox** as Binomial tree (leak): A named tree structure used as the building block of binomial heaps, covered in standard algorithms texts.
+- bintree (×1): the model's name 'Binary tree' is already in the bank: Common shorthand for binary tree, a standard data structure.
+- bipartite graph (×1): not an answer: A graph class defined by a vertex-coloring property, not a named storage structure.
+- bipartite matching (×1): not an answer: An algorithmic problem, not a data structure.
+- bisector (×1): not an answer: A geometric line or term that is not a data structure.
+- bitonic sort (×1): not an answer: A sorting algorithm, not a data structure.
+- blind sort (×1): not an answer: Not a recognised sorting method or data structure.
+- blind trie (×1): **to the Inbox** as Blind trie (heisenbug): A trie variant that omits skipped characters, used in compressed string indexes such as the work of Ferragina and Grossi.
+- block (×1): not an answer: Too generic; a memory or storage unit rather than a named data structure.
+- block addressing index (×1): **to the Inbox** as Block addressing index (heisenbug): An inverted-index design in information retrieval that points to text blocks instead of exact positions, described in Baeza-Yates and Ribeiro-Neto.
+- block search (×1): not an answer: A search method, not a data structure.
+- block searching (×1): not an answer: A search method, not a data structure.
+- blocking flow (×1): not an answer: A step in a max-flow algorithm, not a data structure.
+- blossom (×1): not an answer: Refers to Edmonds' matching algorithm technique, not a data structure.
+- bogo-sort (×1): not an answer: A joke sorting algorithm, not a data structure.
+- bogosort (×1): not an answer: A joke sorting algorithm, not a data structure.
+- bogus sort (×1): not an answer: Not a real sorting algorithm or data structure.
+- boolean (×1): not an answer: A primitive data type, not a data structure.
+- boolean expression (×1): not an answer: A logical formula, not a data structure.
+- boolean function (×1): not an answer: A mathematical function, not a data structure.
+- border (×1): not an answer: A string-matching concept (prefix-suffix overlap), not a data structure.
+- bottleneck traveling salesman (×1): not an answer: An optimization problem, not a data structure.
+- boundary-based representation (×1): **to the Inbox** as Boundary representation (heisenbug): A solid-modelling scheme (B-rep) that stores shapes by their bounding faces, edges and vertices.
+- bounded error probability in polynomial time (×1): not an answer: A complexity class definition (BPP), not a data structure.
+- bounded queue (×1): **to the Inbox** as bounded queue (leak): A FIFO queue with a fixed capacity, as in Java's ArrayBlockingQueue, is a recognized variant of the queue.
+- bounded stack (×1): **to the Inbox** as bounded stack (leak): A LIFO stack with a fixed capacity is a recognized variant of the stack.
+- bozo sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- branch and bound (×1): not an answer: It is an algorithm design paradigm, not a data structure.
+- branching program (×1): not an answer: It is a computational model, not a data structure.
+- breadth-first search (×1): not an answer: It is a graph traversal algorithm, not a data structure.
+- bridge (×1): not an answer: It is a graph-theory term for an edge, not a named data structure.
+- brute force (×1): not an answer: It is a general problem-solving approach, not a data structure.
+- brute force string search (×1): not an answer: It is a string-matching algorithm, not a data structure.
+- brute force string search with mismatches (×1): not an answer: It is an approximate string-matching algorithm, not a data structure.
+- bsearch (×1): not an answer: It refers to binary search, which is an algorithm.
+- bubble sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- bucket (×1): not an answer: It is a generic slot concept, not a named data structure.
+- bucket array (×1): **to the Inbox** as bucket array (race): An array of buckets used in structures such as bucket queues and Dial's algorithm is a named structure in the literature.
+- bucket sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- bucket trie (×1): not an answer: I am not sure this is a standard named structure; burst tries are the closest known name.
+- bucketing method (×1): not an answer: It is a general technique, not a named data structure.
+- buddy system (×1): not an answer: It is a memory allocation scheme rather than a data structure.
+- buddy tree (×1): **to the Inbox** as buddy tree (heisenbug): The buddy-tree is a spatial access structure described by Seeger and Kriegel in 1990.
+- build-heap (×1): not an answer: It is an operation that heapifies an array, not a data structure.
+- busy beaver (×1): not an answer: It is a computability concept, not a data structure.
+- cactus stack (×1): **to the Inbox** as cactus stack (heisenbug): A cactus stack is a named structure for managing parallel or nested call stacks, used in Cilk and in the literature.
+- calendar queue (×1): **to the Inbox** as calendar queue (race): A calendar queue is a named priority queue data structure introduced by Brown in 1988.
+- candidate consistency testing (×1): not an answer: It is a testing method, not a data structure.
+- candidate verification (×1): not an answer: It is a verification process, not a data structure.
+- canonical complexity class (×1): not an answer: A complexity-theory concept, not a data structure.
+- capacitated facility location (×1): not an answer: An optimization problem, not a data structure.
+- capacity (×1): not an answer: A property of containers, not a named data structure.
+- capacity constraint (×1): not an answer: An optimization constraint, not a data structure.
+- cell probe model (×1): not an answer: A computational model for lower bounds, not a data structure.
+- cell tree (×1): not an answer: Not confidently a named data structure, so treated as unsure.
+- cellular automaton (×1): not an answer: A computational model, not a data structure.
+- centroid (×1): not an answer: A geometric or graph concept, not a data structure.
+- certificate (×1): not an answer: A verification concept, not a data structure.
+- chain (×1): not an answer: Too generic to be a named data structure.
+- chaining (×1): not an answer: A collision-resolution technique, not a data structure.
+- child (×1): not an answer: A generic tree term, not a named data structure.
+- chromatic index (×1): not an answer: A graph invariant, not a data structure.
+- chromatic number (×1): not an answer: A graph invariant, not a data structure.
+- circuit (×1): not an answer: A graph path concept, not a data structure.
+- circuit complexity (×1): not an answer: A complexity-theory topic, not a data structure.
+- circuit value problem (×1): not an answer: A computational problem, not a data structure.
+- circular list (×1): the model's name 'Circular linked list' is already in the bank: A standard linked-list variant where the last node points back to the first.
+- city block norm (×1): not an answer: Another name for the Manhattan norm, not a data structure.
+- clique (×1): not an answer: A graph subset concept, not a data structure.
+- clique problem (×1): not an answer: A computational problem, not a data structure.
+- closed hashing (×1): not an answer: A hashing technique (open addressing), not a named data structure.
+- closed path (×1): not an answer: A graph concept, not a data structure.
+- clustering (×1): not an answer: A machine learning task, not a data structure.
+- clustering free (×1): not an answer: Not a recognised term or data structure.
+- coalesced chaining (×1): the model's name 'Coalesced hashing' is already in the bank: A named hash table scheme that merges chaining with open addressing, covered in standard algorithms texts (Knuth).
+- coarsening (×1): not an answer: A graph or multigrid technique, not a data structure.
+- cocktail shaker sort (×1): not an answer: A sorting algorithm, not a data structure.
+- code word (×1): not an answer: A coding-theory term for a string of symbols, not a data structure.
+- codeword (×1): not an answer: A coding-theory term for a string of symbols, not a data structure.
+- coding tree (×1): not an answer: Too generic a term; it does not name a specific data structure.
+- collective recursion (×1): not an answer: Not a data structure; it is not an established named structure.
+- collision (×1): not an answer: A hashing event, not a data structure.
+- collision resolution scheme (×1): not an answer: A generic category of hashing techniques, not a specific data structure.
+- comb sort (×1): not an answer: A sorting algorithm, not a data structure.
+- combination (×1): not an answer: A combinatorial concept, not a data structure.
+- commutative (×1): not an answer: An algebraic property, not a data structure.
+- compact DAWG (×1): **to the Inbox** as Compact DAWG (race): A compressed form of the directed acyclic word graph, used for dictionary and automaton storage.
+- compact data structure (×1): not an answer: Too generic; it names a family of structures (succinct data structures), not a specific one.
+- compact trie (×1): **to the Inbox** as Compact trie (leak): A compressed trie, also called a radix tree or Patricia trie, described in standard references.
+- comparison sort (×1): not an answer: A class of sorting algorithms, not a data structure.
+- competitive analysis (×1): not an answer: An analysis technique for online algorithms, not a data structure.
+- competitive ratio (×1): not an answer: A performance measure for online algorithms, not a data structure.
+- complement (×1): not an answer: A set or graph operation, not a named data structure.
+- complete binary tree (×1): **to the Inbox** as Complete binary tree (npe): A standard tree structure, used for example as the basis of binary heaps.
+- complete graph (×1): not an answer: A specific graph family in mathematics, not a data structure.
+- complete k -ary tree (×1): **to the Inbox** as Complete k-ary tree (race): A generalization of the complete binary tree with k children per node, found in algorithms texts.
+- complete tree (×1): not an answer: Ambiguous; it could mean several different tree types.
+- completely connected graph (×1): not an answer: A synonym for complete graph, which is a graph family rather than a data structure.
+- complex numbers (×1): not an answer: A mathematical number system, not a data structure.
+- complexity (×1): not an answer: A measure of algorithm resource use, not a data structure.
+- complexity class (×1): not an answer: A category of computational problems, not a data structure.
+- compliment (×1): not an answer: An English word with no computing meaning as a data structure.
+- compound algorithm (×1): not an answer: Not a recognized data structure term.
+- computable (×1): not an answer: An adjective from computability theory, not a data structure.
+- computable function (×1): not an answer: A concept from computability theory, not a data structure.
+- concave function (×1): not an answer: A mathematical function type, not a data structure.
+- concurrent data structure (×1): **to the Inbox** as concurrent data structure (race): A established class of data structures designed for safe simultaneous access, such as concurrent hash maps and queues.
+- concurrent flow (×1): not an answer: A network flow concept, not a data structure.
+- concurrent read (×1): not an answer: An access pattern, not a data structure.
+- confluently persistent data structure (×1): **to the Inbox** as confluently persistent data structure (heisenbug): A named class of persistent data structures from Driscoll et al.'s work on persistence.
+- conjunction (×1): not an answer: A logical operator, not a data structure.
+- connected components (×1): not an answer: A graph property or problem, not a data structure.
+- connected graph (×1): not an answer: A graph property; the graph itself is a data structure, but this phrase names a property.
+- constant function (×1): not an answer: A mathematical function, not a data structure.
+- continuous knapsack problem (×1): not an answer: An optimization problem, not a data structure.
+- counting sort (×1): not an answer: A sorting algorithm, not a data structure.
+- covering (×1): not an answer: A general term with no specific data structure meaning.
+- critical path problem (×1): not an answer: A scheduling problem, not a data structure.
+- cube root (×1): not an answer: A mathematical operation, not a data structure.
+- cut (×1): not an answer: A graph partition concept, not a data structure.
+- cut vertex (×1): not an answer: A graph property, not a data structure.
+- cutting plane (×1): not an answer: An optimization method, not a data structure.
+- cutting stock problem (×1): not an answer: An optimization problem, not a data structure.
+- cutting theorem (×1): not an answer: Not a recognized data structure.
+- cycle (×1): not an answer: A cycle is a graph property, not a data structure.
+- cyclic redundancy check (×1): not an answer: A CRC is an error-detecting checksum algorithm, not a data structure.
+- data base (×1): not an answer: A database is a storage system rather than a data structure, and this is a misspelling of one.
+- data structure (×1): not an answer: This is the generic category, not a named instance.
+- data structure persistance (×1): not an answer: This is a generic phrase about persistence, not a named data structure.
+- data structure persistence (×1): not an answer: This is a generic phrase about persistence, not a named data structure.
+- data structures (×1): not an answer: This is the generic plural category, not a named instance.
+- database (×1): not an answer: A database is a storage system rather than a data structure.
+- decidable language (×1): not an answer: This is a computability-theory concept, not a data structure.
+- decidable problem (×1): not an answer: This is a computability-theory concept, not a data structure.
+- decimation (×1): not an answer: Decimation is a signal-processing or sampling operation, not a data structure.
+- decision problem (×1): not an answer: This is a complexity-theory concept, not a data structure.
+- decomposable searching problem (×1): not an answer: This is a problem class in data-structure theory, not a data structure itself.
+- decreasing increment sort (×1): not an answer: This describes a sorting algorithm (Shell sort), not a data structure.
+- degree (×1): not an answer: Degree is a graph property, not a data structure.
+- dense graph (×1): not an answer: This is a graph classification, not a distinct named data structure.
+- depth (×1): not an answer: Depth is a property of a tree, not a data structure.
+- depth-first search (×1): not an answer: This is a graph traversal algorithm, not a data structure.
+- derangement (×1): not an answer: A derangement is a permutation concept from combinatorics, not a data structure.
+- descendant (×1): not an answer: A descendant is a tree relationship, not a data structure.
+- deterministic (×1): not an answer: This is an adjective, not a named data structure.
+- deterministic algorithm (×1): not an answer: This is an algorithm class, not a data structure.
+- deterministic finite automata string search (×1): not an answer: This is a string-matching technique built on automata, not a data structure.
+- deterministic finite automaton (×1): not an answer: A DFA is an abstract computational model, not a data structure.
+- deterministic finite state automaton (×1): not an answer: A DFA is an abstract computational model, not a data structure.
+- deterministic finite state machine (×1): not an answer: A finite automaton is a computational model, not a data structure.
+- deterministic finite tree automaton (×1): not an answer: A tree automaton is a formal model of computation, not a data structure.
+- deterministic pushdown automaton (×1): not an answer: A pushdown automaton is a computational model, not a data structure.
+- deterministic random bit generator (×1): not an answer: A DRBG is a cryptographic primitive, not a data structure.
+- deterministic tree automaton (×1): not an answer: A tree automaton is a formal model of computation, not a data structure.
+- diagonalization (×1): not an answer: It is a proof technique, not a data structure.
+- diameter (×1): not an answer: It is a graph property, not a data structure.
+- dichotomic search (×1): not an answer: It names a search algorithm (binary search), not a data structure.
+- diet (×1): not an answer: Not a data structure.
+- difference (×1): not an answer: Too generic; only the compound 'difference list' names a data structure.
+- digital search tree (×1): **to the Inbox** as digital search tree (race): A real trie-like search tree structure described in Knuth's TAOCP and standard texts.
+- digital tree (×1): **to the Inbox** as digital tree (race): A standard alternate name for a trie, a real tree data structure.
+- digraph (×1): **to the Inbox** as digraph (leak): A directed graph, a real structure with a named implementation in Erlang's digraph module.
+- diminishing increment sort (×1): not an answer: It is an alias for Shell sort, a sorting algorithm rather than a data structure.
+- dining philosophers (×1): not an answer: It is a concurrency problem, not a data structure.
+- direct chaining (×1): not an answer: It is a collision-resolution technique, not a named data structure.
+- discrete interval encoding tree (×1): **to the Inbox** as discrete interval encoding tree (heisenbug): DIET is a real balanced tree structure for storing sets of integer intervals.
+- discrete p-center (×1): not an answer: It is an optimization problem, not a data structure.
+- disjunction (×1): not an answer: It is a logical operation, not a data structure.
+- distribution sort (×1): not an answer: It is a class of sorting algorithms, not a data structure.
+- distributional complexity (×1): not an answer: It is a complexity-theory concept, not a data structure.
+- distributive partitioning sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- divide and conquer (×1): not an answer: It is an algorithm design paradigm, not a data structure.
+- divide and marriage before conquest (×1): not an answer: A joke on 'divide and conquer', not a real structure.
+- domain (×1): not an answer: Too generic; it is not a named data structure.
+- dominance tree sort (×1): not an answer: Not a recognized data structure; 'dominance tree' is a compiler/graph concept and 'dominance tree sort' is not a named structure.
+- don't care (×1): not an answer: A logic-design term for unspecified inputs, not a data structure.
+- double hashing (×1): not an answer: A collision-resolution probing technique for hash tables, not a data structure itself.
+- double left rotation (×1): not an answer: A tree-rebalancing operation, not a data structure.
+- double metaphone (×1): not an answer: A phonetic matching algorithm.
+- double right rotation (×1): not an answer: A tree-rebalancing operation, not a data structure.
+- doubly-chained tree (×1): not an answer: Unsure whether this is an established named structure, so not counted.
+- doubly-ended queue (×1): the model's name 'Deque' is already in the bank: A deque (double-ended queue) is a standard linear data structure allowing insertion and removal at both ends.
+- dual (×1): not an answer: Too vague; not a named data structure.
+- dual linear program (×1): not an answer: An optimization concept, not a data structure.
+- dual-pivot quicksort (×1): not an answer: A sorting algorithm, not a data structure.
+- dyadic tree (×1): **to the Inbox** as Dyadic tree (heisenbug): A binary tree over dyadic intervals used in signal processing and multiresolution analysis.
+- dynamic (×1): not an answer: Too vague; not a named data structure.
+- dynamic hashing (×1): not an answer: A family of hashing techniques, not a single named data structure.
+- dynamic programming (×1): not an answer: An algorithmic paradigm, not a data structure.
+- dynamization transformation (×1): not an answer: A generic technique for making static structures dynamic, not a data structure.
+- easy split (×1): not an answer: Not a recognized data structure.
+- edge (×1): not an answer: A graph component, not a data structure by itself.
+- edge coloring (×1): not an answer: A graph labeling problem, not a data structure.
+- edge connectivity (×1): not an answer: A graph property, not a data structure.
+- edge crossing (×1): not an answer: A graph drawing concept, not a data structure.
+- edit operation (×1): not an answer: A generic string-edit concept, not a data structure.
+- edit script (×1): not an answer: A diff concept describing a sequence of edits, not a data structure.
+- efficiency (×1): not an answer: A general property, not a data structure.
+- elastic-bucket trie (×1): not an answer: Unsure whether this is an established named structure, so not counted.
+- element uniqueness (×1): not an answer: A problem (element distinctness), not a data structure.
+- end-of-string (×1): not an answer: A sentinel concept, not a data structure.
+- exclusive read (×1): not an answer: A PRAM memory-access rule, not a data structure.
+- exhaustive search (×1): not an answer: A search algorithm strategy, not a data structure.
+- existential state (×1): not an answer: Not a recognised data structure.
+- expandable hashing (×1): the model's name 'Extendible hashing' is already in the bank: Dynamic hashing scheme usually called extendible hashing; 'expandable' is a loose variant name.
+- expander graph (×1): not an answer: A graph family defined by a property, not a storage structure.
+- exponential (×1): not an answer: A mathematical function, not a data structure.
+- extended binary tree (×1): **to the Inbox** as Extended binary tree (leak): A full binary tree with external leaf nodes, a known structure in algorithm texts.
+- extended k-d tree (×1): not an answer: Unsure this is an established named structure.
+- external chaining (×1): **to the Inbox** as Separate chaining (leak): Hash table collision method, also called external chaining, storing colliding keys in external lists.
+- external index (×1): not an answer: A generic description of an on-disk index, not a named structure.
+- external memory algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- external memory data structure (×1): not an answer: A broad category, not a specific named structure.
+- external merge (×1): not an answer: A sorting algorithm step, not a data structure.
+- external quicksort (×1): not an answer: A sorting algorithm, not a data structure.
+- external radix sort (×1): not an answer: A sorting algorithm, not a data structure.
+- external sort (×1): not an answer: A class of sorting algorithms, not a data structure.
+- extremal (×1): not an answer: An adjective, not a data structure.
+- extreme point (×1): not an answer: A geometric concept, not a data structure.
+- facility location (×1): not an answer: An optimisation problem, not a data structure.
+- factorial (×1): not an answer: A mathematical operation, not a data structure.
+- false (×1): not an answer: A boolean value, not a data structure.
+- fast fourier transform (×1): not an answer: A signal-processing algorithm, not a data structure.
+- fathoming (×1): not an answer: A branch-and-bound pruning step, not a data structure.
+- filial-heir chain (×1): not an answer: Not a widely recognized named data structure; cannot confirm it as a real instance.
+- finitary tree (×1): not an answer: A general mathematical term for a tree with finite branching, not a named data structure.
+- first child-next sibling binary tree (×1): the model's name 'left-child right-sibling binary tree' is already in the bank: A standard representation of general trees as binary trees, also called LCRS.
+- forward index (×1): **to the Inbox** as forward index (leak): A document-to-terms index structure used in information retrieval, the counterpart of the inverted index.
+- fractional knapsack problem (×1): not an answer: An optimization problem, not a data structure.
+- full binary tree (×1): **to the Inbox** as full binary tree (npe): A standard tree type in which every node has either zero or two children.
+- full inverted index (×1): the model's name 'inverted index' is already in the bank: A variant name for the inverted index, a core search data structure mapping terms to their document postings.
+- fully polynomial approximation scheme (×1): not an answer: An algorithmic approximation concept, not a data structure.
+- functional data structure (×1): not an answer: A general category (persistent or immutable structures), not a specific named instance.
+- greedy algorithm (×1): not an answer: An algorithm design paradigm, not a data structure.
+- greedy heuristic (×1): not an answer: A problem-solving approach, not a data structure.
+- grid file (×1): **to the Inbox** as grid file (race): A multidimensional spatial index structure proposed by Nievergelt, Hinterberger and Sevcik.
+- hB-tree (×1): **to the Inbox** as hB-tree (race): A multidimensional index structure (holey brick tree) extending the B-tree idea to k-d regions.
+- hard split (×1): not an answer: Not a named data structure; likely a generic term from node splitting.
+- hash heap (×1): not an answer: Not a recognized named data structure.
+- hashbelt (×1): not an answer: Not a recognized data structure; appears to be an invented or misspelled name.
+- height-balanced binary search tree (×1): the model's name 'AVL tree' is already in the bank: The height-balanced binary search tree is the AVL tree, the classic self-balancing BST.
+- height-balanced tree (×1): **to the Inbox** as height-balanced tree (leak): A general class of trees that keep subtree heights within bounds, including AVL trees.
+- heuristic (×1): not an answer: A problem-solving technique, not a data structure.
+- huge sparse array (×1): not an answer: A generic description of a sparse array, not a distinct named structure.
+- implementations (×1): not an answer: Not a data structure; a generic word.
+- incremental hashing (×1): not an answer: A hashing technique or property, not a named data structure.
+- index file (×1): not an answer: A generic file-organization concept rather than a specific named data structure.
+- interpolation search (×1): not an answer: A search algorithm, not a data structure.
+- inverse suffix array (×1): **to the Inbox** as inverse suffix array (race): A standard string-indexing array, also called the rank array, that maps positions to suffix ranks.
+- inversion list (×1): **to the Inbox** as inversion list (race): A compressed set representation storing sorted interval boundaries, used in Unicode and bitmap indexing.
+- inverted file index (×1): the model's name 'inverted index' is already in the bank: The standard search-engine structure mapping each term to its postings list.
+- iteration (×1): not an answer: Iteration is a control-flow process, not a data structure.
+- jelly-fish (×1): not an answer: Not a computing term; it is a joke or unrelated animal.
+- jump list (×1): **to the Inbox** as jump list (race): A search-tree variant that uses jump pointers for finger searches.
+- jump search (×1): not an answer: Jump search is a search algorithm, not a data structure.
+- k-ary heap (×1): **to the Inbox** as k-ary heap (leak): A generalization of the binary heap where each node has k children.
+- k-way tree (×1): the model's name 'k-ary tree' is already in the bank: A tree in which each node has at most k children, a generic form of the multiway tree.
+- knapsack problem (×1): not an answer: The knapsack problem is an optimisation problem, not a data structure.
+- k²-tree (×1): **to the Inbox** as k²-tree (race): A compact quadtree-like structure for representing adjacency matrices and graphs.
+- leaf (×1): not an answer: A leaf is a node position within a tree, not a data structure on its own.
+- linear probing (×1): not an answer: Linear probing is a collision-resolution strategy for hash tables, not a data structure.
+- linear quadtree (×1): **to the Inbox** as linear quadtree (race): A quadtree stored as a sorted list of location codes rather than as linked nodes.
+- linked data signature (×1): not an answer: A cryptographic signature standard for linked data, not a data structure.
+- lower triangular matrix (×1): not an answer: A matrix shape from linear algebra, not a named data structure.
+- memoization (×1): not an answer: Memoization is an optimisation technique, not a data structure.
+- metaheuristic (×1): not an answer: A metaheuristic is a class of search algorithms, not a data structure.
+- monotone priority queue (×1): **to the Inbox** as monotone priority queue (race): A priority queue whose keys are kept monotone, used for sliding-window maxima and minima.
+- multi suffix tree (×1): not an answer: Unsure of a standard named structure; the common term is generalized suffix tree.
+- multilayer grid file (×1): **to the Inbox** as multilayer grid file (heisenbug): A multidimensional indexing structure proposed by Whang and Krishnamurthy as a grid file extension.
+- multiway search tree (×1): **to the Inbox** as multiway search tree (leak): A search tree in which each node can have more than two children, as in B-trees.
+- multiway tree (×1): **to the Inbox** as multiway tree (leak): A tree in which each node can have any number of children, a generic form of the m-ary tree.
+- nondeterministic algorithm (×1): not an answer: A nondeterministic algorithm is a computation model, not a data structure.
+- ordered array (×1): **to the Inbox** as ordered array (npe): An array whose elements are kept in sorted order, also called a sorted array.
+- ordered linked list (×1): **to the Inbox** as ordered linked list (npe): A linked list whose nodes are kept in sorted key order, also called a sorted linked list.
+- ordered tree (×1): **to the Inbox** as ordered tree (npe): A tree whose child nodes have a fixed left-to-right order, a standard term in tree data structures.
+- oriented graph (×1): **to the Inbox** as oriented graph (leak): A directed graph with no loops or two-cycles, a named graph representation in graph theory.
+- orthogonal lists (×1): **to the Inbox** as orthogonal list (race): A linked sparse-matrix representation with row and column lists, described by Knuth.
+- others (×1): not an answer: Not a data structure.
+- parametric searching (×1): not an answer: A search technique, not a data structure.
+- passive data structure (×1): not an answer: A loose description of plain data, not a named data structure.
+- pile (×1): not an answer: Not an established named data structure.
+- pipelined divide and conquer (×1): not an answer: An algorithm design technique, not a data structure.
+- pointer (×1): not an answer: A reference value, not a data structure.
+- polynomial approximation scheme (×1): not an answer: A class of approximation algorithms, not a data structure.
+- proper binary tree (×1): **to the Inbox** as proper binary tree (leak): A binary tree in which every node has either zero or two children, also called a full binary tree.
+- property list (×1): **to the Inbox** as property list (race): A Lisp data structure storing key-value property pairs attached to symbols.
+- prune and search (×1): not an answer: An algorithmic technique, not a data structure.
+- pseudo-random number generator (×1): not an answer: An algorithm for producing random numbers, not a data structure.
+- quad trie (×1): **to the Inbox** as quadtrie (race): A trie-based spatial structure that recursively splits a plane into four quadrants, a variant of the quadtree.
+- ragged matrix (×1): **to the Inbox** as jagged array (leak): An array of arrays whose rows differ in length, a named structure also called a ragged array.
+- random sampling (×1): not an answer: A statistical or algorithmic technique, not a data structure.
+- randomization (×1): not an answer: A general technique, not a data structure.
+- randomized search tree (×1): **to the Inbox** as randomized search tree (race): A randomized balanced binary search tree, such as the treap, from Seidel and Aragon.
+- rectangular matrix (×1): not an answer: A generic matrix shape, not a named data structure.
+- recursion (×1): not an answer: A programming technique, not a data structure.
+- recursive (×1): not an answer: An adjective, not a data structure.
+- reduced ordered binary decision diagram (×1): the model's name 'ROBDD' is **in the Inbox only: still rejected in play**: A canonical, reduced form of a binary decision diagram used in logic and verification.
+- relational structure (×1): not an answer: A model-theory concept, not a named data structure.
+- right-threaded tree (×1): the model's name 'threaded binary tree' is already in the bank: A binary tree whose null right pointers are replaced by threads to in-order successors.
+- running times (×1): not an answer: A complexity measure, not a data structure.
+- saguaro stack (×1): **to the Inbox** as Saguaro stack (heisenbug): A named stack variant that packs several stacks into one array.
+- scatter storage (×1): **to the Inbox** as Scatter storage (race): Knuth's term for hashing, meaning a hash table.
+- separate chaining (×1): not an answer: A collision-resolution technique used within hash tables, not a structure itself.
+- skd-tree (×1): the model's name 'k-d tree' is already in the bank: Almost certainly a misspelling of the k-d tree, a spatial partitioning tree.
+- sorted list (×1): **to the Inbox** as Sorted list (leak): A list maintained in sorted order, a named structure in its own right.
+- sorted-string table (×1): the model's name 'SSTable' is **in the Inbox only: still rejected in play**: An immutable sorted key-value file format used by Bigtable and LevelDB.
+- sorting (×1): not an answer: An operation or algorithm class, not a data structure.
+- sparsification (×1): not an answer: A technique for reducing graph density, not a data structure.
+- spiral storage (×1): **to the Inbox** as Spiral storage (heisenbug): A named data structure for storing arrays in a spiral layout.
+- square matrix (×1): **to the Inbox** as Square matrix (npe): A two-dimensional array with equal row and column counts.
+- st-digraph (×1): not an answer: A graph with designated source and sink, not a data structure.
+- strictly lower triangular matrix (×1): **to the Inbox** as Strictly lower triangular matrix (heisenbug): A matrix form that can be stored compactly, so it counts as a storage layout.
+- strictly upper triangular matrix (×1): **to the Inbox** as Strictly upper triangular matrix (heisenbug): A matrix form that can be stored compactly, so it counts as a storage layout.
+- string (×1): **to the Inbox** as String (off-by-one): A sequence of characters, commonly classed as a basic data structure.
+- string matching (×1): not an answer: A problem or algorithm class, not a data structure.
+- string matching with errors (×1): not an answer: A problem or algorithm class, not a data structure.
+- struct (×1): **to the Inbox** as Struct (npe): A composite record type for grouping data, as in C.
+- substring (×1): not an answer: A contiguous piece of a string, not a data structure.
+- symmetrically linked list (×1): the model's name 'Doubly linked list' is already in the bank: An alternative name for a list where each node links both ways.
+- symmetry breaking (×1): not an answer: A problem-solving technique, not a data structure.
+- tail recursion (×1): not an answer: A programming technique, not a data structure.
+- threaded tree (×1): the model's name 'Threaded binary tree' is already in the bank: A binary tree whose null pointers are replaced with threads to in-order neighbours.
+- traveling salesman (×1): not an answer: An optimisation problem, not a data structure.
+- true (×1): not an answer: A boolean value, not a data structure.
+- twin grid file (×1): **to the Inbox** as Twin grid file (heisenbug): A real grid-file variant for multidimensional indexing, proposed by Hinrichs in the 1980s.
+- two-level grid file (×1): **to the Inbox** as Two-level grid file (heisenbug): A real grid-file variant with a two-level directory, described in the database indexing literature by Nievergelt and colleagues.
+- two-level index (×1): not an answer: It is a generic description of a multi-level index pattern, not a named data structure.
+- two-way linked list (×1): the model's name 'Doubly linked list' is already in the bank: 'Two-way linked list' is a common alternative name for the doubly linked list.
+- type (×1): not an answer: A type is a classification of data, not a data structure.
+- undirected graph (×1): **to the Inbox** as Undirected graph (npe): An undirected graph is a standard named kind of graph, a common data structure.
+- uniform matrix (×1): not an answer: 'Uniform matrix' is not a standard named data structure.
+- unlimited branching tree (×1): not an answer: It is not a recognised named tree structure, so I am unsure.
+- upper triangular matrix (×1): **to the Inbox** as Upper triangular matrix (heisenbug): A named matrix type that is often stored in a packed array layout, though few players would think of it.
+- weighted graph (×1): **to the Inbox** as Weighted graph (npe): A weighted graph is a standard named graph variant where edges carry weights.
+- xor (×1): not an answer: XOR is a bitwise operator; the XOR linked list is a data structure, but the bare term is not.
+- ρ-approximation algorithm (×1): not an answer: It names an algorithm class, not a data structure.
+
+## database · Name a database
+
+- 3store (×1): not an answer: No known database system by this name.
+- 4D (×1): **to the Inbox** as 4D (race): 4D is a commercial database management system from 4D SAS with its own language.
+- 4store (×1): **to the Inbox** as 4store (heisenbug): 4store is an open-source RDF triple store from the Garlik and Steve Harris lineage.
+- AB (×1): not an answer: Not a database system.
+- ACID (×1): not an answer: ACID is a set of transaction properties, not a DBMS.
+- AG (×1): not an answer: Not a recognised database system.
+- AGEDB (×1): not an answer: Apache AGE is a graph extension for PostgreSQL, not a database named AGEDB.
+- AI-Assisted (×1): not an answer: Not a database system.
+- AKDB (×1): not an answer: AKDB is German municipal administration software, not a DBMS.
+- AL (×1): not an answer: Not a database system.
+- AN (×1): not an answer: Not a database system.
+- AO (×1): not an answer: Not a database system.
+- AODBM (×1): not an answer: No known database system by this name.
+- AP (×1): not an answer: Not a database system.
+- AR (×1): not an answer: Not a database system.
+- AS (×1): not an answer: Not a database system.
+- Abandoned (×1): not an answer: Not a database system.
+- About (×1): not an answer: Not a database system.
+- Accumulo (×1): **to the Inbox** as Accumulo (leak): Apache Accumulo is an open-source sorted key-value NoSQL database built on Bigtable's design.
+- AceBase (×1): **to the Inbox** as AceBase (race): AceBase is an open-source embedded Node.js database engine.
+- AceDB (×1): **to the Inbox** as AceDB (race): AceDB is a database system used for genome data, developed for the C. elegans project.
+- Acebase (×1): already added to the Inbox earlier in this run: Same as AceBase; this is a casing variant of the open-source Node.js database.
+- Acquired By (×1): not an answer: Not a database system.
+- Acquired Company (×1): not an answer: Not a database system.
+- Actian FastObjects (×1): **to the Inbox** as Actian FastObjects (heisenbug): FastObjects is an object database management system from Actian, formerly Versant.
+- Actian NoSQL Database (×1): not an answer: I can't confirm this is a named Actian product, so I'm treating it as unverified.
+- Actian PSQL (×1): **to the Inbox** as Actian PSQL (race): Actian's commercial embedded database, formerly Pervasive PSQL and Btrieve.
+- ActorDB (×1): **to the Inbox** as ActorDB (heisenbug): Open-source distributed SQLite-based database from Biokoda.
+- Administration (×1): not an answer: A generic word, not a database.
+- AgateDB (×1): not an answer: I can't confirm this as a named database, so I'm treating it as unverified.
+- AgensGraph (×1): **to the Inbox** as AgensGraph (heisenbug): Multi-model graph database built on PostgreSQL by Bitnine.
+- AionDB (×1): not an answer: I can't confirm this as a named database, so I'm treating it as unverified.
+- Aito (×1): **to the Inbox** as Aito (heisenbug): Predictive database product from Aito.ai.
+- Akiban (×1): **to the Inbox** as Akiban (heisenbug): Akiban Server, a SQL database from Akiban Technologies, later acquired by FactSet.
+- Akumuli (×1): **to the Inbox** as Akumuli (heisenbug): Open-source time-series database.
+- Akutan (×1): **to the Inbox** as Akutan (heisenbug): Open-source distributed graph database.
+- AlaSQL (×1): **to the Inbox** as AlaSQL (race): JavaScript in-memory SQL database library.
+- AlchemyDB (×1): not an answer: I can't confirm this as a named database, so I'm treating it as unverified.
+- Alenka (×1): **to the Inbox** as Alenka (heisenbug): Open-source GPU-accelerated SQL database.
+- Algebraix (×1): **to the Inbox** as Algebraix (heisenbug): Algebraix Data's database product.
+- Algolia (×1): not an answer: A hosted search engine API, not a database management system.
+- Alibaba AnalyticDB for MySQL (×1): **to the Inbox** as Alibaba AnalyticDB for MySQL (race): Alibaba Cloud's MySQL-compatible analytical database service.
+- Alibaba AnalyticDB for PostgreSQL (×1): **to the Inbox** as Alibaba AnalyticDB for PostgreSQL (race): Alibaba Cloud's PostgreSQL-compatible analytical database service.
+- Alibaba Cloud Log Service (×1): not an answer: A log collection and analysis service, not a database management system.
+- Alibaba Cloud MaxCompute (×1): **to the Inbox** as Alibaba Cloud MaxCompute (heisenbug): Alibaba Cloud's large-scale data warehouse service, formerly ODPS.
+- Alibaba Cloud PolarDB (×1): **to the Inbox** as Alibaba Cloud PolarDB (race): Alibaba Cloud's cloud-native relational database service.
+- Alibaba Cloud TSDB (×1): **to the Inbox** as Alibaba Cloud TSDB (heisenbug): Alibaba Cloud's time-series database service.
+- Alibaba Cloud Table Store (×1): **to the Inbox** as Alibaba Cloud Table Store (heisenbug): Alibaba Cloud's wide-column NoSQL database service, now called Tablestore.
+- Allbase/SQL (×1): **to the Inbox** as Allbase/SQL (heisenbug): Hewlett-Packard's relational database product.
+- AllegroGraph (×1): **to the Inbox** as AllegroGraph (heisenbug): RDF graph database from Franz Inc.
+- AllocDB (×1): not an answer: No known named database by this name that I can confirm.
+- AlloyDB (×1): **to the Inbox** as AlloyDB (leak): Google Cloud's PostgreSQL-compatible managed database.
+- Altinity (×1): not an answer: Altinity is a company that supports ClickHouse, not a database.
+- Amazon CloudSearch (×1): not an answer: A managed search service, not a database management system.
+- Amazon Keyspaces (×1): **to the Inbox** as Amazon Keyspaces (leak): AWS managed database compatible with Apache Cassandra.
+- Amazon Timestream [ 32 ] (×1): **to the Inbox** as Amazon Timestream (race): AWS managed time-series database; the bracketed number is a stray citation marker.
+- Amelie (×1): not an answer: No known database by this name that I can confirm.
+- Amisa Server (×1): not an answer: No known database by this name that I can confirm.
+- AncelusDB (×1): not an answer: No known database by this name that I can confirm.
+- AngstromDB (×1): not an answer: No known database by this name that I can confirm.
+- AnnDB (×1): not an answer: No known database by this name that I can confirm.
+- AnnaDB (×1): not an answer: Anna is a real key-value store, but I can't confirm a database named AnnaDB.
+- AntDB (×1): **to the Inbox** as AntDB (heisenbug): A PostgreSQL-based distributed database from Ant Group.
+- Antfly (×1): not an answer: Unsure whether this is a real named database.
+- Antidote (×1): **to the Inbox** as AntidoteDB (heisenbug): A research CRDT-based database from the SyncFree project.
+- AnuDB (×1): not an answer: No known database by this name that I can confirm.
+- AnzoGraph (×1): **to the Inbox** as AnzoGraph (heisenbug): Cambridge Semantics' massively parallel graph database.
+- AnzoGraph DB (×1): the model's name 'AnzoGraph' is **in the Inbox only: still rejected in play**: Cambridge Semantics' massively parallel graph database.
+- Apache Drill (×1): **to the Inbox** as Apache Drill (race): Schema-free distributed SQL query engine often classed as a DBMS.
+- Apache Flink (×1): not an answer: A stream processing framework, not a database management system.
+- Apache HAWQ (×1): **to the Inbox** as Apache HAWQ (heisenbug): Apache's SQL-on-Hadoop MPP database derived from Greenplum.
+- Apache Hive (×1): **to the Inbox** as Apache Hive (leak): Data warehouse system on Hadoop with a SQL-like query interface.
+- Apache HugeGraph (×1): **to the Inbox** as Apache HugeGraph (heisenbug): Apache's distributed graph database.
+- Apache Impala (×1): **to the Inbox** as Apache Impala (race): Apache's massively parallel SQL query engine for Hadoop data.
+- Apache Jackrabbit (×1): not an answer: A content repository implementing JCR, not clearly a database management system.
+- Apache Jena (×1): **to the Inbox** as Apache Jena (leak): Apache Jena TDB is a named RDF triplestore database, though Jena is usually described as a framework.
+- Apache OpenOffice Base HSQLDB (×1): not an answer: A mashup of an office application and a DBMS, not a single named database.
+- Apache Sedona (×1): not an answer: Sedona is a spatial computing engine, not a database management system.
+- Apache Spark (×1): not an answer: Spark is a cluster computing engine, not a database management system.
+- Apollo (×1): not an answer: No well-known database by this name; Apollo GraphQL and Apache Apollo are not DBMSs.
+- Approach (×1): **to the Inbox** as Lotus Approach (race): Lotus Approach was a named desktop database program from the 1990s.
+- Arakoon (×1): **to the Inbox** as Arakoon (heisenbug): Arakoon is a named distributed key-value store.
+- Arango (×1): the model's name 'ArangoDB' is already in the bank: Common short name for the multi-model database ArangoDB.
+- Arc (×1): not an answer: Arc is a Lisp dialect or a browser, not a database.
+- ArcadeDB (×1): **to the Inbox** as ArcadeDB (race): ArcadeDB is a named multi-model database management system.
+- ArcticDB (×1): **to the Inbox** as ArcticDB (heisenbug): ArcticDB is a named high-performance DataFrame database from Man Group.
+- Ardb (×1): **to the Inbox** as Ardb (heisenbug): Ardb is a named Redis-protocol-compatible key-value store.
+- AresDB (×1): **to the Inbox** as AresDB (heisenbug): AresDB is a named GPU-accelerated real-time analytics database from Uber.
+- AriaSQL (×1): not an answer: Not a known database; Aria is MariaDB's storage engine, not a DBMS.
+- Ark (×1): not an answer: No known database by this name; Ark is a game.
+- Armstrong's axioms (×1): not an answer: These are inference rules for functional dependencies, not a database.
+- Arroyo (×1): not an answer: Arroyo is a stream processing engine, not a database management system.
+- AsaDB (×1): not an answer: Unsure of any database by this name.
+- Asami (×1): **to the Inbox** as Asami (heisenbug): Asami is a named in-memory graph database written in Clojure.
+- Assassin (×1): not an answer: Not a database; a joke or unrelated term.
+- Aster Data (×1): **to the Inbox** as Aster Data (heisenbug): Aster Data nCluster was a named parallel database, later acquired by Teradata.
+- AsterixDB (×1): **to the Inbox** as AsterixDB (race): Apache AsterixDB is a named big data management system.
+- Astra DB (×1): **to the Inbox** as Astra DB (leak): DataStax Astra DB is a named cloud database built on Apache Cassandra.
+- Atlas (×1): not an answer: Atlas alone is a cloud service name, not a distinct database management system.
+- AtomicDB (×1): not an answer: Unsure of any database by this name.
+- Atoti (×1): **to the Inbox** as Atoti (race): Atoti is a real in-memory analytics database platform from ActiveViam.
+- Atoti [ 37 ] (×1): not an answer: Not a database name; it includes a bracketed suffix.
+- Aurora DSQL (×1): **to the Inbox** as Aurora DSQL (leak): Aurora DSQL is a real serverless distributed SQL database from AWS.
+- AvantGraph (×1): not an answer: No known database by this name.
+- AverageDB (×1): not an answer: No known database by this name; it reads like a joke.
+- AvionDB (×1): not an answer: No known database by this name.
+- AwaDB (×1): **to the Inbox** as AwaDB (heisenbug): AwaDB is an open-source AI-native vector database from Ant Group.
+- Axibase (×1): not an answer: Axibase is a company; its database product is Axibase Time Series Database (ATSD).
+- Axion (×1): **to the Inbox** as Axion (heisenbug): Axion is a real embeddable SQL database written in Java.
+- Azure HorizonDB (×1): **to the Inbox** as Azure HorizonDB (race): Azure HorizonDB is a PostgreSQL-compatible database service announced by Microsoft.
+- BASIS (×1): **to the Inbox** as BASIS (heisenbug): BASIS is a real database management system from BASIS International.
+- BB (×1): not an answer: Not a database name; too generic.
+- BBoxDB (×1): **to the Inbox** as BBoxDB (heisenbug): BBoxDB is a real open-source distributed database.
+- BI (×1): not an answer: Business intelligence is a category, not a database.
+- BR (×1): not an answer: Not a database name.
+- BTDB (×1): **to the Inbox** as BTDB (heisenbug): BTDB is a real embedded key-value database for .NET.
+- BTrDB (×1): **to the Inbox** as BTrDB (heisenbug): BTrDB (Berkeley Tree Database) is a real time-series database.
+- BU (×1): not an answer: Not a database name.
+- BabuDB (×1): **to the Inbox** as BabuDB (heisenbug): BabuDB is a real embedded Java database.
+- Badger (×1): **to the Inbox** as BadgerDB (race): BadgerDB is a real embedded key-value store from Dgraph, usually written as BadgerDB.
+- BadgerDB (×1): already added to the Inbox earlier in this run: BadgerDB is a real embedded key-value store from Dgraph.
+- BagelDB (×1): **to the Inbox** as BagelDB (heisenbug): BagelDB is a real open-source vector database.
+- Bagri (×1): not an answer: No reliable record of a database by this name.
+- BaikalDB (×1): **to the Inbox** as BaikalDB (heisenbug): BaikalDB is a real open-source distributed SQL database from Baidu.
+- BangDB (×1): **to the Inbox** as BangDB (heisenbug): BangDB is a real NoSQL database from Bangalore-based developers.
+- Bangdb (×1): already added to the Inbox earlier in this run: BangDB is a real NoSQL database with its own documentation and releases.
+- BaraDB (×1): not an answer: Unsure whether this is a real named database.
+- Barrel DB (×1): **to the Inbox** as Barrel (race): Barrel is a real Erlang document database (barrel-db).
+- Basic (×1): not an answer: BASIC is a programming language, not a database.
+- BayesDB (×1): **to the Inbox** as BayesDB (race): BayesDB is a real probabilistic database from MIT's probabilistic computing project.
+- Beagle SQL (×1): not an answer: No known database by this name.
+- Bedrock (×1): not an answer: Bedrock names an AWS AI service and other non-database projects; no clearly named database is known.
+- BemiDB (×1): **to the Inbox** as BemiDB (heisenbug): BemiDB is a Postgres-compatible analytics database from Bemi, published on GitHub.
+- BenoDB (×1): not an answer: No known database by this name.
+- BergDB (×1): not an answer: Unsure whether this is a real named database.
+- Beringei (×1): **to the Inbox** as Beringei (race): Beringei is Facebook's open-source in-memory time-series database.
+- BerylDB (×1): **to the Inbox** as BerylDB (heisenbug): BerylDB is a real Go-based key-value and NoSQL database.
+- BigObject (×1): **to the Inbox** as BigObject (race): BigObject is a real commercial time-series and in-memory database.
+- BigchainDB (×1): **to the Inbox** as BigchainDB (leak): BigchainDB is a real blockchain database that combines MongoDB-style storage with blockchain properties.
+- BigchainDB [ 35 ] (×1): the model's name 'BigchainDB' is **in the Inbox only: still rejected in play**: Same database as BigchainDB; the bracketed citation marker is a copy-paste artifact.
+- BinaryRage (×1): not an answer: No known database by this name; it reads like a joke.
+- Bing (×1): not an answer: Bing is Microsoft's search engine, not a database.
+- BitYota (×1): not an answer: Unsure whether this is a real named database.
+- Bitcask (×1): **to the Inbox** as Bitcask (race): Bitcask is a real log-structured key-value store, originally Riak's storage engine.
+- Bitsy (×1): not an answer: Bitsy is a tiny game engine, not a database.
+- BlackRay (×1): not an answer: Unsure whether this is a real named database.
+- Blazegraph (×1): **to the Inbox** as Blazegraph (leak): Blazegraph is a real graph database and the engine behind Wikidata's Query Service.
+- BlazingSQL (×1): **to the Inbox** as BlazingSQL (race): BlazingSQL is a real GPU-accelerated SQL engine, now archived.
+- Bleve (×1): not an answer: Bleve is a Go full-text search and indexing library, not a database management system.
+- BlinkDB (×1): **to the Inbox** as BlinkDB (race): BlinkDB is a real approximate query processing database from UC Berkeley's AMPLab.
+- BlobCity (×1): **to the Inbox** as BlobCity (race): BlobCity is a real time-series and ML database product, though few players would recall it.
+- Blockchain (×1): not an answer: Blockchain is a data structure, not a named database system.
+- Blockchain-based database (×1): not an answer: This is a generic category, not a named database instance.
+- Blueflood (×1): **to the Inbox** as Blueflood (race): Blueflood is Rackspace's open-source time-series database, a real named system.
+- BoJack (×1): not an answer: BoJack refers to the TV character BoJack Horseman, not a database.
+- BoltDB (×1): **to the Inbox** as BoltDB (leak): BoltDB is a real embedded key-value store written in Go (later forked as bbolt).
+- BonsaiDb (×1): **to the Inbox** as BonsaiDb (heisenbug): BonsaiDb is a real Rust document database project from Khonsu Labs.
+- BrightstarDB (×1): **to the Inbox** as BrightstarDB (heisenbug): BrightstarDB is a real .NET RDF/graph database.
+- Britton Lee (×1): not an answer: Britton Lee is a company name (maker of the IDM database machines), not a named database system.
+- BroDB (×1): not an answer: I know of no database by this name.
+- Browse (×1): not an answer: Browse is a generic verb, not a database.
+- Brytlyt (×1): **to the Inbox** as Brytlyt (heisenbug): Brytlyt was a real GPU-accelerated analytics database.
+- Bubba (×1): not an answer: Bubba is not a known database system.
+- Bunny Database (×1): not an answer: I know of no real database by this name; it reads as a joke.
+- BuntDB (×1): **to the Inbox** as BuntDB (heisenbug): BuntDB is a real embedded key-value database written in Go.
+- BusTub (×1): **to the Inbox** as BusTub (race): BusTub is CMU's real educational relational DBMS.
+- Business System 12 (×1): **to the Inbox** as Business System 12 (heisenbug): Business System 12 (BS12) was a real 1980s relational DBMS from ICL.
+- ByConity (×1): **to the Inbox** as ByConity (race): ByConity is a real open-source cloud data warehouse database originating at ByteDance.
+- CA (×1): not an answer: CA alone is an abbreviation, not a named database.
+- CA IDMS (×1): **to the Inbox** as CA IDMS (race): CA IDMS is a real network database management system from Computer Associates.
+- CAP theorem (×1): not an answer: The CAP theorem is a principle, not a database.
+- CD (×1): not an answer: CD is not a database.
+- CH (×1): not an answer: CH is not a named database.
+- CL (×1): not an answer: CL is not a named database.
+- CO (×1): not an answer: CO is not a named database.
+- CQ (×1): not an answer: Not a known named database management system.
+- CRUD (×1): not an answer: An acronym for four data operations, not a database system.
+- Cache (×1): not an answer: A generic computing term, not a specific named database system.
+- Cachegrand (×1): **to the Inbox** as Cachegrand (race): An open-source high-performance key-value store.
+- Cachelot.io (×1): not an answer: Not a recognised named database system; unsure.
+- Caché (×1): **to the Inbox** as Caché (leak): InterSystems Caché, a commercial object-oriented database management system.
+- Calvin (×1): **to the Inbox** as Calvin (heisenbug): A research distributed transactional database system from Yale.
+- CamaDB (×1): not an answer: Not a recognised named database system; unsure.
+- CamusDB (×1): not an answer: Not a recognised named database system; unsure.
+- Candidate key (×1): not an answer: A relational-model concept, not a database system.
+- CapyDB (×1): not an answer: Not a recognised named database system; unsure.
+- CaskDB (×1): **to the Inbox** as CaskDB (heisenbug): A disk-based embedded key-value store project.
+- CastleDB (×1): **to the Inbox** as CastleDB (heisenbug): An open-source JSON-based flat-file database format and editor by Nicolas Cannasse.
+- Category (×1): not an answer: A generic concept, not a database system.
+- Category Outline (×1): not an answer: Not a database system.
+- Cayley (×1): **to the Inbox** as Cayley (race): An open-source graph database.
+- Checkpoints (×1): not an answer: A general concept, not a database system.
+- Chroma (×1): **to the Inbox** as Chroma (leak): An open-source embedding (vector) database.
+- Citus [ 19 ] (×1): **to the Inbox** as Citus (race): A distributed PostgreSQL extension and database, with a stray citation marker in the guess.
+- Clarion (×1): **to the Inbox** as Clarion (heisenbug): A commercial 4GL development environment with its own database drivers.
+- Cloud (×1): not an answer: A generic term, not a named database system.
+- CloudKit (×1): **to the Inbox** as CloudKit (leak): Apple's cloud database service and framework.
+- Cloudflare Workers KV (×1): **to the Inbox** as Cloudflare Workers KV (race): Cloudflare's named distributed key-value database product.
+- CnosDB (×1): **to the Inbox** as CnosDB (heisenbug): An open-source time-series database.
+- Codd's 12 rules (×1): not an answer: A set of rules for relational databases, not a database system.
+- Coding Agent (×1): not an answer: A generic AI coding tool category, not a database.
+- Column-oriented (×1): not an answer: A storage-layout category, not a named database.
+- Column-oriented list (×1): not an answer: A Wikipedia list article, not a named database.
+- Comparison of database administration tools (×1): not an answer: A comparison article, not a named database.
+- Comparison of object–relational database management systems (×1): not an answer: A comparison article, not a named database.
+- Comparison of relational database management systems (×1): not an answer: A comparison article, not a named database.
+- Compatible With (×1): not an answer: A UI label, not a database.
+- Components (×1): not an answer: A generic word, not a database.
+- Compression (×1): not an answer: A data technique, not a database.
+- Concepts (×1): not an answer: A generic word, not a database.
+- Concurrency Control (×1): not an answer: A database concept, not a named database.
+- Concurrency control (×1): not an answer: A database concept, not a named database.
+- Coordination (×1): not an answer: A generic word, not a database.
+- Cornerstone (×1): not an answer: Known as an HR/learning platform (Cornerstone OnDemand), not a DBMS.
+- CortexDB (×1): not an answer: Unsure whether it is a real named database.
+- Country (×1): not an answer: A generic word, not a database.
+- CovenantSQL (×1): **to the Inbox** as CovenantSQL (heisenbug): A real open-source distributed SQL database written in Go.
+- Coveo (×1): not an answer: A company offering search and AI software, not a DBMS.
+- CubicWeb (×1): not an answer: A Python semantic web framework, not a DBMS.
+- Cursor (×1): not an answer: A database programming construct or an AI code editor, not a DBMS.
+- D3 (×1): not an answer: A JavaScript visualization library, not a database.
+- DA (×1): not an answer: Not a recognised database name.
+- DB (×1): not an answer: A generic abbreviation, not a named database.
+- DB-Engine Ranking list (×1): not an answer: A ranking website, not a database.
+- DBA Stack Exchange (×1): not an answer: A Q&A website, not a database.
+- DBISAM (×1): **to the Inbox** as DBISAM (race): A named embedded database engine from ElevateSoft, known mainly in Delphi circles.
+- DBM (×1): **to the Inbox** as DBM (leak): A named Unix key-value database library family (dbm, ndbm, gdbm).
+- DI (×1): not an answer: Not a named database; it is not a recognisable DBMS name.
+- DQ (×1): not an answer: Not a named database; it is not a recognisable DBMS name.
+- DR (×1): not an answer: Not a named database; it is not a recognisable DBMS name.
+- DaggerDB (×1): not an answer: I cannot confirm it as a real named database, so I am not certain it exists.
+- Data Lake (×1): not an answer: A generic storage architecture concept, not a named database management system.
+- Data Model (×1): not an answer: A design concept, not a named database management system.
+- Data dictionary (×1): not an answer: A metadata concept, not a named database management system.
+- Data orientation (×1): not an answer: A storage-layout concept, not a named database management system.
+- DataFS (×1): not an answer: A Python data-versioning file-system library, not a database management system.
+- DataStax Enterprise (×1): **to the Inbox** as DataStax Enterprise (leak): A commercial distribution of the Apache Cassandra database from DataStax.
+- Database (×1): not an answer: A generic term, not a named database management system.
+- Database management systems (×1): not an answer: A generic category, not a named database.
+- Database models (×1): not an answer: A generic concept, not a named database.
+- Database normalization (×1): not an answer: A design technique, not a named database.
+- Database of Databases (×1): not an answer: A joke or generic phrase, not a named database management system.
+- Database storage (×1): not an answer: A generic concept, not a named database.
+- Databricks (×1): not an answer: Primarily a data analytics platform rather than a named database management system, so I am unsure.
+- Datacom/DB (×1): **to the Inbox** as Datacom/DB (race): A named commercial mainframe relational DBMS from Broadcom (formerly CA Technologies).
+- Datameer (×1): not an answer: A Hadoop analytics and spreadsheet platform, not a database management system.
+- Deep Lake (×1): **to the Inbox** as Deep Lake (race): A named vector database for AI data from Activeloop.
+- Derived From (×1): not an answer: Not a database name; it is a phrase.
+- Developer (×1): not an answer: Not a database name; it is a job role.
+- Dgraph (×1): **to the Inbox** as Dgraph (leak): A named open-source distributed graph database.
+- Diana DB (×1): not an answer: I can't identify a real, named database product by this name.
+- Distributed database (×1): not an answer: This is a generic concept, not a named instance.
+- DolphinDB [ 13 ] (×1): **to the Inbox** as DolphinDB (race): A real time-series and analytics database, though fairly niche outside its user base.
+- Dolt (×1): **to the Inbox** as Dolt (leak): A real Git-style versioned SQL database that some developers know.
+- DragonflyDB [ 36 ] (×1): **to the Inbox** as DragonflyDB (leak): A real Redis-compatible in-memory datastore that developers tend to know.
+- Dydra (×1): **to the Inbox** as Dydra (race): A real RDF graph database, known mainly to semantic-web specialists.
+- EA (×1): not an answer: Not a database; this is not a recognisable named DBMS.
+- EDB Postgres [ 22 ] (×1): **to the Inbox** as EDB Postgres (race): A real commercial distribution of PostgreSQL from EnterpriseDB, rarely the first thought.
+- EJDB (×1): **to the Inbox** as EJDB (race): A real embedded JSON database (Embedded JSON Database), quite obscure.
+- EM (×1): not an answer: Not a named database; just two letters.
+- EN (×1): not an answer: Not a named database; just two letters.
+- EV (×1): not an answer: Not a named database; just two letters.
+- EX (×1): not an answer: Not a named database; just two letters.
+- Easysearch (×1): **to the Inbox** as Easysearch (heisenbug): A real Elasticsearch-compatible distributed search and analytics engine from INFINI Labs.
+- Edge Intelligence (×1): not an answer: A computing concept, not a named database.
+- EdgelessDB (×1): **to the Inbox** as EdgelessDB (heisenbug): A real MySQL-compatible confidential database from Edgeless Systems, very niche.
+- Ehcache (×1): not an answer: A Java caching library rather than a database management system.
+- Elassandra (×1): **to the Inbox** as Elassandra (heisenbug): A real project combining Apache Cassandra with Elasticsearch, very obscure.
+- ElevateDB (×1): **to the Inbox** as ElevateDB (heisenbug): A real embedded database for Delphi developers, very obscure.
+- Eloquera (×1): not an answer: I'm not certain this is a real named database, so I'm not counting it.
+- Embeds / Uses (×1): not an answer: This is a relationship description, not a database name.
+- Empress (×1): **to the Inbox** as Empress (heisenbug): A real embedded relational database from Empress Software, very obscure.
+- End Year (×1): not an answer: Not a database; this is a phrase.
+- EsgynDB (×1): **to the Inbox** as EsgynDB (heisenbug): A real SQL-on-Hadoop database from Esgyn, based on Apache Trafodion, very obscure.
+- Exorbyte (×1): not an answer: I can't confirm this as a named database product, so I'm not counting it.
+- FE (×1): not an answer: Not a database management system.
+- FI (×1): not an answer: Not a database management system.
+- FL (×1): not an answer: Not a database management system.
+- FO (×1): not an answer: Not a database management system.
+- Failed Company (×1): not an answer: Not a database management system.
+- Faircom DB (×1): **to the Inbox** as FairCom DB (race): A real commercial embedded database from FairCom Corporation, known mainly to specialists.
+- Faircom EDGE (×1): **to the Inbox** as FairCom EDGE (race): A real FairCom database product, though obscure outside its niche.
+- FalkorDB [ 38 ] (×1): **to the Inbox** as FalkorDB (race): A real open-source graph database, a fork of RedisGraph.
+- Fault Tolerance (×1): not an answer: A database property or concept, not a named database system.
+- Fauna [ 26 ] (×1): **to the Inbox** as Fauna (race): A real cloud database, formerly FaunaDB.
+- FeatureBase (×1): **to the Inbox** as FeatureBase (race): A real database product, formerly known as Pilosa, used for analytics.
+- Federated database system (×1): not an answer: A generic concept, not a named database system.
+- FileMaker (×1): **to the Inbox** as FileMaker (leak): A real commercial database platform from Claris, once widely used on desktops.
+- Firebase Realtime Database (×1): **to the Inbox** as Firebase Realtime Database (leak): A real cloud NoSQL database product from Google.
+- FlockDB (×1): **to the Inbox** as FlockDB (heisenbug): A real graph database originally built by Twitter, now largely retired.
+- Fluree (×1): **to the Inbox** as Fluree (race): A real graph database with blockchain-style immutability, known mainly in niche circles.
+- Foreign Keys (×1): not an answer: A relational constraint concept, not a database system.
+- Foreign key (×1): not an answer: A relational constraint concept, not a database system.
+- Forge (×1): not an answer: Not a known named database management system.
+- Forked Code (×1): not an answer: Not a database management system.
+- Frequency of searches Google Trends (×1): not an answer: Describes a search-statistics tool, not a database.
+- Fujitsu Enterprise Postgres (×1): **to the Inbox** as Fujitsu Enterprise Postgres (race): A real commercial PostgreSQL-based database product from Fujitsu.
+- Functions (×1): not an answer: A database feature, not a named database system.
+- GA (×1): not an answer: Not a database management system; it is an abbreviation with no database meaning here.
+- GBase (×1): **to the Inbox** as GBase (race): A real commercial database family, such as GBase 8a, from GBase in China.
+- GI (×1): not an answer: Not a named database management system.
+- GN (×1): not an answer: Not a named database management system.
+- GO (×1): not an answer: Not a named database management system.
+- GR (×1): not an answer: Not a named database management system.
+- GT.M (×1): **to the Inbox** as GT.M (heisenbug): Real open-source MUMPS-based database engine, now maintained by YottaDB and FIS, and rarely recalled.
+- Galaxybase (×1): **to the Inbox** as Galaxybase (heisenbug): Real commercial graph database, known mainly in niche graph-database circles.
+- GemFire [ 17 ] (×1): **to the Inbox** as GemFire (race): Real in-memory data grid and database, formerly Pivotal and now VMware Tanzu GemFire.
+- GeoMesa (×1): not an answer: A spatio-temporal indexing toolkit layered on other stores, not a standalone named DBMS.
+- Geode [ 31 ] (×1): **to the Inbox** as Apache Geode (race): Real open-source in-memory data grid and database from the Apache Software Foundation.
+- Geospatial (×1): not an answer: A generic term, not a named database management system.
+- GigaSpaces (×1): **to the Inbox** as GigaSpaces (heisenbug): Real in-memory data grid vendor and product (XAP), though rarely thought of as a database.
+- Giraph (×1): not an answer: Apache Giraph is a graph-processing framework on Hadoop, not a database management system.
+- Google Cloud Bigtable (×1): **to the Inbox** as Google Cloud Bigtable (leak): Real managed wide-column NoSQL database service from Google Cloud.
+- Google Cloud Firestore (×1): **to the Inbox** as Google Cloud Firestore (leak): Real managed document database from Google Cloud.
+- Governing Foundation (×1): not an answer: Not a named database management system.
+- Graph (×1): not an answer: A generic data-structure term, not a named database management system.
+- Graph Engine (×1): **to the Inbox** as Graph Engine (heisenbug): Microsoft Research's Graph Engine (Trinity), a distributed in-memory graph database system.
+- GraphBase (×1): not an answer: Stanford GraphBase is a library of graph datasets and tools, not a database management system.
+- GraphDB (×1): **to the Inbox** as GraphDB (leak): Real RDF graph database product from Ontotext.
+- Graphite (×1): **to the Inbox** as Graphite (leak): Real open-source time-series database used for metrics storage, widely known in monitoring.
+- GreptimeDB (×1): **to the Inbox** as GreptimeDB (heisenbug): Real open-source time-series and observability database.
+- GridDB [ 27 ] (×1): **to the Inbox** as GridDB (heisenbug): Real time-series and NoSQL database from Toshiba.
+- GridGain [ 30 ] (×1): **to the Inbox** as GridGain (race): Real in-memory computing platform and database built on Apache Ignite.
+- H2GIS (×1): **to the Inbox** as H2GIS (heisenbug): Real spatial database extension built on the H2 database engine.
+- HA (×1): not an answer: Not a named database management system; it is an abbreviation for high availability.
+- HE (×1): not an answer: Not a database name; it is a two-letter abbreviation with no referent.
+- HFSQL (×1): **to the Inbox** as HFSQL (race): HFSQL is a real database management system from PC SOFT, also known as HyperFileSQL.
+- HGraphDB (×1): **to the Inbox** as HGraphDB (heisenbug): HGraphDB is a real graph database layer built on HBase.
+- HI (×1): not an answer: Not a database name; it is a two-letter abbreviation with no referent.
+- HO (×1): not an answer: Not a database name; it is a two-letter abbreviation with no referent.
+- HPE Ezmeral Data Fabric (×1): **to the Inbox** as HPE Ezmeral Data Fabric (heisenbug): A real HPE data platform, formerly MapR, that includes the MapR-DB database engine.
+- HY (×1): not an answer: Not a database name; it is a two-letter abbreviation with no referent.
+- Hardware Acceleration (×1): not an answer: A computing technique, not a database.
+- Harper (×1): **to the Inbox** as Harper (race): Harper is a real database and application platform, formerly named HarperDB.
+- Hawkular Metrics (×1): **to the Inbox** as Hawkular Metrics (heisenbug): Hawkular Metrics is a real time-series metrics storage engine from the Hawkular project.
+- Hazelcast (×1): **to the Inbox** as Hazelcast (leak): Hazelcast is a real in-memory data grid and database platform, listed among in-memory databases.
+- Helium (×1): not an answer: Unsure of any well-known database named Helium; Helium is better known as a Haskell compiler.
+- Helix (×1): not an answer: Unsure of a database named Helix; Apache Helix is a cluster management framework, not a database.
+- Heroic (×1): **to the Inbox** as Heroic (heisenbug): Heroic is Spotify's open-source time series database front end backed by Cassandra or Elasticsearch.
+- Hibari (×1): **to the Inbox** as Hibari (heisenbug): Hibari is a real open-source distributed key-value store written in Erlang.
+- Hosted By (×1): not an answer: A phrase about hosting, not a database name.
+- Hosting Service (×1): not an answer: A generic category of service, not a named database.
+- HyperGraphDB (×1): **to the Inbox** as HyperGraphDB (race): HyperGraphDB is a real open-source graph database written in Java.
+- HyperLevelDB (×1): **to the Inbox** as HyperLevelDB (heisenbug): HyperLevelDB is a real high-performance fork of Google's LevelDB key-value store.
+- HyperSQL (×1): **to the Inbox** as HyperSQL (race): HyperSQL is the name of the real Java relational database engine also known as HSQLDB.
+- IBM (×1): not an answer: IBM is a company, not a named database management system.
+- IBM Cloudant (×1): **to the Inbox** as IBM Cloudant (leak): IBM Cloudant is a real managed NoSQL database service based on CouchDB.
+- IBM Db2 Event Store (×1): **to the Inbox** as IBM Db2 Event Store (heisenbug): IBM Db2 Event Store is a real IBM database product for high-volume event data.
+- IBM Db2 Warehouse (×1): **to the Inbox** as IBM Db2 Warehouse (race): IBM Db2 Warehouse is a real IBM data warehouse database product.
+- IN (×1): not an answer: Not a database name; it is a two-letter word or abbreviation with no referent.
+- IR (×1): not an answer: Not a database management system.
+- ITTIA (×1): **to the Inbox** as ITTIA DB (race): ITTIA DB is a real embedded database product from ITTIA.
+- Immudb (×1): **to the Inbox** as immudb (race): immudb is a real immutable, tamper-evident database by Codenotary.
+- In-memory (×1): not an answer: A category of database, not a named instance.
+- In-memory list (×1): not an answer: Not a named database.
+- Indexes (×1): not an answer: A database feature, not a named database.
+- Indica (×1): not an answer: Not a known database.
+- Infinispan (×1): **to the Inbox** as Infinispan (leak): Infinispan is a real open-source in-memory data grid and key-value store from Red Hat.
+- Inspired By (×1): not an answer: Not a database name.
+- InterSystems (×1): not an answer: A company name, not a specific database.
+- InterSystems IRIS (×1): **to the Inbox** as InterSystems IRIS (leak): InterSystems IRIS is a real commercial multi-model database platform.
+- InterSystems IRIS Data Platform (×1): the model's name 'InterSystems IRIS' is **in the Inbox only: still rejected in play**: This is the full product name of InterSystems IRIS, a real commercial database platform.
+- Isolation Levels (×1): not an answer: A database concept, not a named database.
+- JA (×1): not an answer: Not a database.
+- JDBC (×1): not an answer: Java Database Connectivity is an API, not a database management system.
+- JS (×1): not an answer: Not a database.
+- JU (×1): not an answer: Not a database.
+- Jade (×1): not an answer: Not a database I can confirm.
+- JaguarDB (×1): **to the Inbox** as JaguarDB (heisenbug): JaguarDB is a real distributed database, though very obscure.
+- JanusGraph (×1): **to the Inbox** as JanusGraph (race): JanusGraph is a real open-source distributed graph database.
+- JasDB (×1): not an answer: Unsure whether this is a real database.
+- JethroData (×1): **to the Inbox** as JethroData (heisenbug): Jethro Data was a real database and indexing engine product, very obscure.
+- Joins (×1): not an answer: A query operation, not a named database.
+- K-DB (×1): not an answer: Not a recognised named database; kdb+ is a different name.
+- KA (×1): not an answer: Not a database.
+- KE (×1): not an answer: Two-letter string that names no database.
+- KI (×1): not an answer: Two-letter string that names no database.
+- KR (×1): not an answer: Two-letter string that names no database.
+- KV (×1): not an answer: Two-letter string; the database is Kvrocks, not KV.
+- KY (×1): not an answer: Two-letter string that names no database.
+- KairosDB (×1): **to the Inbox** as KairosDB (leak): Open-source time-series database built on Cassandra and H2.
+- Kdb+ (×1): **to the Inbox** as kdb+ (race): Commercial column-oriented database from KX Systems, used in finance.
+- KeyDB [ 34 ] (×1): **to the Inbox** as KeyDB (leak): Multithreaded, Redis-compatible fork of Redis.
+- Key–value (×1): not an answer: A database model category, not a named database.
+- Kinetica (×1): **to the Inbox** as Kinetica (race): GPU-accelerated analytics database from Kinetica DB Inc.
+- Kingbase (×1): **to the Inbox** as Kingbase (race): Commercial relational DBMS (KingbaseES) from Beijing Kingbase.
+- KurrentDB (×1): **to the Inbox** as KurrentDB (heisenbug): Event-store database, renamed from EventStoreDB in 2025.
+- Kuzu [ 43 ] (×1): **to the Inbox** as Kuzu (heisenbug): Embeddable open-source graph database.
+- Kyligence Enterprise (×1): **to the Inbox** as Kyligence (heisenbug): Commercial OLAP engine built on Apache Kylin.
+- Kyoto Tycoon (×1): **to the Inbox** as Kyoto Tycoon (heisenbug): Network database server from the Kyoto Cabinet family.
+- LA (×1): not an answer: Two-letter string that names no database.
+- LI (×1): not an answer: Two-letter string that names no database.
+- LL (×1): not an answer: Two-letter string that names no database.
+- LO (×1): not an answer: Two-letter string that names no database.
+- Leaderboards (×1): not an answer: A game feature or data pattern, not a named database.
+- LeanXcale (×1): **to the Inbox** as LeanXcale (heisenbug): Distributed transactional SQL database.
+- LedisDB (×1): **to the Inbox** as LedisDB (heisenbug): Redis-compatible key-value store written in Go.
+- LibreOffice Base Firebird (×1): not an answer: A desktop office front end paired with the Firebird DBMS, not a single named database.
+- License (×1): not an answer: A legal term, not a database.
+- Linter (×1): not an answer: A code-checking tool, not a database.
+- List of SQL software and tools (×1): not an answer: A category page title, not a named database system.
+- List of column-oriented DBMSes (×1): not an answer: A category page title, not a named database system.
+- List of data science software (×1): not an answer: A category page title, not a named database system.
+- LiteDB [ 33 ] (×1): **to the Inbox** as LiteDB (race): A real embedded .NET NoSQL database, but niche compared with SQLite.
+- Logging (×1): not an answer: A process, not a database system.
+- Login (×1): not an answer: An authentication action, not a database system.
+- LokiJS (×1): **to the Inbox** as LokiJS (heisenbug): A real in-memory JavaScript document database, rarely named by players.
+- Lovefield (×1): **to the Inbox** as Lovefield (heisenbug): A real Google JavaScript relational database library, now deprecated and very obscure.
+- M3DB (×1): **to the Inbox** as M3DB (heisenbug): A real distributed time-series database from Uber, part of the M3 project.
+- MA (×1): not an answer: Not a recognisable database name.
+- MC (×1): not an answer: Not a recognisable database name.
+- MD (×1): not an answer: Not a recognisable database name.
+- MK (×1): not an answer: Not a recognisable database name.
+- MO (×1): not an answer: Not a recognisable database name.
+- MU (×1): not an answer: Not a recognisable database name.
+- Machbase Neo (×1): **to the Inbox** as Machbase Neo (heisenbug): A real edition of the Machbase time-series DBMS, very obscure.
+- Manticore Search (×1): **to the Inbox** as Manticore Search (race): A real open-source database and full-text search engine forked from Sphinx.
+- MapDB (×1): **to the Inbox** as MapDB (heisenbug): A real embedded Java database engine, rarely known outside Java circles.
+- Marqo (×1): **to the Inbox** as Marqo (heisenbug): A real vector search engine that stores and indexes data, very niche.
+- MatrixOne (×1): **to the Inbox** as MatrixOne (heisenbug): A real hyperconverged cloud-native DBMS from MatrixOrigin, very obscure.
+- Meilisearch [ 28 ] (×1): **to the Inbox** as Meilisearch (race): A real open-source search engine with its own storage, rare as a database answer.
+- Memcached (×1): **to the Inbox** as Memcached (leak): A real in-memory key-value store that many developers know, though usually as a cache.
+- Memgraph [ 21 ] (×1): **to the Inbox** as Memgraph (race): A real in-memory graph database, known mainly to specialists.
+- Microsoft Access Access Database Engine (×1): the model's name 'Microsoft Access' is already in the bank: A real Microsoft DBMS whose Access Database Engine is fairly well known.
+- Microsoft Azure AI Search (×1): not an answer: A hosted search service rather than a standalone database system, so I am unsure.
+- Microsoft Azure Cosmos DB (×1): the model's name 'Azure Cosmos DB' is already in the bank: Microsoft's globally distributed multi-model cloud database service.
+- Microsoft Azure SQL Database (×1): the model's name 'Azure SQL Database' is already in the bank: Microsoft's managed cloud relational database service built on SQL Server.
+- Microsoft Azure Synapse Analytics (×1): **to the Inbox** as Azure Synapse Analytics (leak): Microsoft's cloud analytics service with a SQL-based data warehouse engine.
+- Microsoft Azure Table Storage (×1): **to the Inbox** as Azure Table Storage (leak): Microsoft's key-value NoSQL storage service within Azure Storage.
+- Microsoft Fabric (×1): not an answer: Fabric is an analytics platform suite rather than a named database management system.
+- Middleware (×1): not an answer: A generic category of software, not a named database.
+- Mnesia (×1): **to the Inbox** as Mnesia (leak): Erlang/OTP's built-in distributed database management system.
+- ModeShape (×1): **to the Inbox** as ModeShape (race): An open-source JCR-compliant hierarchical content repository and database.
+- Model 204 (×1): **to the Inbox** as Model 204 (heisenbug): A long-standing commercial database management system from Computer Corporation of America.
+- Mulgara (×1): **to the Inbox** as Mulgara (heisenbug): An open-source RDF triplestore database written in Java.
+- Multi-Model (×1): not an answer: A generic description of a database type, not a named instance.
+- Multi-model (×1): not an answer: A generic description of a database type, not a named instance.
+- Multi-model comparison (×1): not an answer: Not a named database; it describes a comparison activity.
+- MyScale (×1): **to the Inbox** as MyScale (race): A vector database built on ClickHouse for AI similarity search.
+- NA (×1): not an answer: Not a recognised database name.
+- NCache (×1): not an answer: Primarily a distributed in-memory cache product, not clearly a database management system.
+- ND (×1): not an answer: Not a recognised database name.
+- NE (×1): not an answer: Not a recognised database name.
+- NEventStore (×1): not an answer: A .NET event-sourcing persistence library rather than a standalone database management system.
+- NSDb (×1): **to the Inbox** as NSDb (heisenbug): An open-source distributed time-series database from Radicalbit.
+- Name (×1): not an answer: A generic word, not a named database.
+- Nearest Neighbor (×1): not an answer: An algorithm family, not a named database.
+- NebulaGraph (×1): **to the Inbox** as NebulaGraph (race): An open-source distributed graph database.
+- NewSQL (×1): not an answer: A category of database systems, not a named instance.
+- Newts [ 44 ] (×1): not an answer: Not a recognisable database name; appears to be stray text.
+- NoSQL (×1): not an answer: A category of database designs, not a named database system.
+- Northgate Reality (×1): **to the Inbox** as Northgate Reality (race): A real Pick-based database management system from Northgate Information Solutions.
+- NosDB (×1): **to the Inbox** as NosDB (heisenbug): A real small open-source NoSQL document database for .NET.
+- Null (×1): not an answer: Not a database system; it is a null value or a placeholder.
+- Number of job postings Indeed (×1): not an answer: A count from a job-search website, not a database system.
+- Number of mentions in search engines queries Google (×1): not an answer: A count of search queries, not a database system.
+- Number of mentions in social networks Twitter (×1): not an answer: A count of social-network mentions, not a database system.
+- Number of profiles in professional networks LinkedIn (×1): not an answer: A count of profiles on a professional network, not a database system.
+- ODBC (×1): not an answer: Open Database Connectivity is an API standard for accessing databases, not a database.
+- OLAP (×1): not an answer: A category of data-processing workload, not a named database system.
+- OLTP (×1): not an answer: A category of transaction-processing workload, not a named database system.
+- OP (×1): not an answer: Not a recognisable named database system.
+- Object-oriented (×1): not an answer: A programming paradigm or database category, not a named database system.
+- Object-oriented comparison (×1): not an answer: A comparison topic, not a named database system.
+- ObjectBox (×1): **to the Inbox** as ObjectBox (heisenbug): A real embedded object database for mobile and embedded devices.
+- Objects (×1): not an answer: A generic term, not a named database system.
+- Object–relational database (×1): not an answer: A category of database, not a named database system.
+- OceanBase [ 18 ] (×1): the model's name 'OceanBase' is already in the bank: A real distributed relational database from Alibaba; the bracketed reference is a citation artifact.
+- Omnis Studio (×1): not an answer: Primarily a rapid application development platform, not a named database management system.
+- Open source (×1): not an answer: A licensing or development model, not a named database system.
+- OpenEdge (×1): **to the Inbox** as OpenEdge (race): A real Progress database management system, sold as Progress OpenEdge.
+- OpenInsight (×1): not an answer: Primarily a development platform; I am unsure it counts as a named database management system.
+- OpenLink Virtuoso Universal Server (×1): the model's name 'OpenLink Virtuoso' is already in the bank: A real hybrid relational, graph and RDF database server from OpenLink Software.
+- OpenMLDB (×1): **to the Inbox** as OpenMLDB (heisenbug): A real open-source database for machine-learning features, from 4Paradigm.
+- OpenOffice.org Base HSQLDB (×1): the model's name 'HSQLDB' is already in the bank: HSQLDB is a real Java database engine that OpenOffice Base uses; the guess combines the app and the engine.
+- OpenQM (×1): **to the Inbox** as OpenQM (race): Open-source multivalue database descended from the QM system, known mainly to niche or legacy users.
+- OpenTSDB [ 29 ] (×1): **to the Inbox** as OpenTSDB (leak): Open-source time-series database built on HBase; the bracketed citation marker is not part of the name.
+- OpenTenBase (×1): **to the Inbox** as OpenTenBase (heisenbug): Open-source distributed PostgreSQL-compatible database from Tencent, rarely recalled by general players.
+- OpenVMS (×1): not an answer: An operating system, not a database management system.
+- Operating System (×1): not an answer: A generic category of software, not a named database.
+- Oracle Berkeley DB (×1): **to the Inbox** as Oracle Berkeley DB (leak): Embeddable key-value database library, originally from Sleepycat and now owned by Oracle.
+- Oracle Coherence (×1): not an answer: Primarily an in-memory data grid and caching product, not generally classed as a database management system.
+- Oracle Essbase (×1): **to the Inbox** as Oracle Essbase (race): Oracle's multidimensional OLAP database server for analytics.
+- OrigoDB (×1): **to the Inbox** as OrigoDB (heisenbug): Open-source .NET object database that stores domain models in memory with a journal.
+- OushuDB (×1): **to the Inbox** as OushuDB (heisenbug): Chinese analytical database derived from Greenplum and HAWQ lineage.
+- Outline (×1): not an answer: A wiki and knowledge-base application, not a database management system.
+- PA (×1): not an answer: Not a recognized database name.
+- PACELC design principle (×1): not an answer: A theoretical principle about distributed systems, not a database.
+- PE (×1): not an answer: Not a recognized database name.
+- PI (×1): not an answer: Ambiguous abbreviation; not reliably a named database.
+- PN (×1): not an answer: Not a recognized database name.
+- PR (×1): not an answer: Not a recognized database name.
+- Parallel Execution (×1): not an answer: A general technique or feature, not a named database.
+- Parody / Joke (×1): not an answer: A joke answer, not a database.
+- Partition (×1): not an answer: A data-distribution concept, not a named database.
+- Peer-to-Peer (×1): not an answer: A network architecture, not a database.
+- Percona Server for MongoDB (×1): **to the Inbox** as Percona Server for MongoDB (leak): Open-source, MongoDB-compatible database server distributed by Percona.
+- Pick (×1): **to the Inbox** as Pick (race): Pick is a multivalue database system and family of products such as D3 and Universe.
+- PieCloudDB (×1): **to the Inbox** as PieCloudDB (heisenbug): Chinese cloud-native analytical database derived from Greenplum and PostgreSQL.
+- Pinecone (×1): **to the Inbox** as Pinecone (leak): Commercial managed vector database used for similarity search and AI applications.
+- PipelineDB (×1): **to the Inbox** as PipelineDB (race): A streaming SQL database built as a PostgreSQL extension, but few players would recall it.
+- PlanetScale [ 24 ] (×1): **to the Inbox** as PlanetScale (npe): A MySQL-compatible hosted database service built on Vitess, moderately well known.
+- PostGIS (×1): not an answer: A spatial extension to PostgreSQL, not a standalone database management system.
+- PouchDB [ 20 ] (×1): **to the Inbox** as PouchDB (race): An embedded JavaScript database that syncs with CouchDB, known mainly to web developers.
+- Presto (×1): **to the Inbox** as Presto (leak): A distributed SQL query engine often listed among database systems.
+- Programming Language (×1): not an answer: A category of software, not a database.
+- Project Type (×1): not an answer: Not a database name.
+- Project Voldemort (×1): **to the Inbox** as Project Voldemort (heisenbug): LinkedIn's distributed key-value store, rarely recalled by players.
+- Proprietary (×1): not an answer: A licensing category, not a database.
+- QBE (×1): not an answer: Query By Example is a query language, not a database system.
+- QU (×1): not an answer: Not a recognizable database name.
+- Qdrant (×1): **to the Inbox** as Qdrant (leak): An open-source vector database, fairly common in recent AI tooling discussions.
+- Quasardb (×1): **to the Inbox** as QuasarDB (race): A time-series and high-performance database, rarely recalled.
+- Query Compilation (×1): not an answer: A database technique, not a named database.
+- Query Engine (×1): not an answer: A generic component type, not a named database.
+- Query Execution (×1): not an answer: A process step, not a named database.
+- Query Interface (×1): not an answer: A generic concept, not a named database.
+- Query language (×1): not an answer: A category of language, not a named database.
+- Query optimization (×1): not an answer: A technique, not a named database.
+- Query optimizer (×1): not an answer: A component, not a named database.
+- Query plan (×1): not an answer: A concept, not a named database.
+- Query rewriting system (×1): not an answer: A generic component, not a named database.
+- QuestDB [ 15 ] (×1): **to the Inbox** as QuestDB (race): An open-source time-series database, rarely recalled by players.
+- RD (×1): not an answer: Not a recognizable database name.
+- RDF4J (×1): not an answer: A Java framework for RDF, better described as an API than a database management system.
+- RDFox (×1): **to the Inbox** as RDFox (race): RDFox is a real in-memory RDF database and reasoner from Oxford Semantic Technologies.
+- RE (×1): not an answer: RE is not a named database system.
+- RI (×1): not an answer: RI is not a named database system.
+- RRDtool (×1): **to the Inbox** as RRDtool (leak): RRDtool is a real round-robin database tool for time-series data, widely used in system monitoring.
+- Raima Database Manager (×1): **to the Inbox** as Raima Database Manager (heisenbug): Raima Database Manager is a real embedded DBMS from Raima (now Birdstep).
+- RaptorDB (×1): **to the Inbox** as RaptorDB (heisenbug): RaptorDB is a real open-source embedded document database for .NET.
+- RayforceDB (×1): not an answer: I am not confident RayforceDB is a real named database system.
+- Recent (×1): not an answer: Recent is not a database system.
+- RedStore (×1): not an answer: I am not confident RedStore is a real named database system.
+- Redland (×1): not an answer: Redland is an RDF library suite, not a database management system.
+- ReductStore (×1): **to the Inbox** as ReductStore (heisenbug): ReductStore is a real open-source time-series blob storage database written in Rust.
+- Referential integrity (×1): not an answer: Referential integrity is a concept, not a named database system.
+- Related topics (×1): not an answer: Related topics is not a database system.
+- Relation (×1): not an answer: Relation is a concept, not a named database system.
+- Relation table (×1): not an answer: Relation table is a generic concept, not a named database system.
+- Relational (×1): not an answer: Relational is an adjective describing a model, not a named database system.
+- Relational algebra (×1): not an answer: Relational algebra is a formal query theory, not a database system.
+- Relational calculus (×1): not an answer: Relational calculus is a formal query theory, not a database system.
+- Relational list (×1): not an answer: Relational list is not a named database system.
+- Relational model (×1): not an answer: The relational model is a concept, not a named database system.
+- Remove (×1): not an answer: Remove is an operation, not a database system.
+- Replication (×1): not an answer: Replication is a technique, not a named database system.
+- Resin Cache (×1): not an answer: Resin is a Java application server, and Resin Cache is not a named database system.
+- Revival Project (×1): not an answer: Revival Project is not a known database system.
+- Riak KV (×1): **to the Inbox** as Riak KV (leak): Riak KV is a real distributed NoSQL key-value database originally from Basho.
+- Riak TS (×1): **to the Inbox** as Riak TS (race): Basho's time-series database built on the Riak KV distributed store.
+- Rizhiyi (×1): not an answer: A machine-data analytics and log platform, not clearly a database management system.
+- Rockset (×1): **to the Inbox** as Rockset (leak): Cloud-native search and analytics database, later acquired by OpenAI.
+- SA (×1): not an answer: Not a database name.
+- SAP Adaptive Server (×1): the model's name 'SAP ASE' is already in the bank: Older product name for SAP ASE, formerly Sybase Adaptive Server Enterprise.
+- SAP Adaptive Server Enterprise (×1): the model's name 'SAP ASE' is already in the bank: SAP's relational database, formerly Sybase Adaptive Server Enterprise.
+- SAP Advantage Database Server (×1): **to the Inbox** as SAP Advantage Database Server (heisenbug): Embedded and client-server database formerly sold by Extended Systems and then SAP.
+- SAP SQL Anywhere (×1): **to the Inbox** as SAP SQL Anywhere (leak): Embedded relational database descended from Watcom SQL, sold by SAP.
+- SB (×1): not an answer: Not a database name.
+- SD (×1): not an answer: Not a database name.
+- SH (×1): not an answer: Not a database name.
+- SI (×1): not an answer: Not a database name.
+- SK (×1): not an answer: Not a database name.
+- SL (×1): not an answer: Not a database name.
+- SM (×1): not an answer: Not a database name.
+- SO (×1): not an answer: Not a database name.
+- SP (×1): not an answer: Not a database name.
+- SQ (×1): not an answer: Not a database name.
+- SQL.js (×1): **to the Inbox** as sql.js (heisenbug): A JavaScript/WebAssembly build of the SQLite database engine.
+- ST (×1): not an answer: Not a database name.
+- STSdb (×1): **to the Inbox** as STSdb (heisenbug): Open-source embedded .NET NoSQL database.
+- SWC-DB (×1): **to the Inbox** as SWC-DB (heisenbug): Open-source distributed column-store database.
+- SY (×1): not an answer: Not a database name.
+- Sadas Engine (×1): **to the Inbox** as SADAS Engine (heisenbug): Database management system from the Italian company SADAS.
+- Save Search (×1): not an answer: A search-saving UI feature, not a database.
+- Scalaris (×1): **to the Inbox** as Scalaris (race): Scalaris is a real open-source distributed key-value store from Zuse Institute Berlin.
+- ScaleArc (×1): not an answer: ScaleArc is a database traffic manager and load balancer, not a database management system.
+- ScaleOut StateServer (×1): not an answer: It is marketed as an in-memory data grid rather than a clearly named database management system, so membership is uncertain.
+- Search Engine (×1): not an answer: This is a generic category, not a named database.
+- SearchBlox (×1): not an answer: SearchBlox is an enterprise search platform, not a database management system.
+- SenseiDB (×1): **to the Inbox** as SenseiDB (race): SenseiDB is a real open-source distributed database originally developed at LinkedIn.
+- Serverless (×1): not an answer: This is a computing model, not a named database.
+- Sharding (×1): not an answer: This is a partitioning technique, not a named database.
+- Siaqodb (×1): **to the Inbox** as Siaqodb (heisenbug): Siaqodb is a real object database for .NET.
+- Simply Hired (×1): not an answer: Simply Hired is a job search website, not a database.
+- SiriDB (×1): **to the Inbox** as SiriDB (race): SiriDB is a real open-source time series database.
+- SiteWhere (×1): not an answer: SiteWhere is an IoT application platform, not a database management system.
+- Skytable (×1): **to the Inbox** as Skytable (heisenbug): Skytable is a real open-source NoSQL database.
+- SmallSQL (×1): **to the Inbox** as SmallSQL (race): SmallSQL is a real embedded SQL database engine for .NET.
+- Snowflake Cloud Data Warehouse (×1): the model's name 'Snowflake' is already in the bank: Snowflake is a real commercial cloud data warehouse and database platform.
+- SpaceTime (×1): not an answer: No database is known by this exact name; it likely refers to SpacetimeDB, which is not an exact match.
+- SpacetimeDB (×1): **to the Inbox** as SpacetimeDB (race): SpacetimeDB is a real open-source database that combines storage and application logic.
+- SparkleDB (×1): not an answer: No known database uses this name.
+- Sparksee (×1): **to the Inbox** as Sparksee (heisenbug): Sparksee is a real graph database, formerly from Sparsity Technologies.
+- SpatiaLite (×1): **to the Inbox** as SpatiaLite (race): SpatiaLite is a real spatial database engine extension for SQLite.
+- Speedb (×1): not an answer: Speedb is primarily a storage engine rather than a named database management system.
+- Sphinx (×1): not an answer: Sphinx is primarily a full-text search engine, so membership as a database management system is uncertain.
+- Splice Machine (×1): **to the Inbox** as Splice Machine (race): Splice Machine is a real distributed SQL relational database.
+- Splunk (×1): not an answer: Splunk is a log analytics and search platform, not primarily a database management system.
+- StarBase Adabas D (×1): the model's name 'Adabas D' is already in the bank: Adabas D is a real database management system from Software AG, distributed under the Starbase name.
+- StarRocks [ 25 ] (×1): the model's name 'StarRocks' is already in the bank: An open-source MPP analytical database, known mainly to data engineers.
+- Stardog (×1): **to the Inbox** as Stardog (race): A commercial enterprise knowledge graph and RDF database, rarely named outside semantic-web circles.
+- Start Year (×1): not an answer: Not a database; it is not a named system.
+- Storage Architecture (×1): not an answer: A generic design concept, not a named database.
+- Storage Format (×1): not an answer: A file or data layout concept, not a named database.
+- Storage Model (×1): not an answer: A generic concept, not a named database.
+- Storage Organization (×1): not an answer: A generic concept, not a named database.
+- Stored Procedures (×1): not an answer: A database feature, not a named database.
+- Stored procedure (×1): not an answer: A database feature, not a named database.
+- Strabon [ 39 ] (×1): **to the Inbox** as Strabon (heisenbug): A research spatiotemporal RDF store cited in academic papers, very rarely recalled by players.
+- Streaming (×1): not an answer: A processing paradigm, not a named database.
+- Superkey (×1): not an answer: A relational-theory concept, not a named database.
+- Supported Language (×1): not an answer: Not a database; it is not a named system.
+- SurrealDB (×1): **to the Inbox** as SurrealDB (leak): A multi-model database that is known among developers but not widely.
+- Surrogate key (×1): not an answer: A relational-design concept, not a named database.
+- SvectorDB (×1): not an answer: I cannot confirm a real database by this name, so I am not sure it exists.
+- SwayDB (×1): **to the Inbox** as SwayDB (heisenbug): An embedded key-value store library for Scala and Java, very obscure.
+- System Architecture (×1): not an answer: A generic concept, not a named database.
+- TDSQL for MySQL (×1): **to the Inbox** as TDSQL for MySQL (heisenbug): Tencent Cloud's MySQL-compatible distributed database product, rarely known outside China.
+- TDengine [ 16 ] (×1): the model's name 'TDengine' is already in the bank: A well-known open-source time-series database, though less familiar than the major systems.
+- TE (×1): not an answer: Not a recognised database name.
+- TI (×1): not an answer: Not a recognised database name.
+- TO (×1): not an answer: Not a recognised database name.
+- TR (×1): not an answer: Not a recognised database name.
+- TU (×1): not an answer: Not a recognised database name.
+- TY (×1): not an answer: Not a database management system.
+- Tag (×1): not an answer: Not a database management system.
+- Tajo [ 42 ] (×1): **to the Inbox** as Apache Tajo (race): Apache Tajo is a real distributed SQL data warehouse system; the bracketed number is not part of the name.
+- TerarkDB (×1): **to the Inbox** as TerarkDB (heisenbug): TerarkDB is a real database storage engine from Terark.
+- Tibco ComputeDB (×1): **to the Inbox** as TIBCO ComputeDB (heisenbug): TIBCO ComputeDB is a real commercial in-memory data platform built on Apache Spark.
+- Tibero (×1): **to the Inbox** as Tibero (race): Tibero is a real commercial relational DBMS from TmaxSoft.
+- TigerGraph (×1): **to the Inbox** as TigerGraph (leak): TigerGraph is a real commercial graph database.
+- Time-Series (×1): not an answer: A category of data, not a named database management system.
+- TinkerGraph (×1): **to the Inbox** as TinkerGraph (race): TinkerGraph is a real in-memory graph database in Apache TinkerPop.
+- Tokyo Tyrant (×1): **to the Inbox** as Tokyo Tyrant (heisenbug): Tokyo Tyrant is a real network server for the Tokyo Cabinet database.
+- TransLattice (×1): not an answer: Unsure whether this is a named database management system.
+- Transaction (×1): not an answer: A database concept, not a named database management system.
+- Transaction log (×1): not an answer: A database concept, not a named database management system.
+- Transaction processing (×1): not an answer: A database concept, not a named database management system.
+- Trigger (×1): not an answer: A database object, not a named database management system.
+- Trino (×1): not an answer: Trino is a distributed SQL query engine without its own storage, not a database management system.
+- TypeDB (×1): **to the Inbox** as TypeDB (race): TypeDB is a real database, formerly known as Grakn.
+- Types (×1): not an answer: Not a database management system.
+- Typesense (×1): **to the Inbox** as Typesense (race): Typesense is a real open-source search engine and database.
+- UN (×1): not an answer: Not a database management system.
+- Ultipa (×1): **to the Inbox** as Ultipa (heisenbug): Ultipa is a real graph database.
+- UniData / UniVerse (×1): **to the Inbox** as UniData / UniVerse (race): UniData and UniVerse are real multivalue database management systems from Rocket Software.
+- Unique key (×1): not an answer: A database concept, not a named database management system.
+- User-Defined Functions (×1): not an answer: A database feature, not a named database management system.
+- VA (×1): not an answer: Not a database management system.
+- VE (×1): not an answer: Not a database management system.
+- VS (×1): not an answer: Not a database management system; it is an abbreviation for Visual Studio or versus.
+- VU (×1): not an answer: Not a database management system.
+- Vald [ 40 ] (×1): **to the Inbox** as Vald (race): Vald is a real open-source distributed vector search database.
+- Valentina Server (×1): **to the Inbox** as Valentina Server (race): Valentina Server is a real commercial relational DBMS from Paradigma Software.
+- Vespa (×1): **to the Inbox** as Vespa (leak): Vespa is a real open-source search and vector database engine from Yahoo, now Vespa.ai.
+- VictoriaLogs (×1): **to the Inbox** as VictoriaLogs (race): VictoriaLogs is a real log database from the VictoriaMetrics project.
+- VictoriaMetrics [ 23 ] (×1): **to the Inbox** as VictoriaMetrics (leak): VictoriaMetrics is a real open-source time series database.
+- View (×1): not an answer: A database view is a concept, not a named database management system.
+- Views (×1): not an answer: A database view is a concept, not a named database management system.
+- Virtuoso (×1): **to the Inbox** as Virtuoso (leak): OpenLink Virtuoso is a real multi-model database server.
+- VistaDB (×1): **to the Inbox** as VistaDB (race): VistaDB is a real embedded database engine for .NET.
+- Vitess (×1): **to the Inbox** as Vitess (leak): Vitess is a real open-source database clustering system for scaling MySQL.
+- WE (×1): not an answer: Not a database management system.
+- WakandaDB (×1): **to the Inbox** as WakandaDB (race): WakandaDB is a real JSON-based database that is part of the Wakanda platform.
+- Warp 10 [ 41 ] (×1): **to the Inbox** as Warp 10 (race): Warp 10 is a real open-source time series database from SenX.
+- Weaviate [ 14 ] (×1): **to the Inbox** as Weaviate (leak): Weaviate is a real open-source vector database.
+- Web Browser (×1): not an answer: A web browser is not a database management system.
+- WebSphere eXtreme Scale (×1): not an answer: It is an IBM in-memory data grid and cache rather than a database management system.
+- Wide-column store (×1): not an answer: This is a category of database, not a named instance.
+- XD (×1): not an answer: Not a database management system.
+- XP (×1): not an answer: Not a database management system; it is an operating system or an abbreviation.
+- XQJ (×1): not an answer: XQJ is a Java API for XQuery, not a database management system.
+- XTDB (×1): **to the Inbox** as XTDB (race): XTDB is a real open-source bitemporal database, formerly named Crux.
+- Xapian (×1): not an answer: Xapian is a search engine library rather than a database management system.
+- XtremeData (×1): **to the Inbox** as XtremeData (race): Commercial columnar analytics database (dbX) that is PostgreSQL-compatible.
+- YTsaurus (×1): not an answer: Distributed big-data storage and compute platform, not primarily a database management system.
+- Yellowbrick (×1): **to the Inbox** as Yellowbrick (race): Commercial PostgreSQL-based data warehouse database.
+- YottaDB (×1): **to the Inbox** as YottaDB (heisenbug): Open-source hierarchical key-value database, a successor to GT.M.
+- abhot (×1): not an answer: Not a known database; likely a misspelling of nothing.
+- bbolt (×1): **to the Inbox** as bbolt (race): Embedded Go key-value store, the etcd-maintained fork of BoltDB.
+- chDB (×1): **to the Inbox** as chDB (race): Embedded, in-process version of the ClickHouse analytical database.
+- eXist-db (×1): **to the Inbox** as eXist-db (leak): Open-source native XML database.
+- gStore (×1): **to the Inbox** as gStore (heisenbug): Open-source RDF graph database from Peking University.
+- iBoxDB (×1): **to the Inbox** as iBoxDB (heisenbug): Embedded in-process database for .NET and Java.
+- jBASE (×1): **to the Inbox** as jBASE (race): Multi-value database and application platform from Rocket Software.
+- openGauss (×1): **to the Inbox** as openGauss (leak): Open-source relational database originated by Huawei.
+- openGemini (×1): **to the Inbox** as openGemini (heisenbug): Open-source distributed time-series database originated by Huawei.
+- xBase (×1): not an answer: Name for a family of dBase-style languages and file formats, not a specific named DBMS.
+
+## distributed-hash-table · Name a distributed hash table
+
+- Apache Cassandra (×1): not an answer: Cassandra is a distributed database that uses consistent-hash partitioning, not a named DHT protocol or overlay.
+- Ashwin Navin (×1): not an answer: A person's name, not a DHT.
+- Autonomy and decentralization (×1): not an answer: A general concept, not a named DHT.
+- BATON Overlay (×1): **to the Inbox** as BATON (race): BATON is a balanced-tree peer-to-peer overlay from a 2005 research paper by Jagadish et al.
+- BTDigg (×1): not an answer: A BitTorrent search engine, not a DHT.
+- BTJunkie (×1): not an answer: A former BitTorrent tracker and torrent site, not a DHT.
+- Big O notation (×1): not an answer: A complexity notation, not a DHT.
+- BiglyBT (×1): not an answer: A BitTorrent client, not a DHT.
+- BitComet (×1): not an answer: A BitTorrent client, not a DHT.
+- BitLord (×1): not an answer: A BitTorrent client, not a DHT.
+- BitTorrent (×1): **to the Inbox** as BitTorrent (npe): The BitTorrent network's Mainline DHT is a Kademlia-based distributed hash table.
+- BitTorrent Open Source License (×1): not an answer: A software license, not a DHT.
+- Bram Cohen (×1): not an answer: A person, the creator of BitTorrent, not a DHT.
+- Broadcatching (×1): not an answer: A content-distribution idea, not a named DHT.
+- Byzantine fault tolerance (×1): not an answer: A fault-tolerance property, not a DHT.
+- Category (×1): not an answer: A generic word, not a DHT.
+- Category Commons (×1): not an answer: Not a DHT.
+- Clients (×1): not an answer: A generic word, not a DHT.
+- Codeen (×1): not an answer: A Princeton CDN, not a DHT; its related CoralCDN uses a different design.
+- Commons (×1): not an answer: A generic word, not a DHT.
+- Companies (×1): not an answer: A generic word, not a DHT.
+- Couchbase Server (×1): not an answer: A database product, not a DHT protocol or overlay.
+- DNA (×1): not an answer: A molecule, not a DHT.
+- Defunct sites (×1): not an answer: A generic phrase, not a DHT.
+- Deluge (×1): not an answer: A BitTorrent client, not a DHT.
+- Demonoid (×1): not an answer: A BitTorrent tracker site, not a DHT or overlay design.
+- Distributed Hash Tables (×1): not an answer: This is the generic concept, not a named instance.
+- Distributed Hash Tables links (×1): not an answer: A generic phrase for the concept with no named system.
+- Distributed hash tables (×1): not an answer: This is the generic concept, not a named instance.
+- EZTV (×1): not an answer: A torrent indexing site, not a DHT or overlay design.
+- Eric Klinker (×1): not an answer: A person, not a DHT or overlay design.
+- ExtraTorrent (×1): not an answer: A torrent indexing site, not a DHT or overlay design.
+- Fault tolerance (×1): not an answer: A general property of systems, not a named design.
+- FlashGet (×1): not an answer: A download manager, not a DHT or overlay design.
+- Free Download Manager (×1): not an answer: A download manager, not a DHT or overlay design.
+- Freenet (×1): **to the Inbox** as Freenet (npe): A named P2P anonymous storage network with key-based routing from Clarke's 2000 research, which is an accepted overlay design.
+- FrostWire (×1): not an answer: A file-sharing client, not a DHT or overlay design.
+- GNUnet (×1): **to the Inbox** as GNUnet (race): A named P2P framework whose R5N DHT is an accepted overlay design.
+- GetRight (×1): not an answer: A download manager, not a DHT or overlay design.
+- Glossary (×1): not an answer: A word list, not a DHT or overlay design.
+- GlusterFS (×1): not an answer: A distributed filesystem that does not use a DHT overlay design.
+- Gnutella (×1): **to the Inbox** as Gnutella (leak): A named P2P overlay design from the research and deployment era, though unstructured rather than a true DHT.
+- Go!Zilla (×1): not an answer: A download manager, not a DHT or overlay design.
+- Hari Balakrishnan (×1): not an answer: A person, co-author of Chord, not a DHT itself.
+- I2P (×1): **to the Inbox** as I2P (race): A named anonymity network with a Kademlia-style DHT in its netDB, an accepted overlay design.
+- I2P-Bote (×1): not an answer: An email application built on I2P, not a named DHT or overlay design.
+- IPFS (×1): **to the Inbox** as IPFS (npe): A named P2P file system using a Kademlia DHT via libp2p.
+- ISSN (×1): not an answer: International Standard Serial Number, unrelated to DHTs.
+- InterPlanetary File System (×1): the model's name 'IPFS' is **in the Inbox only: still rejected in play**: The full name of IPFS, a named P2P system using a Kademlia DHT.
+- Ion Stoica (×1): not an answer: A person, co-author of Chord, not a DHT itself.
+- JXTA (×1): **to the Inbox** as JXTA (leak): Sun's P2P overlay framework with rendezvous-based peer discovery, a named overlay design from P2P research.
+- Jami (×1): not an answer: A messaging and VoIP application that uses OpenDHT internally; it is not itself a DHT or overlay design.
+- KTorrent (×1): not an answer: A BitTorrent client, not a DHT protocol or overlay.
+- Kad network (×1): the model's name 'Kad' is already in the bank: The Kademlia-based DHT used by eDonkey/eMule clients.
+- Key–value pairs (×1): not an answer: A generic data-model concept, not a named DHT.
+- KickassTorrents (×1): not an answer: A torrent index website, not a DHT.
+- LBRY (×1): **to the Inbox** as LBRY (race): A deployed content network whose peer discovery runs on a Kademlia-style DHT, which is a named component.
+- LimeWire (×1): **to the Inbox** as LimeWire (race): The Gnutella client that shipped a Kademlia-based DHT (Mojito), a named implementation.
+- Local Peer Discovery (×1): not an answer: BitTorrent's LAN multicast peer discovery (BEP 14), not a DHT.
+- Locality-preserving hashing (×1): not an answer: A general hashing technique, not a named DHT.
+- LokiTorrent (×1): not an answer: Not a recognised DHT or overlay design.
+- MLDonkey (×1): not an answer: A multi-network P2P client that uses the Kad DHT but is not itself a DHT.
+- Mainline DHT Measurement (×1): not an answer: A measurement study or research topic about the Mainline DHT, not a DHT itself.
+- Max. degree (×1): not an answer: A graph-theory term, not a DHT.
+- Memcached (×1): not an answer: A distributed memory cache that uses client-side hashing, not a DHT protocol.
+- Merkle tree (×1): not an answer: A hash-based data structure, not a DHT.
+- Mininova (×1): not an answer: A torrent index website, not a DHT.
+- Miro (×1): not an answer: A video player and podcast app, not a DHT.
+- Napster (×1): not an answer: A centralised file-sharing service, not a DHT.
+- National Science Foundation (×1): not an answer: A US funding agency, not a DHT.
+- Nyaa Torrents (×1): not an answer: A torrent index website, not a DHT.
+- O (×1): not an answer: Not a recognised DHT; a single letter.
+- Oink's Pink Palace (×1): not an answer: A private music torrent tracker, not a DHT.
+- OpenBitTorrent (×1): not an answer: A public BitTorrent tracker, not a DHT.
+- Oracle Coherence (×1): not an answer: A commercial in-memory data grid, not a DHT protocol or overlay.
+- P-Grid (×1): **to the Inbox** as P-Grid (leak): P-Grid is a named DHT-style prefix-routing overlay from Aberer's peer-to-peer research.
+- Peer exchange (×1): not an answer: Peer exchange is a BitTorrent peer-discovery feature, not a DHT.
+- PeerTracker (×1): not an answer: Not a recognised DHT protocol or overlay design.
+- People (×1): not an answer: Not a DHT or overlay design.
+- Perfect Dark (×1): not an answer: A P2P file-sharing network, not a recognised DHT protocol or overlay design.
+- PlanetLab (×1): not an answer: A research testbed used to evaluate DHTs, not a DHT itself.
+- Popcorn Time (×1): not an answer: A streaming application built on BitTorrent, not a DHT.
+- Prefix hash tree (×1): not an answer: A range-query index data structure layered on top of a DHT, not a DHT or overlay itself.
+- Protocol encryption (×1): not an answer: A BitTorrent traffic-obfuscation feature, not a DHT.
+- RARBG (×1): not an answer: A torrent index website, not a DHT.
+- Rainberry (×1): not an answer: Not a recognised DHT protocol or overlay design.
+- Related topics (×1): not an answer: Not a DHT; a generic phrase.
+- Retroshare (×1): not an answer: A friend-to-friend darknet app that uses a DHT for discovery, not a DHT design itself.
+- Ross Cohen (×1): not an answer: A person's name, not a DHT.
+- SHA-1 (×1): not an answer: A hash function, not a DHT.
+- Scalability (×1): not an answer: A general property, not a DHT.
+- Scott Shenker (×1): not an answer: A person's name, not a DHT.
+- Search engines (×1): not an answer: A general category, not a DHT.
+- Shareaza (×1): not an answer: A multi-network P2P client, not a DHT design.
+- Skype (×1): not an answer: A VoIP application with a proprietary supernode overlay, not a recognised DHT.
+- Slyck.com (×1): not an answer: A news website about P2P, not a DHT.
+- Some real-world DHTs use hash functions other than SHA-1 (×1): not an answer: A sentence, not a named DHT.
+- Storm botnet (×1): not an answer: A botnet that used a Kademlia-based DHT for command and control, not a DHT itself.
+- Super-seeding (×1): not an answer: A BitTorrent seeding technique, not a DHT.
+- Suprnova.org (×1): not an answer: A torrent index website, not a DHT.
+- Sybil attack (×1): not an answer: A named attack on P2P overlays, not a DHT protocol or design.
+- Sylvia Ratnasamy (×1): not an answer: A person, the co-author of the CAN DHT paper, not a protocol or system.
+- TCP (×1): not an answer: A general transport protocol, not a distributed hash table.
+- TamilRockers (×1): not an answer: A piracy website, not a DHT.
+- Technology (×1): not an answer: A generic word, not a named DHT.
+- The Pirate Bay (×1): not an answer: A torrent index website, not a DHT protocol or overlay.
+- Tixati (×1): not an answer: A BitTorrent client, not a DHT.
+- TomP2P (×1): **to the Inbox** as TomP2P (race): A Java P2P library that implements a named Kademlia-style DHT with published documentation.
+- Torrent Project (×1): not an answer: A torrent search engine, not a DHT.
+- Torrent file (×1): not an answer: A metadata file format, not a DHT.
+- TorrentFreak (×1): not an answer: A news website about file sharing, not a DHT.
+- TorrentSpy (×1): not an answer: A former torrent search site, not a DHT.
+- Torrentz (×1): not an answer: A torrent meta-search site, not a DHT.
+- Tox (×1): **to the Inbox** as Tox (race): The Tox P2P protocol includes its own documented DHT, a deployed overlay design.
+- Tox instant messenger (×1): the model's name 'Tox' is **in the Inbox only: still rejected in play**: The Tox messenger is built on the Tox protocol and its documented DHT.
+- Tracker (×1): not an answer: A generic BitTorrent concept, not a DHT.
+- Tracker software (×1): not an answer: A generic category of software, not a named DHT.
+- Transmission (×1): not an answer: A BitTorrent client, not a DHT.
+- Tribler (×1): not an answer: A P2P client that uses existing DHTs, not a DHT design of its own.
+- Twister (×1): not an answer: A P2P microblogging application built on a DHT, not itself a DHT.
+- UDP (×1): not an answer: A transport protocol, not a distributed hash table.
+- Vuze (×1): not an answer: A BitTorrent client that uses the mainline DHT, not a DHT itself.
+- WebRTC (×1): not an answer: A browser real-time communication standard, not a DHT.
+- WebTorrent (×1): not an answer: A JavaScript BitTorrent client, not a DHT.
+- What.CD (×1): not an answer: A defunct private music tracker, not a DHT.
+- Xunlei (×1): not an answer: Xunlei is a download accelerator and company, not a DHT protocol or overlay.
+- YIFY (×1): not an answer: YIFY is a torrent release group and site, not a DHT.
+- YaCy (×1): **to the Inbox** as YaCy (race): YaCy is a P2P search engine that distributes its word index over a DHT.
+- YouTorrent (×1): not an answer: No known DHT or overlay design goes by this name.
+- YourBittorrent (×1): not an answer: No known DHT or overlay design goes by this name.
+- aXXo (×1): not an answer: aXXo is a torrent uploader or release group, not a DHT.
+- anonymous P2P (×1): not an answer: A generic category of system, not a named DHT.
+- content distribution (×1): not an answer: A general concept, not a named DHT.
+- distributed data stores (×1): not an answer: A general category of systems, not a named DHT.
+- distributed system (×1): not an answer: A general category, not a named DHT.
+- domain name services (×1): not an answer: DNS is a naming service, not a DHT.
+- greedy algorithm (×1): not an answer: A general algorithm paradigm, not a DHT.
+- instant messaging (×1): not an answer: A kind of application, not a DHT.
+- isoHunt (×1): not an answer: isoHunt is a torrent search site, not a DHT.
+- key-based routing (×1): not an answer: KBR is a generic routing API abstraction, not a specific named DHT.
+- network's topology (×1): not an answer: A general networking concept, not a named DHT.
+- overlay multicast (×1): not an answer: A general technique, not a named DHT.
+- qBittorrent (×1): not an answer: qBittorrent is a BitTorrent client that uses the DHT, not a DHT itself.
+- rTorrent (×1): not an answer: rTorrent is a BitTorrent client, not a DHT.
+- routing algorithm (×1): not an answer: A general concept, not a named DHT.
+- ruTracker.org (×1): not an answer: ruTracker.org is a torrent tracker site, not a DHT.
+- single point of failure (×1): not an answer: A reliability concept, not a DHT.
+- small-world network (×1): not an answer: A graph-theory concept; it is not a named DHT.
+- swarm intelligence (×1): not an answer: A general field of study, not a DHT.
+- µTP (×1): not an answer: µTP is a UDP transport protocol, not a DHT.
+- µTorrent (×1): not an answer: µTorrent is a BitTorrent client application, not a DHT protocol or overlay design, though it implements the Mainline DHT.
+
+## fft-algorithm · Name an FFT algorithm
+
+- ALGLIB (×1): not an answer: A numerical library that includes FFT code, not a named FFT algorithm.
+- ALGLIB FFT Code (×1): not an answer: Names a library's code module, not a named FFT algorithm.
+- Academic Press (×1): not an answer: A publisher, not an algorithm.
+- Bit reversal (×1): not an answer: A reordering step used inside radix-2 FFTs, not a named FFT algorithm.
+- Bit-reversal permutation (×1): not an answer: A reordering step used inside radix-2 FFTs, not a named FFT algorithm.
+- Bluestein's (×1): the model's name "Bluestein's algorithm" is already in the bank: Bluestein's chirp-z method computes DFTs of arbitrary length fast via convolution.
+- Bruun's algorithm (×1): **to the Inbox** as Bruun's algorithm (heisenbug): Bruun's FFT is a named fast DFT algorithm based on polynomial factorization.
+- Butterfly diagram (×1): not an answer: A visual depiction of FFT data flow, not an algorithm.
+- C++ (×1): not an answer: A programming language.
+- CPU pipeline (×1): not an answer: A hardware execution concept, not an algorithm.
+- CRC Press (×1): not an answer: A publisher, not an algorithm.
+- Cambridge University Press (×1): not an answer: A publisher, not an algorithm.
+- Carl Friedrich Gauss (×1): not an answer: A person; his early FFT-like work is not a named algorithm answer.
+- Chebyshev approximation (×1): not an answer: A numerical approximation method unrelated to fast DFT computation.
+- Chinese remainder theorem (×1): not an answer: A number theory result, not itself an FFT algorithm.
+- Cornelius Lanczos (×1): not an answer: A person, not an algorithm name.
+- DCT (×1): not an answer: The discrete cosine transform, a different transform from the DFT.
+- DFT (×1): not an answer: The discrete Fourier transform itself, not a fast algorithm for computing it.
+- DFT matrix (×1): not an answer: A mathematical matrix representation of the DFT, not an algorithm.
+- DST (×1): not an answer: The discrete sine transform, a different transform from the DFT.
+- Danielson (×1): the model's name 'Danielson-Lanczos algorithm' is already in the bank: The Danielson-Lanczos algorithm is a named recursive FFT method; the guess is a partial name.
+- Dirichlet series (×1): not an answer: A series in analytic number theory, not an FFT algorithm.
+- Discrete Hilbert transform (×1): not an answer: A different transform, not a fast DFT algorithm.
+- Discrete wavelet transform (×1): not an answer: A different transform family, not a fast DFT algorithm.
+- Discrete-time Fourier transform (×1): not an answer: A different transform (continuous frequency), not a fast DFT algorithm.
+- Dsplib (×1): not an answer: Texas Instruments' DSP library, which contains FFT routines but is not itself an algorithm.
+- FFT (×1): not an answer: Generic abbreviation for the family of algorithms, not a single named algorithm.
+- FFTPACK (×1): **to the Inbox** as FFTPACK (leak): Named Fortran library of mixed-radix FFT algorithms by Swarztrauber.
+- Fast Algorithms for Multidimensional Signals (×1): not an answer: A title or topic description, not a named FFT algorithm.
+- Fast Fourier Transform Telescope (×1): not an answer: A proposed radio telescope design, not an algorithm.
+- Fast Fourier Transform for Polynomial Multiplication (×1): not an answer: A description of an application, not a named algorithm.
+- Fast Fourier transform (×1): not an answer: Generic term for the family of algorithms, not a single named algorithm.
+- Fast Walsh–Hadamard transform (×1): not an answer: A fast algorithm for a different transform, not the discrete Fourier transform.
+- Fast transforms (×1): not an answer: Generic phrase, not a named algorithm.
+- Fourier transform (×1): not an answer: The transform itself, not a fast algorithm for computing it.
+- Frank Yates (×1): not an answer: A statistician; Yates's algorithm is for ANOVA, not the DFT.
+- G. C. Danielson (×1): not an answer: A person; the Danielson–Lanczos lemma underlies FFTs but is not named after him as an algorithm.
+- GND (×1): not an answer: Not an FFT algorithm.
+- Generalized distributive law (×1): not an answer: A message-passing framework, not an FFT algorithm.
+- Gilbert Strang (×1): not an answer: A mathematician, not an algorithm.
+- GitHub (×1): not an answer: A code hosting platform, not an algorithm.
+- Group FFTs (×1): **to the Inbox** as Group FFT (race): A named class of fast Fourier transforms for finite groups (Clausen and others).
+- Hexagonal fast Fourier transform (×1): **to the Inbox** as Hexagonal fast Fourier transform (heisenbug): A named FFT variant for hexagonally sampled signals (Mersereau).
+- I. J. Good (×1): not an answer: A person; the Good–Thomas algorithm is named after him, but the guess is not the algorithm name.
+- IBM's Watson labs (×1): not an answer: A research lab, not an algorithm.
+- IEEE (×1): not an answer: A professional organisation, not an algorithm.
+- IEEE Transactions on Audio and Electroacoustics (×1): not an answer: A journal, not an algorithm.
+- ISBN (×1): not an answer: A book identifier standard, not an algorithm.
+- ISSN (×1): not an answer: A serial identifier standard, not an algorithm.
+- Integrated Performance Primitives (×1): not an answer: Intel's library that includes FFT routines, not an algorithm.
+- Intel Integrated Performance Primitives (×1): not an answer: This is a commercial software library, not a named FFT algorithm.
+- Intel Math Kernel Library (×1): not an answer: This is a math library that includes FFT routines, not a named algorithm.
+- Interactive FFT Tutorial (×1): not an answer: This is an educational resource, not an algorithm.
+- Introduction to Algorithms (×1): not an answer: This is a textbook, not an FFT algorithm.
+- Introduction to Fourier analysis of time series (×1): not an answer: This is a topic or text on Fourier analysis, not a named fast DFT algorithm.
+- J. W. Cooley (×1): not an answer: This is a person's name; the algorithm is Cooley-Tukey, but the name alone is not an algorithm.
+- JPEG (×1): not an answer: This is an image compression standard that uses the DCT, not an FFT algorithm.
+- James Cooley (×1): not an answer: This is a person's name; the algorithm is Cooley-Tukey, but the name alone is not an algorithm.
+- John Tukey (×1): not an answer: This is a person's name; the algorithm is Cooley-Tukey, but the name alone is not an algorithm.
+- Joseph Fourier (×1): not an answer: This is a person, the mathematician behind Fourier analysis, not an algorithm.
+- Juno (×1): not an answer: This is a NASA spacecraft mission, not an algorithm.
+- LIGO (×1): not an answer: This is a gravitational-wave observatory, not an algorithm.
+- Lanczos (×1): not an answer: The Lanczos algorithm is for eigenvalue problems, not computing the DFT.
+- Least-squares spectral analysis (×1): not an answer: This is a spectral estimation method for unevenly sampled data, not a fast DFT algorithm.
+- MATLAB (×1): not an answer: This is a numerical computing environment, not an algorithm.
+- MIT Press (×1): not an answer: This is a publisher, not an algorithm.
+- MP3 (×1): not an answer: This is an audio compression format, not an FFT algorithm.
+- MPEG (×1): not an answer: This is a video and audio compression standards family, not an FFT algorithm.
+- Markov processes (×1): not an answer: This is a class of stochastic models, unrelated to computing the DFT.
+- Math Kernel Library (×1): not an answer: This is a math library that includes FFT routines, not a named algorithm.
+- More unsolved problems in computer science (×1): not an answer: This is a title or topic, not an algorithm.
+- Multidimensional discrete convolution (×1): not an answer: This is a general operation, not a named fast DFT algorithm.
+- Multidimensional transform (×1): not an answer: This is a generic description, not a named FFT algorithm.
+- Neo-Latin (×1): not an answer: This is a historical language, not an algorithm.
+- Numerical Recipes (×1): not an answer: This is a book on numerical methods, not an algorithm.
+- Numerical recipes (×1): not an answer: Numerical Recipes is a book of numerical methods, not a named FFT algorithm.
+- Odlyzko–Schönhage algorithm (×1): not an answer: It is a method for evaluating the Riemann zeta function, not a named fast DFT algorithm.
+- Online documentation (×1): not an answer: This is a generic phrase, not an algorithm.
+- Orthogonal frequency-division multiplexing (×1): not an answer: OFDM is a modulation scheme that uses FFTs, not an FFT algorithm itself.
+- Pallas (×1): not an answer: Pallas is an asteroid and mythological figure with no connection to FFT algorithms.
+- Perform N 2 DFTs of size N 1 (×1): not an answer: This describes a generic step of the Cooley–Tukey decomposition rather than a named algorithm.
+- President Kennedy (×1): not an answer: A U.S. president, unrelated to FFT algorithms.
+- Princeton (×1): not an answer: A university, not an algorithm.
+- QFT (×1): **to the Inbox** as Quantum Fourier transform (leak): The quantum Fourier transform is a named quantum analogue of the DFT that is often called a quantum FFT.
+- Quantum FFTs (×1): **to the Inbox** as Quantum FFT (leak): This is the same quantum Fourier transform concept, which is a named fast-transform method.
+- Rader's (×1): the model's name "Rader's algorithm" is already in the bank: Rader's algorithm is a named method that computes prime-length DFTs fast.
+- Radix-2 Decimation in Frequency FFT Algorithm (×1): **to the Inbox** as Radix-2 decimation in frequency FFT (leak): This is a named radix-2 variant, also known as the Gentleman–Sande algorithm.
+- Radix-2 Decimation in Time FFT Algorithm (×1): **to the Inbox** as Radix-2 decimation in time FFT (npe): This is the classic named radix-2 Cooley–Tukey variant, widely taught as the basic FFT.
+- Richard Garwin (×1): not an answer: A physicist who helped prompt the Cooley–Tukey work, but not an algorithm.
+- Runge's (×1): not an answer: Runge's early halving method is historical, and I am unsure it is a recognized named algorithm.
+- S2CID (×1): not an answer: This is a Semantic Scholar corpus identifier, not an algorithm.
+- SFFT (×1): **to the Inbox** as Sparse FFT (race): SFFT is an abbreviation for the sparse Fourier transform, a named fast DFT method for sparse signals.
+- Schönhage–Strassen algorithm (×1): not an answer: It is a fast integer multiplication algorithm, not a DFT algorithm, although it uses FFT-style transforms.
+- Shmuel Winograd (×1): not an answer: A person's name, not an algorithm. Winograd's FFT is the algorithm, but this guess names the person.
+- Society for Industrial and Applied Mathematics (×1): not an answer: A professional society, not an algorithm.
+- Soviet Union (×1): not an answer: A former country, not an algorithm.
+- Spectral music (×1): not an answer: A compositional style, not an algorithm.
+- Spectrum analyzer (×1): not an answer: A measurement instrument that may use FFTs, not an algorithm.
+- Split radix (×1): the model's name 'Split-radix FFT' is already in the bank: The split-radix FFT is a named hybrid radix algorithm for computing the DFT.
+- Springer Media (×1): not an answer: A publisher, not an algorithm.
+- Thirty years of FFT analyzers (×1): not an answer: A description of equipment, not a named algorithm.
+- Time series (×1): not an answer: A data structure concept, not an FFT algorithm.
+- W. M. Gentleman (×1): not an answer: A person's name, not an algorithm; the Gentleman-Sande FFT is named after him but the guess does not name it.
+- WMAP (×1): not an answer: A NASA cosmology satellite mission, not an algorithm.
+- Wayback Machine (×1): not an answer: An Internet Archive web service, not an algorithm.
+- column-major order (×1): not an answer: A memory layout convention, not an algorithm.
+- dataflow diagram (×1): not an answer: A visual notation, not an algorithm.
+- discrete Fourier transform (×1): not an answer: The transform itself, not a fast algorithm for computing it.
+- discrete Hartley transform (×1): not an answer: A different transform from the DFT, not a fast DFT algorithm.
+- discrete Hartley transforms (×1): not an answer: A different transform from the DFT, not a fast DFT algorithm.
+- discrete Hilbert transform (×1): not an answer: A different transform from the DFT, not a fast DFT algorithm.
+- efficient computation of Hadamard and Walsh transforms (×1): not an answer: Describes fast Walsh-Hadamard transforms, which are not DFT algorithms.
+- fast Chebyshev approximation , (×1): not an answer: A numerical approximation method, not a DFT algorithm.
+- fast DCT (×1): not an answer: Fast algorithms for the discrete cosine transform, which is not the DFT.
+- hierarchical memory (×1): not an answer: A memory system concept, not an algorithm.
+- in-place algorithm (×1): not an answer: A general property of algorithms, not a named FFT algorithm.
+- kHz (×1): not an answer: A unit of frequency, not an algorithm.
+- manual calculation (×1): not an answer: Not a named algorithm.
+- more general FFT (×1): not an answer: Too vague to name a specific algorithm.
+- multidimensional DFT (×1): not an answer: A transform generalisation, not a named fast algorithm as typed.
+- non-uniform discrete Fourier transform (×1): not an answer: A transform for non-uniform samples, not a named fast algorithm as typed.
+- nuclear-weapon tests (×1): not an answer: Unrelated to computing.
+- processor registers (×1): not an answer: A CPU hardware concept, not an algorithm.
+- relatively prime (×1): not an answer: A number-theory condition; the prime-factor algorithm uses it but the guess does not name it.
+- short-time Fourier transform (×1): not an answer: A windowed analysis transform, not a fast algorithm for the DFT.
+- single precision (×1): not an answer: Single precision is a floating-point number format, not a named FFT algorithm.

@@ -68,3 +68,9 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Inbox
 - Huffman coding (suggested: leak)
+- DICTIONARY_V2 (suggested: race)
+- DIRECT_V2 (suggested: race)
+- ORC (suggested: npe)
+- Parquet (suggested: off-by-one)
+- Variant Shredding (suggested: race)
+- RAW (suggested: leak)

@@ -1,32 +1,28 @@
 {
  "pages": [
   {
-   "url": "https://docs.fileformat.com/3d/",
-   "why": "FileFormat.com 3D section with a list of popular 3D file extensions and their associated formats."
+   "url": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
+   "why": "Wikipedia's 'List of file formats', 3D graphics section: lists dozens of 3D model and scene formats by extension and name (also has CAD sections). This canonical URL is from known Wikipedia structure; the searches only returned mirrors of it."
   },
   {
-   "url": "https://docs.mcneel.com/rhino/9/help/en-us/fileio/_index_of_import_export_file_types.htm",
-   "why": "Rhino 9 index of import and export file types, a vendor reference listing 3D geometry formats."
+   "url": "https://en.wikipedia.org/wiki/Category:3D_graphics_file_formats",
+   "why": "Wikipedia category that indexes every article about a 3D graphics file format. Canonical URL from known Wikipedia structure; the searches did not return it directly."
+  },
+  {
+   "url": "https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md",
+   "why": "Assimp (Open Asset Import Library) v6.0.4 source doc: table of every 3D format it can import and export (3DS, 3MF, AC3D, ASE, B3D, BLEND, BVH, COLLADA, FBX, glTF, OBJ, PLY, STL, USD, X3D and many more)"
+  },
+  {
+   "url": "https://fileinfo.com/filetypes/3d_image",
+   "why": "FileInfo.com registry of 3D image and model file types: a large list of extensions with format names"
   },
   {
    "url": "https://edutechwiki.unige.ch/en/3D_file_format",
-   "why": "Non-exhaustive list of 3D file formats with per-format entries that cite Wikipedia (3DS, DXF, glTF, OBJ, PLY, STL, and others)."
+   "why": "EduTech Wiki index of 3D modeling and CAD file formats, with descriptions and links to Wikipedia format categories (the page says itself that it is incomplete)"
   },
   {
-   "url": "https://www.file-extensions.org/file-types/3d-graphics-cad-cam-files",
-   "why": "Directory of 3D graphics and CAD/CAM/CAE file extensions, including scene and animation formats."
-  },
-  {
-   "url": "https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md",
-   "why": "github.io/f3d/doc/user/SUPPORTED_FORMATS.html: HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "url": "https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md",
-   "why": ""
-  },
-  {
-   "url": "https://mwestphal.github.io/f3d/doc/user/SUPPORTED_FORMATS.html",
-   "why": ""
+   "url": "https://docs.panda3d.org/1.11/cpp/pipeline/model-file-formats",
+   "why": "Panda3D manual: list of supported 3D model formats (egg, bam, glTF, OBJ, FBX, etc. via loaders and Assimp)"
   }
  ]
 }

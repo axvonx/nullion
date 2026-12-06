@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses",
+   "why": "Wikipedia 'List of' page that names color spaces grouped by model (CIE, RGB, YUV/YCbCr, HSL/HSV, CMYK and others, including Oklab and HDR spaces)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/RGB_color_spaces",
+   "why": "Wikipedia table of named RGB color spaces (sRGB, Adobe RGB, ProPhoto RGB, DCI-P3, Rec. 2020 and more) with their primaries and white points"
+  },
+  {
+   "url": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "why": "colour-science library registry RGB_COLOURSPACES: a large maintained list of named RGB colourspaces (ACES, ARRI, Adobe, camera log gamuts and more) plus their aliases"
+  },
+  {
+   "url": "https://docs.kernel.org/userspace-api/media/v4l/colorspaces.html",
+   "why": "Linux V4L2 kernel docs listing the colorspace enum (SMPTE 170M, Rec. 709, sRGB, opRGB, BT.2020, DCI-P3, SMPTE 240M and others) with their definitions"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coding-independent_code_points",
+   "why": "ITU-T H.273 code-point tables for colour primaries, transfer characteristics and matrix coefficients (BT.709, BT.601, BT.2020, P3, PQ, HLG and more)"
+  },
+  {
+   "url": "https://colour.readthedocs.io/en/latest/_modules/colour/models/rgb/itut_h_273.html",
+   "why": "Source code tables that list every ITU-T H.273 colour primaries, transfer and matrix code point with its named standard"
+  }
+ ]
+}

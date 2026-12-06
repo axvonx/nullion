@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+   "why": "Wikipedia overview with sections listing many named assumptions: integer factorization, RSA, residuosity problems, phi-hiding, discrete log, CDH/DDH, multilinear-map analogues, lattice problems (SVP, CVP, LWE, SIS), non-cryptographic hardness assumptions such as ETH, and more"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Computational_hardness_assumptions",
+   "why": "Wikipedia category that groups about 25 articles, each about one named hardness assumption or problem; the page titles can be harvested as members"
+  },
+  {
+   "url": "https://nglaeser.github.io/crypto-glossary/assumptions",
+   "why": "Crypto glossary page listing hardness assumptions grouped by family (group-based such as DLog, CDH, DDH, SXDH, RSA/factoring; lattice-based such as LWE and SIS; LPN; and others), marked as standard or newer and as post-quantum or not"
+  },
+  {
+   "url": "https://www.cs.purdue.edu/homes/clg/CS590/files/D.MAYA.6.pdf",
+   "why": "Purdue course handout that lists assumptions in a table, mostly from pairing and group cryptography (CDH, SDH, l-SDH, XDDH, D-Linear and others)"
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/1603.02826",
+   "why": "Survey of pairing-based cryptography with a detailed list of pairing-related hard problems and assumptions"
+  },
+  {
+   "url": "https://www.iacr.org/archive/asiacrypt2010/6477543/6477543.pdf",
+   "why": "Asiacrypt 2010 paper on the semi-generic group model that covers the 'zoo' of bilinear-group assumptions and lists many named pairing assumptions"
+  }
+ ]
+}

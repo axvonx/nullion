@@ -1,0 +1,13 @@
+# Authority discovery: color-space (Name a color space)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/RGB_color_spaces: head 42/43, bank 37/74, 165 list items. Wikipedia table of named RGB color spaces (sRGB, Adobe RGB, ProPhoto RGB, DCI-P3, Rec. 2020 and more) with their primaries and white points
+  - new to the bank (examples): Web colors, RGB color model, RGB Color Chart, Color models, iCAM, CAM16, UVW, Adobe, Wide-gamut, SMPTE 240M/"C", YUV PAL, YDbDr SECAM, YIQ NTSC, YCbCr Rec. 601, ICtCp Rec. 2100, YPbPr MAC, xvYCC, YCoCg, CcMmYK, ColorADD
+- ★ candidate https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses: head 39/43, bank 33/74, 367 list items. Wikipedia 'List of' page that names color spaces grouped by model (CIE, RGB, YUV/YCbCr, HSL/HSV, CMYK and others, including Oklab and HDR spaces)
+  - new to the bank (examples): Natural Color System, RAL, British Standard Colour, HKS, TSL color space is used in face and skin detection, RG for Technicolor film, RGK for color printing, Precise Color Communication —Konica Minolta Sensing, List of color spaces, Color models, iCAM, CAM16, UVW, RGB color spaces, Adobe, Wide-gamut, SMPTE 240M/"C", YDbDr SECAM, YIQ NTSC, YCbCr Rec. 601
+- ★ candidate https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html: head 32/43, bank 61/74, 1357 list items. colour-science library registry RGB_COLOURSPACES: a large maintained list of named RGB colourspaces (ACES, ARRI, Adobe, camera log gamuts and more) plus their a
+  - new to the bank (examples): colour.sd_ones, colour.sd_zeros, colour.oetf, colour.eotf, colour.ootf, ‘adobe1998’, colour.convert
+- · https://colour.readthedocs.io/en/latest/_modules/colour/models/rgb/itut_h_273.html: head 16/43, bank 16/74, 12 list items. Source code tables that list every ITU-T H.273 colour primaries, transfer and matrix code point with its named standard
+- · https://en.wikipedia.org/wiki/Coding-independent_code_points: head 14/43, bank 11/74, 46 list items. ITU-T H.273 code-point tables for colour primaries, transfer characteristics and matrix coefficients (BT.709, BT.601, BT.2020, P3, PQ, HLG and more)
+- · https://docs.kernel.org/userspace-api/media/v4l/colorspaces.html: head 10/43, bank 6/74, 52 list items. Linux V4L2 kernel docs listing the colorspace enum (SMPTE 170M, Rec. 709, sRGB, opRGB, BT.2020, DCI-P3, SMPTE 240M and others) with their definitions

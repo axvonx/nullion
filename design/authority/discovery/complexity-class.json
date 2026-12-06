@@ -2,27 +2,27 @@
  "pages": [
   {
    "url": "https://complexityzoo.net/Complexity_Zoo",
-   "why": "The Complexity Zoo, the main online catalog of complexity classes with definitions and containment relations (hundreds of entries). Not returned directly by sea"
-  },
-  {
-   "url": "https://satoshihada.github.io/complexity-zoo/welcome.html",
-   "why": "A community-built, ranked list of Complexity Zoo classes, useful as an enumerable mirror of Zoo entries."
-  },
-  {
-   "url": "https://www.math.ucdavis.edu/~greg/zoology/relations.html",
-   "why": "Greg Kuperberg's Complexity Zoology class-relations page, which takes its class list from the Zoo and shows how the classes relate."
+   "why": "The official Complexity Zoo index. It links every class (about 550) from a Symbols section and A-to-Z letter pages such as Complexity_Zoo:P. This URL comes from what I know of the site; my searches did not return it directly."
   },
   {
    "url": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
-   "why": "Wikipedia's alphabetical list of complexity classes (e.g., AC, AH, AP, NP-complete, PH, UP)."
+   "why": "Wikipedia's 'List of complexity classes': a table of named classes (AC0, AM, APX, NP, PH, S2P, UP and more), each with a short definition."
   },
   {
    "url": "https://en.wikipedia.org/wiki/Category:Complexity_classes",
-   "why": "Wikipedia category page listing articles on individual complexity classes."
+   "why": "Wikipedia category listing every class that has its own Wikipedia article."
   },
   {
-   "url": "https://esolangs.org/wiki/List_of_complexity_classes",
-   "why": "A shorter list of complexity classes aimed at programming-language theorists; a simplified summary rather than a complete catalog."
+   "url": "https://www.math.ucdavis.edu/~greg/zoology/",
+   "why": "Kuperberg's Complexity Zoology, a computer-assisted survey. Its class list comes from the Zoo, and it includes a page of relations between classes."
+  },
+  {
+   "url": "https://math.ucdavis.edu/~greg/zoology/relations.html",
+   "why": "Zoology table of inclusions and separations between classes, which names all the classes it covers."
+  },
+  {
+   "url": "https://satoshihada.github.io/complexity-zoo/welcome.html",
+   "why": "Third-party mirror of the Complexity Zoo with per-class pages, e.g. ComplexityZoo_P_p.html. It may be out of date."
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Dynamic_programming",
+   "why": "Wikipedia's category page listing articles on named dynamic programming algorithms and problems (knapsack, LCS, edit distance, matrix chain, etc.). This is the most authoritative list. My searches didn't return it, but it's the standard category URL."
+  },
+  {
+   "url": "https://dbpedia.org/page/Category:Dynamic_programming",
+   "why": "DBpedia's record of the Wikipedia category. Its 'is dct:subject of' links list every article in the category, in a form a script can read easily."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dynamic_programming",
+   "why": "The main Wikipedia article. Its 'Algorithms that use dynamic programming' section lists many named problems and algorithms (LCS, Floyd\u2013Warshall, Bellman\u2013Ford, CYK, Viterbi, knapsack, matrix chain, and others)."
+  },
+  {
+   "url": "https://hn026.github.io/posts/200DPPROB",
+   "why": "A list of more than 200 dynamic programming practice problems grouped by pattern. It covers many named classic and LeetCode-style problems."
+  },
+  {
+   "url": "https://www.geeksforgeeks.org/c-programs-gq/cc-dynamic-programming-programs-gq/",
+   "why": "GeeksforGeeks' index of dynamic programming programs, listing many classic named problems (coin change, rod cutting, egg dropping, edit distance, and others)."
+  },
+  {
+   "url": "https://courses.csail.mit.edu/6.006/fall11/handouts/dpproblems.pdf",
+   "why": "An MIT 6.006 handout listing dynamic programming problems from easy to hard (maximum subarray, coin change, box stacking, bridge building, and others)."
+  }
+ ]
+}

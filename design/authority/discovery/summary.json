@@ -1,13 +1,24 @@
 {
  "3d-model-file-format": {
   "best": {
-   "bank": 26,
-   "bank_total": 60,
-   "head": 39,
-   "head_total": 55,
-   "url": "https://docs.fileformat.com/3d/"
+   "bank": 50,
+   "bank_total": 73,
+   "head": 47,
+   "head_total": 48,
+   "url": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics"
   },
-  "candidates": 4,
+  "candidates": 3,
+  "status": "approved"
+ },
+ "approximate-nearest-neighbor-index": {
+  "best": {
+   "bank": 18,
+   "bank_total": 61,
+   "head": 15,
+   "head_total": 17,
+   "url": "https://github.com/erikbern/ann-benchmarks"
+  },
+  "candidates": 5,
   "status": "approved"
  },
  "block-cipher": {
@@ -32,15 +43,70 @@
   "candidates": 0,
   "status": "approved"
  },
+ "cad-software": {
+  "best": {
+   "bank": 107,
+   "bank_total": 129,
+   "head": 20,
+   "head_total": 20,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
  "clustering-algorithm": {
   "best": {
-   "bank": 29,
-   "bank_total": 52,
-   "head": 33,
-   "head_total": 40,
-   "url": "https://en.wikipedia.org/wiki/Data_clustering"
+   "bank": 34,
+   "bank_total": 68,
+   "head": 34,
+   "head_total": 41,
+   "url": "https://en.wikipedia.org/wiki/Cluster_analysis"
   },
   "candidates": 5,
+  "status": "approved"
+ },
+ "collision-detection-algorithm": {
+  "best": {
+   "bank": 8,
+   "bank_total": 48,
+   "head": 5,
+   "head_total": 19,
+   "url": "https://en.wikipedia.org/wiki/Collision_detection"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "color-space": {
+  "best": {
+   "bank": 37,
+   "bank_total": 74,
+   "head": 42,
+   "head_total": 43,
+   "url": "https://en.wikipedia.org/wiki/RGB_color_spaces"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "column-encoding-scheme": {
+  "best": {
+   "bank": 12,
+   "bank_total": 51,
+   "head": 9,
+   "head_total": 11,
+   "url": "https://parquet.apache.org/docs/file-format/data-pages/encodings"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "combinatorial-optimization-heuristic": {
+  "best": {
+   "bank": 17,
+   "bank_total": 84,
+   "head": 13,
+   "head_total": 29,
+   "url": "https://en.wikipedia.org/wiki/Table_of_metaheuristics"
+  },
+  "candidates": 0,
   "status": "approved"
  },
  "compiler": {
@@ -67,13 +133,68 @@
  },
  "complexity-class": {
   "best": {
-   "bank": 84,
-   "bank_total": 102,
-   "head": 46,
-   "head_total": 46,
+   "bank": 168,
+   "bank_total": 193,
+   "head": 36,
+   "head_total": 36,
    "url": "https://satoshihada.github.io/complexity-zoo/welcome.html"
   },
   "candidates": 5,
+  "status": "approved"
+ },
+ "computational-geometry-algorithm": {
+  "best": {
+   "bank": 25,
+   "bank_total": 78,
+   "head": 14,
+   "head_total": 21,
+   "url": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "computational-model": {
+  "best": {
+   "bank": 68,
+   "bank_total": 187,
+   "head": 23,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/Category:Models_of_computation"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "concurrency-control-protocol": {
+  "best": {
+   "bank": 10,
+   "bank_total": 62,
+   "head": 11,
+   "head_total": 21,
+   "url": "https://en.wikipedia.org/wiki/Category:Concurrency_control"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "conflict-free-replicated-data-type": {
+  "best": {
+   "bank": 19,
+   "bank_total": 32,
+   "head": 19,
+   "head_total": 21,
+   "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "consensus-protocol": {
+  "best": {
+   "bank": 20,
+   "bank_total": 68,
+   "head": 19,
+   "head_total": 39,
+   "url": "https://arxiv.org/html/2407.19863v3"
+  },
+  "candidates": 1,
   "status": "approved"
  },
  "cpu-side-channel-attack": {
@@ -85,6 +206,17 @@
    "url": "https://arxiv.org/html/2505.04896v1"
   },
   "candidates": 2,
+  "status": "approved"
+ },
+ "cryptographic-hardness-assumption": {
+  "best": {
+   "bank": 21,
+   "bank_total": 63,
+   "head": 10,
+   "head_total": 13,
+   "url": "https://en.wikipedia.org/wiki/Computational_hardness_assumption"
+  },
+  "candidates": 4,
   "status": "approved"
  },
  "cryptographic-hash-function": {
@@ -100,24 +232,35 @@
  },
  "data-structure": {
   "best": {
-   "bank": 82,
-   "bank_total": 181,
-   "head": 79,
-   "head_total": 97,
+   "bank": 181,
+   "bank_total": 334,
+   "head": 99,
+   "head_total": 120,
    "url": "https://en.wikipedia.org/wiki/List_of_data_structures"
   },
-  "candidates": 1,
+  "candidates": 4,
   "status": "approved"
  },
  "database": {
   "best": {
-   "bank": 54,
-   "bank_total": 84,
-   "head": 76,
-   "head_total": 103,
-   "url": "https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index"
+   "bank": 166,
+   "bank_total": 247,
+   "head": 133,
+   "head_total": 148,
+   "url": "https://dbdb.io/browse"
   },
-  "candidates": 2,
+  "candidates": 3,
+  "status": "approved"
+ },
+ "distributed-hash-table": {
+  "best": {
+   "bank": 12,
+   "bank_total": 60,
+   "head": 9,
+   "head_total": 14,
+   "url": "https://en.wikipedia.org/wiki/Distributed_hash_table"
+  },
+  "candidates": 1,
   "status": "approved"
  },
  "dns-record-type": {
@@ -129,6 +272,28 @@
    "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml"
   },
   "candidates": 6,
+  "status": "approved"
+ },
+ "dynamic-programming-problem": {
+  "best": {
+   "bank": 21,
+   "bank_total": 61,
+   "head": 26,
+   "head_total": 57,
+   "url": "https://en.wikipedia.org/wiki/Category:Dynamic_programming"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "fft-algorithm": {
+  "best": {
+   "bank": 14,
+   "bank_total": 56,
+   "head": 8,
+   "head_total": 8,
+   "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform"
+  },
+  "candidates": 2,
   "status": "approved"
  },
  "filesystem": {

@@ -92,3 +92,11 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 ## Bit Flip
 - Chazelle's triangulation
   note: Bernard Chazelle's 1991 algorithm triangulates a simple polygon in linear time, settling a major open problem, yet it is so intricate that it is widely described as never having been practically implemented.
+
+## Inbox
+- Beam tracing (suggested: heisenbug)
+- Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (suggested: npe)
+- Nearest neighbour algorithm (suggested: npe)
+- Nicholl–Lee–Nicholl algorithm | Nicholl–Lee–Nicholl (suggested: heisenbug)
+- Warnock algorithm (suggested: race)
+- Segment tree (suggested: leak)

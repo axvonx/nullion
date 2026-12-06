@@ -1,28 +1,28 @@
 {
  "pages": [
   {
-   "url": "https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index",
-   "why": "GitHub-hosted index built from Carnegie Mellon's Database of Databases (dbdb.io), listing about 1071 DBMSs with open-source and commercial split."
+   "url": "https://dbdb.io/browse",
+   "why": "Database of Databases from the CMU Database Group: a large catalog of DBMSs (roughly 800\u20131,000+, depending on the snapshot) covering relational, NoSQL, embedded, open-source and commercial systems. Its browse view gives one entry per system and can be filtered by country or year, which helps when harvesting in pages."
+  },
+  {
+   "url": "https://db-engines.com/en/ranking",
+   "why": "DB-Engines complete ranking: a monthly list of 400+ named DBMSs of all types (relational, document, key-value, graph, time-series, vector and more), each with its database model."
   },
   {
    "url": "https://en.wikipedia.org/wiki/List_of_relational_database_management_systems",
-   "why": "Wikipedia 'List of' page enumerating relational DBMSs alphabetically with a license column."
+   "why": "Wikipedia's list of relational DBMSs, both open-source and proprietary, with a license column for each."
   },
   {
-   "url": "https://en.wikipedia.org/wiki/Category:Free_database_management_systems",
-   "why": "Wikipedia category page linking about 84 free/open-source database management system articles."
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems",
+   "why": "Wikipedia comparison tables naming many RDBMSs, with rows for maintainer, license and features. The tables can be parsed by a script."
   },
   {
-   "url": "https://shlomif.github.io/open-source/resources/databases-list",
-   "why": "Curated 'List of Databases' Implementations' page enumerating open-source database implementations."
+   "url": "https://en.wikipedia.org/wiki/Category:Lists_of_database_management_software",
+   "why": "Wikipedia category that collects the database-software list pages, so you can find more lists such as NoSQL and object databases. Wikipedia notes the lists may not reflect recent changes."
   },
   {
-   "url": "https://en.wikipedia.org/wiki/Category:Database_management_systems",
-   "why": "Wikipedia category page linking about 153 database management system articles, across relational and non-relational systems."
-  },
-  {
-   "url": "https://db-engines.com/en/systems",
-   "why": ""
+   "url": "https://en.wikipedia.org/wiki/DB-Engines_ranking",
+   "why": "Wikipedia article on the DB-Engines ranking, with tables of the top-ranked DBMSs. Useful as a stable cross-check for the most popular names."
   }
  ]
 }

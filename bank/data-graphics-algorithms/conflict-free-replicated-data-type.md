@@ -46,3 +46,13 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Inbox
 - Continuous Sequence (suggested: leak)
+- Op-based counter | CRDT.Cm.Counter (suggested: leak)
+- Max-register | CRDT.Cv.Max (suggested: race)
+- CmRDT G-Set | CRDT.Cm.GSet (suggested: npe)
+- CmRDT OR-Set | CRDT.Cm.ORSet (suggested: npe)
+- CmRDT RGA | CRDT.Cm.RGA (suggested: leak)
+- CmRDT 2P-Set | CRDT.Cm.TwoPSet (suggested: leak)
+- CvRDT G-Set | CRDT.Cv.GSet (suggested: npe)
+- CvRDT OR-Set | CRDT.Cv.ORSet (suggested: npe)
+- CvRDT RGA | CRDT.Cv.RGA (suggested: leak)
+- CvRDT 2P-Set | CRDT.Cv.TwoPSet (suggested: leak)

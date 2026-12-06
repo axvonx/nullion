@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+   "why": "Wikipedia article on the Paxos family. Has sections for Basic, Multi-, Cheap, Fast, Generalized and Byzantine Paxos, plus production systems that use Paxos (Chubby, Spanner, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+   "why": "Main Wikipedia consensus article (not in search results; known canonical page). Names many protocols: Paxos, Raft, PBFT, Ben-Or, Chandra-Toueg, Nakamoto/proof-of-work, proof-of-stake, and others"
+  },
+  {
+   "url": "https://arxiv.org/html/2204.03181v3",
+   "why": "Detailed survey of BFT consensus algorithms. Lists and groups many named protocols, such as PBFT, Zyzzyva, HotStuff, Tendermint, HoneyBadger and SBFT, including asynchronous and leaderless ones"
+  },
+  {
+   "url": "https://arxiv.org/html/2407.19863v3",
+   "why": "'Half a Century of Distributed BFT Consensus': a history listing named crash- and Byzantine-fault-tolerant protocols in order from the 1980s to now"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1904.04098",
+   "why": "Survey of distributed consensus protocols for blockchain networks. Lists PoW, PoS, DPoS, PBFT variants, Tendermint, SCP, Ripple and others in comparison tables"
+  },
+  {
+   "url": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+   "why": "Tradeoff table of named protocols (Paxos, Multi-Paxos, Raft, VR, Zab, EPaxos, Flexible Paxos, PBFT, HotStuff, Tendermint and others). Its table layout should be easy for a script to parse"
+  }
+ ]
+}

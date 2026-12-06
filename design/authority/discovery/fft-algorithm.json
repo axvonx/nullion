@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:FFT_algorithms",
+   "why": "Wikipedia category for FFT algorithms (about 18 pages): one page per named FFT algorithm, such as Cooley\u2013Tukey, prime-factor, Rader, Bluestein, Bruun and split-radix. This is the most complete list to harvest."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+   "why": "Main FFT article. Its 'Algorithms' section names the variants: Cooley\u2013Tukey, radix-2/4, split-radix, prime-factor (Good\u2013Thomas), Bruun, QFT, Rader, Bluestein/chirp-z, Winograd, and the hexagonal and multidimensional ones. Its 'See also' list names more."
+  },
+  {
+   "url": "https://docs.rs/rustfft/latest/rustfft/algorithm/index.html",
+   "why": "Source-code index of the FFT algorithm types RustFFT implements: Radix4, MixedRadix, GoodThomasAlgorithm, RadersAlgorithm, BluesteinsAlgorithm, Dft and butterflies. Easy to scrape."
+  },
+  {
+   "url": "https://math.mit.edu/~stevenj/papers/JohnsonFr08-burrus.pdf",
+   "why": "Johnson and Frigo's chapter on implementing FFTs. It surveys the named algorithms used in FFTW: Cooley\u2013Tukey variants, split-radix, PFA, Rader, Bluestein and Winograd."
+  },
+  {
+   "url": "https://sites.math.washington.edu/~morrow/498_13/signal_fft.pdf",
+   "why": "Duhamel and Vetterli's survey paper 'Fast Fourier transforms: a tutorial review'. It goes through the FFT algorithm families: radix-2/4, split-radix, Good\u2013Thomas PFA, Winograd WFTA, Rader, Bruun and others."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+   "why": "Lists the Cooley\u2013Tukey sub-variants by name: radix-2 DIT/DIF, mixed-radix, split-radix, Stockham autosort, Pease, four-step/six-step and Danielson\u2013Lanczos."
+  }
+ ]
+}

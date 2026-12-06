@@ -1,0 +1,11 @@
+# Authority discovery: concurrency-control-protocol (Name a concurrency control protocol)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Category:Concurrency_control: head 11/21, bank 10/62, 79 list items. Parent Wikipedia category, about 75 pages, including the algorithms subcategory and protocol articles such as Strict 2PL, Snapshot isolation, Commitment orderin
+  - new to the bank (examples): Transaction processing, Transactional memory, Concurrency control, Advanced Synchronization Facility, Asynchronous I/O, Atomic semantics, Construction and Analysis of Distributed Processes, Critical section, Database transaction schedule, Distributed concurrency control, Double compare-and-swap, Double-checked locking, Global interpreter lock, Global serializability, Language of Temporal Ordering Specification, Modular concurrency control, Modular serializability, Mutual exclusion, Non-blocking algorithm, Non-lock concurrency control
+- · https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms: head 5/21, bank 3/62, 20 list items. Wikipedia category listing named concurrency-control algorithm articles (Optimistic, Multiversion, Timestamp-based, Two-phase locking and others). It also inclu
+- · https://arxiv.org/pdf/2009.11558: head 1/21, bank 5/62, 0 list items. CCBench analysis of modern in-memory CC protocols: Silo, TicToc, MOCC, Cicada, ERMIA, SI, 2PL variants (wait-die, no-wait) and others.
+- · https://www-db.cs.tum.edu/teaching/ss25/transactions/pdf/chapter4.pdf: head 1/21, bank 3/62, 0 list items. TUM transaction-systems chapter with a taxonomy of protocols: conservative/strict/rigorous 2PL, O2PL, altruistic locking, WTL/RWTL, TO, SGT, optimistic and mult
+- · https://www.cs.purdue.edu/homes/bb/cs542-20Spr/slides/lecture/15.1_CCAlgorithms.pdf: head 0/21, bank 1/62, 0 list items. Purdue lecture slides cataloguing CC algorithms by category (locking, timestamp ordering, optimistic, multiversion).
+- ✗ https://dsf.berkeley.edu/cs286/papers/bernstein-csur1981.pdf: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue

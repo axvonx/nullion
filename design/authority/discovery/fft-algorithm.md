@@ -1,0 +1,12 @@
+# Authority discovery: fft-algorithm (Name an FFT algorithm)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Fast_Fourier_transform: head 8/8, bank 14/56, 245 list items. Main FFT article. Its 'Algorithms' section names the variants: Cooley–Tukey, radix-2/4, split-radix, prime-factor (Good–Thomas), Bruun, QFT, Rader, Bluestein/ch
+  - new to the bank (examples): fast Chebyshev approximation ,, FFTPACK, Intel Integrated Performance Primitives, Intel Math Kernel Library, Butterfly diagram, Fast Algorithms for Multidimensional Signals, Fast Fourier Transform Telescope, Fast Walsh–Hadamard transform, Generalized distributive law, Least-squares spectral analysis, Multidimensional discrete convolution, Multidimensional transform, Time series, Online documentation, GND, MATLAB, FFT, discrete Fourier transform, Fourier transform, DFT matrix
+- ★ candidate https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm: head 7/8, bank 10/56, 86 list items. Lists the Cooley–Tukey sub-variants by name: radix-2 DIT/DIF, mixed-radix, split-radix, Stockham autosort, Pease, four-step/six-step and Danielson–Lanczos.
+  - new to the bank (examples): Perform N 2 DFTs of size N 1, J. W. Cooley, John Tukey, discrete Fourier transform, Rader's, Bluestein's, relatively prime, Pallas, Juno, Neo-Latin, James Cooley, Princeton, nuclear-weapon tests, Soviet Union, Richard Garwin, kHz, I. J. Good, Chinese remainder theorem, Danielson, Lanczos
+- · https://docs.rs/rustfft/latest/rustfft/algorithm/index.html: head 2/8, bank 4/56, 42 list items. Source-code index of the FFT algorithm types RustFFT implements: Radix4, MixedRadix, GoodThomasAlgorithm, RadersAlgorithm, BluesteinsAlgorithm, Dft and butterfl
+- · https://math.mit.edu/~stevenj/papers/JohnsonFr08-burrus.pdf: head 0/8, bank 0/56, 0 list items. Johnson and Frigo's chapter on implementing FFTs. It surveys the named algorithms used in FFTW: Cooley–Tukey variants, split-radix, PFA, Rader, Bluestein and Wi
+- · https://sites.math.washington.edu/~morrow/498_13/signal_fft.pdf: head 0/8, bank 0/56, 0 list items. Duhamel and Vetterli's survey paper 'Fast Fourier transforms: a tutorial review'. It goes through the FFT algorithm families: radix-2/4, split-radix, Good–Thoma
+- ✗ https://en.wikipedia.org/wiki/Category:FFT_algorithms: HTTPError: HTTP Error 404: Not Found

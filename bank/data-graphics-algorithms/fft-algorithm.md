@@ -71,3 +71,14 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT
   note: Danielson and Lanczos published a recursive halving FFT in 1942 for X-ray crystallography computations, 23 years before Cooley and Tukey's 1965 paper.
+
+## Inbox
+- Bruun's algorithm (suggested: heisenbug)
+- FFTPACK (suggested: leak)
+- Group FFT | Group FFTs (suggested: race)
+- Hexagonal fast Fourier transform (suggested: heisenbug)
+- Quantum Fourier transform | QFT (suggested: leak)
+- Quantum FFT | Quantum FFTs (suggested: leak)
+- Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (suggested: leak)
+- Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm (suggested: npe)
+- Sparse FFT | SFFT (suggested: race)

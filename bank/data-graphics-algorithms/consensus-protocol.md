@@ -82,3 +82,17 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod
   note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.
+
+## Inbox
+- ACS (suggested: race)
+- BEAT (suggested: heisenbug)
+- Bracha (suggested: race)
+- CheapBFT (suggested: heisenbug)
+- DAG-Rider (suggested: heisenbug)
+- EZBFT (suggested: heisenbug)
+- HQ (suggested: heisenbug)
+- MinBFT (suggested: race)
+- Nakamoto (suggested: npe)
+- Q/U (suggested: heisenbug)
+- RBFT (suggested: race)
+- Hyperledger Fabric | Hyperledger (suggested: leak)

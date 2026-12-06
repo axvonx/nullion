@@ -154,10 +154,15 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
             aliased += 1
             report.append(f"- {g} (×{n}): the model's name {v['name']!r} is already in the bank: {v['why']}")
             continue
+        if norm(g) in known:  # added earlier in this run, as another guess's name or alias (fresh was taken before)
+            report.append(f"- {g} (×{n}): already added to the Inbox earlier in this run: {v['why']}")
+            continue
         if norm(v["name"]) in known:
             report.append(f"- {g} (×{n}): the model's name {v['name']!r} is **in the Inbox only: still rejected in play**: {v['why']}")
             continue
-        names = [v["name"]] + ([g] if norm(g) != norm(v["name"]) else [])
+        # The guess as typed becomes an alias, unless it holds '|', the alias separator (scraped "P ||NP"): the judged
+        # name, which the judge may not give a '|', carries the entry alone.
+        names = [v["name"]] + ([g] if norm(g) != norm(v["name"]) and "|" not in g else [])
         if not bank.add_inbox(names, v["tier"]):
             raise RuntimeError(f"{cid}: {names} passed the loose key check but clashes in the bank file")
         lines.append(names[0])

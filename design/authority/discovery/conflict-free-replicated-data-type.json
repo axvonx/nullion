@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "why": "Wikipedia CRDT article with sections for each known type: G-Counter, PN-Counter, G-Set, 2P-Set, LWW-Element-Set, OR-Set, sequence CRDTs (Treedoc, RGA, Logoot, WOOT, etc.), plus a list of industry implementations"
+  },
+  {
+   "url": "https://www.csa.iisc.ac.in/~raghavan/CleanedPods2021/crdt-shapiro-2011-techreport.pdf",
+   "why": "Copy of Shapiro et al.'s INRIA RR-7506 'comprehensive study' (official HAL record: hal.inria.fr/inria-00555588). It catalogs the classic CRDT portfolio: counters (G/PN), registers (LWW, MV), sets (G-Set, 2P-Set, U-Set, LWW-Set, PN-Set, OR-Set), graphs and sequences (RGA, Treedoc, WOOT, Logoot)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1710.04469",
+   "why": "Pure Operation-Based Replicated Data Types: has a catalog of op-based CRDT designs (GCounter, PNCounter, GSet, 2PSet, Add-Wins Set, Remove-Wins Set, Multi-Value Register, LWW, Enable/Disable-Wins flags, etc.)"
+  },
+  {
+   "url": "https://hackage.haskell.org/package/crdt-10.2/docs/doc-index.html",
+   "why": "Source-code index of a published CRDT library: module names list the implemented types (GCounter, PNCounter, LWW, MV register, GSet, TwoPSet, ORSet, RGA, etc.)"
+  },
+  {
+   "url": "https://crdt.tech/papers.html",
+   "why": "Maintained, comprehensive bibliography of CRDT research papers (filterable by topic), useful for harvesting named designs such as Logoot, LSEQ, Treedoc, RGA, YATA, Fugue and Peritext"
+  },
+  {
+   "url": "https://crdt.tech/implementations",
+   "why": "Maintained registry of CRDT implementations/libraries (Automerge, Yjs, Loro, Yorkie, etc.) that point to their supported types"
+  }
+ ]
+}
