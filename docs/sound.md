@@ -56,11 +56,14 @@ so everything else points toward it. Read this before adding or changing any sou
   dry layer (Ring −3) stays dry. Game sound effects stay dry.
 - **Critter calls are on C major pentatonic** (C D E G A): each call keeps its random spread, moved to the nearest
   note (`pentatonicKit`; SFX lab E5).
-- **Arriving in a new layer** (a dive lands there) plays its arrival flourish (`playArrival`; SFX lab R2): six of the
-  layer's own sounds in turn (critter call, foley, setpiece, crossing), each falling further down the pentatonic
-  and wider in stereo, on the bus, about 2–4 s with the tail. It is seen too: one cue per note fanning out from the
-  cursor (`SoundCues.addArrival`). Only on landing, not at each boundary a dive passes, so a deep dive doesn't pile
-  them up. The next answer cuts it (its voices are tracked).
+- **Arriving in a new layer** plays its arrival flourish (`playArrival`; SFX lab R2): six of the layer's own sounds
+  in turn (critter call, foley, setpiece, crossing), each falling further down the pentatonic and wider in stereo,
+  on the bus, about 2–4 s with the tail. It is seen too: one cue per note fanning out from the cursor
+  (`SoundCues.addArrival`).
+  - **When:** the dive notes the new layer as it lands (`pendingArrival` in the scene), and the flourish plays when
+    the player unwinds back to the world ("Unwind further", `Scene.arrive`), not at landing: there the reveal covers
+    the world and the tier reaction has the sound. Not after the day's last round (the end card follows).
+  - Once per dive, never at each boundary a deep dive passes. The next answer cuts it (its voices are tracked).
 
 ## Seeing sound: cues
 

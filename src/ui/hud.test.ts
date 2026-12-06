@@ -71,6 +71,10 @@ class FakeScene {
   setVignette(on: boolean) {
     this.vignette.push(on);
   }
+  arrivals = 0;
+  arrive() {
+    this.arrivals++;
+  }
   setHold(on: boolean, unstickZLayers?: boolean) {
     this.holds.push(on);
     if (!on) this.unstickCalls.push(unstickZLayers);

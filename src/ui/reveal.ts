@@ -251,6 +251,7 @@ export class Reveal {
     this.launchReachedFlight(Boolean(isLastRound) || this.stowed);
     sound.stopReactions();
     sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
+    if (!isLastRound) this.host.scene()?.arrive();
     this.hide(!isLastRound);
     if (this.onUnwind) this.onUnwind(now);
     else g?.advance(now);

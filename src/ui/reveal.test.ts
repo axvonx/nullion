@@ -27,6 +27,10 @@ class FakeScene {
   setHold(on: boolean, unstick?: boolean) {
     this.holds.push({ on, unstick });
   }
+  arrivals = 0;
+  arrive() {
+    this.arrivals++;
+  }
 }
 
 function setup() {
@@ -162,5 +166,6 @@ describe('Reveal', () => {
     t.q<HTMLButtonElement>('[data-el="rvNext"]').click();
     expect(then).toHaveBeenCalledTimes(1);
     expect(t.reveal.isOpen).toBe(false);
+    expect(t.scene.arrivals).toBe(1); // back to the world: a new layer's arrival may play now
   });
 });

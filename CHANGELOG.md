@@ -18,8 +18,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
   had them but never triggered them. Now a speck of their dust glints every few seconds and makes its sound.
 - **No more drone under every layer:** layers are quiet between their world sounds. Instead things can hum: the
   Kernel's furnace hums while it is on screen, breathing with its fire, louder the nearer it is to the middle.
-- **Landing in a new layer plays its arrival:** a short flourish of that layer's own sounds, falling and spreading
-  out, with little glyphs fanning out from the cursor. World sounds now ring out with a short echo and reverb.
+- **Arriving in a new layer plays its arrival:** when you unwind back to the world after reaching a new layer, a
+  short flourish of that layer's own sounds, falling and spreading out, with little glyphs fanning out from the
+  cursor. World sounds now ring out with a short echo and reverb.
 
 ## 0.11.0-alpha — 2026-12-06
 

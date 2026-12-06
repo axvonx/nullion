@@ -348,6 +348,21 @@ export class Scene {
   private critters = new CritterSystem();
   /** Where each world sound came from (docs/sound.md, "Seeing sound"). */
   private soundCues = new SoundCues();
+  /** The new layer the last dive landed in, until its arrival plays (`arrive`). */
+  private pendingArrival: LayerId | null = null;
+
+  /**
+   * Back in the world after a reveal (its "Unwind further"): if the last dive landed in a new layer, play that
+   * layer's arrival flourish, heard and seen as cues from the cursor (docs/sound.md). At landing the reveal covers
+   * the world and the tier reaction has the sound, so it waits for this.
+   */
+  arrive() {
+    const id = this.pendingArrival;
+    this.pendingArrival = null;
+    if (!id) return;
+    sound.playArrival(id);
+    this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorY, performance.now());
+  }
 
   /** A sound cue at screen x, y when the world sound there was due (`due`: the engine says, heard or not). */
   private cue(x: number, y: number, kind: CueKind, due: boolean) {
@@ -1139,13 +1154,10 @@ export class Scene {
       this.landThudMag = d.to - d.from >= 10 ? 3 : 2;
     }
     if (d.react) sound.playLand(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
-    // Landing in a new layer: its arrival flourish, heard and seen (docs/sound.md, "Arrival").
+    // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
     const layers = layersFor(this.stackMode);
     const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
-    if (d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id) {
-      sound.playArrival(to);
-      this.soundCues.addArrival(arrivalNotes(to), this.W / 2, this.cursorY, performance.now());
-    }
+    this.pendingArrival = d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id ? to : null;
     if (d.react === 'leak') this.paint.leakAtLanding();
     if (d.react) this.reactionLandedAt = now;
     d.onLand?.();
