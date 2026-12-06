@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **known-plaintext attack** (Null pointer exception today) — hn "known plaintext + attack": 10 in the two years to 2024-12, 29 since (7 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **known-plaintext attack** (Null pointer exception today) — hn "known plaintext + attack": 9 in the two years to 2024-12, 29 since (7 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

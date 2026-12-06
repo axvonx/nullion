@@ -10,13 +10,14 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
-- **Forgejo issues** (Heisenbug today) — hn "forgejo + issue": 44 in the two years to 2024-12, 227 since (167 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **git-bug** (Memory leak today) — hn "git-bug": 39 in the two years to 2024-12, 118 since (66 of them in the last 12 months), by 29 people before and 69 since in 45 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **Forgejo issues** (Heisenbug today) — hn "forgejo + issue": 44 in the two years to 2024-12, 227 since (168 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **git-bug** (Memory leak today) — hn "git-bug": 39 in the two years to 2024-12, 116 since (64 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Google Issue Tracker** (Heisenbug today) — hn "buganizer": 9 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Linear** (Heisenbug today) — hn "linear + tracker": 43 in the two years to 2024-12, 91 since (59 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Linear** (Heisenbug today) — hn "linear + tracker": 43 in the two years to 2024-12, 90 since (58 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (0)
+## 4. Fallen (report only, by the owner's rule) (1)
 
+- **Trac** (Null pointer exception today) — hn "trac + wiki": 52 -> 18
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

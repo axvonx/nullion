@@ -7,7 +7,7 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **ML-DSA** (Off-by-one today) — hn "ml-dsa": 5 in the two years to 2024-12, 111 since (90 of them in the last 12 months), by 5 people before and 86 since in 76 threads
+- **ML-DSA** (Off-by-one today) — hn "ml-dsa": 4 in the two years to 2024-12, 109 since (88 of them in the last 12 months), by 4 people before and 84 since in 74 threads
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 

@@ -11,9 +11,9 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
 - **dlmalloc** (Null pointer exception today) — hn "dlmalloc": 11 in the two years to 2024-12, 22 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **hardened_malloc** (Race condition today) — hn "hardened_malloc": 23 in the two years to 2024-12, 52 since (25 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Hoard** (Heisenbug today) — hn "hoard + memory": 10 in the two years to 2024-12, 23 since (14 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **mimalloc** (Null pointer exception today) — hn "mimalloc": 72 in the two years to 2024-12, 144 since (88 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **hardened_malloc** (Race condition today) — hn "hardened_malloc": 19 in the two years to 2024-12, 40 since (22 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Hoard** (Heisenbug today) — hn "hoard + memory": 8 in the two years to 2024-12, 22 since (14 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **pool allocator** (Null pointer exception today) — hn "pool allocator": 11 in the two years to 2024-12, 23 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

@@ -14,7 +14,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 
-- **InfluxDB** (Off-by-one today) — hn "influxdb": 390 -> 163
+- **InfluxDB** (Off-by-one today) — hn "influxdb": 391 -> 164
 - **Druid** (Null pointer exception today) — wiki Apache_Druid: 1,089 -> 233 readers a month
 - **QuestDB** (Memory leak today) — hn "questdb": 145 -> 59
 - **Riak TS** (Race condition today) — wiki Riak: 1,586 -> 465 readers a month

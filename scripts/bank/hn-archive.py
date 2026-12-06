@@ -36,8 +36,9 @@ one of the phrase's words it is matched as a whole word only (an undercount; a c
 alone). Words are runs of letters, digits,
 + and #; case and accents are ignored, and so are compatibility forms ("i²c" is "i2c"). What the service does with
 the rest was learnt by asking it (2026-12-05, counts since 2024-12):
-  - a hyphen or an underscore is a break like a space: "arc-agi" and "arc agi" 1,059 each, "async_io" and "async io"
-    169 each;
+  - a hyphen is a break like a space: "arc-agi" and "arc agi" 1,059 each. So is an underscore to the service
+    ("async_io" and "async io" 169 each), and there this copy departs from it on purpose (owner, 2026-12-05): the
+    crate async_io is not the words "async io", so an underscore between letters or digits is kept like a dot;
   - a dot before a letter or digit is part of the name and must be there: "google.com" 14,886 and "google com" 4,
     "vm.swappiness" 21 and "vm swappiness" 0, ".sucks" 428 and "sucks" 16,765; and it finds the name inside a longer
     one ("google.com" in "docs.google.com"). So such a dot is indexed as a word of its own (DOT) between its
@@ -74,6 +75,7 @@ WINDOWS = {"prev": ("2022-12-01", "2024-12-01"), "now": ("2024-12-01", "2026-12-
            "y1": ("2024-12-01", "2025-12-01"), "y2": ("2025-12-01", "2026-12-01")}
 TOKENIZE = "unicode61 remove_diacritics 2 tokenchars '+#'"
 DOT = " xxdotxx "  # the word a name's dot is indexed as (see Matching)
+UNDERSCORE = " xxunderxx "  # and the word an underscore inside a name is indexed as
 BREAK = " xxbreakxx "  # between title and text in `poss`: no phrase runs across it
 POSSESSIVE = re.compile(r"(?<=\w)['’]s\b")
 
@@ -161,8 +163,10 @@ def plain(text: str) -> str:
 
 def words(text: str) -> str:
     """Text as it is indexed and asked for: compatibility forms folded, an apostrophe inside a word dropped, and a
-    dot that a letter or digit follows made a word of its own. The tokenizer breaks at everything else."""
+    dot that a letter or digit follows, or underscores between two of them, made a word of its own. The tokenizer
+    breaks at everything else."""
     text = re.sub(r"(?<=\w)['’](?=\w)", "", unicodedata.normalize("NFKC", text))
+    text = re.sub(r"(?<=[^\W_])_+(?=[^\W_])", UNDERSCORE, text)
     return re.sub(r"\.(?=[^\W_])", DOT, text)
 
 

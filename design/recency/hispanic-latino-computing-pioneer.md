@@ -8,8 +8,9 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
+- **Marcos Kiwi** (Heisenbug today) — hn "kiwi + graphs": 2 in the two years to 2024-12, 25 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

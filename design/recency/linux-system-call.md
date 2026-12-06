@@ -8,16 +8,15 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **mlock** (Heisenbug today) — hn "mlock": 43 in the two years to 2024-12, 62 since (47 of them in the last 12 months), by 36 people before and 49 since in 34 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
-- **mlockall** (Heisenbug today) — hn "mlockall": 8 in the two years to 2024-12, 20 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **rseq** (Heisenbug today) — hn "rseq": 16 in the two years to 2024-12, 52 since (33 of them in the last 12 months), by 14 people before and 35 since in 17 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **mlock** (Heisenbug today) — hn "mlock": 43 in the two years to 2024-12, 60 since (46 of them in the last 12 months), by 36 people before and 47 since in 33 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **rseq** (Heisenbug today) — hn "rseq": 16 in the two years to 2024-12, 53 since (34 of them in the last 12 months), by 14 people before and 36 since in 18 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
 - **chown** (Null pointer exception today) — wiki Chown: 1,569 -> 443 readers a month
-- **execveat** (Heisenbug today) — hn "execveat": 63 -> 5
+- **execveat** (Heisenbug today) — hn "execveat": 63 -> 4
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

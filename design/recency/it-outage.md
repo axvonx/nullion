@@ -10,11 +10,11 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **AWS DynamoDB DNS outage** (Null pointer exception today) — hn "aws outage + 2025": 0 in the two years to 2024-12, 32 since (5 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **AWS DynamoDB DNS outage** (Null pointer exception today) — hn "aws outage + 2025": 0 in the two years to 2024-12, 29 since (7 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **CrowdStrike outage** (Off-by-one today) — hn "crowdstrike outage": 83 -> 20
+- **CrowdStrike outage** (Off-by-one today) — hn "crowdstrike outage": 96 -> 20
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

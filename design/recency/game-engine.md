@@ -12,14 +12,14 @@
 
 - **Infinity Engine** (Race condition today) — wiki Infinity_Engine: no recorded readers in 2024-11 under this or a former title, 3,143 a month now (Hacker News does not agree)
 - **Katana Engine** (Race condition today) — wiki Katana_Engine: 163 readers a month in 2024-11, 1,553 now (Hacker News does not agree)
-- **Luanti** (Memory leak today) — hn "luanti": 15 in the two years to 2024-12, 127 since (65 of them in the last 12 months) (a new name for a known thing: "minetest" had 138 before and 75 since)
+- **Luanti** (Memory leak today) — hn "luanti": 15 in the two years to 2024-12, 126 since (65 of them in the last 12 months) (a new name for a known thing: "minetest" had 138 before and 73 since)
 - **Messiah Engine** (Heisenbug today) — wiki Messiah_Engine: no recorded readers in 2024-11 under this or a former title, 799 a month now (Hacker News does not agree)
 - **SAGE** (Heisenbug today) — wiki EA_Pacific: 584 readers a month in 2024-11, 1,241 now (Hacker News does not agree)
 - **Z-machine** (Heisenbug today) — hn "zmachine": 27 in the two years to 2024-12, 66 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (5)
 
-- **CryEngine** (Null pointer exception today) — hn "cryengine": 62 -> 17
+- **CryEngine** (Null pointer exception today) — hn "cryengine": 62 -> 18
 - **GDevelop** (Null pointer exception today) — hn "gdevelop": 53 -> 9
 - **O3DE** (Memory leak today) — hn "o3de": 60 -> 17
 - **Babylon.js** (Memory leak today) — hn "babylonjs": 72 -> 24

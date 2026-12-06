@@ -11,7 +11,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **m1n1** (Race condition today) — hn "m1n1": 34 in the two years to 2024-12, 70 since (18 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **m1n1** (Race condition today) — hn "m1n1": 33 in the two years to 2024-12, 69 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

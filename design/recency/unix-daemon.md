@@ -10,16 +10,16 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
-- **logind** (Null pointer exception today) — hn "systemd-logind": 10 in the two years to 2024-12, 25 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **logind** (Null pointer exception today) — hn "systemd-logind": 11 in the two years to 2024-12, 26 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **mDNSResponder** (Heisenbug today) — hn "mdnsresponder": 10 in the two years to 2024-12, 20 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **systemd-homed** (Heisenbug today) — hn "homed + systemd": 15 in the two years to 2024-12, 31 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **telnetd** (Null pointer exception today) — hn "telnetd": 10 in the two years to 2024-12, 61 since (59 of them in the last 12 months), by 9 people before and 45 since in 18 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **telnetd** (Null pointer exception today) — hn "telnetd": 10 in the two years to 2024-12, 61 since (59 of them in the last 12 months), by 9 people before and 45 since in 19 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 
 - **nginx** (Off-by-one today) — wiki Nginx: 189,472 -> 11,004 readers a month
 - **lpd** (Null pointer exception today) — wiki Line_Printer_Daemon_protocol: 1,764 -> 513 readers a month
-- **snapd** (Null pointer exception today) — hn "snapd": 146 -> 48
+- **snapd** (Null pointer exception today) — hn "snapd": 148 -> 47
 - **cups-browsed** (Race condition today) — hn "cups-browsed": 56 -> 1
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

@@ -2,7 +2,7 @@
 """Recency: which answers have risen in public attention over the last two years. Writes the per-category file
 score.py's one-tier lift reads, and a report; never edits the bank. Stdlib only.
 
-Usage: python3 -I scripts/bank/recency.py <id>...
+Usage: python3 -I scripts/bank/recency.py [--service] <id>...
 
 Why (owner, 2026-12-02/03): the decision model and a month of Wikipedia traffic both lag what is new, so
 "402 Payment Required" sat in Heisenbug while x402 made it a known thing. An answer is compared only with itself two
@@ -10,8 +10,12 @@ years earlier: comparing answers with each other across categories mostly measur
 have their own Wikipedia articles (second pass, design/recency/summary.md history), so there is no evidence tier here.
 
 Sources (the two general audiences):
-  hn    Hacker News stories and comments matching a query (Algolia's search API), in the 24 months before T0 and
-        the 24 months since; the last 12 months too, where there is enough to ask about a burst.
+  hn    Hacker News stories and comments matching a query, in the 24 months before T0 and the 24 months since;
+        the last 12 months too, where there is enough to ask about a burst. Counted in the local copy of Hacker News
+        (hn-archive.py's index, on the Development volume: without it the run stops; owner, 2026-12-05). Until then
+        they were asked of Algolia's search API, one request a count: 125,000 requests for the bank, and the same
+        again at every re-measure. `--service` still asks it. The two agree within 10% on 99% of counts, and the
+        rule confirmed 105 rises on the copy against 101, 100 in common (the others within two of a threshold).
   wiki  readers reaching the answer's Wikipedia article in a month: score.py's Evidence now, the 2024-11 clickstream
         then (former titles included, so a renamed article is not a rise).
 
@@ -44,8 +48,8 @@ tier by one, tail only (RECENCY_LIFT there). Falls and unconfirmed rises are lis
 (owner, 2026-12-03: people do not forget a thing as fast as they stop posting about it).
 
 Writes design/recency/<id>.md and design/recency/summary.md (every lift the scorer would make, with its signals).
-Caches: Hacker News counts in ~/nullion-corpora/derived/hn-counts.json and who wrote them in hn-people.json, the
-2024-11 click totals beside the others.
+Caches: with --service, Hacker News counts in ~/nullion-corpora/derived/hn-counts.json and who wrote them in
+hn-people.json (the local copy needs none); the 2024-11 click totals beside the others.
 """
 import argparse
 import atexit
@@ -53,6 +57,7 @@ import collections
 import concurrent.futures
 import datetime
 import gzip
+import importlib.util
 import json
 import os
 import pathlib
@@ -265,6 +270,8 @@ class HackerNews:
     """Stories and comments containing an exact phrase (and a context word, when the query has one) in a window.
     Keyless and public; a closed window never changes, so counts are cached for good."""
 
+    source = "Algolia's search service"
+
     def __init__(self) -> None:
         self.cache: dict[str, int] = json.loads(HN_CACHE.read_text()) if HN_CACHE.exists() else {}
         self.who: dict[str, dict] = json.loads(HN_PEOPLE.read_text()) if HN_PEOPLE.exists() else {}
@@ -401,6 +408,69 @@ class HackerNews:
         name = self.label(q)
         return {"q": name, "query": q, "bare": q[1] is None, "prev": prev, "now": now,
                 "y2": self.get(q, "y2") if (now or 0) >= BURST_ASK else None, "who": self.who.get(name)}
+
+
+class LocalHackerNews(HackerNews):
+    """The same counts from the local copy of Hacker News (hn-archive.py: its index and its matching, which follows
+    what the search service does). Nothing is cached: a count is one lookup."""
+
+    def __init__(self, db=None) -> None:
+        spec = importlib.util.spec_from_file_location("hn_archive", HERE / "hn-archive.py")
+        assert spec and spec.loader
+        self.archive = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.archive)
+        self.db = db or self.archive.open_index()
+        meta = dict(self.db.execute("SELECT key, value FROM meta"))
+        enforce(ts(meta["since"]) <= ts(T_PREV), f"the Hacker News index starts {meta['since']}, after {T_PREV}: rebuild it (hn-archive.py index)")
+        enforce(int(meta["newest"]) >= ts(NOW) - 86400, "the Hacker News index ends before " + NOW + ": run `hn-archive.py fetch`, then `index`")
+        self.source = f"local copy of Hacker News, indexed {meta['built']}"
+        self.cache, self.who = {}, {}
+        self.roots: dict[int, int] = {}
+
+    def ask(self, q: Query, lo: int, hi: int, hits: int = 0) -> dict:
+        raise AssertionError("the local copy is not asked over the network")
+
+    def thread(self, item: int, parent: int) -> int:
+        """The story a post hangs under (the furthest ancestor the index holds: an older, dead or deleted one ends
+        the climb)."""
+        seen = [item]
+        while parent and parent not in self.roots:
+            seen.append(parent)
+            row = self.db.execute("SELECT parent FROM items WHERE id = ?", (parent,)).fetchone()
+            if row is None:
+                break
+            parent = row[0]
+        top = self.roots.get(parent, seen[-1]) if parent else seen[-1]
+        for s in seen:
+            self.roots[s] = top
+        return top
+
+    def fill(self, queries: set[Query]) -> None:
+        qs = sorted(queries, key=str)
+        print(f"  hacker news, local copy: {len(qs)} queries to count", flush=True)
+        spans = {w: (ts(lo), ts(hi)) for w, (lo, hi) in HN_WINDOWS.items()}
+        for i, q in enumerate(qs):
+            times = [m[0] for m in self.archive.mentions(self.db, q)]
+            for w, (lo, hi) in spans.items():
+                self.cache[self.key(q, w)] = sum(lo <= x < hi for x in times)
+            if i % 500 == 0:
+                job_status("hacker news", i, len(qs))
+
+    def people(self, q: Query) -> None:
+        found, out = self.archive.mentions(self.db, q), {}
+        for w, (lo, hi) in HN_WINDOWS.items():
+            part = [m for m in found if ts(lo) <= m[0] < ts(hi)]
+            threads = collections.Counter(self.thread(m[2], m[3]) for m in part)
+            out[w] = {"mentions": len(part), "people": len({m[1] for m in part}), "threads": len(threads),
+                      "top": max(threads.values(), default=0)}
+        self.who[self.label(q)] = out
+
+    def confirm(self, queries: list[Query]) -> None:
+        for q in queries:
+            self.people(q)
+
+    def save(self) -> None:
+        pass
 
 
 # ---------------------------------------------------------------- Wikipedia, two years ago
@@ -557,11 +627,11 @@ def gather(cid: str, b: dict, answers: list[dict], qs: dict[str, list[Query]], e
     return rows
 
 
-def write_rises(cid: str, rows: list[dict], tide: dict[str, float]) -> None:
+def write_rises(cid: str, rows: list[dict], tide: dict[str, float], source: str) -> None:
     """What score.py reads. Written for every measured category, risen answers or none."""
     path = HERE / "runs" / cid / "recency.json"
     path.write_text(json.dumps({
-        "measured": NOW, "since": T0, "tide": {s: round(v, 3) for s, v in tide.items()},
+        "measured": NOW, "since": T0, "hn": source, "tide": {s: round(v, 3) for s, v in tide.items()},
         "rises": {r["name"]: {"how": r["rise"], "signals": r["signals"]} for r in rows if r["rise"]}},
         indent=1, ensure_ascii=False) + "\n")
 
@@ -612,8 +682,10 @@ def report(cid: str, b: dict, rows: list[dict], up: list[dict], tide: dict[str, 
 def main() -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
     ap.add_argument("ids", nargs="+")
+    ap.add_argument("--service", action="store_true", help="count through Hacker News's search service, not the local copy")
     a = ap.parse_args()
     ids = a.ids
+    hn = HackerNews() if a.service else LocalHackerNews()  # first: a missing index stops the run before any model call
     words = common.dictionary_words()
     atexit.register(lambda: JOB_STATUS.unlink(missing_ok=True))
     job_status("queries")
@@ -624,7 +696,6 @@ def main() -> int:
         enforce(bool(answers[cid]), f"{cid} has no tiered answers")
     with concurrent.futures.ThreadPoolExecutor(4) as pool:  # one category per worker; each writes only its own file
         qs = dict(zip(ids, pool.map(lambda cid: queries_for(cid, banks[cid], answers[cid], words), ids)))
-    hn = HackerNews()
     hn.fill({q for per in qs.values() for lst in per.values() for q in lst})
     job_status("evidence")
     print("loading evidence (clickstream, Stack Exchange, Repology, stars)...", flush=True)
@@ -656,7 +727,7 @@ def main() -> int:
     listing = []
     job_status("scoring")
     for cid, rs in cats.items():
-        write_rises(cid, rs, tide)
+        write_rises(cid, rs, tide, hn.source)
         up = lifts(cid, ev)
         text, s = report(cid, banks[cid], rs, up, tide)
         (OUT / f"{cid}.md").write_text(text)
@@ -675,7 +746,7 @@ def main() -> int:
                f"- Risen but already in the head: {tot['head']}. One signal only (not acted on): {tot['near']}. "
                f"Fallen (report only): {tot['falls']}.",
                f"- Tides, {T0[:7]} to now (median over answers each source saw then): Wikipedia x{tide['wiki']:.2f}, "
-               f"Hacker News x{tide['hn']:.2f}.",
+               f"Hacker News x{tide['hn']:.2f}. Hacker News counted in: {hn.source}.",
                f"- Articles to check: {tot['check']}. Answers no query finds: {tot['blind']}.", "", *table, "",
                "## Every lift", "", *listing]
     (OUT / "summary.md").write_text("\n".join(summary) + "\n")

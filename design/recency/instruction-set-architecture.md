@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **ARM** (Off-by-one today) — hn "arm32": 62 in the two years to 2024-12, 382 since (296 of them in the last 12 months), by 53 people before and 50 since in 301 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **ARM** (Off-by-one today) — hn "arm32": 62 in the two years to 2024-12, 379 since (294 of them in the last 12 months), by 53 people before and 49 since in 300 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

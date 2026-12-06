@@ -1,14 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "MuJoCo": {
    "how": "solo",
-   "signals": "hn \"mujoco\": 29 in the two years to 2024-12, 103 since (66 of them in the last 12 months), by 20 people before and 84 since in 76 threads"
+   "signals": "hn \"mujoco\": 29 in the two years to 2024-12, 101 since (64 of them in the last 12 months), by 20 people before and 82 since in 74 threads"
   }
  }
 }

@@ -10,16 +10,16 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
-- **Liquipedia** (Heisenbug today) — wiki Liquipedia: no recorded readers in 2024-11 under this or a former title, 1,741 a month now (Hacker News does not agree)
+- **Liquipedia** (Race condition today) — wiki Liquipedia: no recorded readers in 2024-11 under this or a former title, 1,741 a month now (Hacker News does not agree)
 - **LocalWiki** (Heisenbug today) — wiki LocalWiki: 441 readers a month in 2024-11, 898 now (Hacker News does not agree)
 - **Logseq** (Race condition today) — wiki Logseq: no recorded readers in 2024-11 under this or a former title, 1,755 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 
-- **wikiHow** (Null pointer exception today) — hn "wikihow": 90 -> 38
-- **Wikispaces** (Memory leak today) — wiki Wikispaces: 1,473 -> 319 readers a month
-- **RationalWiki** (Race condition today) — hn "rationalwiki": 175 -> 68
-- **Socialtext** (Race condition today) — wiki Socialtext: 342 -> 57 readers a month
+- **Wikispaces** (Null pointer exception today) — wiki Wikispaces: 1,473 -> 319 readers a month
+- **Trac** (Memory leak today) — hn "trac + wiki": 52 -> 18
+- **RationalWiki** (Race condition today) — hn "rationalwiki": 178 -> 69
+- **Socialtext** (Heisenbug today) — wiki Socialtext: 342 -> 57 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

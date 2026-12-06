@@ -11,11 +11,11 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **Fastify** (Memory leak today) — wiki Fastify: 59 readers a month in 2024-11, 368 now (Hacker News does not agree)
-- **Gemini** (Heisenbug today) — hn "gemini + java": 73 in the two years to 2024-12, 406 since (235 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Gemini** (Heisenbug today) — hn "gemini + java": 73 in the two years to 2024-12, 401 since (234 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (10)
+## 4. Fallen (report only, by the owner's rule) (11)
 
-- **Gatsby** (Null pointer exception today) — hn "gatsby + react": 155 -> 32; wiki Gatsby_(software): 1,098 -> 309 readers a month
+- **Gatsby** (Null pointer exception today) — hn "gatsby + react": 155 -> 33; wiki Gatsby_(software): 1,098 -> 309 readers a month
 - **Angular** (Null pointer exception today) — wiki Angular_(web_framework): 22,035 -> 5,578 readers a month
 - **Express** (Null pointer exception today) — wiki Express.js: 4,756 -> 1,295 readers a month
 - **Nuxt** (Null pointer exception today) — wiki Nuxt: 3,499 -> 856 readers a month
@@ -24,7 +24,8 @@
 - **web2py** (Memory leak today) — wiki Web2py: 543 -> 135 readers a month
 - **Remix** (Memory leak today) — wiki React_Router: 1,645 -> 441 readers a month
 - **AdonisJS** (Memory leak today) — hn "adonisjs": 82 -> 31
-- **Tornado** (Heisenbug today) — hn "tornado + python": 57 -> 15
+- **Tornado** (Heisenbug today) — hn "tornado + python": 57 -> 14
+- **Reagent** (Heisenbug today) — hn "reagent + react": 65 -> 27
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **AV1** (Null pointer exception today) — hn "dav1d": 40 in the two years to 2024-12, 89 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **AV1** (Null pointer exception today) — hn "dav1d": 40 in the two years to 2024-12, 85 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

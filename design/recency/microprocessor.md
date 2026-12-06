@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Haswell** (Null pointer exception today) — hn "haswell": 1,655 -> 553
+- **Haswell** (Null pointer exception today) — hn "haswell": 1,657 -> 546
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

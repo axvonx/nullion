@@ -18,7 +18,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (4)
 
-- **Mersenne primes** (Null pointer exception today) — hn "mersenne prime": 56 -> 20
+- **Mersenne primes** (Null pointer exception today) — hn "mersenne prime": 53 -> 17
 - **Lobb numbers** (Heisenbug today) — wiki Lobb_number: 331 -> 94 readers a month
 - **sum-product numbers** (Heisenbug today) — wiki Sum-product_number: 584 -> 158 readers a month
 - **Cullen numbers** (Heisenbug today) — wiki Cullen_number: 1,847 -> 252 readers a month

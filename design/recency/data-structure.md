@@ -8,14 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (6)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (5)
 
-- **bloom filter** (Null pointer exception today) — hn "bloom filters": 144 in the two years to 2024-12, 300 since (123 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **cuckoo filter** (Memory leak today) — hn "cuckoo filter": 10 in the two years to 2024-12, 20 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **free list** (Memory leak today) — hn "freelist": 9 in the two years to 2024-12, 23 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **octree** (Memory leak today) — hn "octree": 24 in the two years to 2024-12, 50 since (30 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **skip list** (Memory leak today) — hn "skiplist": 13 in the two years to 2024-12, 35 since (21 of them in the last 12 months) (a new name for a known thing: "skip list" had 45 before and 28 since)
-- **Swiss table** (Race condition today) — hn "swiss table": 8 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **B+ tree** (Null pointer exception today) — hn "b+ tree": 18 in the two years to 2024-12, 49 since (30 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **bloom filter** (Null pointer exception today) — hn "bloom filters": 144 in the two years to 2024-12, 296 since (123 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **free list** (Memory leak today) — hn "freelist": 10 in the two years to 2024-12, 24 since (11 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **skip list** (Memory leak today) — hn "skiplist": 13 in the two years to 2024-12, 36 since (21 of them in the last 12 months) (a new name for a known thing: "skip list" had 41 before and 27 since)
+- **Swiss table** (Race condition today) — hn "swiss table": 8 in the two years to 2024-12, 21 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (9)
 

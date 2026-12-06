@@ -16,8 +16,8 @@
 ## 4. Fallen (report only, by the owner's rule) (4)
 
 - **Project64** (Null pointer exception today) — wiki Project64: 17,319 -> 881 readers a month
-- **Ryujinx** (Null pointer exception today) — hn "ryujinx": 193 -> 29
-- **Yuzu** (Null pointer exception today) — hn "yuzu": 564 -> 96
+- **Ryujinx** (Null pointer exception today) — hn "ryujinx": 197 -> 29
+- **Yuzu** (Null pointer exception today) — hn "yuzu": 567 -> 97
 - **Bleem!** (Race condition today) — hn "bleem": 57 -> 18
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

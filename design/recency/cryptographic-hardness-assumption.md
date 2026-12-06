@@ -7,7 +7,7 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **integer factorization** (Off-by-one today) — hn "integer factorization": 41 in the two years to 2024-12, 64 since (50 of them in the last 12 months), by 36 people before and 60 since in 41 threads
+- **integer factorization** (Off-by-one today) — hn "integer factorization": 39 in the two years to 2024-12, 60 since (48 of them in the last 12 months), by 34 people before and 56 since in 38 threads
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 

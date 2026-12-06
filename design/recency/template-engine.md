@@ -11,10 +11,9 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
 
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (2)
 
 - **Thymeleaf** (Null pointer exception today) — wiki Thymeleaf: 976 -> 254 readers a month
-- **Razor** (Null pointer exception today) — hn "razor + asp.net": 52 -> 22
 - **Haml** (Null pointer exception today) — hn "haml": 102 -> 33
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

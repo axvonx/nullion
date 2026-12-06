@@ -7,17 +7,17 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **Nintendo Switch 2** (Null pointer exception today) — hn "nintendo switch 2": 12 in the two years to 2024-12, 214 since (72 of them in the last 12 months), by 11 people before and 174 since in 191 threads; wiki Nintendo_Switch_2: no recorded readers in 2024-11 under this or a former title, 90,314 a month now
+- **Nintendo Switch 2** (Null pointer exception today) — hn "nintendo switch 2": 11 in the two years to 2024-12, 217 since (74 of them in the last 12 months), by 10 people before and 175 since in 190 threads; wiki Nintendo_Switch_2: no recorded readers in 2024-11 under this or a former title, 90,314 a month now
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (9)
 
 - **Atari Cosmos** (Heisenbug today) — wiki Atari_Cosmos: 275 readers a month in 2024-11, 924 now (Hacker News does not agree)
-- **Atari Lynx** (Memory leak today) — hn "lynx + atari": 9 in the two years to 2024-12, 20 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **GX4000** (Heisenbug today) — wiki GX4000: no recorded readers in 2024-11 under this or a former title, 1,223 a month now (Hacker News does not agree)
 - **Logitech G Cloud** (Heisenbug today) — wiki Logitech_G_Cloud: no recorded readers in 2024-11 under this or a former title, 627 a month now (Hacker News does not agree)
 - **Nex Playground** (Memory leak today) — wiki Nex_Playground: no recorded readers in 2024-11 under this or a former title, 6,955 a month now (Hacker News does not agree)
-- **Nintendo Entertainment System** (Off-by-one today) — hn "nintendo entertainment system": 19 in the two years to 2024-12, 41 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Nintendo Entertainment System** (Off-by-one today) — hn "nintendo entertainment system": 18 in the two years to 2024-12, 42 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SwanCrystal** (Heisenbug today) — wiki SwanCrystal: no recorded readers in 2024-11 under this or a former title, 463 a month now (Hacker News does not agree)
+- **TurboGrafx-16** (Memory leak today) — hn "pc engine": 21 in the two years to 2024-12, 42 since (36 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Vectrex** (Memory leak today) — hn "vectrex": 24 in the two years to 2024-12, 84 since (35 of them in the last 12 months), by 21 people before and 59 since in 36 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **WonderSwan Color** (Race condition today) — wiki WonderSwan_Color: no recorded readers in 2024-11 under this or a former title, 1,501 a month now (Hacker News does not agree)
 

@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **Bun** (Heisenbug today) — hn "bun + orm": 8 in the two years to 2024-12, 22 since (16 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Core Data** (Null pointer exception today) — hn "core data + ios": 21 in the two years to 2024-12, 52 since (22 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Core Data** (Null pointer exception today) — hn "core data + ios": 21 in the two years to 2024-12, 49 since (21 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (5)
 

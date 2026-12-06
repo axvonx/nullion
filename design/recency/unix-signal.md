@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **SIGWINCH** (Null pointer exception today) — hn "sigwinch": 22 in the two years to 2024-12, 500 since (204 of them in the last 12 months), by 18 people before and 16 since in 273 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **SIGWINCH** (Null pointer exception today) — hn "sigwinch": 22 in the two years to 2024-12, 498 since (204 of them in the last 12 months), by 18 people before and 16 since in 287 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

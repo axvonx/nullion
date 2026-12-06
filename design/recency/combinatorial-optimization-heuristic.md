@@ -7,7 +7,7 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **hill climbing** (Null pointer exception today) — hn "hill climbing": 85 in the two years to 2024-12, 171 since (132 of them in the last 12 months), by 59 people before and 148 since in 147 threads
+- **hill climbing** (Null pointer exception today) — hn "hill climbing": 84 in the two years to 2024-12, 170 since (131 of them in the last 12 months), by 58 people before and 148 since in 147 threads
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
 

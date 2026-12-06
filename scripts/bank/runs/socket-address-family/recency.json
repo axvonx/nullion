@@ -1,18 +1,19 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "AF_VSOCK": {
    "how": "solo",
-   "signals": "hn \"vsock\": 18 in the two years to 2024-12, 70 since (49 of them in the last 12 months), by 17 people before and 59 since in 47 threads"
+   "signals": "hn \"vsock\": 18 in the two years to 2024-12, 68 since (47 of them in the last 12 months), by 17 people before and 57 since in 46 threads"
   },
   "AF_ALG": {
    "how": "solo",
-   "signals": "hn \"af_alg\": 0 in the two years to 2024-12, 85 since (85 of them in the last 12 months), by 0 people before and 63 since in 30 threads"
+   "signals": "hn \"af_alg\": 0 in the two years to 2024-12, 84 since (84 of them in the last 12 months), by 0 people before and 63 since in 30 threads"
   }
  }
 }

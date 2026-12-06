@@ -1,26 +1,27 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
-  "Komoot": {
-   "how": "both",
-   "signals": "hn \"komoot\": 41 in the two years to 2024-12, 128 since (51 of them in the last 12 months), by 37 people before and 97 since in 43 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now"
-  },
   "CoMaps": {
    "how": "solo",
-   "signals": "hn \"comaps\": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 77 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now"
+   "signals": "hn \"comaps\": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 78 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now"
   },
   "Panoramax": {
    "how": "both",
-   "signals": "hn \"panoramax\": 15 in the two years to 2024-12, 38 since (30 of them in the last 12 months), by 4 people before and 23 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now"
+   "signals": "hn \"panoramax\": 15 in the two years to 2024-12, 37 since (30 of them in the last 12 months), by 4 people before and 22 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now"
   },
   "StreetComplete": {
    "how": "solo",
-   "signals": "hn \"streetcomplete\": 110 in the two years to 2024-12, 171 since (154 of them in the last 12 months), by 84 people before and 115 since in 33 threads"
+   "signals": "hn \"streetcomplete\": 111 in the two years to 2024-12, 172 since (155 of them in the last 12 months), by 85 people before and 116 since in 33 threads"
+  },
+  "Komoot": {
+   "how": "both",
+   "signals": "hn \"komoot\": 45 in the two years to 2024-12, 129 since (51 of them in the last 12 months), by 38 people before and 98 since in 44 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now"
   }
  }
 }

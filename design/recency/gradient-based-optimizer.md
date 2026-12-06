@@ -10,8 +10,8 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **AdamW** (Null pointer exception today) — hn "adamw": 33 in the two years to 2024-12, 67 since (31 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Muon** (Heisenbug today) — hn "muon + optimizer": 2 in the two years to 2024-12, 57 since (31 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **AdamW** (Null pointer exception today) — hn "adamw": 31 in the two years to 2024-12, 68 since (32 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Muon** (Heisenbug today) — hn "muon + optimizer": 2 in the two years to 2024-12, 58 since (32 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

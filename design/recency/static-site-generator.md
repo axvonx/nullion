@@ -14,7 +14,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (3)
 
-- **Gatsby** (Null pointer exception today) — hn "gatsby + react": 155 -> 32; wiki Gatsby_(software): 1,098 -> 309 readers a month
+- **Gatsby** (Null pointer exception today) — hn "gatsby + react": 155 -> 33; wiki Gatsby_(software): 1,098 -> 309 readers a month
 - **Nuxt** (Null pointer exception today) — wiki Nuxt: 3,499 -> 856 readers a month
 - **Statamic** (Memory leak today) — hn "statamic": 68 -> 23
 

@@ -7,12 +7,12 @@
 
 ## 2. Risen, but already in the head: no lift (2)
 
-- **Jensen Huang** (Off-by-one today) — hn "jensen huang": 287 in the two years to 2024-12, 1,435 since (1,224 of them in the last 12 months), by 245 people before and 970 since in 866 threads
-- **Alexandr Wang** (Null pointer exception today) — hn "alexandr wang": 21 in the two years to 2024-12, 118 since (66 of them in the last 12 months), by 21 people before and 104 since in 90 threads
+- **Jensen Huang** (Off-by-one today) — hn "jensen huang": 289 in the two years to 2024-12, 1,461 since (1,244 of them in the last 12 months), by 246 people before and 986 since in 858 threads
+- **Alexandr Wang** (Null pointer exception today) — hn "alexandr wang": 18 in the two years to 2024-12, 100 since (56 of them in the last 12 months), by 14 people before and 88 since in 74 threads
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Fei-Fei Li** (Null pointer exception today) — hn "fei-fei li": 38 in the two years to 2024-12, 90 since (45 of them in the last 12 months), by 34 people before and 82 since in 64 threads (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Fei-Fei Li** (Null pointer exception today) — hn "fei-fei li": 39 in the two years to 2024-12, 90 since (45 of them in the last 12 months), by 35 people before and 82 since in 66 threads (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

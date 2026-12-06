@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **FIFO** (Off-by-one today) — hn "fifo + cache": 51 -> 14
+- **FIFO** (Off-by-one today) — hn "fifo + cache": 52 -> 14
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

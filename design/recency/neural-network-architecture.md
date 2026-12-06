@@ -26,7 +26,7 @@
 - **general regression neural network** (Heisenbug today) — wiki General_regression_neural_network: 418 -> 94 readers a month
 - **radial basis function network** (Heisenbug today) — wiki Radial_basis_function_network: 2,796 -> 717 readers a month
 - **adaptive neuro fuzzy inference system** (Heisenbug today) — wiki Adaptive_neuro_fuzzy_inference_system: 1,318 -> 300 readers a month
-- **RWKV** (Heisenbug today) — hn "rwkv": 355 -> 111
+- **RWKV** (Heisenbug today) — hn "rwkv": 354 -> 109
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

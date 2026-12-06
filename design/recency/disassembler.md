@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **Ghidra** (Off-by-one today) — wiki Ghidra: 5,846 readers a month in 2024-11, 14,492 now (Hacker News does not agree)
-- **jadx** (Null pointer exception today) — hn "jadx": 16 in the two years to 2024-12, 32 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **jadx** (Null pointer exception today) — hn "jadx": 15 in the two years to 2024-12, 32 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

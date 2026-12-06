@@ -1721,7 +1721,7 @@ class HnArchive(unittest.TestCase):
 
     def test_possessives_dots_and_underscores_as_the_search_service_takes_them(self):
         """Asked of the service itself (2026-12-05): "google.com" 14,886 mentions and "google com" 4; "vm.swappiness"
-        21 and "vm swappiness" 0; ".sucks" 428 and "sucks" 16,765; "async_io" and "async io" 169 each; "amdahl law"
+        21 and "vm swappiness" 0; ".sucks" 428 and "sucks" 16,765; "amdahl law"
         266 where a plain split of "Amdahl's" found 2; "i²c" and "i2c" 449 each."""
         import sqlite3
         db = sqlite3.connect(":memory:")
@@ -1752,9 +1752,11 @@ class HnArchive(unittest.TestCase):
         self.assertEqual(ids("node"), [3])               # the parts of a dotted name are still words
         self.assertEqual(ids("art net"), [])             # "art .NET" is not "art net"
         self.assertEqual(ids(".net"), [4])
-        self.assertEqual(ids("vm swappiness"), [4])      # an underscore is a break like a space
-        self.assertEqual(ids("vm_swappiness"), [4])
-        self.assertEqual(ids("async-io"), [4])           # and so is a hyphen
+        self.assertEqual(ids("vm_swappiness"), [4])      # an underscore inside a name is part of it (unlike the
+        self.assertEqual(ids("vm swappiness"), [])       # service: the crate async_io is not the words "async io")
+        self.assertEqual(ids("async io"), [])
+        self.assertEqual(ids("swappiness"), [4])         # the parts are still words
+        self.assertEqual(ids("the-art"), [4])            # a hyphen is a break like a space
         self.assertEqual(ids("i2c", "bus"), [2])         # compatibility forms fold: ² is 2
         self.assertEqual(ids("i²c"), [2])
         self.assertEqual(ids("next.js 16"), [5])
@@ -1762,6 +1764,43 @@ class HnArchive(unittest.TestCase):
         self.assertEqual(ids("docs.google.com"), [5])
         self.assertEqual(ids("google com"), [])
         self.assertEqual(ids("16 https"), [])            # a phrase never runs from the title into the link
+
+    def test_recency_counts_windows_people_and_threads_from_the_local_copy(self):
+        """recency.py asks the local copy by default (owner, 2026-12-05). A count is the posts of a window; the
+        people test counts authors, and a story with its comments is one thread."""
+        import sqlite3
+        RC = load("recency_local", "scripts/bank/recency.py")
+        db = sqlite3.connect(":memory:")
+        self.HN.schema(db)
+        before, since, late = RC.ts("2023-06-01"), RC.ts("2025-01-10"), RC.ts("2026-03-01")
+        post = {"title": "", "url": "", "deleted": 0, "dead": 0}
+        self.HN.add(db, [
+            {**post, "id": 1, "time": before, "by": "ann", "parent": 0, "title": "Ghostty announced", "text": ""},
+            {**post, "id": 2, "time": since, "by": "bob", "parent": 0, "title": "Ghostty 1.0", "text": ""},
+            {**post, "id": 3, "time": since + 60, "by": "cat", "parent": 2, "text": "ghostty is fast"},
+            {**post, "id": 4, "time": since + 90, "by": "bob", "parent": 3, "text": "ghostty, yes"},
+            {**post, "id": 5, "time": late, "by": "dee", "parent": 0, "text": "", "title": "Show HN: a ghostty theme"},
+            {**post, "id": 6, "time": RC.ts(RC.NOW) + 5, "by": "eve", "parent": 0, "text": "ghostty, after the window"}])
+        db.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+        meta = {"since": "2022-10-01", "built": "2026-12-05", "newest": str(RC.ts(RC.NOW) + 5)}
+        db.executemany("INSERT INTO meta VALUES (?, ?)", meta.items())
+        hn = RC.LocalHackerNews(db)
+        q = ("ghostty", None)
+        with mock.patch.object(RC, "job_status"), contextlib.redirect_stdout(io.StringIO()):
+            hn.fill({q})
+        s = hn.series(q)
+        self.assertEqual((s["prev"], s["now"], s["y2"]), (1, 4, None))  # under BURST_ASK the last 12 months are not read
+        self.assertEqual(hn.get(q, "y2"), 1)
+        hn.confirm([q])
+        who = hn.series(q)["who"]
+        self.assertEqual((who["now"]["mentions"], who["now"]["people"], who["now"]["threads"], who["now"]["top"]), (4, 3, 2, 3))
+        self.assertEqual(who["prev"]["people"], 1)
+        with self.assertRaises(AssertionError):
+            hn.ask(q, 0, 1)  # never the network
+        db.execute("UPDATE meta SET value = ? WHERE key = 'newest'", (str(RC.ts("2026-08-23")),))
+        with self.assertRaisesRegex(Exception, "ends before 2026-12-01"):  # a copy that stops early would read as a fall
+            RC.LocalHackerNews(db)
+
 
 if __name__ == "__main__":
     unittest.main()

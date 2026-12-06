@@ -14,9 +14,9 @@
 ## 4. Fallen (report only, by the owner's rule) (4)
 
 - **nginx** (Off-by-one today) — wiki Nginx: 189,472 -> 11,004 readers a month
-- **NGINX Unit** (Memory leak today) — hn "nginx unit": 61 -> 11
-- **freenginx** (Heisenbug today) — hn "freenginx": 61 -> 10
-- **Tornado** (Heisenbug today) — hn "tornado + python": 57 -> 15
+- **NGINX Unit** (Memory leak today) — hn "nginx unit": 62 -> 11
+- **freenginx** (Heisenbug today) — hn "freenginx": 61 -> 12
+- **Tornado** (Heisenbug today) — hn "tornado + python": 57 -> 14
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

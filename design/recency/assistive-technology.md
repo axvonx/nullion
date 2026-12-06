@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
 - **AssistiveTouch** (Null pointer exception today) — wiki AssistiveTouch: no recorded readers in 2024-11 under this or a former title, 537 a month now (Hacker News does not agree)
-- **Increase Contrast** (Null pointer exception today) — hn "increase contrast + accessibility": 8 in the two years to 2024-12, 24 since (7 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Increase Contrast** (Null pointer exception today) — hn "increase contrast + accessibility": 8 in the two years to 2024-12, 26 since (7 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Mountbatten Brailler** (Heisenbug today) — wiki Mountbatten_Brailler: 142 readers a month in 2024-11, 1,120 now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)

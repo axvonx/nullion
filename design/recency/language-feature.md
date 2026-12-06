@@ -10,8 +10,8 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **derive macro** (Heisenbug today) — hn "derive macros": 11 in the two years to 2024-12, 33 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **destructor** (Null pointer exception today) — hn "destructor + programming": 8 in the two years to 2024-12, 20 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **derive macro** (Heisenbug today) — hn "derive macros": 11 in the two years to 2024-12, 32 since (11 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **destructor** (Null pointer exception today) — hn "destructor + programming": 8 in the two years to 2024-12, 21 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

@@ -8,11 +8,10 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **FASTER** (Heisenbug today) — hn "faster + kv": 80 in the two years to 2024-12, 249 since (173 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Fjall** (Heisenbug today) — hn "fjall": 7 in the two years to 2024-12, 20 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Gemini** (Heisenbug today) — hn "gemini + engine": 228 in the two years to 2024-12, 1,805 since (1,165 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **FASTER** (Heisenbug today) — hn "faster + kv": 82 in the two years to 2024-12, 250 since (173 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Gemini** (Heisenbug today) — hn "gemini + engine": 230 in the two years to 2024-12, 1,804 since (1,170 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

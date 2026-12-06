@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **BitTorrent Mainline DHT** (Null pointer exception today) — hn "mainline dht": 15 in the two years to 2024-12, 30 since (18 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **BitTorrent Mainline DHT** (Null pointer exception today) — hn "mainline dht": 14 in the two years to 2024-12, 28 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **rendezvous hashing** (Race condition today) — hn "rendezvous hashing": 10 in the two years to 2024-12, 20 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)

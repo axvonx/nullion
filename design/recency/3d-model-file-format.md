@@ -8,14 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **OBJ** (Off-by-one today) — hn "obj + mesh": 10 in the two years to 2024-12, 21 since (14 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **STL** (Off-by-one today) — hn "stl + printing": 39 in the two years to 2024-12, 95 since (54 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **STL** (Off-by-one today) — hn "stl + printing": 40 in the two years to 2024-12, 96 since (54 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **USD** (Memory leak today) — hn "openusd": 57 -> 13
+- **USD** (Memory leak today) — hn "openusd": 58 -> 13
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -12,7 +12,7 @@
 
 - **Boa** (Heisenbug today) — hn "boa + javascript": 4 in the two years to 2024-12, 27 since (13 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Duktape** (Memory leak today) — hn "duktape": 14 in the two years to 2024-12, 29 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Elk** (Heisenbug today) — hn "elk + javascript": 9 in the two years to 2024-12, 30 since (8 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Elk** (Heisenbug today) — hn "elk + javascript": 10 in the two years to 2024-12, 29 since (8 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **QuickJS-NG** (Race condition today) — hn "quickjs-ng": 6 in the two years to 2024-12, 26 since (12 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)

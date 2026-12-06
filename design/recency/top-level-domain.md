@@ -14,8 +14,8 @@
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
-- **io** (Off-by-one today) — hn "io domain": 110 -> 45
-- **zip** (Heisenbug today) — hn "zip tld": 51 -> 8
+- **io** (Off-by-one today) — hn "io domain": 111 -> 46
+- **zip** (Heisenbug today) — hn "zip tld": 52 -> 8
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

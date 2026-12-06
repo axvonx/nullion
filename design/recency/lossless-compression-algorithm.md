@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
 - **Brotli** (Null pointer exception today) — wiki Brotli: 4,059 readers a month in 2024-11, 19,879 now (Hacker News does not agree)
-- **Burrows-Wheeler transform** (Null pointer exception today) — hn "bwt + compression": 9 in the two years to 2024-12, 30 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Burrows-Wheeler transform** (Null pointer exception today) — hn "bwt + compression": 9 in the two years to 2024-12, 28 since (8 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Zopfli** (Race condition today) — hn "zopfli": 16 in the two years to 2024-12, 53 since (15 of them in the last 12 months), by 14 people before and 37 since in 22 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)

@@ -10,11 +10,11 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Peter Thiel** (Heisenbug today) — hn "thiel + palantir": 61 in the two years to 2024-12, 285 since (188 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Peter Thiel** (Heisenbug today) — hn "thiel + palantir": 62 in the two years to 2024-12, 294 since (197 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Lynn Conway** (Null pointer exception today) — hn "lynn conway": 56 -> 21
+- **Lynn Conway** (Null pointer exception today) — hn "lynn conway": 59 -> 21
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -10,11 +10,11 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Dagger** (Null pointer exception today) — hn "dagger2": 174 in the two years to 2024-12, 363 since (315 of them in the last 12 months), by 5 people before and 4 since in 51 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **Dagger** (Null pointer exception today) — hn "dagger2": 174 in the two years to 2024-12, 360 since (312 of them in the last 12 months), by 5 people before and 4 since in 53 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Guice** (Null pointer exception today) — hn "guice": 88 -> 36
+- **Guice** (Null pointer exception today) — hn "guice": 88 -> 33
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

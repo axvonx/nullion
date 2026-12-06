@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Zenbleed** (Heisenbug today) — hn "zenbleed": 61 -> 3
+- **Zenbleed** (Heisenbug today) — hn "zenbleed": 64 -> 3
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

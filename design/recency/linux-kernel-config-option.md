@@ -7,21 +7,21 @@
 
 ## 2. Risen, but already in the head: no lift (2)
 
-- **zswap** (Null pointer exception today) — hn "zswap": 57 in the two years to 2024-12, 168 since (150 of them in the last 12 months), by 43 people before and 112 since in 48 threads
-- **zram** (Null pointer exception today) — hn "zram": 165 in the two years to 2024-12, 279 since (221 of them in the last 12 months), by 107 people before and 174 since in 107 threads
+- **zswap** (Null pointer exception today) — hn "zswap": 56 in the two years to 2024-12, 161 since (144 of them in the last 12 months), by 42 people before and 109 since in 47 threads
+- **zram** (Null pointer exception today) — hn "zram": 165 in the two years to 2024-12, 275 since (216 of them in the last 12 months), by 107 people before and 172 since in 104 threads
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (5)
 
-- **Ceph** (Memory leak today) — hn "cephfs": 27 in the two years to 2024-12, 72 since (24 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Ceph** (Memory leak today) — hn "cephfs": 29 in the two years to 2024-12, 72 since (24 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Landlock** (Heisenbug today) — hn "landlock + kernel": 16 in the two years to 2024-12, 79 since (37 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Linux Security Modules** (Null pointer exception today) — hn "lsm + linux": 25 in the two years to 2024-12, 54 since (36 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MPTCP** (Memory leak today) — wiki Multipath_TCP: 1,897 readers a month in 2024-11, 6,364 now (Hacker News does not agree)
-- **user namespaces** (Null pointer exception today) — hn "userns": 28 in the two years to 2024-12, 66 since (36 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **user namespaces** (Null pointer exception today) — hn "userns": 28 in the two years to 2024-12, 67 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (6)
 
-- **ext3** (Null pointer exception today) — hn "ext3": 106 -> 40
-- **PREEMPT RT** (Null pointer exception today) — hn "preempt_rt": 74 -> 20; wiki PREEMPT_RT: 4,247 -> 1,103 readers a month
+- **ext3** (Null pointer exception today) — hn "ext3": 106 -> 38
+- **PREEMPT RT** (Null pointer exception today) — hn "preempt_rt": 57 -> 20; wiki PREEMPT_RT: 4,247 -> 1,103 readers a month
 - **ReiserFS** (Null pointer exception today) — wiki ReiserFS: 9,661 -> 2,023 readers a month
 - **bcache** (Memory leak today) — wiki Bcache: 1,253 -> 346 readers a month
 - **bcachefs** (Race condition today) — wiki Bcachefs: 7,712 -> 1,732 readers a month

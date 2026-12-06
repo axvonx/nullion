@@ -8,12 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (6)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (7)
 
+- **c99** (Null pointer exception today) — hn "c99 + posix": 17 in the two years to 2024-12, 34 since (21 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **getfacl** (Heisenbug today) — hn "getfacl": 5 in the two years to 2024-12, 39 since (39 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **head** (Off-by-one today) — wiki Head_(Unix): 170 readers a month in 2024-11, 2,144 now (Hacker News does not agree)
 - **printenv** (Null pointer exception today) — hn "printenv": 10 in the two years to 2024-12, 20 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **tr** (Null pointer exception today) — hn "tr -d": 49 in the two years to 2024-12, 63 since (51 of them in the last 12 months), by 33 people before and 27 since in 58 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **tr** (Null pointer exception today) — hn "tr -d": 50 in the two years to 2024-12, 63 since (51 of them in the last 12 months), by 34 people before and 27 since in 58 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **uuidgen** (Heisenbug today) — hn "uuidgen": 6 in the two years to 2024-12, 21 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **whereis** (Null pointer exception today) — hn "whereis": 9 in the two years to 2024-12, 27 since (15 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 

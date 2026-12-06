@@ -1,30 +1,31 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "Claude": {
    "how": "solo",
-   "signals": "hn \"anthropic claude\": 240 in the two years to 2024-12, 845 since (604 of them in the last 12 months), by 201 people before and 708 since in 766 threads; wiki Claude_(AI): 57,279 readers a month in 2024-11, 205,177 now"
+   "signals": "hn \"anthropic claude\": 243 in the two years to 2024-12, 865 since (623 of them in the last 12 months), by 205 people before and 718 since in 779 threads; wiki Claude_(AI): 57,279 readers a month in 2024-11, 205,177 now"
   },
   "DeepSeek": {
    "how": "solo",
-   "signals": "hn \"deepseek\": 294 in the two years to 2024-12, 18,111 since (10,250 of them in the last 12 months), by 201 people before and 7,708 since in 6,412 threads; wiki DeepSeek_(AI): no recorded readers in 2024-11 under this or a former title, 16,051 a month now"
+   "signals": "hn \"deepseek\": 294 in the two years to 2024-12, 18,137 since (10,254 of them in the last 12 months), by 201 people before and 7,710 since in 6,467 threads; wiki DeepSeek_(AI): no recorded readers in 2024-11 under this or a former title, 16,051 a month now"
   },
   "Doubao": {
    "how": "both",
-   "signals": "hn \"doubao\": 2 in the two years to 2024-12, 55 since (44 of them in the last 12 months), by 2 people before and 45 since in 48 threads; wiki Doubao: no recorded readers in 2024-11 under this or a former title, 8,292 a month now"
+   "signals": "hn \"doubao\": 3 in the two years to 2024-12, 55 since (44 of them in the last 12 months), by 3 people before and 45 since in 48 threads; wiki Doubao: no recorded readers in 2024-11 under this or a former title, 8,292 a month now"
   },
   "Tongyi Qianwen": {
    "how": "solo",
-   "signals": "hn \"qwen\": 253 in the two years to 2024-12, 9,164 since (7,324 of them in the last 12 months), by 187 people before and 4,197 since in 3,462 threads"
+   "signals": "hn \"qwen\": 254 in the two years to 2024-12, 9,152 since (7,312 of them in the last 12 months), by 188 people before and 4,189 since in 3,476 threads"
   },
   "Kimi": {
    "how": "both",
-   "signals": "hn \"kimi + moonshot\": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months), by 2 people before and 303 since in 235 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now"
+   "signals": "hn \"kimi + moonshot\": 2 in the two years to 2024-12, 415 since (327 of them in the last 12 months), by 2 people before and 311 since in 247 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now"
   }
  }
 }

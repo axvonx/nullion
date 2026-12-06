@@ -10,11 +10,11 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **SHA-256** (Off-by-one today) — hn "sha-256": 259 in the two years to 2024-12, 618 since (434 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **SHA-256** (Off-by-one today) — hn "sha-256": 260 in the two years to 2024-12, 614 since (430 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Groestl** (Heisenbug today) — hn "groestl": 552 -> 145
+- **Groestl** (Heisenbug today) — hn "groestl": 552 -> 146
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -1,14 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "worktree": {
    "how": "solo",
-   "signals": "hn \"git worktree\": 52 in the two years to 2024-12, 347 since (260 of them in the last 12 months), by 48 people before and 301 since in 294 threads"
+   "signals": "hn \"git worktree\": 51 in the two years to 2024-12, 351 since (264 of them in the last 12 months), by 47 people before and 304 since in 295 threads"
   }
  }
 }

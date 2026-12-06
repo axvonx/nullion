@@ -1,14 +1,19 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "server-side request forgery": {
    "how": "solo",
-   "signals": "hn \"ssrf\": 50 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 40 people before and 135 since in 132 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now"
+   "signals": "hn \"ssrf\": 53 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 41 people before and 135 since in 131 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now"
+  },
+  "insecure direct object reference": {
+   "how": "solo",
+   "signals": "hn \"idor\": 18 in the two years to 2024-12, 59 since (37 of them in the last 12 months), by 17 people before and 52 since in 50 threads"
   }
  }
 }

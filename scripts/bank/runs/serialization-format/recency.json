@@ -1,14 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
+ "hn": "local copy of Hacker News, indexed 2026-12-05",
  "tide": {
-  "wiki": 0.586,
-  "hn": 0.846
+  "wiki": 0.587,
+  "hn": 0.84
  },
  "rises": {
   "JSON Lines": {
    "how": "solo",
-   "signals": "hn \"jsonl\": 148 in the two years to 2024-12, 531 since (407 of them in the last 12 months), by 126 people before and 448 since in 435 threads"
+   "signals": "hn \"jsonl\": 150 in the two years to 2024-12, 540 since (417 of them in the last 12 months), by 128 people before and 456 since in 446 threads"
   }
  }
 }

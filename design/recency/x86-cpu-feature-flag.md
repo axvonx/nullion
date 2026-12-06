@@ -12,12 +12,12 @@
 
 - **3DNow!** (Null pointer exception today) — hn "3dnow!": 9 in the two years to 2024-12, 23 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **NX bit** (Null pointer exception today) — hn "nx bit": 13 in the two years to 2024-12, 28 since (21 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **RDRAND** (Null pointer exception today) — hn "rdrand": 27 in the two years to 2024-12, 86 since (34 of them in the last 12 months), by 25 people before and 66 since in 32 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **RDRAND** (Null pointer exception today) — hn "rdrand": 27 in the two years to 2024-12, 87 since (35 of them in the last 12 months), by 25 people before and 67 since in 33 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **RDSEED** (Null pointer exception today) — hn "rdseed": 9 in the two years to 2024-12, 25 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **PCLMULQDQ** (Heisenbug today) — hn "pclmulqdq": 2,645 -> 1,052
+- **PCLMULQDQ** (Heisenbug today) — hn "pclmulqdq": 2,646 -> 1,046
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

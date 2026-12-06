@@ -7,7 +7,7 @@
 
 ## 2. Risen, but already in the head: no lift (1)
 
-- **Fei-Fei Li** (Null pointer exception today) — hn "fei-fei li": 38 in the two years to 2024-12, 90 since (45 of them in the last 12 months), by 34 people before and 82 since in 64 threads; wiki Fei-Fei_Li: 15,580 readers a month in 2024-11, 35,683 now
+- **Fei-Fei Li** (Null pointer exception today) — hn "fei-fei li": 39 in the two years to 2024-12, 90 since (45 of them in the last 12 months), by 35 people before and 82 since in 66 threads; wiki Fei-Fei_Li: 15,580 readers a month in 2024-11, 35,683 now
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
@@ -16,7 +16,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Lynn Conway** (Race condition today) — hn "lynn conway": 56 -> 21
+- **Lynn Conway** (Race condition today) — hn "lynn conway": 59 -> 21
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

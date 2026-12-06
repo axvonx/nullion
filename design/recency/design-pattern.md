@@ -11,8 +11,8 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
 - **lazy loading** (Null pointer exception today) — hn "lazy initialization": 7 in the two years to 2024-12, 20 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **model-view-viewmodel** (Null pointer exception today) — hn "model-view-viewmodel": 4 in the two years to 2024-12, 23 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **page object** (Null pointer exception today) — hn "page object": 7 in the two years to 2024-12, 34 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **model-view-viewmodel** (Null pointer exception today) — hn "model-view-viewmodel": 4 in the two years to 2024-12, 21 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **page object** (Null pointer exception today) — hn "page object": 9 in the two years to 2024-12, 33 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **registry** (Null pointer exception today) — hn "registry + pattern": 43 in the two years to 2024-12, 110 since (78 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (21)
@@ -29,7 +29,7 @@
 - **mediator** (Null pointer exception today) — wiki Mediator_pattern: 3,581 -> 837 readers a month
 - **service locator** (Null pointer exception today) — wiki Service_locator_pattern: 3,224 -> 740 readers a month
 - **value object** (Null pointer exception today) — wiki Value_object: 1,302 -> 361 readers a month
-- **null object** (Null pointer exception today) — hn "null object": 95 -> 16; wiki Null_object_pattern: 3,322 -> 791 readers a month
+- **null object** (Null pointer exception today) — wiki Null_object_pattern: 3,322 -> 791 readers a month
 - **builder** (Null pointer exception today) — wiki Builder_pattern: 7,355 -> 1,505 readers a month
 - **decorator** (Null pointer exception today) — wiki Decorator_pattern: 7,429 -> 2,003 readers a month
 - **facade** (Null pointer exception today) — wiki Facade_pattern: 7,593 -> 2,208 readers a month

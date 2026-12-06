@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **CAP_SYS_ADMIN** (Off-by-one today) — hn "cap_sys_admin": 14 in the two years to 2024-12, 28 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **CAP_SYS_ADMIN** (Off-by-one today) — hn "cap_sys_admin": 13 in the two years to 2024-12, 28 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

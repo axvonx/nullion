@@ -10,10 +10,10 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
 
-- **400 Bad Request** (Off-by-one today) — hn "error 400": 8 in the two years to 2024-12, 33 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **400 Bad Request** (Off-by-one today) — hn "error 400": 8 in the two years to 2024-12, 32 since (18 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **403 Forbidden** (Off-by-one today) — hn "error 403": 12 in the two years to 2024-12, 31 since (23 of them in the last 12 months) (a new name for a known thing: "http 403" had 25 before and 19 since)
-- **451 Unavailable For Legal Reasons** (Race condition today) — hn "http 451": 12 in the two years to 2024-12, 27 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **504 Gateway Timeout** (Null pointer exception today) — hn "gateway timeout": 12 in the two years to 2024-12, 25 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **451 Unavailable For Legal Reasons** (Race condition today) — hn "http 451": 9 in the two years to 2024-12, 27 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **504 Gateway Timeout** (Null pointer exception today) — hn "gateway timeout": 10 in the two years to 2024-12, 23 since (10 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 

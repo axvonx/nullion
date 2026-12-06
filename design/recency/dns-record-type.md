@@ -17,7 +17,7 @@
 ## 4. Fallen (report only, by the owner's rule) (2)
 
 - **MX** (Null pointer exception today) — wiki MX_record: 4,272 -> 1,166 readers a month
-- **TKEY** (Heisenbug today) — hn "tkey": 97 -> 28
+- **TKEY** (Heisenbug today) — hn "tkey": 96 -> 28
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

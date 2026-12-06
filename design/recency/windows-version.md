@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Windows Server 2025** (Memory leak today) — hn "server 2025 + windows": 12 in the two years to 2024-12, 57 since (29 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Windows Server 2025** (Memory leak today) — hn "server 2025 + windows": 13 in the two years to 2024-12, 62 since (33 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

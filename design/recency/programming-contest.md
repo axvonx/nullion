@@ -10,12 +10,12 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **AtCoder** (Null pointer exception today) — hn "atcoder": 5 in the two years to 2024-12, 35 since (15 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **AtCoder** (Null pointer exception today) — hn "atcoder": 5 in the two years to 2024-12, 36 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
 - **Advent of Code** (Null pointer exception today) — wiki Advent_of_Code: 7,157 -> 1,383 readers a month
-- **HackerEarth** (Memory leak today) — wiki HackerEarth: 809 -> 218 readers a month
+- **HackerEarth** (Null pointer exception today) — wiki HackerEarth: 809 -> 218 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

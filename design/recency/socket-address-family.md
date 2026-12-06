@@ -4,8 +4,8 @@
 
 ## 1. Lifted one tier by a confirmed rise (2; 0 would move in the bank)
 
-- **AF_ALG**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "af_alg": 0 in the two years to 2024-12, 85 since (85 of them in the last 12 months), by 0 people before and 63 since in 30 threads
-- **AF_VSOCK**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "vsock": 18 in the two years to 2024-12, 70 since (49 of them in the last 12 months), by 17 people before and 59 since in 47 threads
+- **AF_ALG**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "af_alg": 0 in the two years to 2024-12, 84 since (84 of them in the last 12 months), by 0 people before and 63 since in 30 threads
+- **AF_VSOCK**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "vsock": 18 in the two years to 2024-12, 68 since (47 of them in the last 12 months), by 17 people before and 57 since in 46 threads
 
 ## 2. Risen, but already in the head: no lift (0)
 

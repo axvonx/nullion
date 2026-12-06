@@ -8,9 +8,8 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
 
-- **ADB** (Null pointer exception today) — hn "adb + android": 217 in the two years to 2024-12, 434 since (269 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 

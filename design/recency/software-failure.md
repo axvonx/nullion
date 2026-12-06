@@ -11,8 +11,9 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
 
 
-## 4. Fallen (report only, by the owner's rule) (1)
+## 4. Fallen (report only, by the owner's rule) (2)
 
+- **Horizon Post Office scandal** (Null pointer exception today) — hn "post office + horizon": 216 -> 89
 - **Mariner 1** (Heisenbug today) — wiki Mariner_1: 2,854 -> 823 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

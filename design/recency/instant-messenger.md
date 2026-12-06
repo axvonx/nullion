@@ -14,7 +14,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Beeper** (Race condition today) — hn "beeper + messaging": 152 -> 21
+- **Beeper** (Race condition today) — hn "beeper + messaging": 157 -> 22
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

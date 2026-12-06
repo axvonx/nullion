@@ -10,13 +10,13 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
-- **TanStack Query** (Null pointer exception today) — hn "tanstack + query": 86 in the two years to 2024-12, 184 since (101 of them in the last 12 months) (a new name for a known thing: "react query" had 276 before and 137 since)
-- **Zustand** (Null pointer exception today) — hn "zustand": 113 in the two years to 2024-12, 239 since (124 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **TanStack Query** (Null pointer exception today) — hn "tanstack + query": 86 in the two years to 2024-12, 183 since (102 of them in the last 12 months) (a new name for a known thing: "react query" had 279 before and 134 since)
+- **Zustand** (Null pointer exception today) — hn "zustand": 114 in the two years to 2024-12, 247 since (127 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
-- **MobX** (Null pointer exception today) — hn "mobx": 421 -> 149
-- **Vuex** (Null pointer exception today) — hn "vuex": 58 -> 22
+- **MobX** (Null pointer exception today) — hn "mobx": 416 -> 151
+- **Vuex** (Null pointer exception today) — hn "vuex": 59 -> 20
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
