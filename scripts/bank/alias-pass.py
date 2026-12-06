@@ -242,7 +242,7 @@ def main() -> int:
                 r = f.result()
                 results.append(r)
                 print(f"{c}: {r}", flush=True)
-            except (llm.LLMError, OSError, ValueError, SystemExit) as e:
+            except (llm.LLMError, OSError, ValueError, SystemExit, pipeline.PipelineError, BE.BankEditError) as e:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     rows = sorted((r for r in results if "skipped" not in r), key=lambda r: r["cid"])

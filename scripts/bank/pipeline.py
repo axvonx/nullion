@@ -2100,7 +2100,8 @@ def run_stages(run: Run, stages: list[str], dry: bool, force: bool) -> None:
 
 
 def restart(cid: str) -> list[str]:
-    """Start a draft over: its tiers emptied, its run state, probe and mined outputs deleted; its plan, scope spec,
+    """Start a draft over: its tiers emptied, its run state, measurements (measure/<id>/: memory, probe) and mined
+    outputs deleted; its plan, scope spec,
     obvious draft, Inbox and logs kept. Why (2026-12-02): --from harvest --force on a built draft re-filtered into the
     Inbox, because merge fills tiers only when a draft has none (anything new to a built category waits for the
     owner), and recall reused the old probe, so three reruns reported the very same failure. Refused, loudly, unless
@@ -2124,6 +2125,7 @@ def restart(cid: str) -> list[str]:
     except BE.BankEditError as e:
         raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
     shutil.rmtree(run.mined, ignore_errors=True)
+    shutil.rmtree(run.measure, ignore_errors=True)  # memory and probe above all: recall would reuse them
     for p in run.dir.iterdir() if run.dir.exists() else []:
         if p.name not in ("logs", "build.log", "plan-rejected.json"):
             shutil.rmtree(p) if p.is_dir() else p.unlink()

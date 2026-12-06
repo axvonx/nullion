@@ -210,7 +210,7 @@ def main() -> int:
                 r = f.result()
                 results.append(r)
                 print(f"{c}: {sum(1 for p in r['pages'] if p.get('candidate'))} candidate(s) of {len(r['pages'])}", flush=True)
-            except (llm.LLMError, OSError, ValueError, SystemExit) as e:
+            except (llm.LLMError, OSError, ValueError, SystemExit, pipeline.PipelineError, pipeline.BE.BankEditError) as e:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     sj = OUT / "summary.json"

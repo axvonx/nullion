@@ -66,7 +66,7 @@ def main() -> int:
     keep = [e for e in fresh if cache[e["name"]]["member"]]
     drop = [e for e in fresh if not cache[e["name"]]["member"]]
     plain = [{"name": e["name"], "aliases": e["aliases"], "tier": e["tier"]} for e in keep]
-    tmp = REPO / "scripts" / "bank" / "measure" / cid / "derived-keep.json"
+    tmp = REPO / "scripts" / "bank" / "runs" / cid / "derived-keep.json"  # a hand-off to wikidata-merge, not a measurement
     tmp.parent.mkdir(parents=True, exist_ok=True)
     tmp.write_text(json.dumps(plain, indent=1, ensure_ascii=False) + "\n")
     out = subprocess.run([sys.executable, "-I", str(REPO / "scripts" / "wikidata-merge.py"), cid, str(tmp)],

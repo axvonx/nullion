@@ -1096,6 +1096,24 @@ class Restart(unittest.TestCase):
                 self.assertIn("Mine", str(e.exception))
                 self.assertIn("- Mine", bank.read_text())  # nothing written
 
+    def test_restart_deletes_the_measurements_so_recall_asks_again(self):
+        # Review of R6 (2026-12-06): memory.json and probe.json moved to measure/<id>/, which restart did not clear,
+        # so a restarted draft reused the failing probe: the very rerun loop restart was written to end.
+        P = load("pipeline", "scripts/bank/pipeline.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            bank = root / "x.md"
+            bank.write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Off-by-one\n- Auto one (auto)\n")
+            with mock.patch.object(P, "bank_path", lambda cid: bank), mock.patch.object(P, "RUNS", root / "runs"), \
+                    mock.patch.object(P, "MINED", root / "mined"), mock.patch.object(P, "MEASURE", root / "measure"), \
+                    mock.patch.object(P.BE, "RUNS", root / "runs"), mock.patch.object(P.BE, "reindex"):
+                run = P.Run("x")
+                run.save()
+                for f in ("memory.json", "probe.json"):
+                    P.write_json(run.measure / f, {})
+                self.assertEqual(P.restart("x"), ["Auto one (auto)"])
+                self.assertFalse((root / "measure" / "x").exists())
+
     def test_bankedit_releases_only_named_picks_with_owner(self):
         BE = load("bankedit", "scripts/bank/bankedit.py")
         before = "# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Heisenbug\n- A (auto)\n\n## Bit Flip\n- Pinned\n"
@@ -2205,6 +2223,31 @@ class OneBankReader(unittest.TestCase):
                 "tiers": {"Null pointer exception": [{"name": "Foo", "aliases": ["foo-alias"], "auto": True},
                                                      {"name": "Bar", "aliases": [], "auto": False}]}})
 
+    def test_an_unreadable_bank_file_fails_its_category_not_the_batch(self):
+        # Review of R5: Bank raises on a file the old lenient parser read anyway; alias-pass and discover-authorities
+        # caught only LLM, OS and value errors, so one bad file ended the whole batch (and its summary).
+        AP = load("alias_pass_r5", "scripts/bank/alias-pass.py")
+        ok = {"cid": "b", "applied": 0, "proposed": 0, "dropped": 0}
+
+        def fake(c, *a):
+            if c == "a":
+                raise AP.BE.BankEditError("a.md: unexpected line")
+            return ok
+        with mock.patch.object(AP, "run", fake), mock.patch.object(AP, "words", lambda: set()), \
+                mock.patch.object(sys, "argv", ["alias-pass.py", "a", "b"]), contextlib.redirect_stdout(io.StringIO()), \
+                contextlib.redirect_stderr(io.StringIO()) as err:
+            self.assertEqual(AP.main(), 1)
+        self.assertIn("a: FAILED: a.md: unexpected line", err.getvalue())
+        DA = load("discover_r5", "scripts/bank/discover-authorities.py")
+
+        def boom(c):
+            raise DA.pipeline.PipelineError(f"{c}.md: unexpected line")
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(DA, "discover", boom), \
+                mock.patch.object(DA, "OUT", pathlib.Path(t)), mock.patch.object(sys, "argv", ["discover-authorities.py", "a"]), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(DA.main(), 1)
+            self.assertIn("a.md: unexpected line", (pathlib.Path(t) / "summary.md").read_text())
+
     def test_no_script_globs_the_bank_itself(self):
         offenders = [f.name for f in sorted((ROOT / "scripts" / "bank").glob("*.py")) if f.name != "bankedit.py"
                      and re.search(r'"bank"\)?\.glob\(f?"\*/', f.read_text())]
@@ -2216,7 +2259,7 @@ class MeasurementsHaveTheirOwnFolder(unittest.TestCase):
     (logs, state, locks). A script that still reads or writes a measurement under runs/ would pay for it again."""
 
     NAMES = ("memory.json", "probe.json", "recency.json", "hn-mentions.json", "evidence-queries.json", "link-judge",
-             "tag-judge", "phrase-judge", "samename-jev.json", "derived-verdicts.json", "derived-keep.json", "familiarity-")
+             "tag-judge", "phrase-judge", "samename-jev.json", "derived-verdicts.json", "familiarity-")
 
     def test_no_script_puts_a_measurement_under_runs(self):
         hits = []
