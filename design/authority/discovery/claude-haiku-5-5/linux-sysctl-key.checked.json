@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+  "ok": true,
+  "head": 0,
+  "head_total": 40,
+  "bank": 0,
+  "bank_total": 81,
+  "items": 82,
+  "new": [],
+  "why": "Kernel.org admin-guide index for /proc/sys. Lists the top-level sysctl directories (vm, kernel, net, fs, dev, abi, debug, crypto, and others) and links to the per-subsystem pages that document their keys. It is a directory-level index, not a flat list of every key.",
+  "candidate": false
+ },
+ {
+  "url": "https://docs.kernel.org/networking/ip-sysctl.html",
+  "ok": true,
+  "head": 9,
+  "head_total": 40,
+  "bank": 6,
+  "bank_total": 81,
+  "items": 99,
+  "new": [],
+  "why": "Kernel.org networking reference enumerating the net.ipv4.* sysctl keys with descriptions and defaults. Covers one namespace only.",
+  "candidate": false
+ }
+]

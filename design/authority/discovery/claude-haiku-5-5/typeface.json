@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces",
+   "why": "Wikipedia's main list of typefaces, grouped by style; links to the per-category lists (serif, sans-serif, display, script, monospaced)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
+   "why": "Wikipedia list of every font shipped with macOS from 10.0 through 10.14, marking which ones also ship with Windows; flagged as needing an update."
+  },
+  {
+   "url": "https://support.apple.com/122869",
+   "why": "Apple's official 'Fonts included with macOS Tahoe' page, listing the built-in and downloadable fonts for the current macOS release."
+  },
+  {
+   "url": "https://github.com/adrg/os-font-list",
+   "why": "Curated per-version lists of fonts bundled with Windows (3.1 through 10) and macOS (through Catalina), including OS-downloadable fonts."
+  },
+  {
+   "url": "https://www.adobe.com/content/dam/acom/en/devnet/font/pdfs/5090.FontNameList.pdf",
+   "why": "Adobe's font name list PDF mapping each font's Windows menu name, Mac menu name and PostScript name."
+  },
+  {
+   "url": "https://hasinhayder.github.io/google-fonts/",
+   "why": "Community-maintained, sorted JSON index of every Google Fonts family, with per-category files; a machine-readable complete catalog."
+  }
+ ]
+}

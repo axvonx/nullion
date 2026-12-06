@@ -1,0 +1,12 @@
+# Authority discovery: ci-service (Name a continuous integration service)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://docs.rs/crate/ci_info/latest/source/src/config.rs: head 31/37, bank 34/61, 38 list items. Source of the Rust ci_info port: a code table with one entry per CI vendor (name plus detection env vars)
+- ★ candidate https://github.com/watson/ci-info: head 29/37, bank 32/61, 164 list items. README support table listing every CI vendor the ci-info library detects by environment variable (vendors.json in the repo is the machine-readable form); a sour
+  - new to the bank (examples): Build & Ship Actions CI/CD and automation, Code Quality Quality analysis, Codespaces Cloud development environments, Secure Code Security Vulnerability detection and remediation, Secret Protection Secret scanning and leak prevention, Developers Learn Documentation, Training, Certifications, Build Build with Copilot, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Businesses By Stage Enterprises, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services
+- ★ candidate https://github.com/ligurio/awesome-ci: head 26/37, bank 32/61, 219 list items. Maintained awesome-list of CI services and tools: hosted CI platforms, notes on which have open-source self-hosted versions, plus a feature comparison table
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- · https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software: head 13/37, bank 12/61, 160 list items. Wikipedia comparison table of CI software, hosted and self-hosted, with one row per tool (platform, license, builders, integrations)
+- · https://github.com/pditommaso/awesome-ci: head 9/37, bank 9/61, 101 list items. Older curated list of hosted continuous integration services, useful to catch legacy and defunct services
+- ✗ https://stackshare.io/continuous-integration/stackups?page=4: HTTPError: HTTP Error 429: Too Many Requests

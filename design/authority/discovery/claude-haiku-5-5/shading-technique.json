@@ -1,0 +1,16 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
+   "why": "Wikipedia 'List of common shading algorithms': enumerates interpolation methods (flat, Gouraud, Phong) and illumination models, realistic (Lambert, Oren\u2013Nayar, Minnaert, Phong, Blinn\u2013Phong, Cook\u2013Torrance, Ward, Hanrahan\u2013Krueger) and non-photorealistic (cel, Gooch)."
+  },
+  {
+   "url": "https://handwiki.org/wiki/List_of_common_shading_algorithms",
+   "why": "HandWiki mirror of the same 'List of common shading algorithms' article, useful as a fallback if the Wikipedia page is unavailable."
+  },
+  {
+   "url": "https://download.autodesk.com/global/docs/softimage2014/en_us/files/surface_shaders_ShadingModels.htm",
+   "why": "Autodesk Softimage documentation of shading models, listing the surface shader options (such as Phong, Blinn, Cook-Torrance, Anisotropic). Shorter and vendor-specific, so less complete than the Wikipedia list."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+   "why": "Microsoft's official Windows API list (the API index), covering Win32 functions as documented by Microsoft."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/windows/win32/api/",
+   "why": "Root of Microsoft's Win32 API reference, which links the documented functions by header and module."
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
+   "why": "Geoff Chappell's master table of kernel32.dll exports across known Windows versions."
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+   "why": "Geoff Chappell's master list of ntdll.dll exports (native API), covering x86, x64 and WoW64 builds."
+  },
+  {
+   "url": "https://mingw.googlesource.com/mingw-w64/+/94db02086fdb0d88c87a2f3292b6940ec8dd431e/mingw-w64-crt/lib64/kernel32.def",
+   "why": "MinGW-w64 kernel32.def module-definition file, a machine-readable list of kernel32.dll exported functions."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/ntxxx-routines",
+   "why": "Microsoft's official index of the NtXxx Windows Native System Services routines."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://www.wikipedia.com/wiki/Classical_cipher",
+   "why": "Wikipedia article on classical ciphers, which the search snippet describes as covering the main historical families (substitution, transposition, concealment). Not fetched, so completeness is unverified."
+  },
+  {
+   "url": "https://ftp.tutorialspoint.com/cryptography/cryptography_traditional_ciphers.htm",
+   "why": "Tutorial page on traditional (pre-computer) ciphers. From the snippet it covers several named systems, including Caesar, Vigen\u00e8re, Playfair, Hill and Enigma. Not fetched, and it is a tutorial rather than a complete reference."
+  },
+  {
+   "url": "https://www.britannica.com/topic/cryptology/History-of-cryptology",
+   "why": "Britannica history of cryptology, which narrates the classical and mechanical cipher systems in chronological order. Not fetched, and it is narrative rather than an enumerated list."
+  },
+  {
+   "url": "https://learn.saylor.org/mod/page/view.php?id=29653",
+   "why": "Saylor course page titled Classical Cryptosystems, which covers named classical systems such as Vigen\u00e8re. Not fetched, and it is coursework rather than a complete list."
+  },
+  {
+   "url": "https://people.cs.rutgers.edu/~pxk/classes/419/notes/crypto-2.html",
+   "why": "Rutgers university course notes on classical cryptosystems. Not fetched, and coverage of named systems is unverified."
+  }
+ ]
+}

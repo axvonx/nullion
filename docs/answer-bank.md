@@ -80,6 +80,11 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   approved bank lacks are judged by `misses.triage` and the real ones appended to that bank's Inbox (never played until
   promoted); report in `design/recall/gaps-<writer>.md`. The first Sonnet sweep found 15% of the head missing across
   193 banks (WebSocket, Unix philosophy, Lisa Su, Post Office Horizon scandal).
+  A repeated sweep (patch, probe again, until the probes stop finding gaps) is not built yet. Its stopping rule is
+  decided (owner, 2026-12-05): one writer's probe patches and another writer's measures, and the loop stops when the
+  measuring writer's head share stops rising, never at a fixed bar. Why: the writers' gaps barely overlap
+  (`design/recall/calibration/compare.md`: nearly every missing well-known answer was found by one writer only), so a
+  writer measured against its own patches converges on its own blind spots.
 - **List pages and venues as sources (2026-12-02):** a plan's `"wikilist"` names Wikipedia list or catalog pages
   (`harvest.py` `wikilist_lines`: every bullet, table row's first cell and heading; fetched once into
   `~/nullion-corpora/wikipedia/lists/`), for members with no article or category of their own: GPU and SoC models, ANT

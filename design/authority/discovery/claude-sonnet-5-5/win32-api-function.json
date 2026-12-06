@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+   "why": "Official Microsoft Windows API index, listing the Win32 API reference content by technology area, with links to the function lists."
+  },
+  {
+   "url": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+   "why": "Microsoft's 'Functions in Alphabetical Order' list of Win32 API functions. It is an older copy, but it is complete and easy to parse."
+  },
+  {
+   "url": "https://mingw.googlesource.com/mingw-w64/+/refs/heads/master/mingw-w64-crt/lib32/ntdll.def",
+   "why": "mingw-w64 export definition file for ntdll.dll. It lists every exported native API function (Nt*, Zw*, Rtl*, Ldr* and others)."
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+   "why": "Geoff Chappell's master index of NTDLL exports, covering the native API functions."
+  },
+  {
+   "url": "https://willus.com/mingw/colinp/win32/fn2lib/index.html",
+   "why": "Win32 library index by function name, mapping each Win32 function to the library that exports it."
+  },
+  {
+   "url": "https://gist.github.com/herrcore/641742e1e32c30d8a85e90d332d3d5f8",
+   "why": "JSON gist of Windows DLL export names, derived from OALabs exports.json, which a script can ingest directly."
+  }
+ ]
+}

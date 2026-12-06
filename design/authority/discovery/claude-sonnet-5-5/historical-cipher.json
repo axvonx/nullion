@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Classical_cipher",
+   "why": "Overview of classical ciphers, grouped into substitution, transposition and concealment types. It names many of them."
+  },
+  {
+   "url": "https://thonky.com/kryptos/types-of-ciphers",
+   "why": "A reproduced American Cryptogram Association list of historical and modern ciphers, including Amsco, Autokey, Baconian, Bazeries, Beaufort and Bifid."
+  },
+  {
+   "url": "https://pycipher.readthedocs.io/en/master/genindex.html",
+   "why": "The index of the pycipher library. It lists the implemented classical ciphers, such as ADFGVX, Playfair, Vigen\u00e8re, Enigma and Caesar."
+  },
+  {
+   "url": "https://github.com/jameslyons/pycipher",
+   "why": "The source and README for pycipher. Its cipher module list can be harvested."
+  }
+ ]
+}

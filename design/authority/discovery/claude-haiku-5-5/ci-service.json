@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+   "why": "Wikipedia comparison table enumerating CI software products (hosted and self-hosted) with their features; the search returned only a Wikiwand mirror fragment, so the canonical page was not fetched."
+  },
+  {
+   "url": "https://www.github.com/ligurio/awesome-ci",
+   "why": "Curated awesome-list of continuous integration services and tools, the most established awesome-ci repo (about 4.1k stars per a third-party index), covering cloud CI services."
+  },
+  {
+   "url": "https://www.github.com/pditommaso/awesome-ci",
+   "why": "Curated list of continuous integration services, inspired by Awesome Sysadmin."
+  },
+  {
+   "url": "https://www.atlassian.com/continuous-delivery/continuous-integration/tools",
+   "why": "Vendor-published list of continuous integration tools, including hosted services such as Bitbucket Pipelines and AWS CodePipeline."
+  },
+  {
+   "url": "https://github.com/HariSekhon/Knowledge-Base/blob/main/ci-cd.md",
+   "why": "Maintained knowledge-base page with a catalogue of CI/CD tools and services; the search showed only its listing, not its contents."
+  }
+ ]
+}

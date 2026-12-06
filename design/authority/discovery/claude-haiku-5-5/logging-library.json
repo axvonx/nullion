@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Java_logging_framework",
+   "why": "Wikipedia article on Java logging frameworks; enumerates Java logging libraries (Log4j, Logback, SLF4J, java.util.logging, etc.). Java only, not cross-language."
+  },
+  {
+   "url": "https://svn.apache.org/repos/asf/logging/site/trunk/docs/catalog.html",
+   "why": "Apache Logging Services catalog of logging projects developed by other parties (includes log4php and other ports). Maintained by the ASF."
+  },
+  {
+   "url": "https://insights.linuxfoundation.org/collection/advanced-logging-libraries",
+   "why": "Linux Foundation LFX curated collection of advanced logging libraries."
+  },
+  {
+   "url": "https://insights.linuxfoundation.org/collection/go-logging-libraries",
+   "why": "Linux Foundation LFX curated collection of Go logging libraries."
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/lists/fffaraz%2Fawesome-cpp?topic=logging",
+   "why": "Logging entries from the awesome-cpp curated list, a source-maintained table of C++ logging libraries. Aggregator mirror of the GitHub list."
+  },
+  {
+   "url": "https://www.github.com/topics/logging",
+   "why": "GitHub topic page listing public repositories tagged 'logging' across languages."
+  }
+ ]
+}

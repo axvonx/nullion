@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Discover authorities: web pages that ENUMERATE a category, found by web search rather than named from memory.
 
-Usage: python3 -I scripts/bank/discover-authorities.py <id>... | --approved | --drafts [--jobs J] [--recheck]
+Usage: [NULLION_AUTHORITY_MODEL=<model id>] python3 -I scripts/bank/discover-authorities.py <id>... | --approved | --drafts [--jobs J] [--recheck]
        --recheck refetches the pages a previous run found (design/authority/discovery/<id>.json) without searching.
 
 Per category, one lean `claude -p` call (Haiku, no settings, a short system prompt, only the WebSearch tool;
@@ -18,6 +18,7 @@ summary.md. It adds nothing: adopting an authority means a fetch-references.py s
 import concurrent.futures
 import html
 import json
+import os
 import pathlib
 import re
 import sys
@@ -31,7 +32,9 @@ import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 
-OUT = REPO / "design" / "authority" / "discovery"
+# NULLION_AUTHORITY_MODEL: compare searchers (2026-12-05). Its runs go to their own folder, so the Haiku reports stay.
+MODEL = os.environ.get("NULLION_AUTHORITY_MODEL") or llm.HAIKU_MODEL
+OUT = REPO / "design" / "authority" / "discovery" / (MODEL if os.environ.get("NULLION_AUTHORITY_MODEL") else "")
 RECHECK = "--recheck" in sys.argv  # refetch and remeasure the pages already found; no searching
 UA = "nullion-research/1.0 (trivia answer bank; source discovery)"
 SYSTEM = "You are a careful research assistant. Use only the tools you are given. Reply with only what is asked."
@@ -44,7 +47,7 @@ them: "{prompt_text}" (counts: {accepts or 'any named kind of it'}). Prefer auth
 references and specification indexes, maintained registries, source-code tables, Wikipedia "List of" pages. Skip
 articles that only mention a few. Use at most 3 web searches; do not fetch pages.
 Reply with ONLY a JSON object: {{"pages": [{{"url": "https://...", "why": "what it lists"}}]}} with up to 6 pages."""
-    cmd = ["claude", "-p", "--model", llm.HAIKU_MODEL, "--tools", "WebSearch", "--allowedTools", "WebSearch",
+    cmd = ["claude", "-p", "--model", MODEL, "--tools", "WebSearch", "--allowedTools", "WebSearch",
            "--output-format", "json", "--no-session-persistence", "--disable-slash-commands", "--setting-sources", "",
            "--system-prompt", SYSTEM]
     log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "discover.log"

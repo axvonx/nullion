@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+   "why": "Wikipedia comparison table of CI software, hosted and self-hosted, with one row per tool (platform, license, builders, integrations)"
+  },
+  {
+   "url": "https://github.com/ligurio/awesome-ci",
+   "why": "Maintained awesome-list of CI services and tools: hosted CI platforms, notes on which have open-source self-hosted versions, plus a feature comparison table"
+  },
+  {
+   "url": "https://github.com/watson/ci-info",
+   "why": "README support table listing every CI vendor the ci-info library detects by environment variable (vendors.json in the repo is the machine-readable form); a source-code registry of many CI services"
+  },
+  {
+   "url": "https://docs.rs/crate/ci_info/latest/source/src/config.rs",
+   "why": "Source of the Rust ci_info port: a code table with one entry per CI vendor (name plus detection env vars)"
+  },
+  {
+   "url": "https://github.com/pditommaso/awesome-ci",
+   "why": "Older curated list of hosted continuous integration services, useful to catch legacy and defunct services"
+  },
+  {
+   "url": "https://stackshare.io/continuous-integration/stackups?page=4",
+   "why": "StackShare's paginated directory of continuous integration tools (change ?page= to go through all pages); a broad but less authoritative list"
+  }
+ ]
+}

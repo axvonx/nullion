@@ -1,0 +1,35 @@
+{
+ "ci-service": {
+  "best": {
+   "bank": 34,
+   "bank_total": 61,
+   "head": 31,
+   "head_total": 37,
+   "url": "https://docs.rs/crate/ci_info/latest/source/src/config.rs"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "documentation-generator": {
+  "best": {
+   "bank": 19,
+   "bank_total": 69,
+   "head": 26,
+   "head_total": 45,
+   "url": "https://github.com/pengqun/awesome-documentation"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "historical-cipher": {
+  "best": {
+   "bank": 38,
+   "bank_total": 85,
+   "head": 33,
+   "head_total": 47,
+   "url": "https://en.wikipedia.org/wiki/Classical_cipher"
+  },
+  "candidates": 2,
+  "status": "approved"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_metric",
+   "why": "Wikipedia article on software metrics with a list of common measurements (e.g., ABC metric, bugs per line of code, code coverage, cohesion, comment density, COCOMO). Not a dedicated 'List of' page, so it may be incomplete."
+  },
+  {
+   "url": "https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8289.pdf",
+   "why": "NIST IR 8289, a government catalogue of software metric quantities, including Chidamber-Kemerer class metrics and Bieman-Kang cohesion metrics."
+  },
+  {
+   "url": "https://docs.pmd-code.org/pmd-doc-6.49.0/pmd_java_metrics_index.html",
+   "why": "PMD's official index of Java code metrics (e.g., cyclomatic complexity, NPath, NCSS), each with its own definition. This is a versioned page (6.49.0), so the current version may differ."
+  },
+  {
+   "url": "https://cdn.standards.iteh.ai/samples/35747/a73b3f44f1584ea4b87b4f278411cade/ISO-IEC-25023-2016.pdf",
+   "why": "Free sample of ISO/IEC 25023:2016, the SQuaRE standard that defines product quality measures. Not opened, so I cannot confirm it includes the full measure tables."
+  },
+  {
+   "url": "https://zenodo.org/record/7327409/files/Metrics%20Definitions.pdf",
+   "why": "Third-party 'Metrics Definitions' PDF on Zenodo that defines metrics such as the Halstead family (vocabulary, length, volume, difficulty, effort). Not an official source."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "why": "Official reference for the kernel.* sysctls under /proc/sys/kernel. Each key has its own entry."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "why": "Official reference for the vm.* sysctls (swappiness, dirty_ratio, overcommit_memory and others)."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "why": "Official reference for the fs.* sysctls (file-max, inode-nr, aio-max-nr, inotify and others)."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+   "why": "Official reference for the net.core.* sysctls and a few others under /proc/sys/net."
+  },
+  {
+   "url": "https://docs.kernel.org/networking/ip-sysctl.html",
+   "why": "Full list of net.ipv4.*, net.ipv6.*, tcp_*, udp_*, icmp_* and conf/neigh sysctls with descriptions."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+   "why": "Index of the sysctl documentation. It links to the abi, crypto, debug, dev, user and sunrpc pages."
+  }
+ ]
+}

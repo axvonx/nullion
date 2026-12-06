@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Classical_ciphers",
+   "why": "Wikipedia category that lists articles on named classical ciphers (Caesar, Vigen\u00e8re, Playfair, Bifid, rail fence, etc.). I know this page from memory; my searches did not return it."
+  },
+  {
+   "url": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "why": "The American Cryptogram Association's official list of about 56\u201360 classical hand ciphers (Amsco, Autokey, Baconian, Bazeries, Beaufort, Bifid, Cadenus...). The searches confirmed the list exists on cryptogram.org, but this exact URL comes from memory."
+  },
+  {
+   "url": "https://thonky.com/kryptos/types-of-ciphers",
+   "why": "A copy of the ACA cipher-type list on one page, with descriptions and examples. Useful as a backup source for scraping."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Classical_cipher",
+   "why": "Wikipedia overview of classical ciphers, with its transposition and substitution groups and links to the individual cipher articles."
+  },
+  {
+   "url": "https://www.cryptomuseum.com/crypto",
+   "why": "Crypto Museum index of historical cipher machines (Enigma, Hagelin, Lorenz SZ-40/42, Siemens T-52, NEMA, Fialka, KL-7, SG-41...). It says itself that the list is not complete."
+  },
+  {
+   "url": "https://scienceblogs.de/klausis-krypto-kolumne/2016/10/02/german-cipher-machines-in-world-war-2-a-complete-list/",
+   "why": "Klaus Schmeh's list of the roughly 16 German WWII cipher machines, presented as complete."
+  }
+ ]
+}
