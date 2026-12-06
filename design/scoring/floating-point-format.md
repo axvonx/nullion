@@ -34,7 +34,7 @@ decimal64 1.6 [484c 0q 0f 0s], FP8 1.4 [0c 0q 0f 0s], NVIDIA fp16 1.3 [0c 0q 0f 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- MXFP4: Heisenbug -> Race condition — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 142 since in 122 threads
-- NVFP4: Heisenbug -> Race condition — hn "nvfp4": 0 in the two years to 2024-12, 365 since (334 of them in the last 12 months), by 0 people before and 223 since in 223 threads
+- MXFP4: Heisenbug -> Race condition — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 143 since in 122 threads
+- NVFP4: Heisenbug -> Race condition — hn "nvfp4": 0 in the two years to 2024-12, 371 since (340 of them in the last 12 months), by 0 people before and 224 since in 226 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

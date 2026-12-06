@@ -131,6 +131,7 @@ id: network-protocol · domain: os-systems · status: approved
 - SCTP (auto)
   note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
 - RFCOMM (auto)
+- VXLAN | VXLAN Virtual eXtensible LAN (auto)
 
 ## Race condition
 - DOCSIS (auto)
@@ -146,7 +147,6 @@ id: network-protocol · domain: os-systems · status: approved
 - 9P (auto)
 - DNP3 | DNP (auto)
 - ISDN (auto)
-- VXLAN | VXLAN Virtual eXtensible LAN (auto)
 - Open Archives Initiative Protocol for Metadata Harvesting | OAI-PMH (auto)
 - Wireless Application Protocol | WAP (auto)
 - DASH | Dynamic Adaptive Streaming over HTTP (auto)

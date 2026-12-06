@@ -42,7 +42,6 @@ id: ci-service · domain: languages-tools · status: approved
 - buddybuild (auto)
 - QuickBuild (auto)
 - Zuul | Zuul CI (auto)
-- Forgejo Actions (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -71,6 +70,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Appcircle (auto)
 - Hydra (auto)
 - AnthillPro (auto)
+- Forgejo Actions (auto)
 
 ## Bit Flip
 - Tinderbox

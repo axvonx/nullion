@@ -36,6 +36,7 @@ id: text-editor · domain: languages-tools · status: approved
 - TED Notepad (auto)
 - Helix | helix editor (auto)
   note: A modal terminal editor in Rust with tree-sitter and language servers built in.
+- MS-DOS Editor | microsoft-edit | DOS Editor | MS-DOS EDIT | EDIT (MS-DOS) (auto)
 
 ## Memory leak
 - jEdit (auto)
@@ -48,7 +49,6 @@ id: text-editor · domain: languages-tools · status: approved
 - Aquamacs | Aquamacs Emacs (auto)
 - XEmacs | Lucid Emacs (auto)
 - deepin-editor | deepin (auto)
-- MS-DOS Editor | microsoft-edit | DOS Editor | MS-DOS EDIT | EDIT (MS-DOS) (auto)
 - Lite XL | lite (auto)
 - ghostwriter (auto)
 - Programmer's Notepad (auto)

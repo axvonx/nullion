@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (2%) | 3 | 0 |
-| npe | 63 (17%) | 41 | 0 |
-| leak | 2 (1%) | 68 | 0 |
-| race | 3 (1%) | 85 | 0 |
-| heisenbug | 299 (80%) | 178 | 0 |
+| off-by-one | 8 (2%) | 8 | 0 |
+| npe | 63 (17%) | 63 | 0 |
+| leak | 2 (1%) | 2 | 0 |
+| race | 3 (1%) | 3 | 0 |
+| heisenbug | 299 (80%) | 299 | 0 |
 
-Same tier as today: 213/375 (57%).
+Same tier as today: 375/375 (100%).
 
 ## Off-by-one (8)
 
@@ -30,6 +30,6 @@ Cayley graph 1.6 [2804c 0q 0f 0s], Hasse diagram 1.5 [2203c 0q 0f 0s], cograph 1
 
 ## Heisenbug (299)
 
-Steiner tree 2.0 [0c 0q 0f 0s], collaboration graph 2.0 [0c 0q 0f 0s], perfect graph 1.9 [439c 0q 0f 0s], dominator tree 1.9 [874c 0q 0f 0s], implication graph 1.9 [111c 0q 0f 0s], trellis graph 1.9 [0c 0q 5f 0s], Clos network 1.8 [0c 0q 0f 0s], chordal graph 1.8 [797c 0q 0f 0s], oriented graph 1.8 [0c 0q 0f 0s], series–parallel graph 1.7 [402c 0q 0f 0s], polytree 1.7 [328c 0q 0f 0s], starlike tree 1.7 [111c 0q 0f 0s], interval graph 1.7 [0c 0q 0f 0s], icosahedral graph 1.7 [0c 0q 0f 0s], dual graph 1.7 [1046c 0q 0f 0s], triangle-free graph 1.6 [414c 0q 0f 0s], factor graph 1.6 [0c 0q 0f 0s], butterfly graph 1.6 [157c 0q 0f 0s], unit disk graph 1.6 [0c 0q 0f 0s], circle graph 1.6 [0c 0q 0f 0s], random regular graph 1.6 [0c 0q 0f 0s], pancake graph 1.6 [240c 0q 0f 0s], intersection graph 1.6 [0c 0q 0f 0s], truncated octahedron 1.6 [0c 0q 0f 0s], dodecahedral graph 1.5 [0c 0q 0f 0s], Bethe lattice 1.5 [0c 0q 0f 0s], truncated icosahedral graph 1.5 [0c 0q 0f 0s], random geometric graph 1.5 [0c 0q 0f 0s], bidirected graph 1.5 [0c 0q 0f 0s], Beneš network 1.5 [0c 0q 0f 0s], octahedral graph 1.5 [0c 0q 0f 0s], shuffle-exchange network 1.5 [18c 0q 0f 0s], ladder graph 1.5 [100c 0q 0f 0s], toroidal graph 1.4 [268c 0q 0f 0s], hypertree 1.4 [83c 0q 0f 0s], circulant graph 1.4 [485c 0q 0f 0s], Sudoku graph 1.4 [147c 0q 0f 0s], vertex-transitive graph 1.4 [303c 0q 0f 0s], caterpillar tree 1.4 [229c 0q 0f 0s], Hamming graph 1.4 [286c 0q 0f 0s], null graph 1.3 [490c 0q 0f 0s], friendship graph 1.3 [580c 0q 0f 0s], biregular graph 1.3 [79c 0q 0f 0s], Kronecker graph 1.3 [148c 0q 0f 0s], mixed graph 1.3 [122c 0q 0f 0s], code property graph 1.3 [0c 0q 0f 0s], king's graph 1.3 [1074c 0q 0f 0s], fan graph 1.3 [74c 0q 0f 0s], strongly regular graph 1.3 [1153c 0q 0f 0s], Möbius ladder 1.3 [170c 0q 0f 0s], homogeneous graph 1.3 [69c 0q 0f 0s], stochastic block model 1.3 [0c 0q 0f 0s], diamond graph 1.3 [0c 0q 0f 0s], queen's graph 1.2 [195c 0q 0f 0s], cactus graph 1.2 [549c 0q 0f 0s], Sierpiński graph 1.2 [23c 0q 0f 0s], rook's graph 1.2 [477c 0q 0f 0s], split graph 1.2 [225c 0q 0f 0s], pairwise compatibility graph 1.2 [12c 0q 0f 0s], outerplanar graph 1.2 [629c 0q 0f 0s] ...
+Steiner tree 2.0 [0c 0q 0f 0s], collaboration graph 2.0 [0c 0q 0f 0s], perfect graph 1.9 [439c 0q 0f 0s], dominator tree 1.9 [874c 0q 0f 0s], implication graph 1.9 [111c 0q 0f 0s], trellis graph 1.9 [0c 0q 5f 0s], Clos network 1.8 [0c 0q 0f 0s], chordal graph 1.8 [797c 0q 0f 0s], oriented graph 1.8 [0c 0q 0f 0s], series–parallel graph 1.7 [402c 0q 0f 0s], polytree 1.7 [328c 0q 0f 0s], starlike tree 1.7 [111c 0q 0f 0s], interval graph 1.7 [0c 0q 0f 0s], icosahedral graph 1.7 [0c 0q 0f 0s], dual graph 1.7 [1046c 0q 0f 0s], triangle-free graph 1.6 [414c 0q 0f 0s], factor graph 1.6 [0c 0q 0f 0s], butterfly graph 1.6 [157c 0q 0f 0s], circle graph 1.6 [0c 0q 0f 0s], unit disk graph 1.6 [0c 0q 0f 0s], random regular graph 1.6 [0c 0q 0f 0s], pancake graph 1.6 [240c 0q 0f 0s], intersection graph 1.6 [0c 0q 0f 0s], truncated octahedron 1.6 [0c 0q 0f 0s], dodecahedral graph 1.5 [0c 0q 0f 0s], Bethe lattice 1.5 [0c 0q 0f 0s], truncated icosahedral graph 1.5 [0c 0q 0f 0s], bidirected graph 1.5 [0c 0q 0f 0s], random geometric graph 1.5 [0c 0q 0f 0s], Beneš network 1.5 [0c 0q 0f 0s], octahedral graph 1.5 [0c 0q 0f 0s], shuffle-exchange network 1.5 [18c 0q 0f 0s], ladder graph 1.5 [100c 0q 0f 0s], toroidal graph 1.4 [268c 0q 0f 0s], hypertree 1.4 [83c 0q 0f 0s], circulant graph 1.4 [485c 0q 0f 0s], Sudoku graph 1.4 [147c 0q 0f 0s], vertex-transitive graph 1.4 [303c 0q 0f 0s], caterpillar tree 1.4 [229c 0q 0f 0s], Hamming graph 1.4 [286c 0q 0f 0s], null graph 1.3 [490c 0q 0f 0s], friendship graph 1.3 [580c 0q 0f 0s], biregular graph 1.3 [79c 0q 0f 0s], Kronecker graph 1.3 [148c 0q 0f 0s], mixed graph 1.3 [122c 0q 0f 0s], code property graph 1.3 [0c 0q 0f 0s], king's graph 1.3 [1074c 0q 0f 0s], fan graph 1.3 [74c 0q 0f 0s], strongly regular graph 1.3 [1153c 0q 0f 0s], Möbius ladder 1.3 [170c 0q 0f 0s], homogeneous graph 1.3 [69c 0q 0f 0s], stochastic block model 1.3 [0c 0q 0f 0s], diamond graph 1.3 [0c 0q 0f 0s], queen's graph 1.2 [195c 0q 0f 0s], cactus graph 1.2 [549c 0q 0f 0s], Sierpiński graph 1.2 [23c 0q 0f 0s], rook's graph 1.2 [477c 0q 0f 0s], split graph 1.2 [225c 0q 0f 0s], pairwise compatibility graph 1.2 [12c 0q 0f 0s], outerplanar graph 1.2 [629c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

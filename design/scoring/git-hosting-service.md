@@ -34,7 +34,7 @@ Gitee 1.7 [757c 0q 0f 0s], Coding.net 1.3 [0c 0q 0f 0s], Beanstalk 1.3 [0c 0q 0f
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Forgejo: Memory leak -> Null pointer exception — hn "forgejo": 361 in the two years to 2024-12, 1,838 since (1,347 of them in the last 12 months), by 220 people before and 1,049 since in 588 threads; wiki Forgejo: no recorded readers in 2024-11 under this or a former title, 5,379 a month now
-- Codeberg: Race condition -> Memory leak — hn "codeberg": 912 in the two years to 2024-12, 3,558 since (2,703 of them in the last 12 months), by 546 people before and 1,896 since in 1,604 threads; wiki Codeberg: 1,549 readers a month in 2024-11, 3,237 now
+- Forgejo: Memory leak -> Null pointer exception — hn "forgejo": 361 in the two years to 2024-12, 1,830 since (1,342 of them in the last 12 months), by 220 people before and 1,047 since in 591 threads; wiki Forgejo: no recorded readers in 2024-11 under this or a former title, 5,379 a month now
+- Codeberg: Race condition -> Memory leak — hn "codeberg": 913 in the two years to 2024-12, 3,524 since (2,680 of them in the last 12 months), by 547 people before and 1,879 since in 1,635 threads; wiki Codeberg: 1,549 readers a month in 2024-11, 3,237 now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

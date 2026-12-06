@@ -76,6 +76,7 @@ id: bug · domain: languages-tools · status: approved
 - Log forging (auto)
 - Confused deputy (auto)
 - GPS week number rollover (auto)
+- Insecure direct object reference | IDOR (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -92,7 +93,6 @@ id: bug · domain: languages-tools · status: approved
 - Information disclosure | information leak (auto)
 - Unchecked return value (auto)
 - Resource exhaustion | uncontrolled resource consumption (auto)
-- Insecure direct object reference | IDOR (auto)
 - Tabnabbing (auto)
 - HTTP request splitting | HTTP response splitting (auto)
 - Write-what-where condition | write-what-where (auto)

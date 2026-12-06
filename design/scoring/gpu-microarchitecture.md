@@ -34,6 +34,6 @@ Volcanic Islands 1.9 [0c 0q 0f 0s], Northern Islands 1.9 [0c 0q 0f 0s], Intel Xe
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Rubin: Memory leak -> Null pointer exception — hn "rubin + nvidia": 9 in the two years to 2024-12, 157 since (126 of them in the last 12 months), by 9 people before and 109 since in 133 threads; wiki Rubin_(microarchitecture): 3,700 readers a month in 2024-11, 12,377 now
+- Rubin: Memory leak -> Null pointer exception — hn "rubin + nvidia": 10 in the two years to 2024-12, 157 since (126 of them in the last 12 months), by 9 people before and 111 since in 132 threads; wiki Rubin_(microarchitecture): 3,700 readers a month in 2024-11, 12,377 now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

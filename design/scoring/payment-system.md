@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 9 (2%) | 9 | 0 |
-| npe | 28 (7%) | 27 | 0 |
-| leak | 24 (6%) | 26 | 0 |
-| race | 30 (7%) | 32 | 0 |
-| heisenbug | 313 (77%) | 310 | 0 |
+| npe | 28 (7%) | 28 | 0 |
+| leak | 24 (6%) | 24 | 0 |
+| race | 30 (7%) | 30 | 0 |
+| heisenbug | 313 (77%) | 313 | 0 |
 
-Same tier as today: 397/404 (98%).
+Same tier as today: 404/404 (100%).
 
 ## Off-by-one (9)
 
@@ -34,8 +34,8 @@ iDEAL 1.9 [1028c 0q 0f 0s], PayNow 1.9 [760c 0q 0f 0s], SumUp 1.9 [0c 0q 0f 0s],
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Wero: Memory leak -> Null pointer exception — hn "wero + wallet": 4 in the two years to 2024-12, 71 since (58 of them in the last 12 months), by 4 people before and 56 since in 37 threads; wiki Wero: 3,222 readers a month in 2024-11, 6,942 now
-- Vipps: Race condition -> Memory leak — hn "vipps": 24 in the two years to 2024-12, 56 since (41 of them in the last 12 months), by 20 people before and 36 since in 29 threads; wiki Vipps: 1,006 readers a month in 2024-11, 3,731 now
+- Wero: Memory leak -> Null pointer exception — hn "wero + wallet": 4 in the two years to 2024-12, 75 since (62 of them in the last 12 months), by 4 people before and 57 since in 38 threads; wiki Wero: 3,222 readers a month in 2024-11, 6,942 now
+- Vipps: Race condition -> Memory leak — hn "vipps": 24 in the two years to 2024-12, 58 since (43 of them in the last 12 months), by 20 people before and 38 since in 29 threads; wiki Vipps: 1,006 readers a month in 2024-11, 3,731 now
 - Bizum: Heisenbug -> Race condition — hn "bizum": 7 in the two years to 2024-12, 67 since (55 of them in the last 12 months), by 7 people before and 52 since in 21 threads; wiki Bizum: no recorded readers in 2024-11 under this or a former title, 1,162 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

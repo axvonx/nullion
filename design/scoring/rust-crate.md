@@ -34,6 +34,6 @@ urlencoding 2.0 [0c 0q 0f 0s], crossbeam-utils 2.0 [0c 0q 0f 0s], rand_core 2.0 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- ratatui: Heisenbug -> Race condition — hn "ratatui": 97 in the two years to 2024-12, 320 since (224 of them in the last 12 months), by 57 people before and 224 since in 206 threads
+- ratatui: Heisenbug -> Race condition — hn "ratatui": 97 in the two years to 2024-12, 317 since (221 of them in the last 12 months), by 57 people before and 221 since in 204 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

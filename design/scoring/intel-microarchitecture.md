@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 23 (36%) | 22 | 0 |
-| leak | 0 (0%) | 1 | 0 |
+| npe | 23 (36%) | 23 | 0 |
+| leak | 0 (0%) | 0 | 0 |
 | race | 3 (5%) | 3 | 0 |
 | heisenbug | 36 (56%) | 36 | 0 |
 
-Same tier as today: 63/64 (98%).
+Same tier as today: 64/64 (100%).
 
 ## Off-by-one (2)
 
@@ -34,6 +34,6 @@ Sunny Cove 1.9 [707c 0q 0f 0s], Merom 1.9 [0c 0q 0f 0s], P5 1.9 [0c 0q 0f 0s], G
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Panther Lake: Heisenbug -> Race condition — hn "panther lake": 20 in the two years to 2024-12, 274 since (216 of them in the last 12 months), by 8 people before and 128 since in 171 threads
+- Panther Lake: Heisenbug -> Race condition — hn "panther lake": 22 in the two years to 2024-12, 278 since (218 of them in the last 12 months), by 10 people before and 130 since in 172 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

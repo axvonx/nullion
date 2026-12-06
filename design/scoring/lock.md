@@ -1,6 +1,6 @@
 # Scoring: lock (Name a type of lock)
 
-117 answers (Bit Flip and Works on my machine left out); 13 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+115 answers (Bit Flip and Works on my machine left out); 12 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
@@ -8,9 +8,9 @@
 | npe | 27 (23%) | 13 | 15 |
 | leak | 0 (0%) | 19 | 0 |
 | race | 2 (2%) | 20 | 2 |
-| heisenbug | 86 (74%) | 62 | 29 |
+| heisenbug | 84 (73%) | 60 | 29 |
 
-Same tier as today: 70/117 (60%).
+Same tier as today: 68/115 (59%).
 
 ## Off-by-one (2)
 
@@ -28,7 +28,7 @@ file lock 3.9 [0c 376q 1f 991s], exclusive lock 3.9 [0c 12q 1f 0s], spinlock 3.7
 
 record lock 1.9 [0c 25q 0f 0s], seqlock 1.4 [577c 10q 0f 0s]
 
-## Heisenbug (86)
+## Heisenbug (84)
 
 interrupt spin lock 2.0 [0c 0q 0f 0s], bakery lock 1.9 [770c 0q 0f 0s], update lock 1.9 [0c 0q 0f 0s], big kernel lock 1.8 [158c 0q 0f 0s], queue lock 1.8 [0c 0q 0f 0s], ROW EXCLUSIVE lock 1.8 [0c 0q 0f 0s], multiple granularity locking 1.8 [0c 0q 0f 0s], Dekker's algorithm 1.8 [872c 0q 0f 0s], sleep mutex 1.8 [0c 0q 0f 0s], ticket lock 1.7 [159c 0q 0f 0s], biased lock 1.7 [0c 8q 0f 0s], Peterson lock 1.7 [1497c 0q 0f 0s], mandatory lock 1.7 [0c 0q 0f 0s], ERESOURCE 1.7 [0c 0q 0f 0s], fair lock 1.6 [0c 0q 0f 0s], intention lock 1.6 [0c 0q 0f 0s], Redlock 1.6 [0c 9q 0f 0s], LWLock 1.6 [0c 0q 0f 0s], rt mutex 1.6 [0c 0q 0f 0s], next-key lock 1.6 [0c 0q 0f 0s], ACCESS EXCLUSIVE lock 1.6 [0c 0q 0f 0s], Raymond's algorithm 1.5 [0c 0q 0f 0s], advisory lock 1.5 [0c 0q 0f 0s], SRW lock 1.5 [0c 0q 0f 0s], IX lock 1.5 [0c 0q 0f 0s], brlock 1.4 [0c 0q 0f 0s], ROW SHARE lock 1.4 [0c 0q 0f 0s], raw spinlock 1.4 [0c 0q 0f 0s], test-and-test-and-set lock 1.4 [162c 0q 0f 0s], backoff lock 1.3 [0c 0q 0f 0s], MCS lock 1.3 [0c 0q 0f 0s], executive spin lock 1.2 [0c 0q 0f 0s], adaptive mutex 1.2 [0c 0q 0f 0s], qspinlock 1.2 [0c 0q 0f 0s], insert intention lock 1.2 [0c 0q 0f 0s], schema lock 1.2 [0c 0q 0f 0s], gap lock 1.1 [0c 0q 0f 0s], ACCESS SHARE lock 1.1 [0c 0q 0f 0s], AUTO-INC lock 1.1 [0c 0q 0f 0s], Giant 1.1 [0c 0q 0f 0s], StampedLock 1.1 [0c 8q 0f 0s], Maekawa's algorithm 1.1 [0c 0q 0f 0s], parking lot lock 1.0 [0c 0q 0f 0s], bit spinlock 1.0 [0c 0q 0f 0s], IS lock 1.0 [0c 0q 0f 0s], lockmgr lock 1.0 [0c 0q 0f 0s], Szymański's algorithm 1.0 [83c 0q 0f 0s], TWA lock 1.0 [0c 0q 0f 0s], local lock 1.0* [0c 0q 0f 0s], room synchronization 1.0* [0c 0q 0f 0s], SHARE ROW EXCLUSIVE lock 1.0 [0c 0q 0f 0s], lock cohorting 0.9 [0c 0q 0f 0s], Anderson lock 0.9 [0c 0q 0f 0s], push lock 0.9 [0c 0q 0f 0s], sx lock 0.9 [0c 0q 0f 0s], shuffle lock 0.8 [0c 0q 0f 0s], fast mutex 0.8 [0c 0q 0f 0s], reciprocating lock 0.8 [0c 0q 0f 0s], fissile lock 0.8 [0c 0q 0f 0s], Naimi–Trehel algorithm 0.8 [0c 0q 0f 0s] ...
 

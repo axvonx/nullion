@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 5 (2%) | 2 | 0 |
-| npe | 25 (8%) | 14 | 0 |
-| leak | 58 (18%) | 35 | 0 |
-| race | 21 (7%) | 101 | 0 |
-| heisenbug | 207 (66%) | 164 | 0 |
+| off-by-one | 5 (2%) | 5 | 0 |
+| npe | 25 (8%) | 25 | 0 |
+| leak | 58 (18%) | 58 | 0 |
+| race | 21 (7%) | 21 | 0 |
+| heisenbug | 207 (66%) | 207 | 0 |
 
-Same tier as today: 175/316 (55%).
+Same tier as today: 316/316 (100%).
 
 ## Off-by-one (5)
 
@@ -30,13 +30,13 @@ Wikimapia 1.8 [1993c 20q 0f 0s], Komoot 1.7 [1197c 0q 0f 0s], Organic Maps 1.6 [
 
 ## Heisenbug (207)
 
-CARTO 1.9 [328c 0q 2f 0s], Transit 1.9 [678c 0q 1f 0s], Petal Maps 1.8 [533c 0q 0f 0s], Baidu Maps 1.7 [1443c 0q 0f 0s], Google Map Maker 1.7 [583c 0q 0f 0s], leafmap 1.7 [0c 0q 0f 0s], Wikiloc 1.6 [192c 0q 0f 0s], 2GIS 1.6 [769c 0q 2f 0s], ArcView 1.6 [172c 0q 0f 0s], Folium 1.6 [0c 0q 2f 0s], ViaMichelin 1.5 [302c 0q 0f 0s], Geohash 1.5 [0c 0q 0f 0s], MapmyIndia 1.5 [820c 0q 0f 0s], Microsoft Streets & Trips 1.5 [0c 0q 0f 0s], Locus Map 1.5 [266c 0q 0f 0s], Mapillary 1.4 [1475c 0q 0f 0s], Shapely 1.4 [0c 0q 0f 0s], lonboard 1.4 [0c 0q 0f 0s], Terrafly 1.4 [47c 0q 0f 0s], Multimap 1.3 [75c 0q 0f 0s], Tencent Maps 1.3 [184c 0q 0f 0s], WorldMap 1.3 [40c 0q 0f 0s], ArcGIS Earth 1.3 [0c 0q 0f 0s], Global Mapper 1.3 [245c 0q 0f 0s], Karta GPS 1.3 [88c 0q 0f 0s], Microsoft AutoRoute 1.3 [0c 0q 0f 0s], Fiona 1.2 [0c 0q 3f 0s], Overpass Turbo 1.2 [0c 0q 0f 0s], CityEngine 1.2 [173c 0q 0f 0s], OpenRailwayMap 1.2 [456c 0q 0f 0s], Mapy.com 1.2 [944c 0q 0f 0s], GIS Cloud 1.2 [0c 0q 0f 0s], Wayfinder 1.2 [171c 0q 0f 0s], Garmin BaseCamp 1.2 [97c 0q 2f 0s], Martin 1.1 [0c 0q 3f 0s], Géoportail 1.1 [169c 0q 0f 0s], ArcInfo 1.1 [283c 0q 0f 0s], TopoZone 1.1 [0c 0q 0f 0s], Earth Point 1.1 [0c 0q 0f 0s], Ushahidi 1.1 [214c 7q 0f 0s], CycleStreets 1.1 [30c 0q 0f 0s], AutoCAD Map 3D 1.1 [0c 0q 0f 0s], S2 Geometry 1.1 [0c 0q 11f 0s], iGO 1.1 [386c 0q 0f 0s], OpenHistoricalMap 1.1 [843c 0q 0f 0s], valhalla 1.1 [0c 0q 3f 0s], Tianditu 1.1 [125c 0q 0f 0s], GEOSwift 1.0 [0c 8q 0f 0s], supercluster 1.0 [0c 6q 0f 0s], HopStop 1.0 [0c 0q 0f 0s], KartaView 1.0 [924c 0q 0f 0s], Karttapullautin 1.0 [0c 0q 0f 0s], JOSM 1.0 [158c 0q 18f 0s], Osmosis 1.0* [0c 0q 7f 0s], SPRING 1.0* [0c 0q 7f 0s], Smallworld 1.0 [226c 0q 0f 0s], SuperMap 1.0 [0c 0q 0f 0s], MapTalks.js 1.0 [0c 0q 0f 0s], Gisgraphy 1.0 [0c 0q 0f 0s], Natural Earth 1.0 [0c 0q 0f 0s] ...
+CARTO 1.9 [328c 0q 2f 0s], Transit 1.9 [678c 0q 1f 0s], Petal Maps 1.8 [533c 0q 0f 0s], Baidu Maps 1.7 [1443c 0q 0f 0s], Google Map Maker 1.7 [583c 0q 0f 0s], leafmap 1.7 [0c 0q 0f 0s], Wikiloc 1.6 [192c 0q 0f 0s], 2GIS 1.6 [769c 0q 2f 0s], ArcView 1.6 [172c 0q 0f 0s], Folium 1.6 [0c 0q 2f 0s], ViaMichelin 1.5 [302c 0q 0f 0s], Geohash 1.5 [0c 0q 0f 0s], MapmyIndia 1.5 [820c 0q 0f 0s], Microsoft Streets & Trips 1.5 [0c 0q 0f 0s], Locus Map 1.5 [266c 0q 0f 0s], Mapillary 1.4 [1475c 0q 0f 0s], Shapely 1.4 [0c 0q 0f 0s], lonboard 1.4 [0c 0q 0f 0s], Terrafly 1.4 [47c 0q 0f 0s], Multimap 1.3 [75c 0q 0f 0s], Tencent Maps 1.3 [184c 0q 0f 0s], WorldMap 1.3 [40c 0q 0f 0s], ArcGIS Earth 1.3 [0c 0q 0f 0s], Global Mapper 1.3 [245c 0q 0f 0s], Karta GPS 1.3 [88c 0q 0f 0s], Microsoft AutoRoute 1.3 [0c 0q 0f 0s], Fiona 1.2 [0c 0q 3f 0s], Overpass Turbo 1.2 [0c 0q 0f 0s], CityEngine 1.2 [173c 0q 0f 0s], OpenRailwayMap 1.2 [456c 0q 0f 0s], Mapy.com 1.2 [944c 0q 0f 0s], GIS Cloud 1.2 [0c 0q 0f 0s], Wayfinder 1.2 [171c 0q 0f 0s], Garmin BaseCamp 1.2 [97c 0q 2f 0s], Martin 1.1 [0c 0q 3f 0s], Géoportail 1.1 [169c 0q 0f 0s], ArcInfo 1.1 [283c 0q 0f 0s], TopoZone 1.1 [0c 0q 0f 0s], Earth Point 1.1 [0c 0q 0f 0s], Ushahidi 1.1 [214c 7q 0f 0s], CycleStreets 1.1 [30c 0q 0f 0s], AutoCAD Map 3D 1.1 [0c 0q 0f 0s], S2 Geometry 1.1 [0c 0q 11f 0s], iGO 1.1 [386c 0q 0f 0s], OpenHistoricalMap 1.1 [843c 0q 0f 0s], valhalla 1.1 [0c 0q 3f 0s], Tianditu 1.1 [125c 0q 0f 0s], GEOSwift 1.0 [0c 8q 0f 0s], supercluster 1.0 [0c 6q 0f 0s], HopStop 1.0 [0c 0q 0f 0s], KartaView 1.0 [924c 0q 0f 0s], Karttapullautin 1.0 [0c 0q 0f 0s], JOSM 1.0 [158c 0q 18f 0s], SPRING 1.0* [0c 0q 7f 0s], Osmosis 1.0* [0c 0q 7f 0s], Smallworld 1.0 [226c 0q 0f 0s], MapTalks.js 1.0 [0c 0q 0f 0s], Gisgraphy 1.0 [0c 0q 0f 0s], SuperMap 1.0 [0c 0q 0f 0s], Natural Earth 1.0 [0c 0q 0f 0s] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Komoot: Heisenbug -> Race condition — hn "komoot": 41 in the two years to 2024-12, 128 since (51 of them in the last 12 months), by 37 people before and 97 since in 43 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now
-- CoMaps: Race condition -> Memory leak — hn "comaps": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 77 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now
-- Panoramax: Heisenbug -> Race condition — hn "panoramax": 15 in the two years to 2024-12, 38 since (30 of them in the last 12 months), by 4 people before and 23 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now
-- StreetComplete: Heisenbug -> Race condition — hn "streetcomplete": 110 in the two years to 2024-12, 171 since (154 of them in the last 12 months), by 84 people before and 115 since in 33 threads
+- CoMaps: Race condition -> Memory leak — hn "comaps": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 78 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now
+- Panoramax: Heisenbug -> Race condition — hn "panoramax": 15 in the two years to 2024-12, 37 since (30 of them in the last 12 months), by 4 people before and 22 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now
+- StreetComplete: Heisenbug -> Race condition — hn "streetcomplete": 111 in the two years to 2024-12, 172 since (155 of them in the last 12 months), by 85 people before and 116 since in 33 threads
+- Komoot: Heisenbug -> Race condition — hn "komoot": 45 in the two years to 2024-12, 129 since (51 of them in the last 12 months), by 38 people before and 98 since in 44 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

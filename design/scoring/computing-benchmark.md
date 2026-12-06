@@ -34,8 +34,8 @@ nuttcp 2.0 [0c 0q 12f 0s], Blender Benchmark 2.0 [0c 0q 2f 0s], SPECjbb 2.0 [0c 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Humanity's Last Exam: Memory leak -> Null pointer exception — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
-- ARC-AGI: Heisenbug -> Race condition — hn "arc-agi": 75 in the two years to 2024-12, 1,059 since (622 of them in the last 12 months), by 57 people before and 631 since in 427 threads
-- GPQA: Heisenbug -> Race condition — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
+- Humanity's Last Exam: Memory leak -> Null pointer exception — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 90 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
+- ARC-AGI: Heisenbug -> Race condition — hn "arc-agi": 77 in the two years to 2024-12, 1,059 since (623 of them in the last 12 months), by 59 people before and 633 since in 428 threads
+- GPQA: Heisenbug -> Race condition — hn "gpqa": 21 in the two years to 2024-12, 131 since (72 of them in the last 12 months), by 17 people before and 104 since in 105 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

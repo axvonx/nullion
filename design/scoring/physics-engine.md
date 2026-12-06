@@ -34,6 +34,6 @@ Open Dynamics Engine 1.9 [428c 0q 0f 0s], p2.js 1.9 [0c 0q 0f 0s], Box2D Lite 1.
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- MuJoCo: Memory leak -> Null pointer exception — hn "mujoco": 29 in the two years to 2024-12, 103 since (66 of them in the last 12 months), by 20 people before and 84 since in 76 threads
+- MuJoCo: Memory leak -> Null pointer exception — hn "mujoco": 29 in the two years to 2024-12, 101 since (64 of them in the last 12 months), by 20 people before and 82 since in 74 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

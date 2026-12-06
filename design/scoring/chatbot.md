@@ -34,6 +34,6 @@ Pi 2.0 [0c 0q 0f 0s], Artificial Linguistic Internet Computer Entity 1.8 [1238c 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Kimi: Memory leak -> Null pointer exception — hn "kimi + moonshot": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months), by 2 people before and 303 since in 235 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
+- Kimi: Memory leak -> Null pointer exception — hn "kimi + moonshot": 2 in the two years to 2024-12, 415 since (327 of them in the last 12 months), by 2 people before and 311 since in 247 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

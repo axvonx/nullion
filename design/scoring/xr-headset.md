@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 4 (8%) | 3 | 0 |
-| npe | 15 (31%) | 6 | 0 |
-| leak | 2 (4%) | 16 | 0 |
-| race | 3 (6%) | 13 | 0 |
-| heisenbug | 25 (51%) | 11 | 0 |
+| off-by-one | 4 (8%) | 4 | 0 |
+| npe | 15 (31%) | 15 | 0 |
+| leak | 2 (4%) | 2 | 0 |
+| race | 3 (6%) | 3 | 0 |
+| heisenbug | 25 (51%) | 25 | 0 |
 
-Same tier as today: 19/49 (39%).
+Same tier as today: 49/49 (100%).
 
 ## Off-by-one (4)
 
@@ -34,7 +34,7 @@ Vive Focus 1.8 [0c 0q 0f 0s], Pimax 1.7 [960c 0q 0f 0s], Xreal 1.7 [0c 3q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 
+- Steam Frame: Memory leak -> Null pointer exception — hn "steam frame": 0 in the two years to 2024-12, 317 since (230 of them in the last 12 months), by 0 people before and 222 since in 147 threads; wiki Steam_Frame: no recorded readers in 2024-11 under this or a former title, 15,086 a month now
 - Samsung Galaxy XR: Race condition -> Memory leak — hn "galaxy xr": 0 in the two years to 2024-12, 40 since (15 of them in the last 12 months), by 0 people before and 29 since in 18 threads; wiki Samsung_Galaxy_XR: no recorded readers in 2024-11 under this or a former title, 1,592 a month now
-- Steam Frame: Memory leak -> Null pointer exception — hn "steam frame": 0 in the two years to 2024-12, 312 since (229 of them in the last 12 months), by 0 people before and 219 since in 147 threads; wiki Steam_Frame: no recorded readers in 2024-11 under this or a former title, 15,086 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

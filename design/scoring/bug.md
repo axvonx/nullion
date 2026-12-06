@@ -7,8 +7,8 @@
 | off-by-one | 11 (9%) | 8 | 4 |
 | npe | 37 (31%) | 34 | 7 |
 | leak | 7 (6%) | 9 | 1 |
-| race | 9 (8%) | 12 | 0 |
-| heisenbug | 54 (46%) | 55 | 1 |
+| race | 10 (8%) | 13 | 0 |
+| heisenbug | 53 (45%) | 54 | 1 |
 
 Same tier as today: 105/118 (89%).
 
@@ -24,17 +24,18 @@ null pointer dereference 4.3 [2337c 15994q 0f 0s], Cross-site scripting 4.0* [16
 
 false sharing 1.4 [1086c 94q 0f 0s], Clickjacking 1.4 [2254c 137q 0f 0s], Server-side request forgery 1.1 [4735c 26q 0f 0s], Double-checked locking 1.1 [897c 144q 0f 0s], Out-of-bounds write 1.0* [345c 223q 0f 0s], Scunthorpe problem 0.9 [18112c 0q 0f 0s], Mass assignment 0.7 [113c 323q 0f 0s]
 
-## Race condition (9)
+## Race condition (10)
 
-Command injection 1.8 [0c 16q 0f 0s], TOCTOU 1.7 [4040c 0q 0f 0s], Remote file inclusion 1.5 [1788c 27q 0f 0s], priority inversion 1.4 [947c 17q 0f 0s], NoSQL injection 1.3 [0c 19q 2f 0s], GPS week number rollover 1.2 [1623c 0q 0f 0s], Confused deputy 1.0 [2470c 0q 0f 0s], Log forging 0.9 [0c 14q 0f 0s], Billion laughs attack 0.8 [3272c 0q 0f 0s]
+Command injection 1.8 [0c 16q 0f 0s], TOCTOU 1.7 [4040c 0q 0f 0s], Remote file inclusion 1.5 [1788c 27q 0f 0s], priority inversion 1.4 [947c 17q 0f 0s], NoSQL injection 1.3 [0c 19q 2f 0s], GPS week number rollover 1.2 [1623c 0q 0f 0s], Insecure direct object reference 1.1 [604c 0q 0f 0s], Confused deputy 1.0 [2470c 0q 0f 0s], Log forging 0.9 [0c 14q 0f 0s], Billion laughs attack 0.8 [3272c 0q 0f 0s]
 
-## Heisenbug (54)
+## Heisenbug (53)
 
-Numeric truncation error 1.9 [1161c 0q 0f 0s], Type confusion 1.9 [0c 0q 0f 0s], Mismatched memory management routines 1.9 [0c 0q 0f 0s], bit flip 1.9 [669c 0q 0f 0s], Dependency confusion 1.8 [0c 0q 0f 0s], Improper null termination 1.8 [1203c 0q 0f 0s], silent data corruption 1.8 [0c 0q 0f 0s], ReDoS 1.7 [1323c 0q 0f 0s], Eval injection 1.6 [452c 0q 0f 0s], Fragile binary interface problem 1.6 [24c 0q 0f 0s], XML injection 1.6 [0c 0q 0f 0s], Prototype pollution 1.5 [0c 0q 0f 0s], ABA problem 1.5 [1431c 0q 0f 0s], Unexpected sign extension 1.4 [565c 0q 0f 0s], Signal handler race condition 1.3 [0c 0q 0f 0s], torn write 1.3 [0c 0q 0f 0s], XXE 1.2 [1003c 0q 0f 0s], LDAP injection 1.2 [80c 0q 0f 0s], Japanese calendar era bug 1.2 [157c 0q 0f 0s], Insecure direct object reference 1.1 [604c 0q 0f 0s], CRLF injection 1.1 [0c 0q 0f 0s], CSV injection 1.1 [0c 4q 0f 0s], Sorcerer's Apprentice syndrome 1.1 [279c 0q 0f 0s], Write-what-where condition 1.0 [0c 0q 0f 0s], Information disclosure 1.0* [201c 0q 0f 0s], Resource exhaustion 1.0* [94c 0q 0f 0s], Out-of-bounds read 1.0* [0c 0q 0f 0s], Unchecked return value 1.0* [0c 0q 0f 0s], Buffer under-read 1.0* [0c 0q 0f 0s], Zip Slip 1.0 [0c 0q 0f 0s], Open redirect 1.0* [0c 0q 0f 0s], Tabnabbing 1.0 [199c 0q 0f 0s], Deserialization of untrusted data 1.0 [0c 0q 0f 0s], HTTP request smuggling 0.9 [780c 0q 0f 0s], Lapsed listener problem 0.9 [74c 0q 0f 0s], catastrophic cancellation 0.9 [0c 0q 0f 0s], XPath injection 0.9 [0c 0q 0f 0s], Intent spoofing 0.8 [0c 0q 0f 0s], Mandelbug 0.7 [0c 3q 0f 0s], EL injection 0.7 [0c 0q 0f 0s], DLL preloading 0.7 [0c 0q 0f 0s], HTTP request splitting 0.7 [111c 0q 0f 0s], Loch Ness monster bug 0.6 [0c 0q 0f 0s], HQL injection 0.6 [0c 0q 0f 0s], XQuery injection 0.5 [0c 0q 0f 0s], ANSI injection 0.4 [0c 0q 0f 0s], Algorithm downgrade 0.4 [624c 0q 0f 0s], Cross-site WebSocket hijacking 0.4 [0c 0q 0f 0s], Reflection injection 0.4 [0c 0q 0f 0s], Higgs-bugson 0.4 [0c 0q 0f 0s], Parser differential 0.4 [0c 0q 0f 0s], Hindenbug 0.0* [0c 0q 0f 0s], Argument injection 0.0* [0c 0q 0f 0s], Stale file descriptor 0.0* [0c 0q 0f 0s]
+Numeric truncation error 1.9 [1161c 0q 0f 0s], Type confusion 1.9 [0c 0q 0f 0s], Mismatched memory management routines 1.9 [0c 0q 0f 0s], bit flip 1.9 [669c 0q 0f 0s], Dependency confusion 1.8 [0c 0q 0f 0s], Improper null termination 1.8 [1203c 0q 0f 0s], silent data corruption 1.8 [0c 0q 0f 0s], ReDoS 1.7 [1323c 0q 0f 0s], Eval injection 1.6 [452c 0q 0f 0s], Fragile binary interface problem 1.6 [24c 0q 0f 0s], XML injection 1.6 [0c 0q 0f 0s], Prototype pollution 1.5 [0c 0q 0f 0s], ABA problem 1.5 [1431c 0q 0f 0s], Unexpected sign extension 1.4 [565c 0q 0f 0s], Signal handler race condition 1.3 [0c 0q 0f 0s], torn write 1.3 [0c 0q 0f 0s], XXE 1.2 [1003c 0q 0f 0s], LDAP injection 1.2 [80c 0q 0f 0s], Japanese calendar era bug 1.2 [157c 0q 0f 0s], CRLF injection 1.1 [0c 0q 0f 0s], CSV injection 1.1 [0c 4q 0f 0s], Sorcerer's Apprentice syndrome 1.1 [279c 0q 0f 0s], Write-what-where condition 1.0 [0c 0q 0f 0s], Information disclosure 1.0* [201c 0q 0f 0s], Resource exhaustion 1.0* [94c 0q 0f 0s], Out-of-bounds read 1.0* [0c 0q 0f 0s], Unchecked return value 1.0* [0c 0q 0f 0s], Buffer under-read 1.0* [0c 0q 0f 0s], Zip Slip 1.0 [0c 0q 0f 0s], Open redirect 1.0* [0c 0q 0f 0s], Tabnabbing 1.0 [199c 0q 0f 0s], Deserialization of untrusted data 1.0 [0c 0q 0f 0s], HTTP request smuggling 0.9 [780c 0q 0f 0s], Lapsed listener problem 0.9 [74c 0q 0f 0s], catastrophic cancellation 0.9 [0c 0q 0f 0s], XPath injection 0.9 [0c 0q 0f 0s], Intent spoofing 0.8 [0c 0q 0f 0s], Mandelbug 0.7 [0c 3q 0f 0s], EL injection 0.7 [0c 0q 0f 0s], DLL preloading 0.7 [0c 0q 0f 0s], HTTP request splitting 0.7 [111c 0q 0f 0s], Loch Ness monster bug 0.6 [0c 0q 0f 0s], HQL injection 0.6 [0c 0q 0f 0s], XQuery injection 0.5 [0c 0q 0f 0s], ANSI injection 0.4 [0c 0q 0f 0s], Algorithm downgrade 0.4 [624c 0q 0f 0s], Cross-site WebSocket hijacking 0.4 [0c 0q 0f 0s], Reflection injection 0.4 [0c 0q 0f 0s], Higgs-bugson 0.4 [0c 0q 0f 0s], Parser differential 0.4 [0c 0q 0f 0s], Hindenbug 0.0* [0c 0q 0f 0s], Argument injection 0.0* [0c 0q 0f 0s], Stale file descriptor 0.0* [0c 0q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Server-side request forgery: Race condition -> Memory leak — hn "ssrf": 50 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 40 people before and 135 since in 132 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now
+- Server-side request forgery: Race condition -> Memory leak — hn "ssrf": 53 in the two years to 2024-12, 154 since (123 of them in the last 12 months), by 41 people before and 135 since in 131 threads; wiki Server-side_request_forgery: 1,048 readers a month in 2024-11, 4,735 now
+- Insecure direct object reference: Heisenbug -> Race condition — hn "idor": 18 in the two years to 2024-12, 59 since (37 of them in the last 12 months), by 17 people before and 52 since in 50 threads
 
 ## Confirmed lines the scores disagree with (never moved)
 

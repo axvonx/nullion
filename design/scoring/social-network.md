@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 9 (4%) | 9 | 0 |
-| npe | 37 (18%) | 36 | 0 |
-| leak | 7 (3%) | 8 | 0 |
+| npe | 37 (18%) | 37 | 0 |
+| leak | 7 (3%) | 7 | 0 |
 | race | 24 (12%) | 24 | 0 |
 | heisenbug | 128 (62%) | 128 | 0 |
 
-Same tier as today: 204/205 (100%).
+Same tier as today: 205/205 (100%).
 
 ## Off-by-one (9)
 
@@ -34,7 +34,7 @@ Ello 1.9 [854c 0q 0f 0s], Identi.ca 1.9 [229c 4q 0f 0s], Plazes 1.9 [23c 0q 0f 0
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Xiaohongshu: Memory leak -> Null pointer exception — hn "xiaohongshu": 26 in the two years to 2024-12, 123 since (25 of them in the last 12 months), by 24 people before and 107 since in 72 threads
-- Moltbook: Heisenbug -> Race condition — hn "moltbook": 0 in the two years to 2024-12, 809 since (809 of them in the last 12 months), by 0 people before and 620 since in 412 threads
+- Xiaohongshu: Memory leak -> Null pointer exception — hn "xiaohongshu": 26 in the two years to 2024-12, 123 since (25 of them in the last 12 months), by 24 people before and 107 since in 74 threads
+- Moltbook: Heisenbug -> Race condition — hn "moltbook": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

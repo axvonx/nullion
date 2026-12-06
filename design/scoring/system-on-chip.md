@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 1 (0%) | 6 | 0 |
-| npe | 93 (17%) | 35 | 0 |
-| leak | 7 (1%) | 79 | 0 |
-| race | 7 (1%) | 207 | 0 |
-| heisenbug | 431 (80%) | 212 | 0 |
+| off-by-one | 1 (0%) | 1 | 0 |
+| npe | 93 (17%) | 93 | 0 |
+| leak | 7 (1%) | 7 | 0 |
+| race | 7 (1%) | 7 | 0 |
+| heisenbug | 431 (80%) | 431 | 0 |
 
-Same tier as today: 237/539 (44%).
+Same tier as today: 539/539 (100%).
 
 ## Off-by-one (1)
 
@@ -34,7 +34,7 @@ Tegra Xavier 2.0 [0c 0q 0f 0s], Apple A18 2.0 [0c 0q 0f 0s], Snapdragon 4 Gen 2 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Apple M5: Heisenbug -> Race condition — hn "apple m5": 3 in the two years to 2024-12, 98 since (75 of them in the last 12 months), by 3 people before and 93 since in 85 threads
-- Apple M3 Ultra: Heisenbug -> Race condition — hn "m3 ultra": 48 in the two years to 2024-12, 556 since (311 of them in the last 12 months), by 44 people before and 350 since in 240 threads
+- Apple M5: Heisenbug -> Race condition — hn "apple m5": 3 in the two years to 2024-12, 104 since (81 of them in the last 12 months), by 3 people before and 96 since in 88 threads
+- Apple M3 Ultra: Heisenbug -> Race condition — hn "m3 ultra": 48 in the two years to 2024-12, 560 since (313 of them in the last 12 months), by 44 people before and 351 since in 244 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -34,6 +34,6 @@ Jack Dongarra 1.9 [890c 0q 0f 0s], Robin Milner 1.9 [499c 0q 0f 0s], Dana Scott 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Richard Sutton: Memory leak -> Null pointer exception — hn "richard sutton": 10 in the two years to 2024-12, 75 since (39 of them in the last 12 months), by 10 people before and 67 since in 69 threads; wiki Richard_S._Sutton: 3,078 readers a month in 2024-11, 6,793 now
+- Richard Sutton: Memory leak -> Null pointer exception — hn "richard sutton": 10 in the two years to 2024-12, 75 since (38 of them in the last 12 months), by 10 people before and 67 since in 69 threads; wiki Richard_S._Sutton: 3,078 readers a month in 2024-11, 6,793 now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

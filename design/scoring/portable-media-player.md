@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (9%) | 4 | 0 |
-| npe | 6 (13%) | 11 | 0 |
-| leak | 1 (2%) | 4 | 0 |
-| race | 5 (11%) | 16 | 0 |
-| heisenbug | 29 (64%) | 10 | 0 |
+| npe | 6 (13%) | 6 | 0 |
+| leak | 1 (2%) | 1 | 0 |
+| race | 5 (11%) | 5 | 0 |
+| heisenbug | 29 (64%) | 29 | 0 |
 
-Same tier as today: 17/45 (38%).
+Same tier as today: 45/45 (100%).
 
 ## Off-by-one (4)
 
@@ -34,6 +34,6 @@ Diamond Rio 1.9 [613c 0q 0f 0s], iRiver 1.9 [1362c 0q 0f 0s], Creative Nomad 1.7
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Yoto: Race condition -> Memory leak — hn "yoto + cards": 9 in the two years to 2024-12, 68 since (31 of them in the last 12 months), by 9 people before and 61 since in 24 threads; wiki Yoto_(audio_player): no recorded readers in 2024-11 under this or a former title, 1,681 a month now
+- Yoto: Race condition -> Memory leak — hn "yoto + cards": 10 in the two years to 2024-12, 68 since (31 of them in the last 12 months), by 10 people before and 61 since in 24 threads; wiki Yoto_(audio_player): no recorded readers in 2024-11 under this or a former title, 1,681 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

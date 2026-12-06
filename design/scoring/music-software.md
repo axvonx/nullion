@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (1%) | 6 | 0 |
-| npe | 6 (3%) | 8 | 0 |
-| leak | 10 (5%) | 19 | 0 |
-| race | 20 (11%) | 70 | 0 |
-| heisenbug | 148 (80%) | 83 | 0 |
+| off-by-one | 2 (1%) | 2 | 0 |
+| npe | 6 (3%) | 6 | 0 |
+| leak | 10 (5%) | 10 | 0 |
+| race | 20 (11%) | 20 | 0 |
+| heisenbug | 148 (80%) | 148 | 0 |
 
-Same tier as today: 93/186 (50%).
+Same tier as today: 186/186 (100%).
 
 ## Off-by-one (2)
 
@@ -34,7 +34,7 @@ Adobe Audition 1.8 [1398c 9q 1f 0s], Cakewalk 1.7 [615c 0q 3f 0s], Reason 1.6 [1
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Sonic Pi: Memory leak -> Null pointer exception — hn "sonic pi": 57 in the two years to 2024-12, 103 since (84 of them in the last 12 months), by 49 people before and 69 since in 38 threads
-- Mixxx: Memory leak -> Null pointer exception — hn "mixxx": 30 in the two years to 2024-12, 108 since (18 of them in the last 12 months), by 21 people before and 73 since in 32 threads
+- Sonic Pi: Memory leak -> Null pointer exception — hn "sonic pi": 55 in the two years to 2024-12, 101 since (83 of them in the last 12 months), by 48 people before and 68 since in 37 threads
+- Mixxx: Memory leak -> Null pointer exception — hn "mixxx": 31 in the two years to 2024-12, 108 since (18 of them in the last 12 months), by 22 people before and 73 since in 32 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

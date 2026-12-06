@@ -34,6 +34,6 @@ PixelExperience 1.9 [691c 0q 0f 0s], Paranoid Android 1.6 [546c 0q 0f 0s], crDro
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- /e/: Heisenbug -> Race condition — hn "/e/os": 230 in the two years to 2024-12, 526 since (352 of them in the last 12 months), by 117 people before and 234 since in 184 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
+- /e/: Heisenbug -> Race condition — hn "/e/os": 235 in the two years to 2024-12, 528 since (353 of them in the last 12 months), by 122 people before and 239 since in 199 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

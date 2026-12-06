@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 5 (4%) | 5 | 0 |
 | npe | 11 (9%) | 11 | 0 |
-| leak | 15 (12%) | 16 | 0 |
-| race | 20 (16%) | 22 | 0 |
-| heisenbug | 78 (60%) | 75 | 0 |
+| leak | 15 (12%) | 15 | 0 |
+| race | 20 (16%) | 20 | 0 |
+| heisenbug | 78 (60%) | 78 | 0 |
 
-Same tier as today: 126/129 (98%).
+Same tier as today: 129/129 (100%).
 
 ## Off-by-one (5)
 
@@ -34,7 +34,7 @@ DuckDuckGo Browser 1.9 [0c 0q 0f 0s], Opera GX 1.8 [0c 0q 6f 0s], Netscape Commu
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Waterfox: Memory leak -> Null pointer exception — hn "waterfox": 140 in the two years to 2024-12, 447 since (225 of them in the last 12 months), by 83 people before and 286 since in 201 threads
-- Comet: Race condition -> Memory leak — hn "comet + perplexity": 0 in the two years to 2024-12, 145 since (30 of them in the last 12 months), by 0 people before and 131 since in 114 threads; wiki Comet_(browser): no recorded readers in 2024-11 under this or a former title, 1,842 a month now
+- Waterfox: Memory leak -> Null pointer exception — hn "waterfox": 141 in the two years to 2024-12, 444 since (224 of them in the last 12 months), by 84 people before and 285 since in 197 threads
+- Comet: Race condition -> Memory leak — hn "comet + perplexity": 0 in the two years to 2024-12, 148 since (32 of them in the last 12 months), by 0 people before and 133 since in 114 threads; wiki Comet_(browser): no recorded readers in 2024-11 under this or a former title, 1,842 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

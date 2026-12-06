@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 6 (9%) | 6 | 0 |
 | npe | 12 (17%) | 12 | 0 |
-| leak | 32 (46%) | 33 | 0 |
-| race | 3 (4%) | 2 | 0 |
+| leak | 32 (46%) | 32 | 0 |
+| race | 3 (4%) | 3 | 0 |
 | heisenbug | 17 (24%) | 17 | 0 |
 
-Same tier as today: 69/70 (99%).
+Same tier as today: 70/70 (100%).
 
 ## Off-by-one (6)
 
@@ -34,6 +34,6 @@ Keil µVision 1.6 [0c 0q 0f 0s], Code Composer Studio 1.3 [320c 0q 1f 0s], Xwpe 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Cursor: Heisenbug -> Race condition — hn "cursor ai": 47 in the two years to 2024-12, 206 since (68 of them in the last 12 months), by 40 people before and 179 since in 189 threads
+- Cursor: Heisenbug -> Race condition — hn "cursor ai": 47 in the two years to 2024-12, 183 since (57 of them in the last 12 months), by 40 people before and 157 since in 170 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

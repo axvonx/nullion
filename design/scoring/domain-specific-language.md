@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 5 (1%) | 5 | 0 |
 | npe | 51 (14%) | 51 | 0 |
-| leak | 70 (20%) | 69 | 0 |
-| race | 31 (9%) | 32 | 0 |
+| leak | 70 (20%) | 70 | 0 |
+| race | 31 (9%) | 31 | 0 |
 | heisenbug | 196 (56%) | 196 | 0 |
 
-Same tier as today: 352/353 (100%).
+Same tier as today: 353/353 (100%).
 
 ## Off-by-one (5)
 
@@ -34,6 +34,6 @@ EXPRESS 1.9 [373c 0q 0f 0s], PEG 1.7 [0c 0q 0f 0s], Sawzall 1.7 [298c 0q 1f 0s],
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Typst: Memory leak -> Null pointer exception — hn "typst": 650 in the two years to 2024-12, 1,384 since (618 of them in the last 12 months), by 386 people before and 761 since in 346 threads; wiki Typst: no recorded readers in 2024-11 under this or a former title, 3,212 a month now
+- Typst: Memory leak -> Null pointer exception — hn "typst": 649 in the two years to 2024-12, 1,381 since (616 of them in the last 12 months), by 385 people before and 760 since in 348 threads; wiki Typst: no recorded readers in 2024-11 under this or a former title, 3,212 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -34,6 +34,6 @@ cat-file 1.7 [0c 0q 0f 0s], shortlog 1.5 [0c 0q 0f 0s], prune 1.4 [0c 0q 0f 0s],
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- worktree: Memory leak -> Null pointer exception — hn "git worktree": 52 in the two years to 2024-12, 347 since (260 of them in the last 12 months), by 48 people before and 301 since in 294 threads
+- worktree: Memory leak -> Null pointer exception — hn "git worktree": 51 in the two years to 2024-12, 351 since (264 of them in the last 12 months), by 47 people before and 304 since in 295 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

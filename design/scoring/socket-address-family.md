@@ -34,7 +34,7 @@ AF_PACKET 1.4 [0c 0q 0f 0s], AF_LINK 0.7 [0c 0q 0f 0s], AF_IPX 0.7 [1038c 0q 0f 
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- AF_VSOCK: Heisenbug -> Race condition — hn "vsock": 18 in the two years to 2024-12, 70 since (49 of them in the last 12 months), by 17 people before and 59 since in 47 threads
-- AF_ALG: Heisenbug -> Race condition — hn "af_alg": 0 in the two years to 2024-12, 85 since (85 of them in the last 12 months), by 0 people before and 63 since in 30 threads
+- AF_VSOCK: Heisenbug -> Race condition — hn "vsock": 18 in the two years to 2024-12, 68 since (47 of them in the last 12 months), by 17 people before and 57 since in 46 threads
+- AF_ALG: Heisenbug -> Race condition — hn "af_alg": 0 in the two years to 2024-12, 84 since (84 of them in the last 12 months), by 0 people before and 63 since in 30 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

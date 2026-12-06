@@ -73,6 +73,10 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Komoot, Sonic Pi, Mixxx, Wero, Vipps, Bizum, Yoto, Steam Frame, Apple M5, Apple M3 Ultra); 402 Payment Required
   is no longer one, being http-status-code's Bit Flip now. 19 more borrowed articles and 47 more tags are on the
   block lists (`design/links/not-own-2026-12-05.md`, `not-own-tags-2026-12-05.md`; later the engine Hugo and JSONC).
+  Re-measured the same day on the local copy of Hacker News, four lines moved, each within two mentions or
+  people of a threshold: IDOR (bug) Heisenbug to Race condition, VXLAN (network-protocol) Race condition to
+  Memory leak, MS-DOS Editor Memory leak to Null pointer exception, and Forgejo Actions back to Heisenbug (49
+  people where the search service had counted 51; the bar is 50).
   - **Falls from Off-by-one:** Voodoo (graphics-card) and Reason (music-software) to Heisenbug; KiCad, Discman and
     IOI to Race condition; FreeCAD and DokuWiki to Memory leak. 44 more went to Null pointer exception.
   - **41 fell from Null pointer exception to Heisenbug**, among them Reaper, Sibelius, Finale, SHRDLU, Deep Thought,
