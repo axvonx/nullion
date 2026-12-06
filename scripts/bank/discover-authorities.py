@@ -137,10 +137,14 @@ def check(url: str, head: list[list[str]], allans: list[list[str]], keys: set[st
     # Keep only new items shaped like the page's items the bank already has (all-caps E... for errno, Title Case
     # for languages): the rest is navigation ("Sign in", "FAQ", row numbers).
     known_shapes = {shape(t) for t in its if misses.norm(t) in keys}
-    new = [t for t in its if misses.norm(t) and misses.norm(t) not in keys and shape(t) in known_shapes
-           and not re.fullmatch(r"[\d\s.,%-]+", t)]
+    unknown = [t for t in its if misses.norm(t) and misses.norm(t) not in keys and not re.fullmatch(r"[\d\s.,%-]+", t)]
+    new = [t for t in unknown if shape(t) in known_shapes]
+    # Every new item is kept, never a prefix: gap triage (authority-finds.py) reads this list as the whole page. A
+    # `new[:300]` here once dropped ~1,000 items of a 1,347-item page unseen (Marching cubes among them, 2026-12-06).
+    # `new_total` lets the reader check that; the shape filter's drops are kept too, so they can be looked at.
     return {"url": url, "ok": True, "head": names_in(norms, head), "head_total": len(head),
-            "bank": names_in(norms, allans), "bank_total": len(allans), "items": len(its), "new": new[:300]}
+            "bank": names_in(norms, allans), "bank_total": len(allans), "items": len(its),
+            "new": new, "new_total": len(new), "shape_dropped": [t for t in unknown if shape(t) not in known_shapes]}
 
 
 def discover(cid: str) -> dict:
