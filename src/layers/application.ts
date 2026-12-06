@@ -4,6 +4,7 @@ import { BANNERS, activeEvents } from '../render/v4/events';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef, type Pen } from '../render/v4/kit';
 import { R, TAU, fill, frame, line, mod, rect } from './shared/draw-kit';
+import { glint } from './shared/ambient-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 
@@ -547,12 +548,14 @@ export const application: LayerArt = {
       rect(ctx, W - 30, chinY + 4, 5, 2, '#3c4668');
     },
   },
-  ambient: ({ ctx, W, H, t, col, s1, s2, s3 }) => {
+  ambient: (e) => {
+    const { ctx, W, H, t, col, s1, s2, s3 } = e;
     const x = Math.round(((s1 * W + t * (4 + s3 * 6)) % (W + 8)) - 4);
     const y = Math.round(s2 * H);
     ctx.globalAlpha = 0.45;
     ctx.fillStyle = col('#ffffff');
     ctx.fillRect(x, y, s3 > 0.65 ? 2 : 1, 1);
+    glint(e, x, y, 6, '#ffffff');
   },
   critters: {
     motions: [MotionType.Fly, MotionType.Perch],

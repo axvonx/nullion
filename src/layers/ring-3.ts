@@ -4,6 +4,7 @@ import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import type { Rect } from '../render/v4/place';
 import { R, TAU, fill, frame, line, mod, rect } from './shared/draw-kit';
+import { glint } from './shared/ambient-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 
@@ -449,10 +450,12 @@ export const ringMinus3: LayerArt = {
     artPx(ctx, 0, y - 2, b.w, 1, '#ffffff');
     artPx(ctx, 0, y, b.w, 2, '#ffffff');
   },
-  ambient: ({ ctx, W, H, t, col, i, s1, s2 }) => {
-    if (Math.floor(t * 3 + i * 1.7) % 3 !== 0) return;
+  ambient: (e) => {
+    const { ctx, W, H, t, col, i, s1, s2 } = e;
     const x = Math.round(s1 * W);
     const y = Math.round(s2 * H);
+    glint(e, x, y, 4, '#e8eeff');
+    if (Math.floor(t * 3 + i * 1.7) % 3 !== 0) return;
     ctx.globalAlpha = 0.6;
     ctx.fillStyle = col('#e8eeff');
     ctx.fillRect(x, y, 1, 1);

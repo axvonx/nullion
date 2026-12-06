@@ -3,6 +3,7 @@ import { hash, prows, vgrad, vis } from '../render/art-common';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef, type Pen } from '../render/v4/kit';
 import { R, TAU, fill, frame, line, mod, rect } from './shared/draw-kit';
+import { glint } from './shared/ambient-kit';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
 
@@ -482,12 +483,14 @@ export const runtime: LayerArt = {
     },
   },
 
-  ambient: ({ ctx, W, H, t, col, i, s1, s2, s3 }) => {
+  ambient: (e) => {
+    const { ctx, W, H, t, col, i, s1, s2, s3 } = e;
     const x = Math.round(s1 * W);
     const y = Math.round((((s2 * H - t * (10 + s3 * 14)) % H) + H) % H);
     ctx.globalAlpha = 0.55;
     ctx.fillStyle = col(i % 2 === 0 ? '#7ec8e3' : '#f5d76e');
     ctx.fillRect(x, y, 1, 1);
+    glint(e, x, y, 5, '#ffffff');
   },
   critters: {
     motions: [MotionType.Hop, MotionType.Perch],

@@ -13,3 +13,17 @@ export function irqPulse(color: string) {
     ctx.fillRect(x, y, 3, 1);
   };
 }
+
+/**
+ * Every `period` seconds one of the first four particles glints for 0.2 s (a 2×2 flash in `color`) and asks for the
+ * layer's micro-foley there: the visible cause of the sound (docs/sound.md: a world sound comes only from something
+ * on screen). For layers whose dust otherwise never moves enough to make an event. Call after drawing the particle.
+ */
+export function glint({ ctx, t, i, col, pulse }: AmbientEnv, x: number, y: number, period: number, color: string) {
+  const n = Math.floor(t / period);
+  if (n % 4 !== i || t - n * period > 0.2) return;
+  ctx.globalAlpha = 0.9;
+  ctx.fillStyle = col(color);
+  ctx.fillRect(x - 1, y - 1, 2, 2);
+  pulse(x, y);
+}

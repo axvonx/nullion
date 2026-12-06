@@ -39,6 +39,9 @@ so everything else points toward it. Read this before adding or changing any sou
    the music moments. Their weight scales with the tier, from a tick for Off-by-one up to an event for Bit Flip.
 3. **The world is alive** (critter calls and exits, ambient micro-foley, setpiece events): these come only from
    something visible on screen, are rate-limited (`playAmbientEvent`, 1.8 s), and never come from a timer.
+   - Micro-foley needs its layer's ambient animation to call `pulse(x, y)` at a visible moment: the IRQ pulses
+     crossing mid-screen (`irqPulse`), or a dust mote glinting every few seconds (`glint`, for layers whose dust
+     barely moves). `src/layers/shared/ambient-kit.test.ts` fails if a layer has a foley recipe nothing triggers.
    - A setpiece with discrete events (a capsule arriving, a wagon coupling, a car passing) gives `setpiece.event(t)`,
      a count of them on the clock its drawing uses, and `sound.setpiece`; when the count ticks on the player's layer
      the scene plays it through the same rate limit (`playSetpieceEvent`). The two come together (`src/layers/index.ts`
