@@ -349,7 +349,7 @@ def main() -> None:
         raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki, wikilist, repology or packages")
     sys.path.insert(0, str(REPO / "scripts" / "bank"))
     import bankedit  # noqa: E402  # pyright: ignore[reportMissingImports]
-    bankedit.bank_file(cid)  # exactly one bank/<domain>/<id>.md, or it raises
+    bank_path = bankedit.bank_file(cid)  # exactly one bank/<domain>/<id>.md, or it raises
 
     for spec in plan.get("sparse", []):
         ensure_sparse(spec)
@@ -384,7 +384,7 @@ def main() -> None:
             path = CORPORA / tree
             if not path.exists():
                 raise RuntimeError(f"tree {path} does not exist (add it to sparse, or fix the path)")
-            out = run(sys.executable, "-I", str(REPO / "scripts" / "mine-heads.py"), str(bank[0]),
+            out = run(sys.executable, "-I", str(REPO / "scripts" / "mine-heads.py"), str(bank_path),
                       ",".join(plan["heads"]), str(path))
             sections.append((f"{tree} (head nouns: {', '.join(plan['heads'])})", out.rstrip("\n").split("\n"), BATCH))
 

@@ -1950,6 +1950,36 @@ class Mentions(unittest.TestCase):
 
 
 
+class NoUndefinedGlobals(unittest.TestCase):
+    """2026-12-06: the one-bank-reader refactor (R5) removed harvest.py's `bank` but kept a use of it, so every plan with
+    a `heads` source crashed with NameError at harvest, for hours, across many categories. A name a script reads but
+    nothing defines (module level, import, builtin) fails here, before any run."""
+
+    def test_pipeline_scripts(self):
+        import builtins
+        import symtable
+        ok = set(dir(builtins)) | {"__file__", "__name__", "__doc__", "__spec__", "__builtins__", "__loader__",
+                                   "__package__", "__conditional_annotations__"}  # the last: Python 3.14 annotations
+        bad = {}
+        files = [*(ROOT / "scripts").glob("*.py"), *(ROOT / "scripts" / "bank").glob("*.py"),
+                 *(ROOT / "scripts" / "sources").glob("*.py")]
+        self.assertGreater(len(files), 30)
+        for path in files:
+            top = symtable.symtable(path.read_text(), str(path), "exec")
+            defined = {s.get_name() for s in top.get_symbols() if s.is_assigned() or s.is_imported() or s.is_namespace()}
+            stack, miss = [top], set()
+            while stack:
+                t = stack.pop()
+                stack += t.get_children()
+                for s in t.get_symbols():
+                    n = s.get_name()
+                    free_here = t is top and not (s.is_assigned() or s.is_imported())
+                    if s.is_referenced() and (s.is_global() or free_here) and n not in defined and n not in ok:
+                        miss.add(n)
+            if miss:
+                bad[str(path.relative_to(ROOT))] = sorted(miss)
+        self.assertEqual(bad, {})
+
 class SourceFindingWholeLists(unittest.TestCase):
     """2026-12-06: discover-authorities kept `new[:300]`, and authority-finds read only candidate pages: Wikipedia's
     List of algorithms (1,347 items) reached triage as its first 300, so Marching cubes was never judged."""
