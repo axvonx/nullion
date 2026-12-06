@@ -109,14 +109,14 @@ code for Userspace only; check the other layers in motion before reworking them.
 | Ring −3 | 1-bit rails and buildings | place | – | keep |
 | Internet | sky, hill, routing arcs | horizon | S1: arcs are strokes; S4: thin | arcs become cables on poles |
 | Browser | window panes | place (GUI) | S4: thin | furnish |
-| AST & Bytecode | tree of diamond nodes | diagram | S1 | an object, e.g. a hanging mobile of nodes |
+| Bytecode | tree of diamond nodes | diagram | S1 | an object, e.g. a hanging mobile of nodes |
 | JIT | concentric target and cross | diagram | S1 | a machine, e.g. a forge or furnace |
 | Dynamic linker | grey pillars and rails | almost nothing | S4: thin | a switchyard or patch bay |
 | Kernel entry | gate hall, portcullis | place | – | keep |
 | Arch & interrupt | red rails, central conduit | almost nothing | S1, S4 | an interrupt controller machine |
-| PCIe / DMA | chip and traces | machine | S2: bright traces | dim |
+| PCI Express | chip and traces | machine | S2: bright traces | dim |
 | VMM | wireframe room, monitor | place | S5: green | new hue |
-| EPT & IOMMU | grid and pipe | almost nothing | S4: thin; S5: green | new hue; a machine |
+| Extended page tables | grid and pipe | almost nothing | S4: thin; S5: green | new hue; a machine |
 | SMRAM | vault padlock | machine | – | keep |
 | ME MINIX userspace | frame with a bar chart | diagram | S1 | racks or a small city |
 | MINIX microkernel | hub with spokes | diagram | S1: star topology | a machine |

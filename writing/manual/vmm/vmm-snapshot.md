@@ -5,7 +5,7 @@ id: vmm-snapshot · tag: STATE-POLAROID · kind: prop · rarity: common · statu
 <!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-snapshot; review the name, text and rarity, then set status: approved -->
 VM live snapshot and restore. A boxy instant camera resting on a squat tripod stand, with a thick square film card sticking out of its front slot.
 
-> Part of the VMM & Virtual Devices scenery.
+> Part of the Virtual devices scenery.
 
 ## Sightings
 - vmm · vmm-snapshot

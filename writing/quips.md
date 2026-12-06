@@ -3,7 +3,7 @@
 Prose pools for the dynamic reveal quip engine (`src/game/quip-engine.ts`), loaded via `src/text.ts` (`variants('quips.*')`).
 The `quips.neutral.*` pools are each tier's plain line: most reveals show one (the walkthrough too), so they get the
 most variants. A tier line describes the answer as that kind of bug; no head counts (there is no player data yet).
-All lines must stay `<= 60` characters even after `{layer}` is replaced with the longest Endless layer name (`Photolithography & Lattice`, 26 chars).
+All lines must stay `<= 60` characters even after `{layer}` is replaced with the longest Endless layer name (`System Management Mode`, 22 chars).
 
 ## quips.neutral.off-by-one
 where: the reveal line under the answer, when no dynamic pattern fires

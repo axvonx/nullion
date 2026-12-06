@@ -775,7 +775,7 @@ describe('end card', () => {
     try {
       h.$<HTMLInputElement>('#guess').value = 'not a real answer';
       h.$<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));
-      // Depth 0 is Endless's Internet / BGP; the Daily stack would say Application.
+      // Depth 0 is Endless's Internet; the Daily stack would say Application.
       expect(reject).toHaveBeenCalledWith('internet');
     } finally {
       reject.mockRestore();
@@ -1528,8 +1528,8 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(h.$('[data-el="result"]').hidden).toBe(false);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
       expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
-      // Bottom summary shows only frames (no dot separator or "Landauer Limit" label).
-      expect(h.$('[data-el="headline"]').textContent).not.toContain('Landauer Limit');
+      // Bottom summary shows only frames (no dot separator or "Landauer limit" label).
+      expect(h.$('[data-el="headline"]').textContent).not.toContain('Landauer limit');
 
       const teBtn = h.$<HTMLButtonElement>('[data-el="trueEndlessBtn"]');
       const teNote = h.$<HTMLElement>('[data-el="trueEndlessNote"]');

@@ -5,7 +5,7 @@ id: r3-bootrom · tag: MASK-ROM(10) · kind: prop · rarity: common · status: d
 <!-- drafted by scripts/manual-from-desk.py from design/naming record e:r3-bootrom; review the name, text and rarity, then set status: approved -->
 Immutable Mask-Programmed Boot ROM. A sealed ceramic DIP chip with gold-plated legs standing upright in a dark socketed base.
 
-> Part of the MEI / HECI Mailbox scenery.
+> Part of the Management Engine scenery.
 
 ## Sightings
 - ring-3 · r3-bootrom

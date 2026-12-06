@@ -21,7 +21,7 @@ PROFILES = {
     "good": (10, 0.06, {"obo": .30, "womm": .15, "npe": .28, "leak": .15, "race": .08, "heis": .035, "bitflip": .005}),
     "strong": (7, 0.03, {"obo": .18, "womm": .12, "npe": .27, "leak": .20, "race": .14, "heis": .08, "bitflip": .01}),
 }
-KERNEL, RINGS, BOTTOM = 705, 1325, 2500  # Kernel Entry & VFS Gate; VMM & Virtual Devices (the rings); Landauer
+KERNEL, RINGS, BOTTOM = 705, 1325, 2500  # System call entry; Virtual devices (the rings); Landauer
 READ_S, SHOW_S = 3, 6
 CAP_S = 3 * 3600
 

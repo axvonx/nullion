@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Endless layer names are plain:** one noun phrase each, no `&` or `/` (Kernel Entry & VFS Gate → System call
+  entry, VMX Root Core → Hypervisor, Photolithography & Lattice → Silicon lattice, and 19 more), in the stack and the
+  Field Manual.
+
 ## 0.10.0-alpha — 2026-12-05
 
 - **Dailies spread topics out:** two prompts from one topic (Linux kernel internals, cryptographic primitives…) on
