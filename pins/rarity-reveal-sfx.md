@@ -3,7 +3,7 @@ kind: work
 pinned: 2026-12-03
 reviewed: 2026-12-03
 size: session
-wake: when: the R2 rarity icons and the tier-name text effects are being built into the reveal
+wake: woke: 2026-12-06 the tier icons and name effects are in src/ui/reveal.ts
 ---
 # Rarity SFX for the unwind, synced to the new rarity visuals
 
@@ -20,8 +20,11 @@ This pin is for a sound for each of those, and **only in the unwind** (the revea
 toasts, menus and tooltips stay silent or use the UI clicks. To decide: one cue per tier, timed to its icon and text
 frames (the drip, the SIGSEGV stamp and fall, the comet's impact). Keep it inside `docs/sound.md`'s language:
 - a "game answers" trigger, so its weight scales with the tier (a tick for Off-by-one, an event for Bit Flip);
-- pitched to the current layer's root in C minor (`src/audio/tonal.ts`);
-- it ducks the bed.
+- in C major from C5 like every game sound effect (`N`/`N4` in `src/audio/sound.ts`; the key test checks it);
+- it ducks the hum (there is no bed any more).
+
+> owner, 2026-12-06 (SFX revision): yes to "the in-world tier reaction keeps the music, and the reveal gets light
+> foley synced to its icon and name effect". Draft it in the SFX lab (`.lavish/sfx-lab/`) before it ships.
 
 It also has to sit with what already plays: the tier reaction sounds in `src/audio/sound.ts`, including WOMM's
 18-step fake-out crescendo and Bit Flip's inversion chord. Decide which sound leads at each moment so the two don't
