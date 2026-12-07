@@ -32,6 +32,10 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
+4. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
+   a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
+   moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
+   leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
 
 ## Three drafts just under the recall bar (2026-12-07)
 
