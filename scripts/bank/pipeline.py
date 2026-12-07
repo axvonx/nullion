@@ -36,7 +36,7 @@ Stages (see STAGES below for the code):
              an owner-curated scripts/bank/probes/<id>.json replaces it), whose misses are judged (misses.triage) and
              real ones go to the Inbox (gate: the evidence head's playable share >= the bar calibrated for the probe writer, headrecall.py); the source-gap report (design/source-audit/)
   links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
-  precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
+  precision  sample-precision.py, a Sonnet reviewer's verdicts with where each was found, score; gate: >= 90% members
   search     search-names.py for tier lines added after the aliases stage (usually none: no call), then
              source-names.py: the category's player-facing sources (bank/sources/<id>.json, up to 3, by answers
              drawn from each)
@@ -2101,6 +2101,16 @@ Reply with ONLY a JSON object {{"<answer name exactly as listed>": {{"member": t
     return llm.call(model, prompt, check, log=run.log(log_name))
 
 
+def sample_found(run: Run, sample: list[dict]) -> dict[str, list[str]]:
+    """Where each sampled answer was found (discovery pages, harvested lines, else model memory or "not recorded"),
+    as evidence lines for the precision reviewer. 2026-12-07: Haiku given bare names failed real rare answers
+    (Chessmaster, UZUMYMW) and failed cheat-code and chess-engine; the gate now runs like inbox-triage's guard, on
+    Sonnet with this evidence and RARE_IS_MEMBER."""
+    finder = PV.Finder(run.cid, PV.game_norm())
+    return {s["name"]: [PV.describe(r) for r in finder.find([s["name"], *s["aliases"]], "pipeline.py precision")]
+            for s in sample}
+
+
 def stage_precision(run: Run) -> None:
     report = REPO / "bank" / "reports" / f"{run.cid}.md"
     if report.exists():  # `score` appends a section on every run: drop a previous one first
@@ -2115,7 +2125,7 @@ def stage_precision(run: Run) -> None:
         return verdicts_by_name(d, names)
 
     if not valid_file(verdict_path, check):
-        write_json(verdict_path, review_answers(run, sample))
+        write_json(verdict_path, review_answers(run, sample, model="sonnet", found=sample_found(run, sample)))
     first = ""
     try:
         out = py(run, "precision", "sample-precision.py", run.cid, "score")
@@ -2139,7 +2149,7 @@ def stage_precision(run: Run) -> None:
         py(run, "precision", "sample-precision.py", run.cid, "sample", "20", "--names", str(names_f))
         sample = json.loads(sample_path.read_text())
         names = [s["name"] for s in sample]
-        write_json(verdict_path, review_answers(run, sample))
+        write_json(verdict_path, review_answers(run, sample, model="sonnet", found=sample_found(run, sample)))
         try:
             out = py(run, "precision", "sample-precision.py", run.cid, "score")
         except PipelineError as e2:
