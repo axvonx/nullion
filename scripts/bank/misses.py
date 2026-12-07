@@ -19,6 +19,7 @@ src/game/misses.ts). For each category:
 A report goes next to the input (`<input>.triage.md`): every guess and what happened to it, with the model's reason.
 `--no-llm` stops after step 1 and only reports. Stdlib only; uses the owner's Claude allowance for step 2.
 """
+import concurrent.futures
 import datetime
 import importlib.util
 import json
@@ -148,7 +149,26 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
     return llm.call(JUDGE, ask, validate, log=log)
 
 
+
+def judge_split(prompt: str, accepts: str, guesses: list[str], log: pathlib.Path, scope: str = "") -> list[dict]:
+    """judge(), halving a batch whose replies stayed malformed after the retry (a list one short, an item out of
+    order) until single guesses: one bad batch of a 7,241-item paste failed the whole category and threw away 289
+    good ones (penetration-testing-tool, 2026-12-07). A single guess that still fails raises, as does any failure
+    of the call itself (a usage limit, a crash): those are never split."""
+    try:
+        return judge(prompt, accepts, guesses, log, scope)
+    except llm.LLMError as e:
+        if len(guesses) == 1 or "failed after" not in str(e):
+            raise
+        llm._log(log, f"!!! splitting a batch of {len(guesses)} after: {str(e)[:200]}")
+        h = len(guesses) // 2
+        return (judge_split(prompt, accepts, guesses[:h], log, scope)
+                + judge_split(prompt, accepts, guesses[h:], log, scope))
+
 JUDGE_CHUNK = 25
+JUDGE_JOBS = int(os.environ.get("NULLION_JUDGE_JOBS", "6"))
+if JUDGE_JOBS < 1:
+    raise SystemExit(f"NULLION_JUDGE_JOBS must be at least 1, got {JUDGE_JOBS}")
 
 
 
@@ -181,9 +201,12 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
         return Triaged(report, 0, 0, 0)
     if no_llm:
         return Triaged(report + [f"- {g} (×{n}): not in the bank (not judged: --no-llm)" for g, n in fresh], 0, 0, 0)
-    verdicts = []
-    for i in range(0, len(fresh), JUDGE_CHUNK):
-        verdicts += judge(prompt, accepts_line(text), [g for g, _ in fresh[i:i + JUDGE_CHUNK]], log, scope)
+    # Batches are judged JUDGE_JOBS at a time (owner, 2026-12-07: a 14,608-item category took hours one call at a
+    # time); results keep the batches' order, and the first failure raises once the others finish.
+    batches = [[g for g, _ in fresh[i:i + JUDGE_CHUNK]] for i in range(0, len(fresh), JUDGE_CHUNK)]
+    with concurrent.futures.ThreadPoolExecutor(JUDGE_JOBS) as ex:
+        verdicts = [v for vs in ex.map(lambda gs: judge_split(prompt, accepts_line(text), gs, log, scope), batches)
+                    for v in vs]
     bank = BE.Bank(path, text)
     lines, aliased, unsure = [], 0, []
     for (g, n), v in zip(fresh, verdicts):
