@@ -72,7 +72,7 @@ const runRecordFor = (g: Game) => (g.rules.persistsDaily || g.rules.persistsRun 
 
 function completedRoundsCount(g: Game): number {
   let n = 0;
-  for (const r of g.rounds) if (r.locked || r.timedOut || r.missed) n += 1;
+  for (const r of g.rounds) if (r.locked || r.miss) n += 1;
   return n;
 }
 

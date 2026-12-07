@@ -54,7 +54,7 @@ describe('game loop', () => {
     g.start(0);
     g.tick(READ_MS);
     g.tick(READ_MS + ANSWER_MS);
-    expect(g.rounds[0]!.timedOut).toBe(true);
+    expect(g.rounds[0]!.miss).toBe('timeout');
     expect(g.depth).toBe(0);
   });
 
@@ -83,7 +83,7 @@ describe('game loop', () => {
       const { g, r } = atLock('  fissile lock ');
       expect(r.locked).toMatchObject({ corrected: false, guess: 'fissile lock' });
       expect(r.locked!.entry.name).toBe('fissile lock');
-      expect(r.timedOut).toBe(false);
+      expect(r.miss).toBeUndefined();
       expect(r.buzzer).toEqual({ guess: 'fissile lock', accepted: true });
       expect(g.depth).toBe(8); // Heisenbug since the Bit Flip review (2026-12-05)
     });
@@ -91,13 +91,13 @@ describe('game loop', () => {
     it('a typo is corrected even in confirm mode (there is no time left to confirm)', () => {
       const { r } = atLock('fisile lock');
       expect(r.locked).toMatchObject({ corrected: true, guess: 'fisile lock' });
-      expect(r.timedOut).toBe(false);
+      expect(r.miss).toBeUndefined();
     });
 
     it('a miss is logged as a rejected guess and the round times out', () => {
       const { g, r } = atLock('not a lock at all');
       expect(r.locked).toBeUndefined();
-      expect(r.timedOut).toBe(true);
+      expect(r.miss).toBe('timeout');
       expect(r.rejected).toEqual(['not a lock at all']);
       expect(r.buzzer).toEqual({ guess: 'not a lock at all', accepted: false });
       expect(g.depth).toBe(0);
@@ -105,7 +105,7 @@ describe('game loop', () => {
 
     it('an empty box just times out', () => {
       const { r } = atLock('   ');
-      expect(r.timedOut).toBe(true);
+      expect(r.miss).toBe('timeout');
       expect(r.rejected).toEqual([]);
       expect(r.buzzer).toBeUndefined();
     });
@@ -194,7 +194,7 @@ describe('game loop', () => {
       const { g, now, r } = atLockRound('confirm');
       g.draft = () => 'rwlock';
       g.tick(now + ANSWER_MS);
-      expect(r.timedOut).toBe(false);
+      expect(r.miss).toBeUndefined();
       expect(r.locked!.entry.name).toBe('read-write lock');
     });
   });
@@ -439,8 +439,8 @@ describe('daily save and resume', () => {
     expect(g2.snapshot()).toEqual(g.snapshot());
     expect(g2.depth).toBe(g.depth);
     expect(g2.phase).toEqual(g.phase);
-    expect(g2.rounds.map((r) => [r.locked?.entry.name, r.rejected, r.timedOut, r.missed])).toEqual(
-      g.rounds.map((r) => [r.locked?.entry.name, r.rejected, r.timedOut, r.missed]),
+    expect(g2.rounds.map((r) => [r.locked?.entry.name, r.rejected, r.miss])).toEqual(
+      g.rounds.map((r) => [r.locked?.entry.name, r.rejected, r.miss]),
     );
   });
 
@@ -453,7 +453,7 @@ describe('daily save and resume', () => {
     const { g: g2 } = reload(store);
     expect(g2.phase).toMatchObject({ kind: 'answering', until: READ_MS + ANSWER_MS });
     expect(g2.tick(READ_MS + ANSWER_MS + 60_000)).toBe(true);
-    expect(g2.rounds[0]!.timedOut).toBe(true);
+    expect(g2.rounds[0]!.miss).toBe('timeout');
     expect(g2.phase).toEqual({ kind: 'between', round: 0 });
     // Closed during reading and reopened long after both the reading and the answer window.
     const store2 = new MemStorage();
@@ -462,7 +462,7 @@ describe('daily save and resume', () => {
     saveDaily(S(store2), h);
     const { g: h2 } = reload(store2);
     h2.tick(READ_MS + ANSWER_MS + 1);
-    expect(h2.rounds[0]!.timedOut).toBe(true);
+    expect(h2.rounds[0]!.miss).toBe('timeout');
     expect(h2.depth).toBe(0);
   });
 
@@ -556,6 +556,13 @@ describe('daily save and resume', () => {
       ['round out of range', (s) => ({ ...s, phase: { kind: 'between', round: 40 } })],
       ['unknown phase', (s) => ({ ...s, phase: { kind: 'ready' } })],
       ['earlier round has no outcome', (s) => ({ ...s, phase: { kind: 'reading', round: 3, until: 1 } })],
+      ['answered and timed out at once', (s) => {
+        const e = set.entries(s.rounds[0].q)[0]!;
+        s.rounds[0].locked = { name: e.name, tier: e.tier, corrected: false, guess: e.name };
+        s.rounds[0].timedOut = true;
+        s.rounds[0].missed = true;
+        return { ...s, phase: { kind: 'between', round: 0 } };
+      }],
       ['array', () => []],
       ['null', () => null],
     ];

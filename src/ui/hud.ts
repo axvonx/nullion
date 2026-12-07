@@ -722,7 +722,7 @@ ${REVEAL_HTML}`;
       const r = g.rounds[i]!;
       if (i === pendingSink) return '-';
       if (r.locked) return `${r.locked.entry.tier}:${r.locked.pushed}`;
-      return r.timedOut || g.phase.kind === 'done' || (active > i && !r.locked) ? '0' : '-';
+      return r.miss === 'timeout' || g.phase.kind === 'done' || (active > i && !r.locked) ? '0' : '-';
     };
     this.els.hearts!.hidden = g.rules.roundCounter !== 'hearts';
     if (g.rules.roundCounter === 'hearts') return this.syncEndlessBar(g, active, state);
@@ -757,7 +757,7 @@ ${REVEAL_HTML}`;
     } else if (state === '0') {
       s.classList.add('miss');
       s.append(tierIconSmall('timeout'));
-      expand(`#${i + 1} ${r.timedOut ? 'timed out' : 'skipped'} ▪ +0`);
+      expand(`#${i + 1} ${r.miss === 'timeout' ? 'timed out' : 'skipped'} ▪ +0`);
     } else {
       s.classList.add('pending');
       s.textContent = '-';
@@ -1078,7 +1078,7 @@ ${REVEAL_HTML}`;
           this.scene.diveTo(g.depth, lk.entry.tier, lk.pushed);
         }
       }
-      if (r!.timedOut && this.barked !== p.round) {
+      if (r!.miss === 'timeout' && this.barked !== p.round) {
         this.barked = p.round;
         this.barkFx();
       }
@@ -1379,17 +1379,14 @@ ${REVEAL_HTML}`;
     let cumDepth = 0;
     const clips: SingularityClip[] = [];
     for (const r of rows) {
-      const pushed = r.pushed ?? (r.tier ? TIERS[r.tier].frames : 0);
+      const pushed = r.kind === 'answer' ? r.pushed : 0;
       const layer = layerAt(cumDepth, 'endless').id;
       if (r.prompt) {
-        clips.push({
-          prompt: r.prompt,
-          answer: r.name ?? '',
-          tier: r.tier,
-          pushed,
-          timedOut: r.timedOut,
-          layer,
-        });
+        clips.push(
+          r.kind === 'answer'
+            ? { prompt: r.prompt, answer: r.name, tier: r.tier, pushed, layer }
+            : { prompt: r.prompt, answer: '', pushed, timedOut: r.miss === 'timeout', layer },
+        );
       }
       cumDepth += pushed;
     }

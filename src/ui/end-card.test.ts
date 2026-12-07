@@ -34,7 +34,7 @@ function setup(game?: Game, endless: EndlessHook | null = null) {
   return { card, q, notes, setNow: (n: number) => (now = n) };
 }
 
-const ROWS: RecordRow[] = [{ tier: 'race', name: 'mutex' }, { timedOut: true }, { tier: 'bitflip', name: 'fissile lock' }];
+const ROWS: RecordRow[] = [{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }, { kind: 'miss', miss: 'timeout' }, { kind: 'answer', tier: 'bitflip', name: 'fissile lock', pushed: 13 }];
 const stats = { played: 4, streak: 3, bestStreak: 5, avgDepth: 33, bestDepth: 61, tiers: Object.fromEntries(TIER_IDS.map((t, i) => [t, i])) } as never;
 
 describe('EndCard', () => {
@@ -317,7 +317,7 @@ describe('answer sheet: tier column', () => {
     const q = SET.questions[0]!;
     const entries = SET.entries(q.id);
     const own = entries.find((e) => e.tier === 'npe') ?? entries[0]!;
-    t.card.show([{ question: q.id, tier: own.tier, name: own.name }], TIERS[own.tier].frames, 3);
+    t.card.show([{ kind: 'answer', question: q.id, tier: own.tier, name: own.name, pushed: TIERS[own.tier].frames }], TIERS[own.tier].frames, 3);
     t.q<HTMLButtonElement>('.bt-sheet-btn').click();
     const tabs = [...document.querySelectorAll<HTMLButtonElement>('.ts-tab')];
     expect(tabs.map((b) => b.dataset.tier)).toEqual([...TIER_IDS]);
@@ -357,7 +357,7 @@ describe('answer sheet: tier column', () => {
     looks.set({ answerSheet: 'groups' });
     const t = setup(new Game(SET, 3, { timer: true, unlimited: false, autocorrect: 'confirm' }));
     const q = SET.questions[0]!;
-    t.card.show([{ question: q.id, timedOut: true }], 0, 3);
+    t.card.show([{ kind: 'miss', question: q.id, miss: 'timeout' }], 0, 3);
     t.q<HTMLButtonElement>('.bt-sheet-btn').click();
     expect(document.querySelector('.ts')).toBeNull();
     expect(document.querySelectorAll('.sheet-group').length).toBeGreaterThan(0);

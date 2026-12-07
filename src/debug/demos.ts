@@ -96,7 +96,7 @@ export function makeDemos(h: DebugHooks) {
 
   // Rows carry the live game's prompts (and one of its answers in the right tier) so the answer-sheet dropdown works.
   function showSampleEndCard(day: ReturnType<typeof sampleDay>, depth: number) {
-    const rows = day.map((d) => ({ question: d.q.id, prompt: d.q.prompt, tier: d.tier, name: d.name }));
+    const rows = day.map((d) => ({ kind: 'answer' as const, question: d.q.id, prompt: d.q.prompt, tier: d.tier, name: d.name, pushed: TIERS[d.tier].frames }));
     // Made-up lifetime stats so the card's stats block has something to show.
     const days = { 1: { d: 31, t: ['race', 'npe', null, 'womm', 'leak', 'off-by-one', 'npe'] }, 2: { d: 56, t: ['bitflip', 'race', 'heisenbug', 'womm', 'npe', 'leak', 'off-by-one'] } } as const;
     const stats = computeStats(JSON.parse(JSON.stringify(days)), 3);

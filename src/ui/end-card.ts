@@ -7,7 +7,7 @@ import type { CategoryEntry } from '../core/match';
 import type { LayerId } from '../core/layers';
 import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
-import type { Game } from '../game/game';
+import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';
@@ -30,25 +30,30 @@ import { toCss } from './ui-scale';
 const FOLD_MS = 180;
 
 /** One line of the day's record: an accepted answer, or a round that pushed nothing. */
-export interface RecordRow {
+export type RecordRow = {
   /** The prompt's question id: lets the row open its answer sheet. */
   question?: string;
   /** The prompt's text, shown in the row's centre. Rows built without a game (a test, a demo) may leave it out. */
   prompt?: string;
-  tier?: TierId;
-  name?: string;
-  /** Frames the answer pushed (the tier's own in Daily; scaled in Endless). Defaults to the tier's frames. */
-  pushed?: number;
-  timedOut?: boolean;
-}
+} & (
+  | {
+      kind: 'answer';
+      tier: TierId;
+      name: string;
+      /** Frames the answer pushed (the tier's own in Daily; scaled in Endless). */
+      pushed: number;
+    }
+  | { kind: 'miss'; miss: NonNullable<Round['miss']> }
+);
 
 /** A finished game's rows, in round order. */
 export function rowsOf(g: Game): RecordRow[] {
-  return g.rounds.map((r) =>
-    r.locked
-      ? { question: r.question.id, prompt: r.question.prompt, tier: r.locked.entry.tier, name: r.locked.entry.name, pushed: r.locked.pushed }
-      : { question: r.question.id, prompt: r.question.prompt, timedOut: r.timedOut },
-  );
+  return g.rounds.map((r): RecordRow => {
+    const at = { question: r.question.id, prompt: r.question.prompt };
+    if (r.locked) return { ...at, kind: 'answer', tier: r.locked.entry.tier, name: r.locked.entry.name, pushed: r.locked.pushed };
+    enforce(r.miss, `rowsOf: round ${r.question.id} has no outcome`);
+    return { ...at, kind: 'miss', miss: r.miss };
+  });
 }
 
 /** The share button says what it will do: native share where the device has it, else copy. */
@@ -376,7 +381,7 @@ export class EndCard {
     ol.replaceChildren();
     let d = 0;
     const frames = rows.map((r) => {
-      const n = r.tier ? r.pushed ?? TIERS[r.tier].frames : 0;
+      const n = r.kind === 'answer' ? r.pushed : 0;
       const span = { r, from: d + 1, to: d + n, n };
       d += n;
       return span;
@@ -393,7 +398,7 @@ export class EndCard {
       num.textContent = `#${i}`;
       const icon = document.createElement('span');
       icon.className = 'bt-icon';
-      const ic = tierIcon(r.tier ?? 'timeout');
+      const ic = tierIcon(r.kind === 'answer' ? r.tier : 'timeout');
       icon.append(ic);
       // The centre names the question; hovering, focusing or tapping the row swaps in what the player did with it.
       const mid = document.createElement('span');
@@ -407,21 +412,21 @@ export class EndCard {
       const more = document.createElement('span');
       more.className = 'bt-more';
       more.setAttribute('aria-hidden', 'true');
-      if (r.tier) {
+      if (r.kind === 'answer') {
         const t = TIERS[r.tier];
         const ans = document.createElement('span');
         ans.className = 'bt-ans';
-        ans.textContent = r.name ?? '—';
+        ans.textContent = r.name;
         const name = refLink(t.name, t.wiki, t.name);
         name.classList.add('bt-tier');
         name.dataset.tier = t.id;
         if (!t.wiki) name.title = text('end-card.row.womm-tooltip', { tier: t.name, frames: framesLabel(t.frames) });
         det.append(ans, sqSep(), name, sqSep(), `+${n}`, sqSep(), span);
-        row.setAttribute('aria-label', `#${i}: ${prompt ? `${prompt}: ` : ''}${r.name ?? 'answer'}, ${t.name}, ${span}`);
+        row.setAttribute('aria-label', `#${i}: ${prompt ? `${prompt}: ` : ''}${r.name}, ${t.name}, ${span}`);
       } else {
         row.classList.add('timeout');
-        setSqText(det, r.timedOut ? text('end-card.row.timed-out') : text('end-card.row.skipped'));
-        row.setAttribute('aria-label', `#${i}: ${prompt ? `${prompt}: ` : ''}${r.timedOut ? 'timed out' : 'skipped'}, no frames`);
+        setSqText(det, r.miss === 'timeout' ? text('end-card.row.timed-out') : text('end-card.row.skipped'));
+        row.setAttribute('aria-label', `#${i}: ${prompt ? `${prompt}: ` : ''}${r.miss === 'timeout' ? 'timed out' : 'skipped'}, no frames`);
       }
       // A row without a prompt text has no centre to swap: it shows its detail all the time.
       if (!prompt) row.classList.add('no-prompt');
@@ -452,7 +457,7 @@ export class EndCard {
     const stackDepth = opts?.stackDepth ?? depth;
     const layerName = layerAt(stackDepth, mode).name;
     const rules = rulesFor(mode);
-    const glyphs = glyphLine(rows.map((r) => r.tier ?? null), rules.shareGlyphs);
+    const glyphs = glyphLine(rows.map((r) => (r.kind === 'answer' ? r.tier : null)), rules.shareGlyphs);
     this.els.backtraceHeading!.textContent = rules.backtraceHeading();
     this.els.record!.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
     const bottom = Boolean(opts?.bottom);
@@ -670,7 +675,7 @@ export class EndCard {
         const prompt = set.questions.find((q) => q.id === qid)?.prompt;
         enforce(prompt, `answer sheet: no question ${qid} in the loaded set`);
         // No heading: the sources line and the search box already say what this is.
-        const others = set.entries(qid).filter((e) => e.name !== r.name);
+        const others = set.entries(qid).filter((e) => r.kind !== 'answer' || e.name !== r.name);
         // Where this prompt's answers come from: on the end card only here, in the drop-down (bank/sources/<id>.json).
         const sources = bankSourcesFor(qid);
         const from: HTMLElement[] = [];
@@ -683,7 +688,7 @@ export class EndCard {
         // The column look lists the player's own answer too, marked; the grouped look shows only the others.
         const body =
           look('answerSheet') === 'column'
-            ? [this.tierColumnSheet(set.entries(qid), qid, r.tier && r.name ? { tier: r.tier, name: r.name } : undefined)]
+            ? [this.tierColumnSheet(set.entries(qid), qid, r.kind === 'answer' ? { tier: r.tier, name: r.name } : undefined)]
             : this.sheetNodes(answerSheet(others, puzzle, qid), qid);
         panel.replaceChildren(...from, ...body);
       }

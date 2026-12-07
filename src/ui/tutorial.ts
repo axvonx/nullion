@@ -754,7 +754,7 @@ export class Tutorial {
 
     const { entry, frames, visualDepth } = this.answer;
     const q = this.set.questions[0]!;
-    const rows = [{ question: q.id, prompt: q.prompt, tier: entry.tier, name: entry.name, pushed: frames }];
+    const rows = [{ kind: 'answer' as const, question: q.id, prompt: q.prompt, tier: entry.tier, name: entry.name, pushed: frames }];
     this.host.card.show(rows, frames, 0, { tutorial: true, stackDepth: visualDepth, answerSet: this.set });
     this.setDim('soft');
     this.setSpotlights(this.host.consoleEl);

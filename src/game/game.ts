@@ -19,9 +19,9 @@ export interface Round {
   /** Further accepted answers in unlimited mode (debug); logged, no frames. */
   extra: CategoryEntry[];
   rejected: string[];
-  timedOut: boolean;
-  /** True when the round ended without an accepted answer (timeout or skip). */
-  missed?: boolean;
+  /** How the round ended without an accepted answer: the watchdog fired, or the player moved on. Never set together
+   *  with `locked`; neither set: the round is still open. */
+  miss?: 'timeout' | 'skip';
   /**
    * What was in the box when the watchdog fired: it is submitted (typo correction applied) before the round times
    * out. Live only, never saved: a restored round just shows the plain timeout.
@@ -144,7 +144,7 @@ export class Game {
   }
 
   private makeRound(question: Question): Round {
-    return { question, extra: [], rejected: [], timedOut: false };
+    return { question, extra: [], rejected: [] };
   }
 
   private get poolCooldown(): number {
@@ -189,7 +189,7 @@ export class Game {
           earned += r.locked.pushed;
           hearts = Math.min(h.max, hearts + Math.floor(earned / h.refillFrames) - before);
         }
-      } else if (r.timedOut || r.missed) {
+      } else if (r.miss) {
         hearts -= 1;
         if (hearts <= 0) return 0;
       }
@@ -225,7 +225,7 @@ export class Game {
     if (p.kind === 'reading' || p.kind === 'answering') {
       enforce(p.round === this.rounds.length - 1, `abort(): round ${p.round} on screen is not the run's last`);
       const r = this.rounds[p.round]!;
-      if (!r.locked && !r.timedOut && !r.missed) this.rounds.pop();
+      if (!r.locked && !r.miss) this.rounds.pop();
     }
     this.phase = { kind: 'done' };
     this.aborted = true;
@@ -234,6 +234,7 @@ export class Game {
 
   /** Lock a round's answer, pushing the mode's frames for it at the current depth. */
   private lock(r: Round, entry: CategoryEntry, corrected: boolean, guess: string): number {
+    enforce(!r.miss, `lock(): round already ended as a ${r.miss}`);
     const pushed = this.rules.framesFor(entry.tier, this.depth);
     r.locked = { entry, corrected, guess, pushed };
     return pushed;
@@ -275,10 +276,7 @@ export class Game {
       } else if (p.kind === 'answering' && p.until !== null && now >= p.until) {
         const r = this.rounds[p.round]!;
         if (!r.locked) this.buzzer(r);
-        if (!r.locked) {
-          r.timedOut = true;
-          r.missed = true;
-        }
+        if (!r.locked) r.miss = 'timeout';
         this.toBetween(p.round, now);
       } else break;
       changed = true;
@@ -294,7 +292,7 @@ export class Game {
     if (p.kind === 'reading') this.phase = { kind: 'answering', round: p.round, until: this.opts.timer ? now + this.answerMs : null };
     else if (p.kind === 'answering') {
       const r = this.rounds[p.round]!;
-      if (!r.locked) r.missed = true;
+      if (!r.locked) r.miss = 'skip';
       this.toBetween(p.round, now);
     } else if (p.kind === 'between') this.next(p.round, now);
   }
@@ -406,8 +404,9 @@ export class Game {
         ...(r.locked ? { locked: { name: r.locked.entry.name, tier: r.locked.entry.tier, corrected: r.locked.corrected, guess: r.locked.guess } } : {}),
         extra: r.extra.map((e) => ({ name: e.name, tier: e.tier })),
         rejected: [...r.rejected],
-        timedOut: r.timedOut,
-        ...(r.missed ? { missed: true } : {}),
+        // The save keeps its two flags (a timeout is both): miss would be a save-format change.
+        timedOut: r.miss === 'timeout',
+        ...(r.miss ? { missed: true } : {}),
       })),
       phase: { ...p },
     };
@@ -464,8 +463,11 @@ export class Game {
       if (!Array.isArray(sr.extra) || !isStrs(sr.rejected)) return bad(`round ${i}: extra/rejected must be lists`);
       if (typeof sr.timedOut !== 'boolean') return bad(`round ${i}: timedOut must be a boolean`);
       if (sr.missed !== undefined && typeof sr.missed !== 'boolean') return bad(`round ${i}: missed must be a boolean`);
-      const round: Round = { question: mine.question, extra: sr.extra.map((x) => answer(x)), rejected: [...sr.rejected], timedOut: sr.timedOut };
-      if (sr.missed) round.missed = true;
+      const round: Round = { question: mine.question, extra: sr.extra.map((x) => answer(x)), rejected: [...sr.rejected] };
+      // A timeout was saved as both flags (or, before `missed`, timedOut alone); a skip as missed alone.
+      if (sr.timedOut) round.miss = 'timeout';
+      else if (sr.missed) round.miss = 'skip';
+      if (round.miss && sr.locked !== undefined) return bad(`round ${i}: both answered and ${round.miss === 'timeout' ? 'timed out' : 'skipped'}`);
       if (sr.locked !== undefined) {
         const l = sr.locked;
         if (!isObj(l) || typeof l.corrected !== 'boolean' || typeof l.guess !== 'string') return bad(`round ${i}: malformed locked answer`);
@@ -494,8 +496,8 @@ export class Game {
     else return bad(`unknown phase ${JSON.stringify(sp.kind)}`);
     // Rounds before the current one are over: each has an answer or was missed.
     const upTo = phase.kind === 'done' ? rounds.length : phase.round;
-    for (let i = 0; i < upTo; i++) if (!rounds[i]!.locked && !rounds[i]!.missed && !rounds[i]!.timedOut) return bad(`round ${i} is over but has no outcome`);
-    if (phase.kind === 'between' && !rounds[phase.round]!.locked && !rounds[phase.round]!.missed && !rounds[phase.round]!.timedOut)
+    for (let i = 0; i < upTo; i++) if (!rounds[i]!.locked && !rounds[i]!.miss) return bad(`round ${i} is over but has no outcome`);
+    if (phase.kind === 'between' && !rounds[phase.round]!.locked && !rounds[phase.round]!.miss)
       return bad('round is over but has no outcome');
 
     // Rebuild the cooldown list from the saved prompts, so the next prompt follows on as it would have.

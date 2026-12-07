@@ -178,7 +178,7 @@ describe('the menu', () => {
     ]);
     // The clock never stops: the game times the round out under the menu.
     h.timeOut();
-    expect(h.game.rounds[0]!.timedOut).toBe(true);
+    expect(h.game.rounds[0]!.miss).toBe('timeout');
     esc();
     expect(menu.hidden).toBe(true);
   });
@@ -292,7 +292,7 @@ describe('HUD flow', () => {
     h.step();
     h.$<HTMLInputElement>('#guess').value = 'definitely not an answer';
     h.timeOut();
-    expect(h.game.current()!.timedOut).toBe(true);
+    expect(h.game.current()!.miss).toBe('timeout');
     expect(h.scene.dives.length).toBe(1);
     expect(h.$('.rv-name').textContent).toBe('Time’s up');
     expect(h.$('.rv-line').textContent).toBe('definitely not an answer: Not accepted');
@@ -687,7 +687,7 @@ describe('typo correction', () => {
     // End Card marks `.console.has-result` regardless of landing layer form (gui / bios / raw)
     const consoleEl = h.$<HTMLElement>('[data-el="console"]');
     consoleEl.dataset.form = 'bios';
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }], 35, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }], 35, 1);
     expect(consoleEl.classList.contains('has-result')).toBe(true);
     expect(consoleEl.dataset.form).toBe('bios');
   });
@@ -698,9 +698,9 @@ describe('end card', () => {
     const h = setup();
     h.hud.endOfDay(
       [
-        { tier: 'race', name: 'mutex' },
-        { timedOut: true },
-        { tier: 'npe', name: 'spinlock' },
+        { kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 },
+        { kind: 'miss', miss: 'timeout' },
+        { kind: 'answer', tier: 'npe', name: 'spinlock', pushed: 2 },
       ],
       7,
       1,
@@ -729,7 +729,7 @@ describe('end card', () => {
     const stats = { played: 4, streak: 3, bestStreak: 5, avgDepth: 33, bestDepth: 61, tiers: Object.fromEntries(TIER_IDS.map((t, i) => [t, i])) } as never;
     const game = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
     h.hud.setGame(game, '2026-11-26', () => ({ kind: 'ok', stats }));
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }], 5, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }], 5, 1);
     const box = h.mount.querySelector<HTMLElement>('[data-el="stats"]')!;
     expect(box.hidden).toBe(false);
     expect(box.querySelector('.stats-head')!.textContent).toBe('Your all-time stats');
@@ -740,14 +740,14 @@ describe('end card', () => {
     expect(h.mount.querySelector('.stats-warn')).toBeNull();
 
     h.hud.setGame(game, '2026-11-26', () => ({ kind: 'ok', stats, reset: 'not valid JSON' }));
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }], 5, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }], 5, 1);
     expect(h.mount.querySelector('.stats-warn')!.textContent).toContain('not valid JSON');
 
     h.hud.setGame(game, '2026-11-26', () => ({ kind: 'none' }));
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }], 5, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }], 5, 1);
     expect(box.hidden).toBe(true);
     h.hud.setGame(game, '2026-11-26');
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }], 5, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }], 5, 1);
     expect(box.hidden).toBe(true);
   });
 
@@ -765,7 +765,7 @@ describe('end card', () => {
       configurable: true,
       value: { writeText: async (t: string) => void (copied = t) },
     });
-    h.hud.endOfDay([{ tier: 'race', name: 'mutex' }, { timedOut: true }, { tier: 'bitflip', name: 'fissile lock' }], 18, 1);
+    h.hud.endOfDay([{ kind: 'answer', tier: 'race', name: 'mutex', pushed: 5 }, { kind: 'miss', miss: 'timeout' }, { kind: 'answer', tier: 'bitflip', name: 'fissile lock', pushed: 13 }], 18, 1);
     h.mount.querySelector<HTMLButtonElement>('[data-el="copy"]')!.click();
     await Promise.resolve();
     expect(copied).toContain(TIERS.race.glyph);
@@ -1243,7 +1243,7 @@ describe('end card answer sheet', () => {
     const q = game.rounds[0]!.question;
     const entries = set.entries(q.id);
     const own = entries.find((e) => e.tier === 'off-by-one')!;
-    hud.endOfDay([{ question: q.id, tier: own.tier, name: own.name }], 1, puzzle);
+    hud.endOfDay([{ kind: 'answer', question: q.id, tier: own.tier, name: own.name, pushed: 1 }], 1, puzzle);
     const toggle = mount.querySelector<HTMLButtonElement>('.bt-sheet-btn')!;
     const panel = mount.querySelector<HTMLElement>('.bt-sheet')!;
     return { mount, toggle, panel, entries, own, q };
@@ -1629,7 +1629,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 31 });
       h.hud.setGame(endless, '2026-11-28');
       h.hud.playSingularity(
-        [{ prompt: 'Name a type of lock', tier: 'bitflip', name: 'MCS lock', pushed: 13 }],
+        [{ kind: 'answer', prompt: 'Name a type of lock', tier: 'bitflip', name: 'MCS lock', pushed: 13 }],
         2562,
         7,
       );
@@ -1638,7 +1638,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(h.mount.querySelector('.sg-fg')).not.toBeNull();
 
       // Calling playSingularity a second time while active is a no-op (idempotent).
-      h.hud.playSingularity([{ prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
+      h.hud.playSingularity([{ kind: 'answer', prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
       expect(h.mount.querySelectorAll('.sg-bg')).toHaveLength(1);
 
       // Advance past the orbit look (the shipped default): centring (1600ms) + pull (9100ms) + Act 2 (1050ms) +
