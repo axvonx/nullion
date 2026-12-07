@@ -14,7 +14,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
   ticks out of step, Heisenbug's ghosts hum faintly, and Bit Flip's comet whooshes and strikes. Silent under reduced
   motion.
 
-- **Endless follows the stack:** prompts are no longer drawn evenly from the whole bank. Each stretch of the descent asks mostly its own topic (everyday computing at the surface, languages and tools through the runtime, OS internals through the kernel, hardware and security below the drivers; the others still mixed in) and the prompts get harder with depth: nothing above entry level 3 before the kernel.
+- **Endless follows the stack:** prompts are no longer drawn evenly from the whole bank. Each stretch of the descent asks mostly its own topic (everyday computing at the surface, languages and tools through the runtime, OS internals through the kernel, hardware and security below the drivers; the others still mixed in) and the prompts get harder with depth: nothing above entry level 3 before the kernel. Below the drivers it asks hardware and security, with computing history and people (pioneers, vintage machines, consoles) as a topic of their own.
+- **Hints no longer give away deep answers:** the hint after two misses drops any example that would score above Null pointer exception ("Name an emulator" used to name UAE, a Heisenbug).
 
 ## 0.12.0-alpha — 2026-12-06
 

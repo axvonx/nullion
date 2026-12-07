@@ -24,8 +24,9 @@ export interface Question {
   accepts?: string;
   /** Extra nouns a guess may drop off the end (the bank file's `strip:` line); see CategoryIndex. */
   strip?: readonly string[];
-  /** The bank domain (bank/<domain>/); pooled runs (Endless) draw by it (src/core/pool-draw.ts). */
-  domain?: string;
+  /** What pooled runs (Endless) draw by (src/core/pool-draw.ts): the bank domain, except the history and people
+   *  categories filed under hardware-security-history, which are 'computing-history' (src/data/bank.ts). */
+  topic?: string;
   /** Entry level 1-5 (bank/entry.md); pooled runs draw by it. */
   entry?: number;
 }

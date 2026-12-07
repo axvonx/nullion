@@ -6,10 +6,11 @@ import { enforce } from './enforce';
  * little from everything, deep and shallow too", so a run was won by memorising trivia, not by knowing a field).
  *
  * Two dials, both keyed by depth:
- * - **Home domain.** Each stretch of the stack has a domain that is its topic: the surface asks everyday computing,
- *   the language runtimes ask languages and tools, the OS asks OS internals, everything under the drivers asks
- *   hardware and security. A prompt comes from the home domain `homeShare` of the time; otherwise from one of the
- *   other domains, picked evenly by domain (not by category, so the biggest domain does not crowd out the rest).
+ * - **Home topic.** Each stretch of the stack has a topic (`Question.topic`: the bank domain, with computing history
+ *   and people split out of hardware and security): the surface asks everyday computing, the language runtimes ask
+ *   languages and tools, the OS asks OS internals, everything under the drivers asks hardware and security. A prompt
+ *   comes from the home topic `homeShare` of the time; otherwise from one of the other topics, picked evenly by
+ *   topic (not by category, so the biggest does not crowd out the rest).
  * - **Entry level** (bank/entry.md, 1 anyone to 5 deep internals). Each stretch has a ceiling, never drawn above,
  *   and a target the draw leans toward (weight halves per level away from it), so difficulty climbs with depth.
  *
@@ -18,13 +19,13 @@ import { enforce } from './enforce';
 export interface PoolRules {
   /** Ascending by `from`: the stretch at a depth is the last one whose `from` it has reached. */
   readonly stretches: readonly PoolStretch[];
-  /** The chance a prompt comes from its stretch's home domain (when it has an eligible fresh category). */
+  /** The chance a prompt comes from its stretch's home topic (when it has an eligible fresh category). */
   readonly homeShare: number;
 }
 
 export interface PoolStretch {
   readonly from: number;
-  /** The domain this stretch is about, or null: every domain alike. */
+  /** The topic this stretch is about, or null: every topic alike. */
   readonly home: string | null;
   /** Highest entry level drawn here. */
   readonly maxEntry: number;
@@ -40,9 +41,9 @@ export function stretchAt(rules: PoolRules, depth: number): PoolStretch {
 }
 
 /** The fields a pooled draw reads; a question without them cannot be in a pool (Game checks at construction). */
-export function poolFields(q: Question): { domain: string; entry: number } {
-  enforce(q.domain !== undefined && q.entry !== undefined, `pooled prompt ${q.id} has no domain or entry level`);
-  return { domain: q.domain, entry: q.entry };
+export function poolFields(q: Question): { topic: string; entry: number } {
+  enforce(q.topic !== undefined && q.entry !== undefined, `pooled prompt ${q.id} has no topic or entry level`);
+  return { topic: q.topic, entry: q.entry };
 }
 
 /**
@@ -72,14 +73,14 @@ export function drawPooled(
     return eligible.reduce((a, b) => (rank(b) < rank(a) ? b : a));
   }
 
-  const home = stretch.home === null ? [] : fresh.filter((q) => poolFields(q).domain === stretch.home);
+  const home = stretch.home === null ? [] : fresh.filter((q) => poolFields(q).topic === stretch.home);
   const away = fresh.filter((q) => !home.includes(q));
   let candidates: Question[];
   if (home.length > 0 && (away.length === 0 || rand() < rules.homeShare)) candidates = home;
   else {
-    const domains = [...new Set(away.map((q) => poolFields(q).domain))].sort();
-    const d = domains[Math.floor(rand() * domains.length)]!;
-    candidates = away.filter((q) => poolFields(q).domain === d);
+    const topics = [...new Set(away.map((q) => poolFields(q).topic))].sort();
+    const d = topics[Math.floor(rand() * topics.length)]!;
+    candidates = away.filter((q) => poolFields(q).topic === d);
   }
 
   const weights = candidates.map((q) => 2 ** -Math.abs(poolFields(q).entry - stretch.targetEntry));

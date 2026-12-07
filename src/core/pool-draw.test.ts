@@ -20,8 +20,18 @@ const kernel = layerById('kernel-entry', 'endless').from;
 const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
 
 describe('Endless draw (the real bank)', () => {
-  it('every approved category has a domain and an entry level', () => {
+  it('every approved category has a topic and an entry level, and every home topic has categories', () => {
     for (const q of BANK_QUESTIONS) expect(() => poolFields(q)).not.toThrow();
+    const topics = new Set(BANK_QUESTIONS.map((q) => poolFields(q).topic));
+    for (const s of ENDLESS_POOL.stretches) expect(topics.has(s.home!), `${s.home}`).toBe(true);
+  });
+
+  // Owner, 2026-12-06: the rings served "Name a woman in computing", filed under hardware-security-history.
+  it('the hardware stretches ask hardware and security, not computing history and people', () => {
+    const hist = BANK_QUESTIONS.filter((q) => poolFields(q).topic === 'computing-history').map((q) => q.id);
+    expect(hist).toEqual(expect.arrayContaining(['woman-in-computing', 'turing-award-winner', 'dec-computer', 'video-game-console-1990s']));
+    expect(hist).not.toContain('block-cipher');
+    expect(hist).not.toContain('microprocessor');
   });
 
   it('never asks a category above entry 3 above the kernel', () => {
@@ -31,14 +41,14 @@ describe('Endless draw (the real bank)', () => {
     for (const q of sample(kernel - 1)) expect(poolFields(q).entry).toBeLessThanOrEqual(3);
   });
 
-  it("each stretch asks mostly its home domain, and still mixes in the others", () => {
+  it('each stretch asks mostly its home topic, and still mixes in the others', () => {
     for (const s of ENDLESS_POOL.stretches) {
       const qs = sample(s.from);
-      const home = qs.filter((q) => poolFields(q).domain === s.home).length / qs.length;
-      // Away picks never take the home domain, so its share is the home share.
+      const home = qs.filter((q) => poolFields(q).topic === s.home).length / qs.length;
+      // Away picks never take the home topic, so its share is the home share.
       expect(home, `stretch at ${s.from} (${s.home})`).toBeGreaterThan(ENDLESS_POOL.homeShare - 0.06);
       expect(home, `stretch at ${s.from} (${s.home})`).toBeLessThan(ENDLESS_POOL.homeShare + 0.06);
-      expect(new Set(qs.map((q) => poolFields(q).domain)).size, `stretch at ${s.from}`).toBe(5);
+      expect(new Set(qs.map((q) => poolFields(q).topic)).size, `stretch at ${s.from}`).toBe(6);
     }
   });
 

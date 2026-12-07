@@ -36,7 +36,8 @@ export interface HeartRules {
  * kernel, ~x5 near the bottom; never below the tier's own frames), and every 1,000 frames earned restores a heart.
  * Simulated good player: kernel at ~5.4 min, rings at ~13.8 min, 10% at the bottom, median run ~19 min. Re-run
  * 2026-12-06 with the depth draw (ENDLESS_POOL) and a miss chance per entry level: kernel ~5.3 min, rings ~13.7 min,
- * 0% at the bottom; no curve meets all three targets there, so these stayed (docs/modes.md). Daily keeps the locked 1-13.
+ * 0% at the bottom (strong player 6%); no curve meets all three targets there, so these stayed and the bottom target became
+ * "a strong player sometimes" (owner, 2026-12-06; docs/modes.md). Daily keeps the locked 1-13.
  */
 export const ENDLESS_FRAME_CURVE = { top: 38, halfAt: 400 } as const;
 export const ENDLESS_HEART_REFILL_FRAMES = 1000;

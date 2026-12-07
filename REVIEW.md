@@ -131,12 +131,6 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
-- **Endless's bottom target (2026-12-06):** "about 10% of good runs reach the Landauer limit" can't be met under the
-  per-entry miss rates now in `scripts/endless-sim.py` (a good player blanks 35% of entry-4 prompts and 60% of
-  entry-5, and the deep stretches ask them): no frame curve gets there without the kernel in about 2 minutes, and
-  softer deep stretches or a heart every 500 frames still give 0%. Recommendation: drop the bottom target to "the
-  strong player sometimes" (the sim's strong player: 6%) and keep the curve; the alternatives are easier deep
-  prompts or more forgiving hearts. Detail in `docs/modes.md` ("Frames").
 - **Live answer judging (2026-12-05), four proposals left open:** the design is decided
   (`docs/research/live-answer-judging.md`). Still yours to start, each on its own yes: (a) the matcher fixes. Today
   316 of 1,321 first names land on a real answer somewhere by typo correction, 70% of them at Race condition or

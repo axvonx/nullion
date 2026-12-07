@@ -4,8 +4,10 @@ import type { Question, Term } from '../core/answers';
 import indexText from '../../bank/index.md?raw';
 import scheduleText from '../../bank/schedule.md?raw';
 import entryText from '../../bank/entry.md?raw';
-import { parseEntry, parseSchedule } from './schedule';
+import clustersText from '../../bank/clusters.md?raw';
+import { parseClusters, parseEntry, parseSchedule } from './schedule';
 import hintsJson from '../../bank/hints.json';
+import { safeHint } from './hint';
 
 /**
  * The answer bank: bank/<domain>/<id>.md, one human-edited Markdown file per category (grammar in
@@ -77,11 +79,23 @@ for (const r of BANK_INDEX) enforce(BY_ID.has(r.id), `bank/index.md lists ${r.id
 enforce(BANK_INDEX.length === BY_ID.size, `bank/index.md has ${BANK_INDEX.length} rows for ${BY_ID.size} files (run npm run bank:index)`);
 
 const ENTRY = parseEntry(entryText);
+const CLUSTER = parseClusters(clustersText);
+
+/**
+ * hardware-security-history also files computing's history and people (bank/clusters.md). Endless's deep stretches
+ * ask hardware and security, so these draw as their own topic, 'computing-history' (owner, 2026-12-06).
+ */
+const HISTORY_CLUSTERS: ReadonlySet<string> = new Set(['people-in-computing', 'vintage-computers-and-companies', 'gaming-and-consumer-gadgets', 'ai-and-machine-learning']);
+
+function topicOf(r: IndexRow): string {
+  const cluster = CLUSTER.get(r.id);
+  return r.domain === 'hardware-security-history' && cluster !== undefined && HISTORY_CLUSTERS.has(cluster) ? 'computing-history' : r.domain;
+}
 
 /** A category as a question. Approved categories always have an entry level (bank.test.ts); a draft may not. */
 function toQuestion(r: IndexRow): Question {
   const entry = ENTRY.get(r.id);
-  return { id: r.id, tag: r.id, call: `name_a(${r.id.replaceAll('-', '_')})`, prompt: r.prompt, domain: r.domain, ...(entry === undefined ? {} : { entry }) };
+  return { id: r.id, tag: r.id, call: `name_a(${r.id.replaceAll('-', '_')})`, prompt: r.prompt, topic: topicOf(r), ...(entry === undefined ? {} : { entry }) };
 }
 
 /** Questions the game may ask: approved categories only. */
@@ -135,6 +149,8 @@ export function withBankStrip(qs: readonly Question[]): Question[] {
     return strip.length ? { ...q, strip } : q;
   });
 }
+/** The Accepts line as a hint: deeper examples dropped (src/data/hint.ts). */
+const HINT_BY_ID = new Map<string, string>();
 
 /** Plain-English `> Accepts:` guidance for a loaded bank category, if the category file provides one. */
 export function bankAcceptsFor(id: string): string | undefined {
@@ -142,12 +158,13 @@ export function bankAcceptsFor(id: string): string | undefined {
 }
 
 /**
- * The hint after two misses: bank/hints.json's override, else the Accepts line. `null` means no hint for this
- * category; `undefined` means it has no hint of its own (the caller may use a generic one).
+ * The hint after two misses: bank/hints.json's override, else the Accepts line with no answer deeper than Null
+ * pointer among its examples (safeHint). `null` means no hint for this category; `undefined` means it has no hint
+ * of its own (the caller may use a generic one).
  */
 export function bankHintFor(id: string, accepts: string | undefined): string | null | undefined {
   if (Object.hasOwn(HINTS, id)) return HINTS[id]!;
-  return accepts ?? ACCEPTS_BY_ID.get(id);
+  return HINT_BY_ID.get(id) ?? accepts;
 }
 
 /** True when bank/hints.json names this id (bank.test.ts checks every key is a real category). */
@@ -192,7 +209,10 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
   const cats = await Promise.all(unique.map(loadBankCategory));
   for (const c of cats) {
     enforce(c.status === 'approved', `bank: ${c.id} is ${c.status}, not approved`);
-    if (c.accepts) ACCEPTS_BY_ID.set(c.id, c.accepts);
+    if (c.accepts) {
+      ACCEPTS_BY_ID.set(c.id, c.accepts);
+      HINT_BY_ID.set(c.id, safeHint(c.accepts, c.entries));
+    }
     STRIP_BY_ID.set(c.id, c.strip);
   }
   await Promise.all(

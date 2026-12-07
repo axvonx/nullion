@@ -4,7 +4,8 @@
 Usage: python3 -I scripts/endless-sim.py [--runs N]
 
 Owner's targets (2026-11-27): a good player reaches the kernel in about 5 minutes, the rings in about 15, and about
-10% of good runs reach the Landauer limit; the scale eases off smoothly with depth (no step).
+10% of good runs reach the Landauer limit (since 2026-12-06: a strong player sometimes does); the scale eases off
+smoothly with depth (no step).
 Model, per prompt: 3 s reading, the profile's answer time, 6 s of dive / reveal / Unwind; a timeout costs the full
 watchdog (endlessAnswerMs at that depth) and a heart. Accepted answers land on a tier from the profile's mix and push
 `tier frames x k`. Hearts: start 3, max 3; a Bit Flip restores one; every `refill` frames earned restores one.
@@ -43,20 +44,29 @@ def answer_ms(depth: float) -> float:
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
+# topicOf (src/data/bank.ts): hardware-security-history's history and people clusters draw as their own topic.
+HISTORY_CLUSTERS = {"people-in-computing", "vintage-computers-and-companies", "gaming-and-consumer-gadgets", "ai-and-machine-learning"}
+
+
 def load_pool():
-    """(id, domain, entry) for every approved category."""
-    entry = {}
+    """(id, topic, entry) for every approved category."""
+    entry, cluster = {}, {}
     for line in (ROOT / "bank/entry.md").read_text().splitlines():
         m = re.match(r"\| ([a-z0-9-]+) \| (\d) \|", line)
         if m:
             entry[m[1]] = int(m[2])
+    for line in (ROOT / "bank/clusters.md").read_text().splitlines():
+        m = re.match(r"\| ([a-z0-9-]+) \| ([a-z0-9-]+) \|", line)
+        if m:
+            cluster[m[1]] = m[2]
     pool = []
     for line in (ROOT / "bank/index.md").read_text().splitlines():
         cells = [c.strip() for c in line.split("|")]
         if len(cells) > 5 and cells[4] == "approved":
             if cells[1] not in entry:
                 raise SystemExit(f"bank/entry.md has no entry level for approved category {cells[1]}")
-            pool.append((cells[1], cells[3], entry[cells[1]]))
+            topic = "computing-history" if cells[3] == "hardware-security-history" and cluster.get(cells[1]) in HISTORY_CLUSTERS else cells[3]
+            pool.append((cells[1], topic, entry[cells[1]]))
     return pool
 
 

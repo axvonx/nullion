@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
+import { deepAnswersNamed, safeHint } from './hint';
+import HINTS_JSON_RAW from '../../bank/hints.json';
 import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, hintIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
 import { formatBankFile, parseBankFile, playTier, type BankCategory } from './bank-format';
+
+const HINTS_JSON = HINTS_JSON_RAW as Record<string, string | null>;
 
 // Every category file, read eagerly so the whole bank is validated on every test run.
 const RAW = import.meta.glob(['../../bank/*/*.md', '!../../bank/reports/*.md'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -172,11 +176,33 @@ describe('answer sources (bank/sources, scripts/bank/source-names.py) and hint o
     expect(() => parseSources('x', { sources: [{ name: 'A', url: 'http://a' }] })).toThrow(/https/);
     expect(() => parseSources('x', { sources: [{ name: '', url: 'https://a' }] })).toThrow(/no name/);
   });
-  it('bank/hints.json names real categories; null hides the hint, otherwise the Accepts line is the hint', () => {
+  it('bank/hints.json names real categories; null hides the hint, otherwise the Accepts line is the hint', async () => {
     const ids = new Set(BANK_INDEX.map((r) => r.id));
     for (const id of hintIds()) expect(ids.has(id), `bank/hints.json: ${id} is not a category`).toBe(true);
     expect(bankHintFor('map-projection', 'Any named method')).toBeNull();
-    expect(bankHintFor('lock', 'Any locking primitive')).toBe('Any locking primitive');
+    const lock = await loadBankCategory('lock');
+    await loadBankTerms(['lock']);
+    expect(bankHintFor('lock', 'unused')).toBe(safeHint(lock.accepts, lock.entries));
+    expect(bankHintFor('not-loaded-yet', 'Any locking primitive')).toBe('Any locking primitive');
+  });
+  // Owner, 2026-12-06: "Name an emulator" hinted UAE, a Heisenbug; 22 of 222 hints named a deeper answer.
+  it('no hint gives away an answer deeper than Null pointer (Accepts examples or a hints.json override)', async () => {
+    const leaks: string[] = [];
+    for (const q of BANK_QUESTIONS) {
+      const c = await loadBankCategory(q.id);
+      const hint = Object.hasOwn(HINTS_JSON, q.id) ? HINTS_JSON[q.id] : safeHint(c.accepts, c.entries);
+      if (hint) for (const e of deepAnswersNamed(hint, c.entries)) leaks.push(`${q.id}: ${e.name} (${e.tier})`);
+    }
+    expect(leaks).toEqual([]);
+  });
+  it('a deeper example is dropped, an emptied bracket goes with its space, prose brackets are left alone', async () => {
+    const emu = await loadBankCategory('emulator');
+    expect(emu.accepts).toContain('(MAME, Dolphin, bsnes, UAE, DOSBox)');
+    expect(safeHint(emu.accepts, emu.entries)).toContain('Wikipedia article (MAME, Dolphin, DOSBox);');
+    const win = await loadBankCategory('windows-version');
+    expect(win.accepts).toContain('plus cancelled projects (Longhorn, Cairo);');
+    expect(safeHint(win.accepts, win.entries)).toContain('plus cancelled projects;');
+    expect(safeHint('Any lock (any era)', emu.entries)).toBe('Any lock (any era)');
   });
 });
 
