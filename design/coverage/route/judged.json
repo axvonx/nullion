@@ -2348,5 +2348,66 @@
 "name": "Valentina Salapura",
 "tier": "heisenbug",
 "why": "IBM computer architect and engineer known for work on high-performance processors and systems."
+},
+"music-software\tScratch Live": {
+"guess": "Scratch Live",
+"member": true,
+"name": "Serato Scratch Live",
+"tier": "race",
+"why": "A real DJ performance and mixing program by Serato that lets users live-perform music with turntable control, so it fits the live-performance In rule."
+},
+"monitoring-system\tIftop": {
+"guess": "Iftop",
+"member": false,
+"name": "Iftop",
+"tier": "",
+"why": "iftop is an interactive, top-like view of live network traffic, which the scope excludes as a local interactive watcher rather than a monitoring system."
+},
+"instant-messenger\tQuakeNet": {
+"guess": "QuakeNet",
+"member": true,
+"name": "QuakeNet",
+"tier": "race",
+"why": "QuakeNet is a real, named IRC chat network that people signed up to for real-time text messaging, though fewer players would think of it than the common messengers."
+},
+"file-sharing\tExtraTorrent": {
+"guess": "ExtraTorrent",
+"member": true,
+"unsure": false,
+"name": "ExtraTorrent",
+"tier": "npe",
+"why": "A well-known BitTorrent indexing site and torrent client-facing tracker that was active until shut down in 2017, though it was a website rather than a P2P network or client, which fits the sharing-program scope."
+},
+"orm\tMyBatis": {
+"guess": "MyBatis",
+"member": false,
+"unsure": false,
+"name": "MyBatis",
+"tier": null,
+"why": "MyBatis is a SQL-first mapper, explicitly listed as Out in the scope spec."
+},
+"computational-geometry-algorithm\tShoelace formula": {
+"guess": "Shoelace formula",
+"member": false,
+"unsure": false,
+"name": "Shoelace formula",
+"tier": "",
+"why": "The shoelace formula computes polygon area and is a formula, which the scope explicitly excludes."
+},
+"filesystem\tInterMezzo (file system)": {
+"guess": "InterMezzo (file system)",
+"member": false,
+"unsure": false,
+"name": "InterMezzo (file system)",
+"tier": "",
+"why": "InterMezzo is a distributed, network-replicated Linux file system, which the scope puts Out."
+},
+"filesystem\tLizardFS": {
+"guess": "LizardFS",
+"member": false,
+"unsure": false,
+"name": "LizardFS",
+"tier": "",
+"why": "LizardFS is a distributed network file system (a MooseFS fork), which the scope puts Out."
 }
 }
