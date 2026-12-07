@@ -493,3 +493,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/integer-sequence.md: 1053.
 - Left for you in the Inbox: 60 (54 unsure, 6 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): Divisor sigma function sequence, The zero sequence, Number of groups of order n, All-ones sequence, Bracelets with n beads of 2 colors, Necklaces with n beads of 2 colors, Number of trees with n unlabeled nodes, Number of unlabeled rooted trees, Number of graphs on n nodes, Pseudoprimes to base 3, Meander numbers, Cabtaxi number, Central binomial coefficient, Chen prime, Cousin prime, Erdős–Nicolas number, Full reptend prime, Fuss–Catalan number, Granville number, Harmonic prime, Mertens function, Newman–Shanks–Williams prime, Pierpont prime, Pythagorean primes, Sexy primes, Stern primes, Super-primes, Taxicab numbers, Toothpick sequence, Williams number, Šindel sequence.
+- Folded into an existing answer as an alias (1): Safe and Sophie Germain primes -> Sophie Germain primes.
+- Rejected to design/inbox-rejected/integer-sequence.md: 23.
+- Left for you in the Inbox: 38 (32 unsure, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

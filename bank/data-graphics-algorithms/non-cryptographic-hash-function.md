@@ -44,6 +44,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - FarmHash64 (auto)
 - HighwayHash64 (auto)
 - multiply-shift (auto)
+- MurmurOAAT (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -129,13 +130,20 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - GoodOAAT (auto)
 - MUM/mir (auto)
 - JSHash (auto)
+- X17 (auto)
+- FastestHash (auto)
+- FNV1A_Pippip_Yurii (auto)
+- FNV1A_Totenschiff (auto)
+- PMPML_32 (auto)
+- PMPML_64 (auto)
+- Nilsimsa (auto)
+- UUHash (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni
   note: Casey Muratori's AES-NI throughput monster designed to saturate memory bandwidth.
 
 ## Inbox
-- MurmurOAAT (suggested: race)
 - T1HA0 (32-bit big-endian) | t1ha0_32be (suggested: heisenbug)
 - T1HA0 (32-bit little-endian) | t1ha0_32le (suggested: heisenbug)
 - T1HA0 (AES AVX1) (suggested: heisenbug)
@@ -146,16 +154,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - T1HA2 (atonce 128-bit) | t1ha2_atonce128 (suggested: heisenbug)
 - T1HA2 (stream) (suggested: heisenbug)
 - T1HA2 (stream 128-bit) | t1ha2_stream128 (suggested: heisenbug)
-- X17 (suggested: heisenbug)
-- FastestHash (suggested: heisenbug)
-- FNV1A_Pippip_Yurii (suggested: heisenbug)
-- FNV1A_Totenschiff (suggested: heisenbug)
-- PMPML_32 (suggested: heisenbug)
-- PMPML_64 (suggested: heisenbug)
 - VHASH-32 (suggested: race)
 - VHASH-64 (suggested: race)
 - mirhashstrict32low (suggested: heisenbug)
 - pair multiply-shift (suggested: heisenbug)
-- Lane (suggested: heisenbug)
-- Nilsimsa (suggested: heisenbug)
-- UUHash (suggested: heisenbug)

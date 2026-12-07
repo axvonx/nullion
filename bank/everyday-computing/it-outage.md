@@ -53,6 +53,13 @@ id: it-outage · domain: everyday-computing · status: approved
 - Google Cloud outage 2025 | Google Cloud Service Control outage (auto)
 - Shopify Cyber Monday outage 2021 | Shopify 2021 (auto)
 
+## Race condition
+- 2008 submarine cable disruption (auto)
+- Sidekick data loss (2009) | 2009 Sidekick data loss (auto)
+- Kyivstar cyberattack (2023) | 2023 Kyivstar cyberattack (auto)
+- 2024 Internet outage in Africa (auto)
+- Viasat hack (2022) | Viasat hack (auto)
+
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
 - Sentry outage (2015) (auto)
@@ -83,6 +90,9 @@ id: it-outage · domain: everyday-computing · status: approved
 - United Airlines outage 2015 (auto)
 - Azure Front Door outage 2025 (auto)
 - J.Crew Cyber Monday outage 2017 | J.Crew 2017 (auto)
+- Kadokawa and Niconico cyberattack (2024) | 2024 cyberattack on Kadokawa and Niconico (auto)
+- AS 7007 incident (auto)
+- Collins Aerospace cyberattack (2025) | Collins Aerospace cyberattack (auto)
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
@@ -92,23 +102,14 @@ id: it-outage · domain: everyday-computing · status: approved
 - Wikipedia (suggested: heisenbug)
 - Bank of Queensland (suggested: heisenbug)
 - Collins Aerospace (suggested: race)
-- USS Yorktown | Smart ship USS Yorktown (suggested: race)
 - United Airlines (suggested: leak)
 - Wix (suggested: race)
 - X | X x (suggested: npe)
 - YouTube | YouTube youtube (suggested: npe)
 - Zoho Projects (suggested: race)
 - monday.com (suggested: race)
-- 2008 submarine cable disruption (suggested: race)
-- Sidekick data loss (2009) | 2009 Sidekick data loss (suggested: race)
-- Kyivstar cyberattack (2023) | 2023 Kyivstar cyberattack (suggested: race)
-- 2024 Internet outage in Africa (suggested: race)
-- Kadokawa and Niconico cyberattack (2024) | 2024 cyberattack on Kadokawa and Niconico (suggested: heisenbug)
-- AS 7007 incident (suggested: heisenbug)
 - Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
-- Collins Aerospace cyberattack (2025) | Collins Aerospace cyberattack (suggested: heisenbug)
 - Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
 - Root DNS server DDoS attacks | Distributed denial-of-service attacks on root nameservers (suggested: race)
 - February 2010 Australian cyberattacks (suggested: race)
 - Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)
-- Viasat hack (2022) | Viasat hack (suggested: race)

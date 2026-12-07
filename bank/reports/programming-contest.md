@@ -201,3 +201,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Timus Online Judge -> Timus, TopCoder Data Science -> Topcoder.
 - Rejected to design/inbox-rejected/programming-contest.md: 6.
 - Left for you in the Inbox: 23 (18 unsure, 5 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 5/7; flagged (stayed in the Inbox): AC 2333 (Found only as a string on an arXiv page; it is a single problem/instance or reference, not a recognized contest or judge.); American Computer Science League (ACSL is a primarily North American (US-based) contest for schools, a national/regional-style competition rather than a worldwide one; existence is fine but it is not clearly international. Tier 'Race condition' would be plausible if accepted.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Generative Design in Minecraft, Gomocup, Gridwars, Imagine Cup, Master the Mainframe Contest.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/programming-contest.md: 0.
+- Left for you in the Inbox: 23 (18 unsure, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

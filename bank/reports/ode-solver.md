@@ -188,3 +188,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (7): Explicit Runge–Kutta methods -> Runge-Kutta 4, Fehlberg 6(4)5 (RKF45) -> RKF45, Radau (RADAU5) -> RADAU, Bogacki–Shampine 3(2) (RK23BS) -> Bogacki-Shampine, Cash–Karp 4(5) -> Cash-Karp, rk45dp6 -> Dormand-Prince, rk45dp7 -> Dormand-Prince.
 - Rejected to design/inbox-rejected/ode-solver.md: 5.
 - Left for you in the Inbox: 46 (37 unsure, 9 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 7/10, second sample 3/4; flagged (stayed in the Inbox): Kutta method (Entry is derived from the SciML solver symbol GIKutta (a generic interval Kutta variant); 'Kutta method' as named is not what was found, and it is an alias/binding of Runge-Kutta family. Not a distinct named kind.); Runge's method (Derived from SciML symbol GIRunge; it is an alias of the Runge-Kutta family, not a separate named kind.); GIRK416 (GIRK416 is a SciML solver symbol (a specific implementation in a library list), effectively a function/config name rather than a named kind experts call by that name.); Reversible reference system propagation algorithm (RESPA) (RESPA is a multiple-time-step integrator for molecular dynamics. It is a time-stepping scheme for Hamiltonian ODEs, but the evidence describes it only as an MD algorithm and not as a general ODE solver. It is borderline, so rejecting it is the cautious call.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/ode-solver.md: 1.
+- Left for you in the Inbox: 55 (46 unsure, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

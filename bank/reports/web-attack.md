@@ -203,3 +203,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-attack.md: 3.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Man-in-the-Browser, Cross-application scripting, HTTP flood, Pixel stealing attack, Semantic URL attack, Session poisoning, Slow DoS attack.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-attack.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

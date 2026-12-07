@@ -22,6 +22,8 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 (auto)
 - MXFP8 (auto)
 - FP4 | float4 (auto)
+- s10e5 | s10e5 C++ class (auto)
+- Binary Integer Decimal (auto)
 
 ## Heisenbug
 - MXFP6 (auto)
@@ -83,7 +85,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
   note: Monte Davidoff, a Harvard student recruited by Bill Gates and Paul Allen, wrote the floating-point math package for the 1975 Altair BASIC, Microsoft's first product, and MBF descends from it.
 
 ## Inbox
-- Extended precision (suggested: npe)
 - Extended precision (long double) (suggested: leak)
 - Minifloat | Floating point Reduced precision Minifloat (suggested: race)
 - IEEE 754 double-precision (binary64) | IEEE 754 double-precision (suggested: off-by-one)
@@ -101,6 +102,4 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP8 E5M2 (HIP_R_8F_E5M2) | HIP_R_8F_E5M2 (suggested: leak)
 - FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) | HIP_R_8F_E5M2_FNUZ (suggested: heisenbug)
 - Largenum (suggested: heisenbug)
-- s10e5 | s10e5 C++ class (suggested: race)
-- Binary Integer Decimal (suggested: race)
 - IEEE 854-1987 (suggested: race)

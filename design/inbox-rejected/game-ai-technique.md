@@ -75,3 +75,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - heuristics (suggested: npe) — Generic word, not a named game-AI technique.
 - Pathfinding (suggested: off-by-one) — Scope excludes 'pathfinding' alone as a generic word.
 - xaitment (suggested: heisenbug) — A middleware product/company, not a technique name.
+
+## 2026-12-07
+
+- actor-critic (suggested: race) — General RL algorithm, not named as game-AI technique; like policy gradient.

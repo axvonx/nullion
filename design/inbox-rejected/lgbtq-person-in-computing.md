@@ -36,3 +36,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Siobhan Guerrero Mc Manus (suggested: heisenbug) — Philosopher of science, not computing.
 - Uzi Even (suggested: heisenbug) — Israeli chemist and politician, not computing.
 - Yifat Merbl (suggested: heisenbug) — Immunologist/biologist, not computing.
+
+## 2026-12-07
+
+- Larry Tesler (suggested: race) — Larry Tesler not known to have identified as LGBTQ+.

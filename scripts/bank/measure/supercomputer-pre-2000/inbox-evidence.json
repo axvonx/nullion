@@ -55,15 +55,7 @@
    "when": "2026-12-07"
   }
  ],
- "Bull Gamma 60": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bull_Gamma_60",
-   "text": "Large multi-threaded computer released in 1960",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "CDC 6000 series": [
+ "CDC 6600": [
   {
    "source": "https://en.wikipedia.org/wiki/CDC_6000_series",
    "text": "Family of 1960s mainframe computers",
@@ -318,14 +310,6 @@
    "when": "2026-12-06"
   }
  ],
- "FPS AP-120B": [
-  {
-   "source": "https://en.wikipedia.org/wiki/FPS_AP-120B",
-   "text": "Pipeline-oriented array processor",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Fujitsu VP2600/10": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -398,14 +382,6 @@
    "when": "2026-12-07"
   }
  ],
- "Galeb": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Galeb_%28computer%29",
-   "text": "Galeb (computer)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Hitachi S-3800": [
   {
    "source": "https://top500.org/lists/top500/list/1995/06",
@@ -442,14 +418,6 @@
    "when": "2026-12-07"
   }
  ],
- "IBM RS/6000 SP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IBM_RS/6000_SP",
-   "text": "Series of supercomputers by IBM",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "IBM SP2": [
   {
    "source": "https://top500.org/lists/top500/list/1995/06",
@@ -479,6 +447,12 @@
    "source": "https://top500.org/lists/top500/list/1995/06",
    "text": "SP2/55,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_RS/6000_SP",
+   "text": "Series of supercomputers by IBM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -550,14 +524,6 @@
   {
    "source": "https://top500.org/lists/top500/list/1995/06",
    "text": "XP/S-MP 41,",
-   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "LineShine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
-   "text": "LineShine",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

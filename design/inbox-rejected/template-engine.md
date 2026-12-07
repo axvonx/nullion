@@ -16,3 +16,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Jenkins Templating Engine (suggested: race) — Jenkins pipeline framework, not a library filling text templates with data.
 - Natural Templates (suggested: race) — Natural templating is a concept (Thymeleaf), not a named engine.
 - web2py (suggested: race) — web2py is a web framework, which the scope rules out.
+
+## 2026-12-07
+
+- XSLT (suggested: race) — XSLT is a transformation language, not a named template engine per scope.

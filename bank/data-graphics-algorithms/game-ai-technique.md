@@ -23,7 +23,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - AlphaZero-style training (auto)
 - behaviour tree | behavior tree | behaviour trees | behavior trees | BT (auto)
 - reinforcement learning | RL (auto)
-- Q-learning (auto)
+- Q-learning | Deep Q-learning (auto)
 - flocking | boids | boid | Boids flocking (auto)
 - utility AI | utility system (auto)
 - Floyd-Warshall algorithm | Floyd-Warshall | Floyd–Warshall algorithm (auto)
@@ -81,6 +81,8 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - ORCA (RVO) | RVO / ORCA (auto)
 - StateTree (auto)
 - Subgoal Graphs for Fast Optimal Pathfinding (auto)
+- MTD(f) (auto)
+- Paranoid algorithm (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -131,6 +133,9 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Nash equilibrium solver (auto)
 - AlphaStar league training (auto)
 - OpenAI Gym (auto)
+- Best node search (auto)
+- Collaborative diffusion (auto)
+- SSS* (auto)
 
 ## Bit Flip
 - proof-number search | PNS
@@ -138,7 +143,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - expert system (suggested: leak)
 - POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)
-- actor-critic (suggested: race)
 - inverse reinforcement learning (suggested: race)
 - genetic programming (suggested: leak)
 - Action selection (suggested: race)
@@ -157,7 +161,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Evolutionary algorithm (suggested: leak)
 - 3D Flight Navigation Using Sparse Voxel Octrees (suggested: race)
 - Crytek's Target Tracks Perception System (suggested: race)
-- Deep Q-learning (suggested: npe)
 - Flow fields / continuum crowds (suggested: race)
 - Formations (suggested: leak)
 - Interest Search (suggested: race)
@@ -171,8 +174,3 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Smart Zones | Smart Zones to Create the Ambience of Life (suggested: race)
 - Stochastic Grammars (suggested: race)
 - Artificial stupidity (suggested: leak)
-- Best node search (suggested: heisenbug)
-- Collaborative diffusion (suggested: heisenbug)
-- MTD(f) (suggested: race)
-- Paranoid algorithm (suggested: race)
-- SSS* (suggested: heisenbug)

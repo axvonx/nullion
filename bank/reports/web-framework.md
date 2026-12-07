@@ -217,3 +217,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-framework.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (56): Bootstrap, Flex, Prototype.js, StrongLoop, Zope 2, A-Frame, ASP.NET MVC, ASP.NET Web Forms, ATL Server, Adobe ColdFusion, Ajax4JSF, Apache Axis, Apache Axis2, Apache Beehive, Apache CXF, Apache Cocoon, Apache Flex, Apache MyFaces, Apache Struts 1, ArsDigita Community System, Barracuda, Bistro Framework, Blazor, Canigó, Direct Web Remoting, Gyroscope, Hono, Hoodie, Horde, ICEfaces, iUI, JHipster, Jakarta Faces, Kitura, MODX, Maverick Framework, Merb, Mojito, OpenUI5, Oracle Application Development Framework, Perfect, Plack, Qcodo, qooxdoo, Quasar, RESTHeart, Seasar, Servant, Spring Web Flow, Vapor, WebApp.Net, WebSharper, WebSphere sMash, Web Dynpro, Apache Wink, XINS.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-framework.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

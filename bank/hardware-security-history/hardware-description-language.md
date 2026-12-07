@@ -14,6 +14,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 ## Memory leak
 - SystemC (auto)
 - MyHDL (auto)
+- PyMTL3 (auto)
 
 ## Race condition
 - Bluespec | Bluespec BH | BSV | Bluespec SV | Bluespec SystemVerilog (auto)
@@ -26,6 +27,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Verik (auto)
 - Kaze (auto)
 - DFHDL (auto)
+- HWT (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)
@@ -93,6 +95,9 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Yale LUX (auto)
 - PSHDL (auto)
 - HDLRuby | https://github.com/civol/HDLRuby (auto)
+- DHDL | https://bitbucket.org/raghup17/dhdl/src/master/ (auto)
+- DFiant HDL | https://dfianthdl.github.io (auto)
+- SCALD (auto)
 
 ## Bit Flip
 - Lola
@@ -105,18 +110,12 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Julia-Verilog (suggested: heisenbug)
 - Quokka (suggested: heisenbug)
 - autopiper (suggested: heisenbug)
-- HWT (suggested: race)
 - Hierarchical Asynchronous Circuit Kompiler Toolkit (suggested: heisenbug)
 - PyCoRAM (suggested: heisenbug)
-- PyMTL3 (suggested: leak)
 - XLS (suggested: race)
 - http://darkroom-lang.org (suggested: heisenbug)
-- DHDL | https://bitbucket.org/raghup17/dhdl/src/master/ (suggested: heisenbug)
 - Calyx | https://calyxir.org (suggested: heisenbug)
-- DFiant HDL | https://dfianthdl.github.io (suggested: heisenbug)
-- AnyHLS | https://github.com/AnyDSL/anyhls (suggested: heisenbug)
 - DFiant | https://github.com/DFiantHDL/DFiant (suggested: heisenbug)
 - Spatial | https://github.com/stanford-ppl/spatial (suggested: race)
 - PHDL | https://github.com/wnew/phdl (suggested: heisenbug)
 - BSDL | Boundary scan description language (suggested: race)
-- SCALD (suggested: heisenbug)

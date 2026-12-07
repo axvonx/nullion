@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bounding volume test tree (suggested: heisenbug) — Generic description, not a named method; no source.
 - Point-in-polygon (suggested: npe) — Single point test, not a shape-shape collision method.
 - Rotating calipers (suggested: race) — General computational geometry technique, not a named collision detection method.
+
+## 2026-12-07
+
+- Sweep line algorithm (suggested: npe) — General computational geometry technique, not a collision detection method; sweep and prune is the named one.

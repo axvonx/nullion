@@ -28,6 +28,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Analog Protection System | APS | Macrovision | Macrovision copy protection (auto)
 - Steam CEG | Custom Executable Generation | Steam DRM | Steamworks DRM (auto)
 - Windows Activation Technologies (auto)
+- Steam (auto)
 
 ## Memory leak
 - Irdeto (auto)
@@ -37,6 +38,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Secure Digital Music Initiative (auto)
 - Regional Playback Control (auto)
 - DIVX (auto)
+- Uplay (auto)
 
 ## Race condition
 - FlexNet Publisher | FlexNet | FlexLM (auto)
@@ -51,6 +53,9 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Digital Video Express (auto)
 - Sony ARccOS | Sony ARccOS Protection (auto)
 - Verimatrix (auto)
+- Web Environment Integrity (auto)
+- FinalCode (auto)
+- EA Online Pass | Online pass (auto)
 
 ## Heisenbug
 - CD-Cops (auto)
@@ -154,6 +159,10 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Media Key Block (auto)
 - S-63 (auto)
 - Trymedia (auto)
+- AudioLock (auto)
+- FlashCP (auto)
+- ISMACryp (auto)
+- System Locked Preinstallation (auto)
 
 ## Bit Flip
 - Video Encoded Invisible Light | VEIL
@@ -162,18 +171,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - TraceMark (suggested: heisenbug)
 - Content ID (suggested: leak)
 - Copy Control Information (suggested: race)
-- Google Play Integrity (suggested: race)
 - Information Rights Management (suggested: leak)
-- Steam (suggested: npe)
-- Uplay (suggested: leak)
-- Web Environment Integrity (suggested: race)
-- AudioLock (suggested: heisenbug)
-- FinalCode (suggested: race)
-- FlashCP (suggested: heisenbug)
-- ISMACryp (suggested: heisenbug)
-- EA Online Pass | Online pass (suggested: race)
 - Pirate Pay (suggested: heisenbug)
 - Protected Streaming (suggested: heisenbug)
 - Semantic Copyright (suggested: heisenbug)
-- System Locked Preinstallation (suggested: heisenbug)
-- Trident Media Guard (suggested: heisenbug)

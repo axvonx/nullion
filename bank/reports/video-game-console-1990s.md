@@ -158,3 +158,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/video-game-console-1990s.md: 7.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): Palmtex Portable Videogame System (Palmtex handheld was released in 1989 (Wikipedia list of handheld consoles), so it falls before the 1990 cutoff; not a 1990s console.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Design Master Denshi Mangajuku, Game Axe, Game Master.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 1.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

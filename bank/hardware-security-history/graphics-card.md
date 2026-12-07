@@ -75,6 +75,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Radeon HD 7970 GHz Edition (auto)
 - Radeon Pro Duo | Radeon Pro Duo [ 88 ] [ 89 ] [ 90 ] [ 91 ] (auto)
 - Radeon RX 560 | Radeon RX 560 [ 284 ] [ 285 ] (auto)
+- NVIDIA Ion (auto)
 
 ## Race condition
 - NV1 | Nvidia NV1 | STG-2000 (auto)
@@ -135,6 +136,8 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Radeon R7 360 | Radeon R7 360 [ 82 ] [ 83 ] (auto)
 - Radeon R9 295X2 | Radeon R9 295X2 [ 68 ] [ 78 ] (auto)
 - Intel i810 | 810 (auto)
+- Motorola 6847 (auto)
+- Texas Instruments Graphics Architecture (auto)
 
 ## Heisenbug
 - FireMV | AMD FireMV | FireMV 2400 (auto)
@@ -363,26 +366,20 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Radeon RX 6600S | Radeon RX 6600S [ dead link ] (auto)
 - Radeon RX 6650M | Radeon RX 6650M [ dead link ] (auto)
 - Radeon RX 6700M | Radeon RX 6700M [ dead link ] (auto)
+- TXGA (auto)
+- ULTRAY2000 (auto)
+- i810-DC100 | 810-DC100 (auto)
+- Hitachi HD63484 ACRTC | ACRTC HD63484 (auto)
+- Cromemco Octart (auto)
+- MOS Technology 8568 (auto)
+- Matrox Graphics eXpansion Module | Matrox Graphics eXpansion Modules (auto)
+- Yamaha V9958 (auto)
 
 ## Bit Flip
 - PC Weasel 2000
 
 ## Inbox
 - PowerVR Rogue (suggested: race)
-- TXGA (suggested: heisenbug)
-- ULTRAY2000 (suggested: heisenbug)
-- Larrabee (suggested: race)
-- i810-DC100 | 810-DC100 (suggested: heisenbug)
 - Radeon RX Vega 64 Liquid (suggested: race)
-- Hitachi HD63484 ACRTC | ACRTC HD63484 (suggested: heisenbug)
-- Cromemco Octart (suggested: heisenbug)
-- Evans & Sutherland ES-1 (suggested: heisenbug)
-- MOS Technology 8568 (suggested: heisenbug)
-- Matrox Graphics eXpansion Module | Matrox Graphics eXpansion Modules (suggested: heisenbug)
-- Motorola 6847 (suggested: race)
-- NVIDIA Ion (suggested: leak)
-- NVIDIA RTX (suggested: npe)
-- Texas Instruments Graphics Architecture (suggested: race)
 - ATI Radeon Xpress 200 | Xpress 200 (suggested: race)
 - ATI Radeon Xpress 3200 | Xpress 3200 (suggested: race)
-- Yamaha V9958 (suggested: heisenbug)

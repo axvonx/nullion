@@ -55,6 +55,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - IVFADC (auto)
 - RPForest (auto)
 - Scalar Quantizer (auto)
+- pgvectorscale (auto)
 
 ## Heisenbug
 - spectral hashing (auto)
@@ -75,7 +76,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - BLISS (auto)
 - IVF | inverted file | Inverted File Index (auto)
 - NSG | Navigating Spreading-out Graph (auto)
-- IVF-PQ | FAISS IVFPQfs (auto)
+- IVF-PQ | FAISS IVFPQfs | IVFADC+R (auto)
 - vp-tree | vantage point tree (auto)
 - KD-tree forest (auto)
 - OPQ (auto)
@@ -125,11 +126,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Faiss + Intel SVS | CPU Faiss + Intel SVS (suggested: heisenbug)
 - Cluster with Auctions for Vector Search (suggested: race)
 - Faiss with NVIDIA cuVS | GPU Faiss + NVIDIA cuVS (suggested: leak)
-- IVFADC+R (suggested: heisenbug)
 - Knowhere (suggested: race)
-- pgvectorscale (suggested: race)
 - Practical near neighbor search via group testing (suggested: heisenbug)
 - Residual Quantization with Implicit Neural Codebooks (suggested: heisenbug)
 - Scalable Nearest Neighbor Search with Compact Codes (suggested: race)
-- Unsupervised Online Hashing with Multi-Bit Quantization (suggested: heisenbug)
-- PatchMatch (suggested: race)

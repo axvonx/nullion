@@ -94,3 +94,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (5): PBFS -> breadth-first search, Maximum weight matching -> Edmonds' blossom algorithm, Minimum weight matching -> Edmonds' blossom algorithm, Euler cycle -> Hierholzer's algorithm, Eulerian path -> Hierholzer's algorithm.
 - Rejected to design/inbox-rejected/graph-algorithm.md: 111.
 - Left for you in the Inbox: 114 (108 unsure, 6 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Matula–Beck smallest-last coloring (Graph colouring heuristic: colouring is a problem without a named algorithm per scope Out, and the source line is a networkx strategy function name (strategy_smallest_last), i.e. a library binding. Though smallest-last ordering is real, output is a colouring, not a listed property.))
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Connected-component labeling, Deutsch–Schorr–Waite algorithm, Hub labeling, Moore's algorithm, VoteRank, Chain decomposition, Boykov-Kolmogorov, Weisfeiler-Lehman graph hash, HITS, Shortest Augmenting Path, Stoer-Wagner minimum cut, Transitive reduction, VF2++, Augmenting path algorithm, Amnesiac flooding, Anytime A*, BMRST, Constrained Shortest Path First, Gallager–Humblet–Spira algorithm, Karger–Klein–Tarjan algorithm, Image foresting transform, Lee's algorithm, Left-right planarity test, Lifelong Planning A*, Maximum cardinality search, MENTOR routing algorithm, Mega-Merger, Out-of-kilter algorithm, SALSA.
+- Folded into an existing answer as an alias (2): Eulerian circuit -> Hierholzer's algorithm, Topological generations -> Kahn's algorithm.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 29.
+- Left for you in the Inbox: 76 (70 unsure, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

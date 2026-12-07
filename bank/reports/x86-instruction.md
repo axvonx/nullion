@@ -1753,3 +1753,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (11): CMPccPS -> CMPPS, CMPccSS -> CMPSS, MOV CR8 -> MOV, NOP r/m -> NOP, POP FS -> POP, POP GS -> POP, PUSH FS -> PUSH, PUSH GS -> PUSH, REP MOVS -> MOVS, REP OUTS -> OUTS, REP STOS -> STOS.
 - Rejected to design/inbox-rejected/x86-instruction.md: 1.
 - Left for you in the Inbox: 41 (41 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): DECSTP, FCMOV.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/x86-instruction.md: 1.
+- Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1812,3 +1812,82 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - wcstol (suggested: race) — C runtime function exported by ntdll, not documented as Windows API.
 - wcstombs (suggested: race) — C runtime function exported by ntdll, not documented as Windows API.
 - wcstoul (suggested: race) — C runtime function exported by ntdll, not documented as Windows API.
+
+## 2026-12-07
+
+- NtFlushBuffersFileEx (suggested: heisenbug) — Native ntdll export, not documented as Windows API
+- NtFlushVirtualMemory (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtFreeVirtualMemory (suggested: leak) — Native ntdll export, undocumented as Windows API
+- NtMapViewOfSection (suggested: leak) — Native ntdll export, undocumented as Windows API
+- NtOpenDirectoryObject (suggested: leak) — Native ntdll export, undocumented as Windows API
+- NtOpenEnlistment (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtOpenKeyEx (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtOpenProcessToken (suggested: leak) — Native ntdll export, undocumented as Windows API
+- NtOpenProcessTokenEx (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtOpenResourceManager (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtOpenSymbolicLinkObject (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtOpenThreadTokenEx (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtOpenTransaction (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtOpenTransactionManager (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPrePrepareComplete (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPrePrepareEnlistment (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPrepareComplete (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPrepareEnlistment (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPropagationComplete (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtPropagationFailed (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtQueryDirectoryFile (suggested: npe) — Native ntdll export; only Zw form is documented
+- NtQueryEaFile (suggested: race) — Native ntdll export; only Zw form is documented
+- NtQueryFullAttributesFile (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtQueryInformationEnlistment (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtQueryInformationFile (suggested: npe) — Native ntdll export; documented form is ZwQueryInformationFile
+- NtQueryInformationResourceManager (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtQueryInformationToken (suggested: leak) — Native ntdll export; documented form is ZwQueryInformationToken
+- NtQueryInformationTransaction (suggested: race) — Native ntdll export, undocumented as Windows API
+- NtQueryInformationTransactionManager (suggested: heisenbug) — Native ntdll export, undocumented as Windows API
+- NtRegisterProtocolAddressInformation (suggested: heisenbug) — Undocumented native ntdll export
+- RtlConvertSRWLockExclusiveToShared (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlCreateTimer (suggested: race) — Undocumented ntdll timer export.
+- RtlCreateTimerQueue (suggested: race) — Undocumented ntdll timer export.
+- RtlCustomCPToUnicodeN (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlDecodeRemotePointer (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlDecodeSystemPointer (suggested: heisenbug) — Undocumented native export; DecodeSystemPointer is the documented one.
+- RtlDefaultNpAcl (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlDeleteBarrier (suggested: heisenbug) — Undocumented; Win32 is DeleteSynchronizationBarrier.
+- RtlDeleteBoundaryDescriptor (suggested: heisenbug) — Undocumented Rtl form; Win32 DeleteBoundaryDescriptor is the documented one.
+- RtlDeleteCriticalSection (suggested: race) — Undocumented Rtl export; DeleteCriticalSection is the documented name.
+- RtlDeleteOwnersRanges (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlDeleteRange (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlDeleteResource (suggested: race) — Undocumented native ntdll export.
+- RtlDeleteTimer (suggested: race) — Undocumented ntdll timer export.
+- RtlDeleteTimerQueue (suggested: race) — Undocumented ntdll timer export.
+- RtlDeleteTimerQueueEx (suggested: heisenbug) — Undocumented ntdll export; Win32 equivalent is DeleteTimerQueueEx.
+- RtlDeleteUmsCompletionList (suggested: heisenbug) — Undocumented ntdll UMS internal; Win32 is DeleteUmsCompletionList.
+- RtlDeleteUmsThreadContext (suggested: heisenbug) — Undocumented ntdll export; Win32 is DeleteUmsThreadContext.
+- RtlDequeueUmsCompletionListItems (suggested: heisenbug) — Undocumented ntdll export; Win32 is DequeueUmsCompletionListItems.
+- RtlDeregisterSecureMemoryCacheCallback (suggested: heisenbug) — Undocumented ntdll export; Win32 is RemoveSecureMemoryCacheCallback.
+- RtlDeregisterWait (suggested: heisenbug) — Undocumented ntdll export; Win32 is UnregisterWait.
+- RtlDeregisterWaitEx (suggested: heisenbug) — Undocumented ntdll export; Win32 is UnregisterWaitEx.
+- RtlDestroyAtomTable (suggested: heisenbug) — Undocumented ntdll atom table export.
+- RtlDestroyEnvironment (suggested: heisenbug) — Undocumented ntdll export.
+- RtlDestroyHandleTable (suggested: heisenbug) — Undocumented ntdll export.
+- RtlDestroyHeap (suggested: leak) — Undocumented ntdll export; documented function is HeapDestroy.
+- RtlDestroyMemoryBlockLookaside (suggested: heisenbug) — Undocumented ntdll export.
+- RtlDestroyMemoryZone (suggested: heisenbug) — Undocumented ntdll export.
+- RtlExitUserProcess (suggested: race) — Undocumented ntdll export; documented is ExitProcess.
+- RtlFirstFreeAce (suggested: heisenbug) — Undocumented ntdll export.
+- RtlGetAppContainerParent (suggested: heisenbug) — Undocumented ntdll export.
+- RtlGetAppContainerSidType (suggested: heisenbug) — Undocumented ntdll export.
+- RtlGetCallersAddress (suggested: heisenbug) — Undocumented ntdll export.
+- RtlGetNtGlobalFlags (suggested: race) — Undocumented ntdll export.
+- RtlGetSetBootStatusData (suggested: heisenbug) — Undocumented ntdll export.
+- RtlLockBootStatusData (suggested: heisenbug) — Undocumented ntdll export.
+- RtlUniform (suggested: heisenbug) — Undocumented native ntdll export.
+- RtlValidateHeap (suggested: leak) — Undocumented ntdll export; documented form is HeapValidate.
+- RtlWalkHeap (suggested: leak) — Undocumented native ntdll export.
+- RtlxOemStringToUnicodeSize (suggested: heisenbug) — Undocumented ntdll internal helper.
+- RtlxUnicodeStringToAnsiSize (suggested: heisenbug) — Undocumented ntdll internal helper.
+- RtlxUnicodeStringToOemSize (suggested: heisenbug) — Undocumented ntdll internal helper.
+- TpAllocAlpcCompletion (suggested: heisenbug) — Undocumented ntdll thread pool internal.
+- TpAllocAlpcCompletionEx (suggested: heisenbug) — Undocumented ntdll thread pool internal.
+- TpAllocCleanupGroup (suggested: heisenbug) — Undocumented ntdll thread pool internal.
+- TpAllocIoCompletion (suggested: heisenbug) — Undocumented ntdll thread pool internal.

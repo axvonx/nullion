@@ -169,3 +169,40 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - October Ol Chiki Medium 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
 - October Ol Chiki Regular 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
 - October Ol Chiki Thin 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+
+## 2026-12-07
+
+- October Compressed Devanagari Heavy 15.0d1e4 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Devanagari Light 15.0d1e4 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Devanagari Medium 15.0d1e4 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Devanagari Regular 15.0d1e4 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Devanagari Thin 15.0d1e4 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Black 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Bold 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati ExtraLight 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Hairline 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Heavy 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Light 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Medium 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Regular 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gujarati Thin 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Black 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Bold 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi ExtraLight 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Hairline 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Heavy 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Light 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Gurmukhi Medium 18.0d1e2 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Bold 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Hairline 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Heavy 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Light 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Medium 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Regular 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Meetei Mayek Thin 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Odia Black 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Odia Bold 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- October Compressed Odia ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
+- Nudi (suggested: heisenbug) — Kannada software; not a named typeface
+- Uniwidth typeface (suggested: heisenbug) — Generic concept of uniform-width faces, not a named typeface

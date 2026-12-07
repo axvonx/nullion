@@ -1064,14 +1064,6 @@
    "when": "2026-12-06"
   }
  ],
- "Octeract Engine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Octeract_Engine",
-   "text": "Octeract Engine",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OpenMW": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -1489,14 +1481,6 @@
    "when": "2026-12-06"
   }
  ],
- "Void Engine": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Warscape Engine": [
   {
    "source": "https://github.com/raysan5/custom_game_engines",
@@ -1626,6 +1610,12 @@
    "text": "ioquake3",
    "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "jle": [

@@ -159,6 +159,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/woman-in-computing.md: 1.
 - Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (28): Nancy Hafkin, Sofia Ananiadou, Steve Shirley, Alexandra Elbakyan, Anima Anandkumar, Carol E. Reiley, Chelsea Finn, Chris Kubecka, Dana Moshkovitz, Daniela Rus, Danielle Bunten Berry, Joëlle Pineau, Justine Tunney, Kavita Bala, Margaret Mitchell, Marian Croak, Martha Pollack, Melanie Mitchell, Meredith Whittaker, Natalie Enright Jerger, Olga Russakovsky, Raluca Ada Popa, Raquel Urtasun, Rashmila Shakya, Rebecca Heineman, Rediet Abebe, Rosalind Picard, Virginia Vassilevska Williams.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 1.
+- Left for you in the Inbox: 46 (46 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## woman-in-computing
 _Name a woman in computing_
 

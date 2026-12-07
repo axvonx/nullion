@@ -11,3 +11,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ARM11 (suggested: npe) — ARM11 as family is out of scope.
 - Cortex-X (suggested: leak) — Family name with no model number.
 - Neoverse (suggested: leak) — Family name with no model number; scope excludes it.
+
+## 2026-12-07
+
+- ARM9E (suggested: race) — ARM9E is a family name covering ARM926EJ-S, ARM946E-S and others.
+- ARM9T (suggested: race) — ARM9T is a family label covering ARM920T, ARM922T and others, not one core.
+- SecurCore (suggested: leak) — SecurCore is a family of cores (SC000, SC100, SC300) with no model number.
+- Avalanche and Blizzard (suggested: leak) — Two core names joined in one phrase; Avalanche and Blizzard are separate answers.

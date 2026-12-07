@@ -45,3 +45,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Slixmpp (suggested: heisenbug) — Slixmpp is an XMPP library, not a messenger; libraries are out of scope.
 - TVTAG (suggested: heisenbug) — TVTAG is a TV check-in social app, not an instant messenger.
 - XMPP client (suggested: leak) — Generic descriptive phrase, not a named messenger.
+
+## 2026-12-07
+
+- Blather (suggested: heisenbug) — XMPP library/bot framework, not a messenger
+- MLS (suggested: race) — Messaging Layer Security is an encryption protocol, not a messenger
+- RCS (suggested: race) — Standard like SMS/MMS, out of scope
+- 23snaps (suggested: race) — 23snaps is a photo-sharing social network, not primarily messaging.
+- Rich Communication Services (suggested: npe) — RCS is a carrier messaging standard, like SMS/MMS, not a messenger product.
+- hackint (suggested: heisenbug) — hackint is an IRC network, not a messenger or client.
+- DALnet (suggested: race) — DALnet is an IRC network, not a messenger or client.
+- OFTC | Open and Free Technology Community (suggested: heisenbug) — OFTC is an IRC network, not a messenger.
+- Quack.com (suggested: heisenbug) — Quack.com was a voice portal, not a messenger.
+- QuakeNet (suggested: heisenbug) — QuakeNet is an IRC network, not a messenger.
+- Talkatone (suggested: heisenbug) — Talkatone is a VoIP calling and texting app, not primarily an IM.
+- Userplane (suggested: race) — Userplane was a web chat widget/service provider, not a messenger itself.
+- XiRCON (suggested: heisenbug) — XiRCON is an IRC client; IRC is not listed as in scope here.

@@ -244,3 +244,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/it-outage.md: 12.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): 2008 submarine cable disruption, Sidekick data loss (2009), Kyivstar cyberattack (2023), 2024 Internet outage in Africa, Kadokawa and Niconico cyberattack (2024), AS 7007 incident, Collins Aerospace cyberattack (2025), Viasat hack (2022).
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/it-outage.md: 1.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

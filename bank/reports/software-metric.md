@@ -195,3 +195,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/software-metric.md: 4.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Proportional set size (PSS is an OS memory accounting measure of a process, not a software engineering metric with a published definition in the literature. It is a neighbouring-domain concept, so it is out of scope despite the Wikipedia article.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Cohesion, Cost per line of code, Coupling, Duplicated Lines and Blocks, Karp–Flatt metric, Object point.
+- Folded into an existing answer as an alias (1): LC -> lines of code.
+- Rejected to design/inbox-rejected/software-metric.md: 4.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

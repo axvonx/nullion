@@ -36,6 +36,7 @@
  "Krill Herd Algorithm": "Krill Herd Algorithm metaheuristic optimization",
  "Moth-Flame Optimization": "Moth-Flame Optimization metaheuristic",
  "Sine Cosine Algorithm": "Sine Cosine Algorithm metaheuristic optimization",
+ "Adaptive simulated annealing": "adaptive simulated annealing optimization algorithm",
  "quantum annealing": "quantum annealing optimization heuristic",
  "Animal Migration Optimization": "Animal Migration Optimization metaheuristic",
  "Artificial Fish Swarm Algorithm": "Artificial Fish Swarm Algorithm swarm intelligence",
@@ -72,6 +73,11 @@
  "Water Wave Optimization": "Water Wave Optimization metaheuristic",
  "Whale Optimization Algorithm": "Whale Optimization Algorithm metaheuristic",
  "Backtracking Search Algorithm": "Backtracking Search Algorithm metaheuristic optimization",
+ "Cellular evolutionary algorithm": "cellular evolutionary algorithm optimization",
+ "Fiduccia–Mattheyses algorithm": "Fiduccia-Mattheyses graph partitioning heuristic",
+ "Greedy number partitioning": "greedy number partitioning algorithm",
+ "Min-conflicts algorithm": "min-conflicts algorithm constraint satisfaction",
+ "Shifting bottleneck heuristic": "shifting bottleneck heuristic job shop scheduling",
  "Kernighan–Lin algorithm": "Kernighan-Lin algorithm graph partitioning heuristic",
  "guided local search": "guided local search metaheuristic",
  "cross-entropy method": "cross-entropy method optimization",
@@ -179,5 +185,8 @@
  "Key Cutting Algorithm": "Key Cutting Algorithm metaheuristic optimization",
  "Special Forces Algorithm": "Special Forces Algorithm metaheuristic optimization",
  "Stellar Oscillation Optimizer": "Stellar Oscillation Optimizer metaheuristic optimization",
+ "Mean field annealing": "mean field annealing combinatorial optimization",
+ "Recursive largest first algorithm": "recursive largest first graph coloring algorithm",
+ "Very large-scale neighborhood search": "very large-scale neighborhood search combinatorial optimization",
  "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction"
 }

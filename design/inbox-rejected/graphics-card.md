@@ -28,3 +28,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 891 (suggested: heisenbug) — Bare number table cell, not a card name.
 - 9.0 L3 (suggested: heisenbug) — Table cell fragment, not a card name.
 - 900 (suggested: leak) — Bare number; not a card name.
+
+## 2026-12-07
+
+- Larrabee (suggested: race) — Larrabee is an Intel microarchitecture, out of scope; never released as product.
+- Evans & Sutherland ES-1 (suggested: heisenbug) — ES-1 is a supercomputer, not a graphics card.
+- NVIDIA RTX (suggested: npe) — Nvidia RTX is a rendering platform/brand, not a specific card; feature-like.

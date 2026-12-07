@@ -1,12 +1,4 @@
 {
- "BEAT": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "BEAT0": [
   {
    "source": "https://arxiv.org/html/2204.03181v3",
@@ -61,6 +53,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Ben-Or": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Ben-Or’s binary consensus",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Ben-Or’s Randomized Consensus",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Ben-Or Randomized Consensus": [
   {
    "source": "https://arxiv.org/html/2204.03181v3",
@@ -71,22 +77,6 @@
   {
    "source": "https://arxiv.org/html/2407.19863v3",
    "text": "Ben-Or et al",
-   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Ben-Or's Binary Consensus": [
-  {
-   "source": "https://arxiv.org/html/2407.19863v3",
-   "text": "Ben-Or’s binary consensus",
-   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Ben-Or's Randomized Consensus": [
-  {
-   "source": "https://arxiv.org/html/2407.19863v3",
-   "text": "Ben-Or’s Randomized Consensus",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -162,14 +152,6 @@
   {
    "source": "https://arxiv.org/html/2407.19863v3",
    "text": "Kotla and Dahlin",
-   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Interactive Consistency": [
-  {
-   "source": "https://arxiv.org/html/2407.19863v3",
-   "text": "Interactive Consistency",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -265,14 +247,6 @@
    "source": "https://arxiv.org/html/2407.19863v3",
    "text": "Kopetz and Grunsteidl",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "XRP Ledger": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XRP_Ledger",
-   "text": "Cryptocurrency platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

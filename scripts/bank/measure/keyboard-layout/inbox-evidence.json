@@ -1,32 +1,4 @@
 {
- "2-touch input": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
-   "text": "2-touch input",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "2-touch input",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "2-touch input [ ja ]": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
-   "text": "2-touch input [ ja ]",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "2-touch input [ ja ]",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AZERTY": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -313,14 +285,6 @@
    "when": "2026-12-07"
   }
  ],
- "DZS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
-   "text": "dzs",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Danish": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -399,30 +363,6 @@
    "text": "epo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Esperanto Colemak": [
-  {
-   "source": "https://man.archlinux.org/man/xkeyboard-config",
-   "text": "esperanto:colemak",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Esperanto Dvorak": [
-  {
-   "source": "https://man.archlinux.org/man/xkeyboard-config",
-   "text": "esperanto:dvorak",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Esperanto QWERTY": [
-  {
-   "source": "https://man.archlinux.org/man/xkeyboard-config",
-   "text": "esperanto:qwerty",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Estonian": [
@@ -1462,14 +1402,6 @@
    "when": "2026-12-06"
   }
  ],
- "US English Table for IBM Arabic 238_L": [
-  {
-   "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
-   "text": "US English Table for IBM Arabic 238_L",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "US International": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
@@ -1574,36 +1506,6 @@
    "text": "Yoruba",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ady": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
-   "text": "ady",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "ady",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "thorn": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "thorn",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "underdots": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "underdots",
-   "via": "authority-finds.py (keyboard-layout.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

@@ -34,6 +34,7 @@
  "Tcl": "Tcl bytecode interpreter",
  "GHCi bytecode interpreter": "GHCi bytecode interpreter Haskell GHC",
  "MSJVM": "Microsoft Java Virtual Machine MSJVM",
+ "Jython": "Jython Python implementation on the JVM",
  "JamVM": "JamVM Java virtual machine",
  "Chakra": "Chakra JavaScript engine Microsoft",
  "Espruino": "Espruino JavaScript microcontroller interpreter",
@@ -74,6 +75,9 @@
  "Azul Platform Prime": "Azul Platform Prime Java virtual machine",
  "LibJS": "LibJS JavaScript engine",
  "UCSD Pascal P-machine": "UCSD Pascal P-machine virtual machine",
+ "Microsoft P-code": "Microsoft P-code virtual machine Visual Basic",
+ "MagLev": "MagLev Ruby virtual machine GemStone",
+ "phoneME": "phoneME Java ME virtual machine",
  "Glulx": "Glulx virtual machine interactive fiction",
  "Tamarin": "Tamarin Adobe Flash ActionScript virtual machine",
  "Dalvik Turbo": "Dalvik Turbo virtual machine",
@@ -131,5 +135,8 @@
  "Waba": "Waba virtual machine Java-like Palm",
  "XS": "Moddable XS JavaScript engine",
  "O-code machine": "O-code intermediate code virtual machine",
+ "HotRuby": "HotRuby Ruby virtual machine JavaScript",
+ "IJVM": "IJVM Tanenbaum Java virtual machine",
+ "Strongtalk": "Strongtalk Smalltalk virtual machine",
  "SWEET16": "SWEET16 Steve Wozniak Apple II interpreter"
 }

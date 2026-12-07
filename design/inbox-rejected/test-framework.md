@@ -81,3 +81,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Selenium | https://www.seleniumhq.org/download/ (suggested: npe) — Selenium is a browser driver, excluded by scope.
 - Zapple | https://zapple.tech (suggested: heisenbug) — Zapple is a commercial platform, not a framework.
 - Testomat.io (suggested: race) — Testomat.io is a test management SaaS.
+
+## 2026-12-07
+
+- XMLUnit (suggested: leak) — XML comparison assertion library, not a runner.
+- mockcpp | mock++/mockcpp (suggested: race) — Mocking library alone.
+- Truffle Suite | https://trufflesuite.com/ (suggested: race) — Truffle Suite is a blockchain dev toolkit, not primarily a test framework.
+- Gatling (suggested: heisenbug) — Gatling is a load/performance tool, out of scope as benchmarking.
+- Runscope (suggested: heisenbug) — Runscope is an API monitoring service, not a framework.
+- TestU01 (suggested: heisenbug) — TestU01 tests random number generators statistically, not software test framework.
+- Test Template Framework (suggested: heisenbug) — Test Template Framework is a formal methods technique, not a tool.

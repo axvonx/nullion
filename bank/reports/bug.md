@@ -60,3 +60,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bug.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): thundering herd, Beaujolais effect, Bridging fault, Byzantine fault, Cupertino effect, Fandango on core, Halloween Problem, Paper cut bug, Poison message, Storage violation, Z-fighting.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bug.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

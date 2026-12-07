@@ -370,3 +370,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Baidu -> Baidu Baike.
 - Rejected to design/inbox-rejected/wiki.md: 4.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (21): AboutUs.com, Amapedia, Central Desktop, FitNesse, Glottopedia, Gynopedia, ICANNWiki, JurisPedia, Marefa, Math Images Project, MicroWiki, Monoskop, nLab, OpenWetWare, PDBWiki, Rigveda Wiki, The Cutting Room Floor, Unam Wiki, Vienna History Wiki, VroniPlag Wiki, WeRelate.
+- Folded into an existing answer as an alias (5): Chinese Wikipedia -> Wikipedia, Bambara Wikipedia -> Wikipedia, Bhojpuri Wikipedia -> Wikipedia, Gujarati Wikipedia -> Wikipedia, Russian Wikipedia -> Wikipedia.
+- Rejected to design/inbox-rejected/wiki.md: 5.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

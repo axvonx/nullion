@@ -41,3 +41,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - VIS 3 (suggested: heisenbug) — VIS 3 is a SPARC extension, out of scope.
 - Cypress | 16 Cypress (suggested: race) — Cypress is a vendor, not an ISA.
 - Intel 8088 | 8088 (suggested: npe) — A chip implementing the 8086 ISA, so out as a single implementation.
+
+## 2026-12-07
+
+- IBM System i MI | IBM System/38/IBM AS/400/ IBM System i MI code [ 68 ] [ 69 ] (suggested: heisenbug) — Virtual machine interface (MI), and the name is garbled with citation markers.
+- PDP-4 / PDP-7 / PDP-9 / PDP-15 (suggested: heisenbug) — Composite of several ISAs, not a single typeable answer.
+- PDP-5 / PDP-8 / PDP-12 (suggested: leak) — Composite of several ISAs, not a single typeable answer.
+- PDP-6 / PDP-10 / DECSYSTEM-20 (suggested: race) — Composite of several ISAs, not a single typeable answer.
+- Transport-triggered architecture | Transport-triggered (suggested: race) — A class of architecture, not a specific named ISA.
+- Alternate Instruction Set (suggested: heisenbug) — A mode or extension, not an ISA.

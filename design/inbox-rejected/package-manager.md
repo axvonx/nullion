@@ -25,3 +25,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - go get (suggested: race) — go get is a subcommand; name would be Go modules.
 - vim-plug (suggested: race) — vim-plug is an editor plugin manager; explicitly out of scope.
 - Yarn / npm (suggested: off-by-one) — Combined 'Yarn / npm' pair of two separate managers, not one answer; name each separately.
+
+## 2026-12-07
+
+- Cygwin (suggested: leak) — Cygwin is a Unix-like environment; its manager is setup.exe/apt-cyg, not Cygwin itself.
+- Application Packaging Standard (suggested: heisenbug) — Application Packaging Standard is a specification, not a manager.
+- Deno (suggested: leak) — Deno is a JavaScript runtime, not a package manager.

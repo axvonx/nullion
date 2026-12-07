@@ -411,3 +411,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - vnd.superfile.super (suggested: heisenbug) — Not an image format
 - vnd.triscape.mxs (suggested: heisenbug) — Map/3D viewer data, not an image
 - vnd.vertifile.pvf (suggested: heisenbug) — Verified document file, not an image
+
+## 2026-12-07
+
+- FISHSCALES (suggested: heisenbug) — GraphicsMagick built-in pattern, not a file format
+- RIGHTSHINGLE (suggested: heisenbug) — GraphicsMagick built-in pattern, not a file format
+- application/vec+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.cel (suggested: leak) — MIME type string, not a format name
+- application/vnd.dgl (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.drawoble.drawing+zip (suggested: race) — MIME type string, not a format name
+- application/vnd.dzr (suggested: heisenbug) — MIME type string, not a format name
+- OpenDocument Graphics Template | vnd.oasis.opendocument.graphics-template (suggested: heisenbug) — Document template type, not an image format
+- OpenDocument Image Template | vnd.oasis.opendocument.image-template (suggested: heisenbug) — Document template type, not an image format

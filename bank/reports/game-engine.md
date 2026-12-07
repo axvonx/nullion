@@ -170,6 +170,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/game-engine.md: 12.
 - Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:31 UTC (Sonnet; precision check 8/10, second sample 8/10; flagged (stayed in the Inbox): Mini Micro (Mini Micro is a MiniScript virtual computer/IDE environment rather than an engine; listed on awesome-game-engines but it is more a fantasy-computer environment.); Pyxel (Pyxel is a retro game engine for Python, listed on awesome-game-engines; named engine, though it is library-like it calls itself a retro game engine, so it counts.); IW 7.0 (IW 7.0 is a version of Infinity Ward's IW engine, so it is an engine version, which is out of scope. The kind is IW Engine.); 🎉 Corange (The emoji is a list decoration, so the entry is a punctuation variant. The real name is Corange (a real engine), which should be entered without the emoji.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Void Engine -> id Tech.
+- Rejected to design/inbox-rejected/game-engine.md: 1.
+- Left for you in the Inbox: 45 (45 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.

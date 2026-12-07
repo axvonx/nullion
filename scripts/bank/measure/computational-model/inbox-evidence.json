@@ -128,34 +128,6 @@
    "when": "2026-12-07"
   }
  ],
- "Boolean differential calculus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Automata_(computation)",
-   "text": "Boolean differential calculus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Boolean differential calculus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 63",
-   "text": "Boolean differential calculus",
-   "under": "Wikipedia Category:Models of computation (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 572",
-   "text": "Boolean differential calculus",
-   "under": "Wikipedia Category:Automata (computation) (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Boson sampling": [
   {
    "source": "https://en.wikipedia.org/wiki/Boson_sampling",
@@ -266,27 +238,11 @@
    "when": "2026-12-07"
   }
  ],
- "Cubical type theory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cubical_type_theory",
-   "text": "Logical system in mathematics",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DNA computing": [
   {
    "source": "https://en.wikipedia.org/wiki/DNA_computing",
    "text": "Computing using molecular biology hardware",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Decider": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Decider",
-   "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -324,14 +280,6 @@
    "under": "Wikipedia Category:Automata (computation) (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Domino computer": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Domino_computer",
-   "text": "Mechanical computer built using dominoes",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Double pushout graph rewriting": [
@@ -571,14 +519,6 @@
    "when": "2026-12-07"
   }
  ],
- "Intermittent computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Intermittent_computing",
-   "text": "Computing under unreliable power conditions",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Kappa calculus": [
   {
    "source": "https://en.wikipedia.org/wiki/Kappa_calculus",
@@ -652,22 +592,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Linear_graph_grammar",
    "text": "Linear graph grammar",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Liquid computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Liquid_computing",
-   "text": "Liquid computing",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MIX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MIX_%28abstract_machine%29",
-   "text": "Hypothetical computer by Donald Knuth",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -778,21 +702,6 @@
    "text": "One-instruction set computer",
    "under": "Wikipedia Category:Models of computation (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Parasitic computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Models_of_computation",
-   "text": "Parasitic computing",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 336",
-   "text": "Parasitic computing",
-   "under": "Wikipedia Category:Models of computation (article titles)",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1221,14 +1130,6 @@
    "text": "Graphical language for quantum processes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "log-space transducer": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "log-space transducer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "pushdown automaton": [

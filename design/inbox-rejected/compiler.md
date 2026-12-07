@@ -40,3 +40,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Petite Chez Scheme (suggested: heisenbug) — Petite Chez is the interpreter-only runtime without the compiler.
 - Phoenix | Phoenix optimization and analysis framework by Microsoft (suggested: heisenbug) — Phoenix is a compiler framework or infrastructure, which is out of scope.
 - RyuJIT (suggested: leak) — RyuJIT is a JIT tier inside the .NET runtime.
+
+## 2026-12-07
+
+- RPCGEN (suggested: leak) — rpcgen generates RPC stubs, so it is an interface generator, not a compiler.

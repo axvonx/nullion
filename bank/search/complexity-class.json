@@ -109,6 +109,7 @@
  "coUAM": "coUAM complexity class alternating Turing machine",
  "coUSBP": "coUSBP complexity class branching programs",
  "coUWAPP": "coUWAPP complexity class probabilistic",
+ "⊕SAC^1": "⊕SAC^1 complexity class",
  "QCMA": "QCMA complexity class quantum classical Merlin-Arthur",
  "QMA(2)": "QMA(2) complexity class two unentangled quantum Merlin-Arthur provers",
  "SBP": "SBP complexity class small bounded probabilistic",
@@ -396,5 +397,6 @@
  "frIP": "frIP complexity class interactive proofs",
  "para-NL[f(k) log n]": "parameterized NL f(k) log n complexity class",
  "coNP/one": "coNP/one complexity class advice",
+ "BNQP": "BNQP bounded-error nondeterministic quasipolynomial time complexity class",
  "BQP_CTC": "BQP_CTC quantum closed timelike curves complexity class"
 }

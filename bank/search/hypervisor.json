@@ -41,6 +41,7 @@
  "VirtualLogix VLX": "VirtualLogix VLX real-time hypervisor",
  "XenClient": "Citrix XenClient type 1 client hypervisor",
  "IBM CP-40": "IBM CP-40 virtual machine monitor",
+ "SmartOS": "SmartOS illumos operating system",
  "CP-67": "CP-67 IBM virtual machine hypervisor",
  "lguest": "lguest Linux hypervisor",
  "NOVA microhypervisor": "NOVA microhypervisor",
@@ -84,5 +85,6 @@
  "VM/XA": "VM/XA IBM mainframe virtual machine",
  "Wind River Hypervisor": "Wind River Hypervisor VxWorks",
  "IBM M44/44X": "IBM M44/44X virtual machine",
+ "VxWorks MILS Platform": "Wind River VxWorks MILS Platform",
  "Denali": "Denali virtual machine monitor isolation research"
 }

@@ -1,28 +1,4 @@
 {
- "1000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaServer",
-   "text": "1000",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "2300": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaServer",
-   "text": "2300",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "2400": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaServer",
-   "text": "2400",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "630QE": [
   {
    "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
@@ -808,14 +784,6 @@
    "text": "MicroVAX 3900",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MicroVAX 78032": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MicroVAX_78032",
-   "text": "MicroVAX 78032",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "MicroVAX I": [

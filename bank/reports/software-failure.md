@@ -144,6 +144,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-failure.md: 3.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:30 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Sony BMG copy protection rootkit scandal (Listed on Wikipedia's List of software bugs, but it was a deliberate DRM rootkit and security scandal, not a software failure. Scope excludes attacks and breaches as such. The tier 'Memory leak' is also wrong.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Moth in the machine, 2009 Sidekick data loss, 2024 Commercial Bank of Ethiopia glitch incident, ACropalypse, British Post Office scandal, Chrysler Comprehensive Compensation System, Death of Elaine Herzberg, npm left-pad incident.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-failure.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## software-failure
 _Name a software failure_
 

@@ -79,6 +79,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BNC connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D-subminiature",
+   "text": "Twin BNC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Belling-Lee": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -278,14 +286,6 @@
    "under": "Wikipedia Category:Electrical connectors (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ExpressCard": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ExpressCard",
-   "text": "Specification for expansion and memory cards",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "FC connector": [
@@ -819,14 +819,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "Triaxial",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Twin BNC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "Twin BNC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

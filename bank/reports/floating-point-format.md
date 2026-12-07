@@ -181,3 +181,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): IEEE 754-2008 binary128 -> binary128, IEEE 754-2008 binary16 -> binary16, IEEE 754-2008 decimal32 -> decimal32, IEEE 754-2008 decimal64 -> decimal64.
 - Rejected to design/inbox-rejected/floating-point-format.md: 14.
 - Left for you in the Inbox: 19 (4 unsure, 15 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): s10e5, Binary Integer Decimal.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/floating-point-format.md: 1.
+- Left for you in the Inbox: 18 (3 unsure, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

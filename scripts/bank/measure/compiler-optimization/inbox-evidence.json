@@ -1,12 +1,4 @@
 {
- "Aggressive Instruction Combining": [
-  {
-   "source": "https://www.llvm.org/docs/Passes.html",
-   "text": "aggressive-instcombine",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Block Placement": [
   {
    "source": "https://www.llvm.org/docs/Passes.html",
@@ -98,30 +90,6 @@
    "text": "memcpyopt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MemPGO": [
-  {
-   "source": "https://www.llvm.org/docs/Passes.html",
-   "text": "MemPGO",
-   "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Sandbox Vectorizer": [
-  {
-   "source": "https://www.llvm.org/docs/Passes.html",
-   "text": "The Sandbox Vectorizer",
-   "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "rel-lookup-table-converter": [
-  {
-   "source": "https://www.llvm.org/docs/Passes.html",
-   "text": "rel-lookup-table-converter",
-   "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

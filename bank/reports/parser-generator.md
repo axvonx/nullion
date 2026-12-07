@@ -337,3 +337,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): TMG Recognition Schema -> TMG, ANTLR v4 IntelliJ plugin -> ANTLR.
 - Rejected to design/inbox-rejected/parser-generator.md: 3.
 - Left for you in the Inbox: 22 (21 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): cpp-peglib, Arpeggio, Essence.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 1.
+- Left for you in the Inbox: 20 (19 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

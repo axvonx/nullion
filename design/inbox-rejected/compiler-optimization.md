@@ -18,3 +18,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - AutoFDO | https://github.com/google/autofdo (suggested: race) — AutoFDO is a profile-guided workflow tool; the line is a URL, not a transformation.
+
+## 2026-12-07
+
+- Aggressive Instruction Combining | aggressive-instcombine (suggested: heisenbug) — LLVM pass name, not a textbook-named transformation.
+- MemPGO (suggested: heisenbug) — MemPGO is a profile-guided workflow, not a named transformation.
+- Sandbox Vectorizer | The Sandbox Vectorizer (suggested: race) — Names a pass/tool in LLVM, not a textbook transformation.
+- rel-lookup-table-converter (suggested: heisenbug) — LLVM pass/file name; not a textbook transformation name.

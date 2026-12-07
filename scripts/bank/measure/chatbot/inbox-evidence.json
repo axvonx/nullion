@@ -248,6 +248,25 @@
    "text": "ChatGLM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "GLM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "GLM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 87",
+   "text": "GLM (AI)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ChatGPT": [
@@ -264,20 +283,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Claude": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Claude_Mythos",
+   "text": "Large language model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Claude Code": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
    "text": "Claude Code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Claude Mythos": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Claude_Mythos",
-   "text": "Large language model",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Cluely": [
@@ -396,27 +415,6 @@
    "when": "2026-12-06"
   }
  ],
- "GLM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
-   "text": "GLM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
-   "text": "GLM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 87",
-   "text": "GLM (AI)",
-   "under": "Wikipedia Category:Chatbots (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GLM 5.2": [
   {
    "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
@@ -478,7 +476,7 @@
    "when": "2026-12-06"
   }
  ],
- "IBM Watson": [
+ "IBM Watson Assistant": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
    "text": "IBM Watson",
@@ -576,14 +574,6 @@
    "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
    "text": "https://github.com/kalliope-project",
    "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Kirobo": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Kirobo",
-   "text": "Japanese robot astronaut",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

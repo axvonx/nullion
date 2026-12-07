@@ -11,3 +11,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - cgit (suggested: race) — cgit is a read-only web viewer, out of scope
 - gitweb (suggested: race) — gitweb is a read-only viewer, out of scope
 - gitweb fork (suggested: heisenbug) — Fork of gitweb viewer, not a hosting service
+
+## 2026-12-07
+
+- I-MATH GitLab Server | 2.4. I-MATH GitLab Server (suggested: heisenbug) — A single institution's GitLab instance, not a distinct service.
+- UZH GitLab Server | 2.5. UZH GitLab Server (suggested: heisenbug) — A single institution's GitLab instance, not a distinct service.

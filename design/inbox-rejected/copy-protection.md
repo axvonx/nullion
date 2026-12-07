@@ -16,3 +16,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Conditional access (suggested: leak) — Conditional access is a generic term for the approach, not a named scheme.
 - Product key (suggested: off-by-one) — Product key is a generic licence key, which the scope excludes.
 - Traitor tracing (suggested: heisenbug) — Traitor tracing is a generic technique, not a named system.
+
+## 2026-12-07
+
+- Google Play Integrity (suggested: race) — Device attestation API, not licence-enforcing DRM; closer to anti-cheat/integrity.
+- Trident Media Guard (suggested: heisenbug) — Company detecting P2P infringement for HADOPI; monitoring service, not copy protection.

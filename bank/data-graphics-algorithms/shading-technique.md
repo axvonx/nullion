@@ -22,6 +22,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - volumetric lighting (auto)
 - color bleeding (auto)
 - Microfacet model | microfacets (auto)
+- Cube mapping (auto)
 
 ## Memory leak
 - deferred shading | deferred rendering
@@ -43,6 +44,9 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - global illumination (auto)
 - Ward anisotropic model | Ward anisotropic (auto)
 - Hanrahan–Krueger (auto)
+- Schlick's approximation (auto)
+- Spectral rendering (auto)
+- Sphere mapping (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -114,6 +118,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - bidirectional path tracing (auto)
 - horizon-based ambient occlusion (auto)
 - Hanrahan–Krueger model | Hanrahan–Krueger model of subsurface scattering (auto)
+- Shader lamps (auto)
 
 ## Bit Flip
 - Lommel-Seeliger
@@ -121,9 +126,4 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Bidirectional texture function (suggested: race)
-- Cube mapping (suggested: npe)
-- Schlick's approximation (suggested: race)
-- Shader lamps (suggested: heisenbug)
-- Spectral rendering (suggested: race)
-- Sphere mapping (suggested: race)
 - Texture mapping (suggested: off-by-one)

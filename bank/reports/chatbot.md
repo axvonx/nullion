@@ -161,6 +161,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/chatbot.md: 10.
 - Left for you in the Inbox: 30 (30 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Agentforce, Genspark, Manus, Microsoft Voice Command, Neuroflash, Vicuna, Apertus, CALO, JARVIS, SILVIA, Amazon Q Business, Neon, OpenVoiceOS, Jasper, Agent Ruby, Albert One, Alice AI, BINA48, BonziBuddy, DoNotPay, Ed, Fred the Webmate, HKChat, Kruti, Tmall Genie, Voice Mate, Xiaowei.
+- Folded into an existing answer as an alias (3): GLM -> ChatGLM, IBM Watson -> IBM Watson Assistant, Claude Mythos -> Claude.
+- Rejected to design/inbox-rejected/chatbot.md: 1.
+- Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## chatbot
 _Name a chatbot or AI assistant_
 

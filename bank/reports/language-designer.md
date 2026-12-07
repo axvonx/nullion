@@ -387,3 +387,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/language-designer.md: 47.
 - Left for you in the Inbox: 77 (76 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:36 UTC (Sonnet; precision check 7/10; flagged (stayed in the Inbox): Bill Joy (Known for vi, BSD, csh (C shell is a shell language); Timeline lists him, and the scope includes shell languages; but credited as C shell author, so member true is more apt.); Brian Fox (Author of GNU Bash, an implementation of the shell; scope excludes implementers not credited as designers.); Bob Bemer (Known for ASCII, escape sequence, COMTRAN (he designed COMTRAN at IBM); Timeline lists him. Leaning on COMTRAN credit.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Alan Cooper, Brian Silverman, Gérard Huet, Hal Abelson, Robert Bernecky, IFIP WG 2.1, Ola Bini.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/language-designer.md: 20.
+- Left for you in the Inbox: 51 (50 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -21,3 +21,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pure (suggested: leak) — Pure is a language name, not a feature; column heading in comparison table.
 - Ra (suggested: heisenbug) — Ra is a programming language, not a feature.
 - Real-time computing | real-time (suggested: race) — Real-time computing is a field of computing, not a language construct or capability.
+
+## 2026-12-07
+
+- Strong key (suggested: heisenbug) — Database key concept, not a language feature.
+- Typing/Expression (suggested: race) — Rosetta category grouping label, not a feature name players would type.
+- Category (suggested: heisenbug) — Ambiguous bare word 'category'; not a language feature as listed.
+- BSAVE (suggested: heisenbug) — BSAVE is a BASIC command/statement, not really a language feature construct.
+- Correlated subquery (suggested: leak) — Correlated subquery is an SQL query form, not a language feature construct.

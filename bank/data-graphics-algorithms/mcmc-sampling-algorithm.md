@@ -5,11 +5,12 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 ## Off-by-one
 - Metropolis | Metropolis algorithm | Metropolis sampler | Metropolis MCMC | Metropolis family (auto)
 - Metropolis-Hastings | Metropolis–Hastings algorithm | MH | MH sampler | Metropolis-Hastings (MH) | pymc.smc.kernels.MH (auto)
+- Swendsen–Wang algorithm (auto)
 
 ## Null pointer exception
 - Gibbs sampling | Gibbs sampler | Gibbs (auto)
-- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc (auto)
-- No-U-Turn Sampler | NUTS | No-U-Turn | No-U-Turn Sampler (NUTS) | pymc.step_methods.hmc.NUTS (auto)
+- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc | Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo | windowed adaptive HMC (auto)
+- No-U-Turn Sampler | NUTS | No-U-Turn | No-U-Turn Sampler (NUTS) | pymc.step_methods.hmc.NUTS | windowed adaptive NUTS (auto)
 - random-walk Metropolis | RWM | Random-walk Metropolis-Hastings | rmh | Normal random walk Metropolis | additive_step_random_walk / normal_random_walk (auto)
 
 ## Memory leak
@@ -28,6 +29,8 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Slice Simplex (auto)
 - Stochastic Gradient MCMC (auto)
 - Independent Metropolis-Hastings (IMH) | pymc.smc.kernels.IMH (auto)
+- Leimkuhler–Matthews method (auto)
+- Pseudo-marginal Metropolis–Hastings algorithm (auto)
 
 ## Heisenbug
 - demon algorithm | Creutz demon (auto)
@@ -69,7 +72,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - adaptive Hamiltonian Monte Carlo (auto)
 - blocked Gibbs sampler (auto)
 - overrelaxation (auto)
-- MCLMC | adjusted MCLMC | microcanonical Langevin Monte Carlo (auto)
+- MCLMC | adjusted MCLMC | microcanonical Langevin Monte Carlo | Dynamic Adjusted MCLMC | blackjax.mcmc.adjusted_mclmc_dynamic (auto)
 - coupled HMC (auto)
 - GHMC (auto)
 - multiple-try Metropolis | MTM (auto)
@@ -98,6 +101,11 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - CSGLD (auto)
 - IRMH (auto)
 - CategoricalGibbsMetropolis (auto)
+- KBD algorithm (auto)
+- Pivot algorithm (auto)
+- Replica cluster move (auto)
+- Reptation Monte Carlo (auto)
+- Transition path sampling (auto)
 
 ## Bit Flip
 - coupling from the past | CFTP
@@ -107,31 +115,12 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - UncalibratedLangevin (suggested: race)
 - adjusted_mclmc_dynamic (suggested: heisenbug)
 - Schrödinger–Föllmer sampler | schrodinger_follmer (suggested: race)
-- Adaptive persistent sampling SMC (suggested: race)
-- Dynamic Adjusted MCLMC | blackjax.mcmc.adjusted_mclmc_dynamic (suggested: heisenbug)
 - Laplace Dynamic HMC | blackjax.mcmc.laplace_dynamic_hmc (suggested: heisenbug)
 - Laplace HMC | blackjax.mcmc.laplace_hmc (suggested: heisenbug)
 - Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (suggested: heisenbug)
-- Adaptive Persistent Sampling | blackjax.smc blackjax.smc.adaptive_persistent_sampling (suggested: heisenbug)
-- Persistent Sampling | blackjax.smc.persistent_sampling (suggested: heisenbug)
-- Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo (suggested: heisenbug)
-- Uncalibrated Random Walk | class UncalibratedRandomWalk (suggested: race)
-- msis (suggested: heisenbug)
 - NUTS (BlackJAX) | pymc.sampling.jax.sample_blackjax_nuts (suggested: heisenbug)
 - NUTS (NumPyro) | pymc.sampling.jax.sample_numpyro_nuts (suggested: race)
 - Differential Evolution Metropolis (DEMetropolis) | pymc.step_methods.DEMetropolis (suggested: race)
-- annealed importance sampling | sample_annealed_importance_chain (suggested: race)
 - Snaper HMC | sample_snaper_hmc (suggested: heisenbug)
-- windowed adaptive HMC (suggested: race)
-- windowed adaptive NUTS (suggested: race)
-- Dynamic Monte Carlo method (suggested: race)
-- KBD algorithm (suggested: heisenbug)
-- Leimkuhler–Matthews method (suggested: race)
 - Metropolis light transport (suggested: race)
 - Multicanonical ensemble (suggested: heisenbug)
-- Pivot algorithm (suggested: heisenbug)
-- Pseudo-marginal Metropolis–Hastings algorithm (suggested: race)
-- Replica cluster move (suggested: heisenbug)
-- Reptation Monte Carlo (suggested: heisenbug)
-- Swendsen–Wang algorithm (suggested: off-by-one)
-- Transition path sampling (suggested: heisenbug)

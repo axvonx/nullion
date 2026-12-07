@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Electromechanical (suggested: race) — Generic adjective; specific electromechanical displays are flip-dot, split-flap.
 - Thin-film transistor | thin-film transistors (suggested: npe) — Driving component for active matrix panels, not the image technology.
 - Video projector (suggested: npe) — Finished product category, out of scope.
+
+## 2026-12-07
+
+- Oxide thin-film transistor (suggested: heisenbug) — Transistor backplane technology, not itself an image-making display technology.

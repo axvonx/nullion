@@ -123,3 +123,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MiniDisc (suggested: npe) — Disc format, removable storage.
 - Professional Disc (suggested: leak) — Optical disc format, out of scope.
 - cards (suggested: leak) — Fragment/disambiguation, not a technology.
+
+## 2026-12-07
+
+- Boot ROM (suggested: leak) — Boot ROM is a use of ROM, not a distinct technology.
+- CMOS (suggested: npe) — CMOS is a logic fabrication process, not a memory technology.
+- Cache-only memory architecture (suggested: heisenbug) — Cache-only memory architecture is an architecture, not a cell technology.
+- Content-addressable parallel processor (suggested: heisenbug) — A processor design, not a memory technology.
+- Flip-flop (suggested: leak) — Flip-flop is a logic circuit, not a named memory technology here.
+- MOS memory (suggested: leak) — MOS memory is a generic category, too broad.
+- QDR (suggested: race) — QDR is an SRAM interface; ambiguous disambiguation and not listed in sub-kinds.
+- Parity RAM | RAM parity (suggested: leak) — Parity RAM is an error-detection feature, not a memory technology.
+- ROM cartridge (suggested: npe) — ROM cartridge is a product format, not a technology.
+- Thermal-assisted switching (suggested: heisenbug) — Thermal-assisted switching is an MRAM write technique, not a memory technology.
+- Universal Flash Storage (suggested: leak) — Universal Flash Storage is a storage interface standard, storage product.
+- Cathode ray tube | cathode ray tubes (suggested: race) — Cathode ray tube is a display; Williams tube is the memory answer.
+- Magnetic tunnel junction | magnetic tunnel junctions (suggested: race) — A device structure used in MRAM, not itself a memory technology.
+- Carousel memory (suggested: heisenbug) — Carousel memory was an external data storage device, so removable-storage's.
+- Flash Core Module (suggested: heisenbug) — IBM storage product (flash drive module), not a memory technology.
+- Nano Memory (suggested: heisenbug) — Huawei memory card format, out as a memory card.
+- P2 (suggested: heisenbug) — P2 is a memory card format, out under storage media.

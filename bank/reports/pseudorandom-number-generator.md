@@ -209,3 +209,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): Mersenne Twister (MT19937) -> Mersenne Twister, gsl_rng_mrg -> MRG32k3a, RANLUX389 -> RANLUX, RANLUX-D1 -> RANLUX, RANLUX-D2 -> RANLUX, RANLUX-S0 -> RANLUX, RANLUX-S1 -> RANLUX, RANLUX-S2 -> RANLUX, taus2 -> Tausworthe generator.
 - Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 4.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:31 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): uni, VAX, Alternating step generator, Generalized inversive congruential generator, Summation generator, Vector inversion generator.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

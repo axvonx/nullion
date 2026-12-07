@@ -13,3 +13,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pivoted (suggested: npe) — Fragment, not a decomposition name.
 - Stewart (suggested: heisenbug) — Bare surname; not a decomposition name.
 - Tridiagonal (suggested: race) — Matrix type name; tridiagonal reduction would be separate.
+
+## 2026-12-07
+
+- K-SVD (suggested: race) — K-SVD is a dictionary learning algorithm, a method not a named decomposition.

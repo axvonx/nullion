@@ -242,3 +242,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (5): Angular ESLint -> ESLint, go-tools -> staticcheck, Coverity Code Advisor -> Coverity, Fortify Static Code Analyzer -> Fortify, Puma Scan Professional -> Puma Scan.
 - Rejected to design/inbox-rejected/static-analysis-tool.md: 8.
 - Left for you in the Inbox: 76 (76 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): AppChecker ©️ (Entry name includes a copyright symbol/emoji; it's a spelling variant of AppChecker (a real static analyzer by Statx). Should be 'AppChecker' not this form.); NET Security Guard (Real tool is 'Security Code Scan' / 'Security Guard' for .NET; listed name 'NET Security Guard' is a truncated form of '.NET Security Guard' with punctuation lost, an alias variant.); PREfix and PREfast (Two distinct Microsoft tools combined in one entry; should be separate answers (PREfix, PREfast). Listed on NIST page, but the combined name is not how people name a tool.); SonarLint (IDE plugin; spec excludes IDE inspections. It's the IDE front-end of SonarQube, effectively an alias/variant; SonarQube is the proper entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Gitleaks, angr, bundler-audit, cargo-audit, Java Pathfinder, Semmle, T2 Temporal Prover.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/static-analysis-tool.md: 11.
+- Left for you in the Inbox: 65 (65 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

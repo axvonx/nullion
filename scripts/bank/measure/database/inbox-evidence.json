@@ -286,13 +286,6 @@
    "when": "2026-12-06"
   }
  ],
- "Apache Jena": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Apache Kudu": [
   {
    "source": "https://dbdb.io/browse",
@@ -396,13 +389,6 @@
   }
  ],
  "Astra DB": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Atoti": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -868,13 +854,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "Cloud SQL",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CloudKit": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1848,13 +1827,6 @@
    "when": "2026-12-06"
   }
  ],
- "GigaSpaces": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GlareDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -1959,13 +1931,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "GrapheneDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Graphite": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3054,10 +3019,10 @@
    "when": "2026-12-06"
   }
  ],
- "Microsoft Analysis Services": [
+ "Microsoft SQL Server": [
   {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_Analysis_Services",
-   "text": "Online analytical processing (OLAP) and data mining tool in Microsoft SQL Server",
+   "source": "https://en.wikipedia.org/wiki/SQL_Server_Express",
+   "text": "Relational database management system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -3093,6 +3058,13 @@
   }
  ],
  "Model 204": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MongoDB": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -3538,13 +3510,6 @@
    "when": "2026-12-06"
   }
  ],
- "Percona Server for MongoDB": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Percona XtraDB Cluster": [
   {
    "source": "unknown",
@@ -3694,22 +3659,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "PranaDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Presto": [
-  {
-   "source": "batch-00.txt line 61",
-   "text": "presto",
-   "under": "apache/superset/superset/db_engine_specs (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 684",
-   "text": "Presto (SQL query engine)",
-   "under": "Wikipedia Category:Database management systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4154,14 +4103,6 @@
    "when": "2026-12-07"
   }
  ],
- "SQL Server Express": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SQL_Server_Express",
-   "text": "Relational database management system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SQL/DS": [
   {
    "source": "https://dbdb.io/browse",
@@ -4480,13 +4421,6 @@
    "when": "2026-12-06"
   }
  ],
- "SpatiaLite": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SpiceDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -4665,13 +4599,6 @@
    "when": "2026-12-06"
   }
  ],
- "TerarkDB": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Terrastore": [
   {
    "source": "https://dbdb.io/browse",
@@ -4804,14 +4731,6 @@
    "when": "2026-12-06"
   }
  ],
- "TinySPARQL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TinySPARQL",
-   "text": "File indexing and search software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TinySQL": [
   {
    "source": "https://dbdb.io/browse",
@@ -4870,13 +4789,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "Tokyo Cabinet",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Tokyo Tyrant": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -5682,13 +5594,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "sones GraphDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sql.js": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

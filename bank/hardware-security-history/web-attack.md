@@ -40,6 +40,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - SSL stripping (auto)
 - Code injection (auto)
 - Drive-by download (auto)
+- HTTP flood (auto)
 
 ## Memory leak
 - mass assignment | autobinding (auto)
@@ -59,6 +60,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Self-XSS (auto)
 - Server-Side Includes (auto)
 - Man-in-the-browser attack (auto)
+- Man-in-the-Browser (auto)
 
 ## Race condition
 - DNS rebinding (auto)
@@ -81,6 +83,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Web skimming (auto)
 - FREAK (auto)
 - Logjam (auto)
+- Slow DoS attack (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
@@ -134,22 +137,17 @@ id: web-attack · domain: hardware-security-history · status: approved
 - QRLJacking (auto)
 - RSQL injection (auto)
 - Setting Manipulation (auto)
+- Cross-application scripting (auto)
+- Pixel stealing attack (auto)
+- Semantic URL attack (auto)
+- Session poisoning (auto)
 
 ## Bit Flip
 - JSON hijacking
   note: In 2006 Jeremiah Grossman showed that a malicious site could steal a logged-in user's Gmail contact list via JSON hijacking, which is why Google prefixes JSON responses with unparseable guards like while(1); or )]}'.
 
 ## Inbox
-- Denial of Service (suggested: off-by-one)
 - Downgrade attack (suggested: leak)
 - Form grabbing (suggested: race)
-- Web shell (suggested: leak)
-- Man-in-the-Browser (suggested: leak)
-- Cross-application scripting (suggested: heisenbug)
-- HTTP flood (suggested: npe)
 - Pharming (suggested: leak)
-- Pixel stealing attack (suggested: heisenbug)
-- Semantic URL attack (suggested: heisenbug)
-- Session poisoning (suggested: heisenbug)
-- Slow DoS attack (suggested: race)
 - Website defacement (suggested: npe)

@@ -651,14 +651,6 @@
    "when": "2026-12-07"
   }
  ],
- "Three-layer architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Three-layer_architecture",
-   "text": "Three-layer architecture",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Time-Triggered Architecture": [
   {
    "source": "https://en.wikipedia.org/wiki/Architectural_pattern",
@@ -745,6 +737,14 @@
    "text": "Client–server model",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "layered architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Three-layer_architecture",
+   "text": "Three-layer architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "pipe and filter": [

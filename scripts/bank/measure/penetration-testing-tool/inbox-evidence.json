@@ -31,14 +31,6 @@
    "when": "2026-12-06"
   }
  ],
- "$ asn2deb": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ asn2deb",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "$ astraceroute": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -51,14 +43,6 @@
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ b1ee",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ base64conv": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ base64conv",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -143,14 +127,6 @@
    "when": "2026-12-06"
   }
  ],
- "$ copy-router-config.pl": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ copy-router-config.pl",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "$ dceoversmb": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -163,30 +139,6 @@
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ dcrack",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ decode-vaio": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ decode-vaio",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ decryptdir": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ decryptdir",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ delpart": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ delpart",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -231,36 +183,12 @@
    "when": "2026-12-06"
   }
  ],
- "$ dislocate": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ dislocate",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ dltest": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ dltest",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "$ hURL": [
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ hURL",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "$ hashdeep": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ hashdeep",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "$ hb_honeypot.pl": [
@@ -275,14 +203,6 @@
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ hci-tester",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "$ hcitool": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ hcitool",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -1279,14 +1199,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bokken": [
-  {
-   "source": "https://github.com/Muhammd/Awesome-Pentest",
-   "text": "Bokken",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "BoopSuite": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -1583,14 +1495,6 @@
    "when": "2026-12-06"
   }
  ],
- "Capstone": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Capstone",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Car Whisperer": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -1677,14 +1581,6 @@
    "text": "Proxy server application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Checkov": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "checkov",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Chiasm Shell": [
@@ -1781,14 +1677,6 @@
    "when": "2026-12-06"
   }
  ],
- "Clair": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "clair",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Clairvoyance": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -1861,14 +1749,6 @@
    "when": "2026-12-06"
   }
  ],
- "CodeQL": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "codeql",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Coercer": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -1897,6 +1777,14 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "corsy",
+   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Covenant": [
+  {
+   "source": "https://www.kali.org/tools/all-tools",
+   "text": "covenant-kbx $",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -2049,14 +1937,6 @@
    "text": "rizin-cutter librizin-cutter-dev",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "CutyCapt": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "cutycapt",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Cymothoa": [
@@ -2513,14 +2393,6 @@
    "when": "2026-12-06"
   }
  ],
- "Dshell": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Dshell",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Dublin Traceroute": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -2695,14 +2567,6 @@
    "when": "2026-12-07"
   }
  ],
- "Exploit-DB": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ exploitdb",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "ExploitPack": [
   {
    "source": "https://github.com/Muhammd/Awesome-Pentest",
@@ -2751,14 +2615,6 @@
    "when": "2026-12-06"
   }
  ],
- "FLOSS": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "flare-floss",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "FOCA": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -2787,14 +2643,6 @@
    "text": "ftpscout",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Facebook Friend List Scraper": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Facebook Friend List Scraper",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "FakeNet-NG": [
@@ -2833,20 +2681,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "featherduster",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Fibratus": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Fibratus",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/Muhammd/Awesome-Pentest",
-   "text": "Fibratus",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -3695,20 +3529,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "hyperion-crypter",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "IDA Free": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "IDA Free",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/Muhammd/Awesome-Pentest",
-   "text": "IDA Free",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -4725,17 +4545,13 @@
    "text": "ligolo-ng $ ligolo-agent",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Ligolo-ng agent": [
+  },
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ ligolo-agent",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Ligolo-ng proxy": [
+  },
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ ligolo-proxy",
@@ -4795,22 +4611,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "linux-smart-enumeration",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Local PHP Security Checker": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "local-php-security-checker",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Low Orbit Ion Cannon": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Low Orbit Ion Canon",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -4875,14 +4675,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "mdk3",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "MEAnalyzer": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "meanalyzer",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -5263,14 +5055,6 @@
    "when": "2026-12-06"
   }
  ],
- "NTFS Log Tracker": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "ntfs-log-tracker",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "NTLMRecon": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5603,14 +5387,6 @@
    "when": "2026-12-06"
   }
  ],
- "OWASP Juice Shop": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ juice-shop",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "OWASP Mantra": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5721,14 +5497,6 @@
    "when": "2026-12-07"
   }
  ],
- "Origami": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "origami",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Oscanner": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5765,14 +5533,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "otori",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "OutGuess": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "outguess",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -5921,14 +5681,6 @@
    "when": "2026-12-07"
   }
  ],
- "PackerID": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "packerid",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Packet Sender": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -5949,14 +5701,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "packet-o-matic",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "PacketTotal": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "PacketTotal",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -6485,14 +6229,6 @@
    "when": "2026-12-06"
   }
  ],
- "PyREBox": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "PyREBox",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "PyRIT": [
   {
    "source": "https://www.kali.org/docs/tools/removed-tools/",
@@ -6505,14 +6241,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "pydictor",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Pyew": [
-  {
-   "source": "https://github.com/Muhammd/Awesome-Pentest",
-   "text": "Pyew",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -6713,6 +6441,18 @@
    "text": "rainbowcrack",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.kali.org/tools/all-tools",
+   "text": "$ rcrack",
+   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.kali.org/tools/all-tools",
+   "text": "$ rcracki_mt",
+   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
+   "when": "2026-12-06"
   }
  ],
  "RapidScan": [
@@ -6893,6 +6633,12 @@
    "text": "routersploit $ routersploit",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.kali.org/tools/all-tools",
+   "text": "$ rsf.py",
+   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
+   "when": "2026-12-06"
   }
  ],
  "RsaCtfTool": [
@@ -6999,14 +6745,6 @@
    "when": "2026-12-06"
   }
  ],
- "SGX-Step": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "SGX-Step",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "SIDGuesser": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -7087,14 +6825,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "sipp",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "SNOW": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "snow",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -7283,14 +7013,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "scrying",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "SecApps": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "SecApps",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -7683,14 +7405,6 @@
    "when": "2026-12-06"
   }
  ],
- "Snyk": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "snyk",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "SoapUI": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -7897,14 +7611,6 @@
    "when": "2026-12-06"
   }
  ],
- "StegOnline": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "StegOnline",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "StegSnow": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -8081,20 +7787,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sysinternals Suite": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Sysinternals Suite",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/Muhammd/Awesome-Pentest",
-   "text": "Sysinternals Suite",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "T50": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -8173,14 +7865,6 @@
    "when": "2026-12-06"
   }
  ],
- "TRRespass": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "TRRespass",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "TShark": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -8229,14 +7913,6 @@
    "when": "2026-12-06"
   }
  ],
- "Thunderclap": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Thunderclap",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Tiger": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -8273,14 +7949,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "torshammer",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "TraceWrangler": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "TraceWrangler",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -8373,14 +8041,6 @@
    "when": "2026-12-06"
   }
  ],
- "UEFITool": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "UEFITool",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "UFONet": [
   {
    "source": "https://github.com/fabacab/awesome-pentest",
@@ -8467,9 +8127,7 @@
    "text": "$ uniscan",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Uniscan-GUI": [
+  },
   {
    "source": "https://www.kali.org/tools/all-tools",
    "text": "$ uniscan-gui",
@@ -8539,14 +8197,6 @@
    "when": "2026-12-06"
   }
  ],
- "Veles": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Veles",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Venom": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -8575,14 +8225,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "viproy-voipkit",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "VirusTotal": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Virus Total",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -8633,14 +8275,6 @@
    "text": "volatility",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Voltron": [
-  {
-   "source": "https://github.com/fabacab/awesome-pentest",
-   "text": "Voltron",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Vulmap": [
@@ -9759,22 +9393,6 @@
    "when": "2026-12-06"
   }
  ],
- "argus": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "argus",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "argus-clients": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "argus-clients",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "armor": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -10179,14 +9797,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "beebug",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "beeswarm": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "beeswarm",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -10671,14 +10281,6 @@
    "when": "2026-12-07"
   }
  ],
- "bulk_extractor": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ bulk_extractor",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "bunny": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -10943,22 +10545,6 @@
    "when": "2026-12-06"
   }
  ],
- "chirp": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "chirp",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "chkrootkit": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Chkrootkit",
-   "text": "Software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "chntpw": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -10987,14 +10573,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "chromefreak",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "chromensics": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "chromensics",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -11107,14 +10685,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "cisco7crack",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "cleverhans": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "cleverhans",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -11275,14 +10845,6 @@
    "when": "2026-12-06"
   }
  ],
- "codetective": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "codetective",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "compp": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -11319,14 +10881,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "cottontail",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "covenant-kbx $": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "covenant-kbx $",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -11503,14 +11057,6 @@
    "text": "cupid-wpasupplicant $ cupid-wpa_cli",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "curl": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "curl",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "cvechecker": [
@@ -12505,14 +12051,6 @@
    "when": "2026-12-06"
   }
  ],
- "dupemap": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ dupemap",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "dutas": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -12861,22 +12399,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "exescan",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "exifprobe": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "exifprobe",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "experttune": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ experttune",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -13329,14 +12851,6 @@
    "when": "2026-12-06"
   }
  ],
- "fprotlogparser": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "fprotlogparser",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "fragrouter": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -13349,14 +12863,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "fraud-bridge",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "fred": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "fred",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -13421,14 +12927,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "fsnoop",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "fssb": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "fssb",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -13583,14 +13081,6 @@
    "when": "2026-12-06"
   }
  ],
- "gene": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "gene",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "genlist": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -13667,14 +13157,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "ghettotooth",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "ghidriff": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "ghidriff",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -13909,14 +13391,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "gospider",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "gostringsr2": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "gostringsr2",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -14313,14 +13787,6 @@
    "when": "2026-12-06"
   }
  ],
- "hb-honeypot": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "hb-honeypot $ hb-honeypot",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "hbad": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -14477,14 +13943,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "hikpwn",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "hmaptool": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ hmaptool",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -15519,14 +14977,6 @@
    "when": "2026-12-06"
   }
  ],
- "kali-autopilot $": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "kali-autopilot $",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "kali-server-mcp": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -16275,22 +15725,6 @@
    "when": "2026-12-06"
   }
  ],
- "malware-check-tool": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "malware-check-tool",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "malwareanalyser": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "malwareanalyser",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "malybuzz": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -16327,14 +15761,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "mara-framework",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "marc4dasm": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "marc4dasm",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -16425,14 +15851,6 @@
    "when": "2026-12-06"
   }
  ],
- "matroschka": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "matroschka",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "mausezahn": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -16489,38 +15907,6 @@
    "when": "2026-12-06"
   }
  ],
- "memdump": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "memdump",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "memfetch": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "memfetch",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "memimager": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "memimager",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "merge-fdata": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ merge-fdata",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "meterssh": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -16573,14 +15959,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "mitmap",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "mitmap-old": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "mitmap-old",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -16771,14 +16149,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "mptcp-abuse",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "mraptor": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ mraptor",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -17343,14 +16713,6 @@
    "when": "2026-12-06"
   }
  ],
- "nsntrace": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "nsntrace",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "nsoq": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -17535,22 +16897,6 @@
    "when": "2026-12-06"
   }
  ],
- "oledump": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "oledump",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "oletools": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "oletools",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "one-lin3r": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -17563,14 +16909,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "onesixtyone",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "onioff": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "onioff",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -17661,14 +16999,6 @@
    "when": "2026-12-06"
   }
  ],
- "packetq": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "packetq",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "pacumen": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -17681,14 +17011,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "padoracle",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "pafish": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "pafish",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -18537,14 +17859,6 @@
    "when": "2026-12-07"
   }
  ],
- "pskracker-data": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "pskracker-data",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "pspy": [
   {
    "source": "https://www.kali.org/tools/all-tools",
@@ -18803,14 +18117,6 @@
    "when": "2026-12-06"
   }
  ],
- "python2-api-dnsdumpster": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "python2-api-dnsdumpster",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "qsreplace": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -18951,22 +18257,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "rbndr",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "rcrack": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ rcrack",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "rcracki_mt": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ rcracki_mt",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -19383,14 +18673,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "rsatool",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "rsf.py": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "$ rsf.py",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -20069,14 +19351,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "sickle",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "sickle-pdk $": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "sickle-pdk $",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -20867,14 +20141,6 @@
    "when": "2026-12-06"
   }
  ],
- "sshuttle": [
-  {
-   "source": "https://www.kali.org/tools/all-tools",
-   "text": "sshuttle $",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "ssl-hostname-resolver": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -20929,9 +20195,7 @@
    "text": "sslscan $",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "sslscan2": [
+  },
   {
    "source": "https://blackarch.org/tools.html",
    "text": "sslscan2",
@@ -21903,14 +21167,6 @@
    "when": "2026-12-06"
   }
  ],
- "uncompyle6": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "python-uncompyle6",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "uncover": [
   {
    "source": "https://blackarch.org/tools.html",
@@ -22801,14 +22057,6 @@
   {
    "source": "https://blackarch.org/tools.html",
    "text": "wordbrutepress",
-   "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "wordlistctl": [
-  {
-   "source": "https://blackarch.org/tools.html",
-   "text": "wordlistctl",
    "via": "authority-finds.py (penetration-testing-tool.md; discover-authorities pages)",
    "when": "2026-12-06"
   }

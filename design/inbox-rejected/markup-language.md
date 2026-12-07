@@ -7,3 +7,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PmWiki (suggested: leak) — Wiki software; a tool, not the markup language.
 - AST 2.0 (suggested: heisenbug) — An AST version, not a markup language.
 - Nested Braced Emphasis (suggested: heisenbug) — A syntax feature, not a language.
+
+## 2026-12-07
+
+- RTFD | Rich Text Format Directory (suggested: race) — RTFD is a bundle directory format, not a markup language.

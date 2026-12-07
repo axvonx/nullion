@@ -47,6 +47,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - MissingNo. (auto)
 - Boeing 737 MAX (auto)
 - HealthCare.gov (auto)
+- Moth in the machine (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
@@ -84,6 +85,11 @@ id: software-failure · domain: everyday-computing · status: approved
 - e-Borders (auto)
 - eHealth Ontario (auto)
 - Sudden unintended acceleration (auto)
+- 2009 Sidekick data loss (auto)
+- ACropalypse (auto)
+- British Post Office scandal (auto)
+- Death of Elaine Herzberg (auto)
+- npm left-pad incident (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -107,13 +113,14 @@ id: software-failure · domain: everyday-computing · status: approved
 - LASCAD (auto)
 - TAURUS (auto)
 - The Surrey Integrated Reporting Enterprise Network (auto)
+- 2024 Commercial Bank of Ethiopia glitch incident (auto)
+- Chrysler Comprehensive Compensation System (auto)
 
 ## Bit Flip
 - Excel gene name bug
   note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
 
 ## Inbox
-- Moth in the machine (suggested: npe)
 - Sony BMG copy protection rootkit scandal (suggested: leak)
 - A2LL (suggested: off-by-one)
 - Electronic Reporting to Government (suggested: heisenbug)
@@ -125,12 +132,5 @@ id: software-failure · domain: everyday-computing · status: approved
 - Sendmail security bug | The Sendmail security bug. Story (suggested: race)
 - Universal Credit (suggested: race)
 - Windows Genuine Advantage (suggested: race)
-- 2009 Sidekick data loss (suggested: race)
-- 2024 Commercial Bank of Ethiopia glitch incident (suggested: heisenbug)
-- ACropalypse (suggested: race)
-- British Post Office scandal (suggested: race)
-- Chrysler Comprehensive Compensation System (suggested: heisenbug)
 - Copy Fail (suggested: heisenbug)
-- Death of Elaine Herzberg (suggested: race)
 - Guru Meditation (suggested: race)
-- npm left-pad incident (suggested: race)

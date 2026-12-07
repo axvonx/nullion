@@ -203,3 +203,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): mon.it.us -> Mon.
 - Rejected to design/inbox-rejected/monitoring-system.md: 37.
 - Left for you in the Inbox: 106 (105 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:25 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Prognosis (SLAC listing exists but I can't confirm Prognosis is a monitoring system (the Wikipedia article is likely a medical namesake); unsure it is a real fit.); Microsoft Network Monitor (A packet capture/protocol analyzer (like Wireshark), not a system that collects metrics and alerts on health; closer to a tracer/inspection tool.); NetVizura NetFlow Analyzer (NetFlow traffic analyzer, a flow analysis tool rather than a host/service health monitor with alerting; out of scope. Tier too shallow anyway.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): ntop, FREEping, GNetWatch 2, GFI Network Services Monitor, HPE Systems Insight Manager, Omnipeek, iGLASS, Netrounds, Apteligent, BugSense, Extromatica Network Monitor, HP Business Service Management, IBM OMEGAMON, inspectIT, JBoss Operations Network, LPAR2RRD, MainView, OpenText SiteScope, Oracle Enterprise Manager, Plumbr, Runscope, STOR2RRD, SignalFx, Sun Management Center, System Center Operations Manager, XorMon.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/monitoring-system.md: 18.
+- Left for you in the Inbox: 100 (99 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

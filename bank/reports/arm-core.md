@@ -213,3 +213,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/arm-core.md: 0.
 - Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): Mongoose (No source line. Mongoose is a Mongoose-V/MIPS radiation-hardened CPU name and not an ARM core. The Wikipedia hit is a namesake animal. Not a verified ARM core.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): ARM710a, Sheeva.
+- Folded into an existing answer as an alias (1): ARM2aS -> ARM2.
+- Rejected to design/inbox-rejected/arm-core.md: 4.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

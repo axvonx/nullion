@@ -10,6 +10,7 @@
  "Nesterov accelerated gradient": "Nesterov accelerated gradient optimizer",
  "Levenberg-Marquardt": "Levenberg-Marquardt algorithm nonlinear least squares",
  "DP-SGD": "DP-SGD differentially private stochastic gradient descent",
+ "Subgradient method": "subgradient method optimization",
  "BFGS": "BFGS quasi-Newton optimization method",
  "Gauss-Newton": "Gauss-Newton algorithm nonlinear least squares",
  "Ranger": "Ranger optimizer RAdam Lookahead",
@@ -77,5 +78,7 @@
  "Mechanic": "Mechanic learning rate scale adaptation optimizer",
  "MoMo-Adam": "MoMo-Adam model-based momentum Adam optimizer",
  "Schedule-Free SGD": "Schedule-Free SGD optimizer",
+ "Quickprop": "Quickprop neural network training algorithm",
+ "Stochastic gradient Langevin dynamics": "stochastic gradient Langevin dynamics optimization",
  "Shampoo": "Shampoo preconditioned stochastic tensor optimization"
 }

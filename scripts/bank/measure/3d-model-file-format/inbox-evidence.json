@@ -69,14 +69,6 @@
    "when": "2026-12-06"
   }
  ],
- "AutoCAD DXF": [
-  {
-   "source": "https://edutechwiki.unige.ch/en/3D_file_format",
-   "text": "AutoCAD DXF",
-   "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "BAM": [
   {
    "source": "https://docs.panda3d.org/1.11/cpp/pipeline/model-file-formats",
@@ -227,6 +219,12 @@
    "text": "ASCII Drawing Interchange file format",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://edutechwiki.unige.ch/en/3D_file_format",
+   "text": "AutoCAD DXF",
+   "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "DirectX XOF": [
@@ -500,14 +498,6 @@
    "source": "https://en.wikipedia.org/wiki/MTV_Ray_Tracer_graphic_file",
    "text": "MTV Ray Tracer graphic file",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MakerBot": [
-  {
-   "source": "https://fileinfo.com/filetypes/3d_image",
-   "text": "MAKERBOT",
-   "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1070,14 +1060,6 @@
  "W3D": [
   {
    "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "WINGS 3D": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_formats#3D_graphics",
-   "text": "Wings3D",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

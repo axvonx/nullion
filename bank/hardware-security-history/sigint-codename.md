@@ -23,7 +23,7 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - TURMOIL (auto)
-- CO-TRAVELER (auto)
+- CO-TRAVELER | CO-TRAVELER / FASCIA (auto)
 - PROPHET (auto)
 
 ## Race condition
@@ -50,6 +50,7 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - SHOTGIANT (auto)
 - TreasureMap (auto)
 - LEVITICUS (auto)
+- GLOWING SYMPHONY (auto)
 
 ## Heisenbug
 - CRISSCROSS/PROTON | CRISSCROSS | PROTON (auto)
@@ -192,6 +193,8 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - TINYALAMO (auto)
 - LIFESAVER (auto)
 - PREDATORS FACE (auto)
+- SPINNERET (auto)
+- MOONLIGHTPATH (auto)
 
 ## Bit Flip
 - Royal Concierge
@@ -201,14 +204,11 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - CHIMNEYPOT (suggested: race)
 - ODDJOB (suggested: heisenbug)
 - EWOKFRENZY (suggested: heisenbug)
-- SPINNERET (suggested: heisenbug)
-- MOONLIGHTPATH (suggested: heisenbug)
 - Olympic Games | Operation Olympic Games (suggested: race)
 - SIGINT Enabling Project (suggested: heisenbug)
 - AQUACADE (suggested: race)
 - CROSSHAIR (suggested: race)
 - DORIAN (suggested: leak)
-- FASCINATOR (suggested: race)
 - JUMPSEAT (suggested: race)
 - QUILL (suggested: race)
 - SPINALTAP (suggested: heisenbug)
@@ -219,15 +219,8 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - TRUMPET (suggested: heisenbug)
 - XCONCORD (suggested: heisenbug)
 - CATSMI Project (suggested: race)
-- CO-TRAVELER / FASCIA (suggested: leak)
 - EgotisticalGoat and EgotisticalGiraffe (suggested: leak)
-- GLOWING SYMPHONY (suggested: race)
 - Gold Phone (suggested: race)
 - Hammerchant / Hammerstein (suggested: race)
-- CANYON (suggested: race)
-- Chatter (suggested: heisenbug)
-- Operation Cyber Condition Zebra (suggested: heisenbug)
 - Operation Ivy Bells (suggested: race)
-- SANDWEDGE | Operation Sandwedge (suggested: heisenbug)
-- SAVILLE (suggested: race)
 - Unified Targeting Tool (suggested: heisenbug)

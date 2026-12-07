@@ -28,11 +28,13 @@
  "bypass slow division": "bypass slow division compiler optimization",
  "peephole optimization": "peephole optimization compiler",
  "induction variable elimination": "induction variable elimination compiler",
+ "Loop optimization": "compiler loop optimizations",
  "escape analysis": "escape analysis compiler optimization",
  "copy elision": "copy elision C++ compiler optimization",
  "whole-program devirtualization": "whole-program devirtualization compiler optimization",
  "superoptimization": "superoptimization compiler optimization",
  "partial evaluation": "partial evaluation program specialization",
+ "Loop fission and fusion": "loop fission and loop fusion compiler optimization",
  "argument promotion": "argument promotion LLVM compiler optimization",
  "bit-tracking dead code elimination": "bit-tracking dead code elimination LLVM",
  "call-site splitting": "call-site splitting compiler optimization LLVM",
@@ -110,5 +112,7 @@
  "Block Placement": "basic block placement compiler optimization",
  "Internalize Global Symbols": "LLVM internalize global symbols compiler optimization",
  "MemCpyOpt": "LLVM MemCpyOpt memcpy optimization pass",
+ "Enabling transformation": "enabling transformations compiler optimization",
+ "Loop perforation": "loop perforation approximate computing compiler",
  "DFA jump threading": "DFA jump threading LLVM compiler"
 }

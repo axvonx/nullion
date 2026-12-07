@@ -39,6 +39,9 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Higher-order programming | Higher-order (auto)
 - Parallel programming model (auto)
 - Visual programming (auto)
+- Concurrent computing (auto)
+- Parallel computing (auto)
+- Expression-oriented programming | Expression-oriented programming language (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -65,6 +68,9 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Point-free style (auto)
 - Programming by demonstration | by demonstration (auto)
 - Programming by example | by example (auto)
+- Signal programming (auto)
+- Message passing (auto)
+- Structured concurrency (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming (auto)
@@ -119,23 +125,17 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Invariant-based (auto)
 - von Neumann languages | Von Neumann programming languages (auto)
 - Attribute-oriented (auto)
+- Example-centric programming (auto)
 
 ## Bit Flip
 - choreographic programming
 
 ## Inbox
-- Concurrent computing (suggested: leak)
-- Parallel computing (suggested: leak)
 - Petri net (suggested: race)
 - Quantum computing (suggested: race)
-- Signal programming (suggested: race)
 - EUP (suggested: heisenbug)
 - Origami programming | FOSD origami (suggested: heisenbug)
 - ROOP (suggested: heisenbug)
-- Message passing (suggested: race)
 - Shared memory (suggested: leak)
-- Example-centric programming (suggested: heisenbug)
-- Expression-oriented programming | Expression-oriented programming language (suggested: leak)
 - Grammar-oriented programming (suggested: heisenbug)
 - Natural language programming (suggested: race)
-- Structured concurrency (suggested: race)

@@ -279,3 +279,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): Generalized Schur decomposition -> Schur decomposition, Jordan decomposition -> Jordan normal form, Givens QR -> QR decomposition, Bunch-Kaufman -> Bunch–Kaufman factorization, Cholesky -> Cholesky decomposition, Generalized SVD -> generalized singular value decomposition, pivoted QR decomposition -> rank-revealing QR, QR with column pivoting -> rank-revealing QR, Generalized singular value decomposition (GGSVD3) -> generalized singular value decomposition.
 - Rejected to design/inbox-rejected/matrix-factorization.md: 9.
 - Left for you in the Inbox: 20 (3 unsure, 17 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): LQ factorization.
+- Folded into an existing answer as an alias (2): Generalized eigendecomposition -> eigendecomposition, LU reduction -> LU decomposition.
+- Rejected to design/inbox-rejected/matrix-factorization.md: 1.
+- Left for you in the Inbox: 20 (3 unsure, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

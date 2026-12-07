@@ -197,3 +197,34 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - tripartition (suggested: heisenbug) — Data structure/concept, not a graph algorithm.
 - Vertex coloring (suggested: npe) — Problem without a named algorithm; graph colouring is out of scope.
 - Vertex cover (suggested: npe) — Problem without a named algorithm; out of scope.
+
+## 2026-12-07
+
+- Attracting components (suggested: race) — NetworkX section heading, not a named algorithm
+- Flow-based connectivity (suggested: leak) — NetworkX section heading, not a named algorithm
+- Flow-based minimum cuts (suggested: leak) — NetworkX section heading, not a named algorithm
+- All-pairs shortest paths | all pairs shortest path (suggested: npe) — Problem name, not a named algorithm; variants like Floyd-Warshall exist
+- Local efficiency (suggested: heisenbug) — Graph metric, not a named algorithm
+- Maximum weight clique | max_weight_clique (suggested: leak) — Problem name, not a named algorithm
+- Transitive closure DAG (suggested: race) — Generic function name, not a named algorithm
+- Bipartite matching and cover (suggested: race) — Combinatorica function name, generic problem, not a named algorithm
+- Branchings and Spanning Arborescences (suggested: race) — Section heading for a module, not a single named algorithm
+- Tree Broadcast Center | Broadcasting tree_broadcast_center (suggested: race) — Function name, not a named algorithm
+- enumerate_all_cliques | Clique enumerate_all_cliques (suggested: race) — Function name for a generic clique enumeration, not a named algorithm
+- Connect & Follow (suggested: womm) — Combinatorica function, not a recognised named algorithm
+- Edge-connectivity augmentation | Connectivity Edge-augmentation (suggested: heisenbug) — Generic problem heading, not a named algorithm
+- Hybrid kl_connected_subgraph (suggested: heisenbug) — Function name, not a named algorithm
+- Maximum antichain (suggested: heisenbug) — Combinatorica function for a poset problem, not a named algorithm
+- Maximum spanning tree (suggested: leak) — Problem name, not a named algorithm
+- Minimum chain partition (suggested: heisenbug) — Problem name, not a named algorithm
+- Minimum spanning tree (suggested: npe) — Problem name, not a named algorithm; Kruskal, Prim are the answers
+- All simple paths | Simple Paths all_simple_paths (suggested: race) — Function name, generic problem, not a named algorithm
+- antichain_width (suggested: heisenbug) — Library function name for a graph property; not a named algorithm.
+- Centroid decomposition | centroid (suggested: race) — Centroid is a concept; centroid decomposition is a tree technique, not named algorithm here.
+- Common neighbor centrality (suggested: race) — Link-prediction measure from a library, not a named graph algorithm.
+- equitable coloring | equitable_color (suggested: race) — Graph colouring is out of scope per spec.
+- Graph isomorphism | is_isomorphic (suggested: leak) — Graph isomorphism is a problem, not a named algorithm.
+- Local and Global Consistency (suggested: heisenbug) — Semi-supervised label-propagation learning method, not a classic graph algorithm.
+- Maximum bipartite matching (suggested: leak) — A problem, not a named algorithm.
+- pointer jumping (suggested: race) — Parallel technique on linked structures, not a named graph algorithm.
+- Soundarajan-Hopcroft resource allocation index | ra_index_soundarajan_hopcroft (suggested: heisenbug) — Link-prediction index, a similarity measure rather than a named graph algorithm.

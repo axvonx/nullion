@@ -19,7 +19,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 ## Heisenbug
 - Householder's method (auto)
 - Lehmer–Schur algorithm | Lehmer–Schur method (auto)
-- Graeffe's method | Dandelin–Graeffe method | root-squaring method (auto)
+- Graeffe's method | Dandelin–Graeffe method | root-squaring method | Lobachevsky method | Lobachevsky (auto)
 - Bernoulli's method (auto)
 - Sidi's generalized secant method (auto)
 - ITP method | Interpolate, Truncate and Project method (auto)
@@ -69,6 +69,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Jenkins–Traub algorithm | Jenkins-Traub (auto)
 - Pegasus method | Pegasus algorithm (auto)
 - Dandelin–Gräffe method (auto)
+- Bailey's method (auto)
+- MPSolve (auto)
+- Lindsey–Fox algorithm (auto)
 
 ## Bit Flip
 - splitting circle method
@@ -80,10 +83,5 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Noor iteration (suggested: heisenbug)
 - Agarwal S-iteration (suggested: heisenbug)
 - Segner's method | J. A. De Segner (suggested: heisenbug)
-- Lobachevsky method | Lobachevsky (suggested: heisenbug)
 - Quasi-Newton methods (suggested: leak)
 - Brent's method (brenth) | brenth (suggested: race)
-- Bailey's method (suggested: heisenbug)
-- MPSolve (suggested: heisenbug)
-- Lindsey–Fox algorithm (suggested: heisenbug)
-- Stochastic approximation (suggested: race)

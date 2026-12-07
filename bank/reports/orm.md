@@ -197,3 +197,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/orm.md: 5.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Prisma Client Go (It is the Go client for Prisma, a variant of the Prisma entry (prisma-client-go listed on awesome-go-orms), not a separate ORM; alias of Prisma.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): JPA, Base One Foundation Component Library, .NET Persistence API, Apache Empire-db, Apache OJB, Batoo JPA.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/orm.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -209,6 +209,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/assistive-technology.md: 29.
 - Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Audio induction loop, Descriptive Video Service, ReadSpeaker, Text over IP, ReWalk, TV Ears, TalkButton, on-screen keyboard, Accessaphone, Argus II retinal prosthesis, Automatik Text Reader, Be My Eyes, eSight, eSpeak, Easy Chirp, EyeHarp, IBM Home Page Reader, LOMAK, Seeing AI, Speechify, Virtual Magnifying Glass, Voice Finger, WIMATS.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/assistive-technology.md: 3.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## assistive-technology
 _Name an assistive or accessibility technology_
 

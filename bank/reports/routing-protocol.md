@@ -198,3 +198,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/routing-protocol.md: 0.
 - Left for you in the Inbox: 4 (0 unsure, 4 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): FSPF, GGP, Netsukuku, PAROLI.
+- Folded into an existing answer as an alias (1): Segment Routing -> SR-MPLS.
+- Rejected to design/inbox-rejected/routing-protocol.md: 0.
+- Left for you in the Inbox: 8 (4 unsure, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

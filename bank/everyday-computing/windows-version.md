@@ -6,10 +6,11 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows 95 | Win95 (auto)
 - Windows 98 | Win98 | Windows 98 Second Edition (auto)
 - Windows 10 | Win10 | Anniversary Update | April 2018 Update | Creators Update | Fall Creators Update | Interface Manager | Redstone | Threshold | Windows 1.01 | Windows 1.02 | Windows 1.03 | Windows 1.04 | Windows 10 April 2018 Update | Windows 10 Creators Update | Windows 10 Fall Creators Update | Windows 10 version 1507 | Windows 10 version 1511 | Windows 10 version 1607 | Windows 10 version 1703 | Windows 10 version 1709 | Windows 10 version 1803 | Windows 10 version 20H2 | 20H2 | Windows 10 version 21H1 | 21H1 | Windows 10 version 21H2 | 21H2 (auto)
-- Windows 11 | Win11 | Sun Valley | Windows 11 version 22H2 | 22H2 | Windows 11 version 23H2 | 23H2 | Windows 11 version 24H2 | 24H2 | Windows 11 version 25H2 | 25H2 (auto)
+- Windows 11 | Win11 | Sun Valley | Windows 11 version 22H2 | 22H2 | Windows 11 version 23H2 | 23H2 | Windows 11 version 24H2 | 24H2 | Windows 11 version 25H2 | 25H2 | Windows version 26H1 | 26H1 | Windows version 26H2 | 26H2 (auto)
 - Windows XP | WinXP | Windows Experience | Whistler (auto)
 - Windows 8 | Win8 (auto)
 - Windows 7 | Win7 (auto)
+- Windows NT (auto)
 
 ## Works on my machine
 - Longhorn
@@ -93,6 +94,7 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows MultiPoint Server (auto)
 - Windows MultiPoint Server 2010 (auto)
 - Windows Phone 7.8 (auto)
+- Windows Storage Server 2008 (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 (auto)
@@ -132,8 +134,6 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows NT Server (suggested: race)
 - Pocket PC (suggested: race)
 - Windows 10 IoT Core (suggested: heisenbug)
-- Windows CE Palm-size PC | Devices named " Palm-size PC (suggested: heisenbug)
-- Windows CE Handheld PC | Devices named "handheld PC (suggested: heisenbug)
 - Handheld PC (suggested: race)
 - Palm-size PC (suggested: race)
 - Windows PE | Preinstallation Environment (suggested: race)
@@ -141,7 +141,6 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Holographic | Windows 10 Holographic (suggested: heisenbug)
 - Windows 10 IoT (suggested: race)
 - Windows Mobile for Automotive (suggested: race)
-- Windows NT (suggested: off-by-one)
 - Windows Small Business Server 2003 (suggested: leak)
 - Windows Small Business Server 2008 (suggested: leak)
 - Windows Thin PC (suggested: race)
@@ -174,9 +173,6 @@ id: windows-version · domain: everyday-computing · status: approved
 - Verve (suggested: heisenbug)
 - Viper (suggested: heisenbug)
 - Windows Polaris (suggested: heisenbug)
-- Windows version 26H1 | 26H1 (suggested: race)
-- Windows version 26H2 | 26H2 (suggested: race)
 - Windows 9x | 9x (suggested: npe)
 - EBS 2008 (suggested: race)
-- Windows Storage Server 2008 (suggested: race)
 - Embedded Compact Extended (suggested: race)

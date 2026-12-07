@@ -186,14 +186,6 @@
    "when": "2026-12-07"
   }
  ],
- "Evans & Sutherland ES-1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Evans_%26_Sutherland_ES-1",
-   "text": "Evans & Sutherland ES-1",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Extended Video Graphics Array": [
   {
    "source": "batch-00.txt line 314",
@@ -439,22 +431,6 @@
    "when": "2026-12-06"
   }
  ],
- "Larrabee": [
-  {
-   "source": "batch-00.txt line 363",
-   "text": "Larrabee (microarchitecture)",
-   "under": "Wikipedia Category:Graphics cards (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 710",
-   "text": "Larrabee (microarchitecture)",
-   "under": "Wikipedia Category:Intel graphics (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MI300X": [
   {
    "source": "model memory",
@@ -657,14 +633,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "NVIDIA RTX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nvidia_RTX",
-   "text": "Development platform for rendering graphics",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "NVIDIA vGPU": [

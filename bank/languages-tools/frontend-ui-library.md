@@ -103,6 +103,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - ASP.NET AJAX (auto)
 - Echo | Echo for Ajax servlets (auto)
 - Quasar | Quasar Framework (auto)
+- JsRender/JsViews (auto)
+- Ionic (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
@@ -125,26 +127,23 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - uiw (auto)
 - AJAX.OOP (auto)
 - Google Closure Library (auto)
+- Mojito (auto)
+- iUI (auto)
+- jQTouch | JQT (auto)
+- Onsen UI (auto)
+- Spry Framework (auto)
+- Wink Toolkit (auto)
 
 ## Bit Flip
 - Hyperapp
   note: Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.
 
 ## Inbox
-- Mojito (suggested: heisenbug)
 - Wakanda (suggested: race)
 - Eclipse Scout (suggested: race)
 - JackBe enterprise Ajax framework (suggested: heisenbug)
-- JsRender/JsViews (suggested: race)
-- Angular Components (suggested: race)
 - Expanz (suggested: heisenbug)
 - Blockly (suggested: heisenbug)
-- iUI (suggested: heisenbug)
-- Ionic (suggested: race)
-- jQTouch | JQT (suggested: heisenbug)
 - Lightbox (suggested: heisenbug)
-- Onsen UI (suggested: heisenbug)
 - Ozone Widget Framework (suggested: heisenbug)
 - Raphaël (suggested: heisenbug)
-- Spry Framework (suggested: heisenbug)
-- Wink Toolkit (suggested: heisenbug)

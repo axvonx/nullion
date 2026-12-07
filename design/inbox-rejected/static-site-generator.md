@@ -36,3 +36,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - shapeshed (suggested: heisenbug) — Looks like a user handle
 - vg (suggested: heisenbug) — GitHub user handle of repo owner
 - xorpd (suggested: heisenbug) — Looks like a user handle
+
+## 2026-12-07
+
+- Remix (suggested: npe) — Remix is a server-rendering React framework, not a static site generator by scope.
+- TanStack Start (suggested: leak) — TanStack Start is a full-stack app framework, mainly server-rendered; app framework, not an SSG.

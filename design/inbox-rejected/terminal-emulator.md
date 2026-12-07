@@ -26,3 +26,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://gitlab.com/bytesweep/bytewalk (suggested: heisenbug) — Bare URL; bytewalk is a firmware analysis tool, not a terminal emulator.
 - https://gitlab.com/zj/snippet (suggested: heisenbug) — Bare URL; snippet manager, not a terminal emulator.
 - https://www.brow.sh/ (suggested: heisenbug) — Browsh is a text-mode web browser, not a terminal emulator.
+
+## 2026-12-07
+
+- 3270 emulator (suggested: race) — Generic category of software, not a named program.

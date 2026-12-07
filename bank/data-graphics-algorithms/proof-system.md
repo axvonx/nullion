@@ -19,12 +19,18 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Cubical type theory (auto)
 - Principia Mathematica (auto)
 - Homotopy type theory (auto)
+- ACL2 (auto)
+- Prototype Verification System (PVS) | Prototype Verification System (auto)
 
 ## Race condition
 - Calculus of Constructions | CoC (auto)
 - zk-SNARK (auto)
 - Linear logic (auto)
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
+- Paramodulation (auto)
+- LEGO (auto)
+- Logic of Computable Functions (LCF) | Logic of Computable Functions (auto)
+- Twelf (auto)
 
 ## Heisenbug
 - System U (auto)
@@ -100,13 +106,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
   note: Robin Milner's LCF prover (Edinburgh, 1970s) introduced the ML programming language as its 'meta language' and the LCF approach of theorems as an abstract type, which HOL and Isabelle inherited.
 
 ## Inbox
-- Paramodulation (suggested: race)
 - Miden (suggested: race)
 - Modulo Zero (suggested: heisenbug)
 - PLONK (suggested: leak)
 - RISC Zero (suggested: race)
-- ACL2 (suggested: leak)
-- LEGO (suggested: race)
-- Logic of Computable Functions (LCF) | Logic of Computable Functions (suggested: race)
-- Prototype Verification System (PVS) | Prototype Verification System (suggested: leak)
-- Twelf (suggested: race)

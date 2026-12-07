@@ -32,3 +32,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Top Level Telecommunications (suggested: heisenbug) — Company or cover term, excluded by scope.
 - Retroreflector (suggested: race) — Generic hardware term, not a codename.
 - Retroreflectors (suggested: race) — Generic hardware term, not a codename.
+
+## 2026-12-07
+
+- FASCINATOR (suggested: race) — Type 1 crypto equipment, not a leaked surveillance program.
+- CANYON (suggested: race) — Declassified satellite series, not leaked; source text is only a description.
+- Chatter (suggested: heisenbug) — Generic term, not a codename.
+- Operation Cyber Condition Zebra (suggested: heisenbug) — Not an NSA or GCHQ leaked codename.
+- SANDWEDGE | Operation Sandwedge (suggested: heisenbug) — 1971 Nixon-era plan, not NSA or GCHQ.
+- SAVILLE (suggested: race) — Crypto algorithm, not a leaked surveillance program.

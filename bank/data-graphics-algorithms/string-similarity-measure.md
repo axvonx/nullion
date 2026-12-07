@@ -84,11 +84,6 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
   note: Cilibrasi and Vitanyi's 2005 'Clustering by Compression' used off-the-shelf compressors with NCD to rebuild a mammal phylogeny from mitochondrial DNA without domain knowledge, and a viral 2023 ACL Findings paper claimed gzip plus NCD with nearest neighbours rivalled BERT at text classification before critics showed its accuracy was inflated by how it scored k-NN ties.
 
 ## Inbox
-- BLAST (suggested: race)
 - Van der Loo (suggested: heisenbug)
-- Edit distance (suggested: off-by-one)
 - Information distance (suggested: race)
-- Normalized Google distance (suggested: heisenbug)
-- PAM matrix | Point accepted mutation (suggested: leak)
 - String kernel (suggested: race)
-- String metric (suggested: npe)

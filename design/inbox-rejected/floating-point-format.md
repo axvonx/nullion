@@ -27,3 +27,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Xmorphia (suggested: heisenbug) — Xmorphia is a reaction-diffusion site, not a format.
 - __hip_fp8_e4m3_fnuz (suggested: heisenbug) — HIP C++ type name, a data type not a format name.
 - __hip_fp8_e5m2_fnuz (suggested: heisenbug) — HIP C++ type name, a data type not a format name.
+
+## 2026-12-07
+
+- Extended precision (suggested: npe) — Generic concept (extended precision), not a specific named format; x87 extended covers the named one.

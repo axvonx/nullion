@@ -22,15 +22,19 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Concurrent Mark Sweep | CMS (auto)
 - ZGC | Z Garbage Collector (auto)
   note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
+- Mark-compact algorithm (auto)
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser (auto)
+- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
 - conservative garbage collection | conservative GC | conservative collector (auto)
 - Baker's real-time copying collection (auto)
 - One-bit reference counting (auto)
+- Boehm–Demers–Weiser garbage collector | Boehm garbage collector (auto)
+- Garbage-First (G1) collector | Garbage-first collector (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -70,7 +74,3 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 ## Inbox
 - Tracing garbage collection (suggested: leak)
 - Automatic Reference Counting (suggested: npe)
-- Boehm–Demers–Weiser garbage collector | Boehm garbage collector (suggested: race)
-- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (suggested: leak)
-- Garbage-First (G1) collector | Garbage-first collector (suggested: race)
-- Mark-compact algorithm (suggested: npe)

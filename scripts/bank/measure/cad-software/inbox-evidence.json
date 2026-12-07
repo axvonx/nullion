@@ -78,13 +78,6 @@
    "when": "2026-12-06"
   }
  ],
- "ASM": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ASi-Profile": [
   {
    "source": "https://en.wikipedia.org/wiki/ASi-Profile",
@@ -448,14 +441,6 @@
    "source": "batch-00.txt line 154",
    "text": "Delcam",
    "under": "Wikipedia Category:Computer-aided design software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Design Compiler": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
-   "text": "Design Compiler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

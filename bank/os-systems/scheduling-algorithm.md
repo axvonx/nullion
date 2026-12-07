@@ -39,6 +39,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 ## Memory leak
 - Cilk | Cilk scheduler (auto)
 - Tokio scheduler (auto)
+- Leaky bucket (auto)
+- Processor sharing (auto)
 
 ## Race condition
 - scx_rusty (auto)
@@ -50,6 +52,9 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - CoDel | sch_codel | Controlled Delay (auto)
 - Two-level scheduling (auto)
 - 4BSD scheduler (auto)
+- Aging (auto)
+- Generic Cell Rate Algorithm (auto)
+- Low-latency queuing (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -148,6 +153,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Interleaved polling with adaptive cycle time | IPACT (auto)
 - Drift plus penalty (auto)
 - DRM scheduler (auto)
+- Hilbert curve scheduling (auto)
+- Time-driven priority (auto)
 
 ## Bit Flip
 - Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler
@@ -155,23 +162,14 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 
 ## Inbox
 - Top-nodes algorithm (suggested: heisenbug)
-- Leaky bucket (suggested: leak)
 - Best-fit bin packing (suggested: race)
 - Bin-packing scheduling (suggested: race)
 - Activity selection problem (suggested: race)
 - Modified Due Date | Modified due-date scheduling heuristic (suggested: heisenbug)
 - z/OS Workload Manager | Workload Manager (suggested: race)
-- Aging (suggested: race)
-- Idle (suggested: race)
-- Cycle stealing (suggested: race)
 - Fractional job scheduling (suggested: heisenbug)
-- Generic Cell Rate Algorithm (suggested: race)
-- Hilbert curve scheduling (suggested: heisenbug)
 - Loop scheduling (suggested: race)
-- Low-latency queuing (suggested: race)
 - Pilot job (suggested: race)
 - Priority inheritance (suggested: leak)
-- Processor sharing (suggested: leak)
 - Scheduler activations (suggested: heisenbug)
-- Time-driven priority (suggested: heisenbug)
 - Transposition-driven scheduling (suggested: heisenbug)

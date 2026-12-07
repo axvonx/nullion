@@ -169,7 +169,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Mechanical television (suggested: leak)
 - Multi-primary color display (suggested: heisenbug)
 - NXTPAPER (suggested: heisenbug)
-- Oxide thin-film transistor (suggested: heisenbug)
 - Parallax barrier (suggested: leak)
 - Perovskite light-emitting diode (suggested: heisenbug)
 - Polarized 3D system (suggested: race)

@@ -3436,14 +3436,6 @@
    "when": "2026-12-06"
   }
  ],
- "ISO/IEC 8802-5": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ISO/IEC_8802-5",
-   "text": "Joint ISO/IEC standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "IsoEthernet": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
@@ -3546,6 +3538,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Token Ring": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISO/IEC_8802-5",
+   "text": "Joint ISO/IEC standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Ultra High Reliability (UHR)": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -3608,34 +3608,6 @@
    "text": "Wi-Fi 5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "da": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "da",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "da",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "dd": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "dd",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "dd",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

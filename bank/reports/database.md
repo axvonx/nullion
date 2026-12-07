@@ -225,3 +225,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/database.md: 5.
 - Left for you in the Inbox: 94 (94 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:25 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Aito (No source line; Wikipedia hit is only a disambiguation page. Aito.ai is a predictive database, but I'm unsure enough it exists as a named DBMS, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (42): BerylDB, BigObject, DBM, FairCom EDGE, GraphDB, Kyligence, OpenEdge, PlanetScale, PouchDB, DriftDB, Grafeo, GraphLite, Groonga, chromem-go, eyros, jasonisnthappy, AskSam, BRS/Search, BigCouch, CDS/ISIS, Common Source Data Base, Cornerstone, Datacomputer, DbDOS, FAME, VA FileMan, HP Neoview, IBM STAIRS, KnowledgeMan, MSDE, MemcacheDB, Metakit, NOMAD, PolyQ, Q&A, RETAIN, Simple Sloppy Semantic Database, SPIRES, TreapDB, U1DB, XDB Enterprise Server, Zoomracks.
+- Folded into an existing answer as an alias (2): Percona Server for MongoDB -> MongoDB, SQL Server Express -> Microsoft SQL Server.
+- Rejected to design/inbox-rejected/database.md: 12.
+- Left for you in the Inbox: 79 (79 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

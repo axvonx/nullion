@@ -85,14 +85,6 @@
    "when": "2026-12-07"
   }
  ],
- "Core OpenGL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Core_OpenGL",
-   "text": "Low-level graphics API for rendering 2D and 3D.",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "CyberGraphX": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
@@ -125,20 +117,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Direct3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DX10",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DirectFB": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
    "text": "DirectFB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DirectX 10": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DX10",
-   "text": "Operating system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "DirectX Video Acceleration": [
@@ -323,6 +315,12 @@
    "text": "OpenGL SC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Core_OpenGL",
+   "text": "Low-level graphics API for rendering 2D and 3D.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "OpenGL Performer": [

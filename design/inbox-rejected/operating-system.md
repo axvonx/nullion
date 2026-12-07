@@ -37,3 +37,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - LCOS (suggested: heisenbug) — Liquid crystal on silicon namesake; not an OS.
 - 386BSD patchkit | the 386BSD patchkit, (suggested: heisenbug) — A patch set for 386BSD, not an OS itself; not a standalone system.
+
+## 2026-12-07
+
+- E2 Linux (suggested: race) — A Linux distribution, which is out of scope.
+- Enterprise Storage OS (suggested: race) — A Linux distribution, which is out of scope.
+- Glide OS (suggested: race) — A web desktop, not a complete OS.
+- MAX (suggested: heisenbug) — A Spanish Linux distribution, which is out of scope.
+- OSEK (suggested: heisenbug) — A specification standard, not an OS itself.
+- Virtual Object System (suggested: heisenbug) — Virtual Object System is a distributed object/virtual world platform, not an OS.

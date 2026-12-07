@@ -178,3 +178,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/frontend-ui-library.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Mojito, JsRender/JsViews, iUI, Ionic, jQTouch, Onsen UI, Spry Framework, Wink Toolkit.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/frontend-ui-library.md: 1.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

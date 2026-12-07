@@ -39,6 +39,9 @@ id: version-control-system · domain: languages-tools · status: approved
 - Synergy (auto)
 - Dat (auto)
 - lakeFS (auto)
+- IBM Rational Team Concert (auto)
+- IBM Configuration Management Version Control (auto)
+- Vault (auto)
 
 ## Heisenbug
 - GNU arch (auto)
@@ -82,16 +85,10 @@ id: version-control-system · domain: languages-tools · status: approved
 - Diversion (auto)
 - QVCS Enterprise (auto)
 - SourceAnywhere (auto)
+- Cogito (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)
 
 ## Inbox
-- IBM Rational Team Concert (suggested: race)
-- Jamison (suggested: heisenbug)
-- Cogito (suggested: heisenbug)
-- IBM Configuration Management Version Control (suggested: race)
 - OSTree (suggested: heisenbug)
-- Vault (suggested: race)
-- VisualSVN (suggested: race)
-- VisualSVN Server (suggested: race)

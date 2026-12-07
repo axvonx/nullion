@@ -31,3 +31,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - MPC (suggested: leak) — MPC is multiparty computation or other namesakes, not a known class.
 - NPC (suggested: off-by-one) — NPC is a game character/abbreviation; not a class name itself.
+
+## 2026-12-07
+
+- GapL (suggested: race) — GapL is a class of functions, excluded by scope.
+- OptP (suggested: race) — OptP is a function class, excluded by scope.
+- PLS (suggested: race) — PLS is a search (TFNP) class, excluded by scope.
+- PPA (suggested: race) — PPA is a TFNP search class, excluded by scope.
+- PPADS (suggested: heisenbug) — PPADS is a TFNP search class, excluded by scope.

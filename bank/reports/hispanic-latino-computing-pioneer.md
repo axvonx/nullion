@@ -153,6 +153,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 124.
 - Left for you in the Inbox: 38 (38 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:35 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Alejandro López-Ortiz.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
+- Left for you in the Inbox: 38 (38 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## hispanic-latino-computing-pioneer
 _Name a Hispanic or Latino computing pioneer_
 

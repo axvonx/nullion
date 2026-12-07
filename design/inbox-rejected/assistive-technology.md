@@ -47,3 +47,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - keyboard shortcuts (suggested: leak) — Generic shortcuts, not a named assistive technology.
 - sound user interface | sound user interfaces (suggested: race) — Generic concept, not a named product.
 - tabbing navigation (suggested: leak) — Generic navigation technique, not a named product.
+
+## 2026-12-07
+
+- Same Language Subtitling (suggested: leak) — Subtitling technique, not a computer assistive technology product.
+- Leachim (suggested: heisenbug) — Teaching robot of 1970s, not assistive technology.
+- Open Interface North America (suggested: race) — Company, not a technology or product.

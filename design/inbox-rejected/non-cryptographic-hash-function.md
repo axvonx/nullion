@@ -69,3 +69,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PMP_Multilinear_naive.h (suggested: heisenbug) — Header file name, not a hash name.
 - PMP_Multilinear_naive_64.h (suggested: heisenbug) — Header file name, not a hash name.
 - PMP_Multilinear_test.cpp (suggested: heisenbug) — Test source file name, not a hash name.
+
+## 2026-12-07
+
+- Lane (suggested: heisenbug) — Lane is a cryptographic hash function, out of scope.

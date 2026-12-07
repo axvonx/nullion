@@ -100,5 +100,4 @@ id: simd-extension · domain: hardware-security-history · status: approved
   note: T-Head's XuanTie C910 implemented this pre-ratification RVV 0.7.1 vector extension. In 2024 CISPA researchers disclosed GhostWrite, a hardware bug in its vector store instructions that let unprivileged code write arbitrary physical memory. The fix was to disable the vector unit.
 
 ## Inbox
-- MMX and iwMMXt (suggested: npe)
 - DL Boost (suggested: race)

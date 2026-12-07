@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://github.com/jameshegarty/rigel (suggested: heisenbug) — A URL; Rigel is not typeable as given.
 - MaxCompiler | https://www.maxeler.com/products/software/maxcompiler/ (suggested: heisenbug) — MaxCompiler is a tool (its language is MaxJ), not an HDL.
 - CyberWorkBench | https://www.nec.com/en/global/prod/cwb/index.html (suggested: heisenbug) — CyberWorkBench is an HLS tool suite, not a language.
+
+## 2026-12-07
+
+- AnyHLS | https://github.com/AnyDSL/anyhls (suggested: heisenbug) — AnyHLS is a high-level synthesis library, not an HDL.

@@ -10,14 +10,14 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Newton OS
 
 ## Null pointer exception
-- iPadOS (auto)
+- iPadOS | iPadOS 27 (auto)
 - Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld (auto)
 - Tizen | Samsung Tizen | Tizen OS (auto)
 - LineageOS | CyanogenMod (auto)
 - Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 (auto)
 - BlackBerry 10 | BB10 (auto)
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS (auto)
-- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC (auto)
+- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 (auto)
 - /e/ | /e/ (operating system) (auto)
 
 ## Memory leak
@@ -30,7 +30,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Symbian | Symbian OS | Symbian^3 (auto)
 - Palm OS | Palm Pilot OS | Garnet OS | Palm OS Cobalt (auto)
 - webOS | Palm webOS | HP webOS | webOS OSE (auto)
-- Sailfish OS | Sailfish (auto)
+- Sailfish OS | Sailfish | Jolla Phone | Jolla (auto)
 - Windows 10 Mobile | W10M (auto)
 - Maemo | Maemo 5 (auto)
 - Ubuntu Touch | Ubuntu Phone (auto)
@@ -42,6 +42,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - HarmonyOS NEXT (auto)
 - Series 60 (auto)
 - Smart Feature OS (auto)
+- Fuchsia (auto)
 
 ## Race condition
 - S60 | S60 (software platform) (auto)
@@ -103,26 +104,20 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Kin OS | Kin (auto)
 - MontaVista MotoMAGX (auto)
 - QuantumSTEP (auto)
+- NITDroid (auto)
+- Cherry OS | Cherry Mobile release Cherry OS based on Android (auto)
+- Moebian | https://garage.maemo.org/projects/moebian (auto)
+- Fira OS (auto)
+- LeWa OS (auto)
+- SavaJe (auto)
+- Uhuru Mobile (auto)
 
 ## Bit Flip
 - Magic Cap
 
 ## Inbox
-- Fuchsia (suggested: leak)
 - LiMo (suggested: heisenbug)
 - Chai OS | Chai (suggested: heisenbug)
-- Jolla Phone | Jolla (suggested: race)
 - Zaurus OS | Zaurus (suggested: leak)
-- NITDroid (suggested: heisenbug)
 - BREW | Binary Runtime Environment for Wireless (suggested: leak)
-- Cherry OS | Cherry Mobile release Cherry OS based on Android (suggested: heisenbug)
-- Windows XP Tablet PC Edition (suggested: race)
-- Moebian | https://garage.maemo.org/projects/moebian (suggested: heisenbug)
 - penguinphone (suggested: heisenbug)
-- Fira OS (suggested: heisenbug)
-- iPadOS 27 (suggested: npe)
-- LeWa OS (suggested: heisenbug)
-- Pocket PC 2000 (suggested: race)
-- Pocket PC 2002 (suggested: race)
-- SavaJe (suggested: heisenbug)
-- Uhuru Mobile (suggested: heisenbug)

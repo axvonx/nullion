@@ -335,14 +335,6 @@
    "when": "2026-12-07"
   }
  ],
- "Code Insight": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_Insight",
-   "text": "Code Insight",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Code Pathfinder": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -387,14 +379,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "CodeNarc",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CodeRush": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "CodeRush",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1474,14 +1458,6 @@
    "when": "2026-12-06"
   }
  ],
- "OpenRewrite": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "OpenRewrite",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "OpenStaticAnalyzer": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1534,14 +1510,6 @@
    "text": "PHP Architecture Tester",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PHP Coding Standards Fixer": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "PHP Coding Standards Fixer",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PHP Insights": [
@@ -1912,14 +1880,6 @@
    "when": "2026-12-06"
   }
  ],
- "Radare2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Radare2",
-   "text": "Free framework for reverse-engineering software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Radon": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2287,28 +2247,6 @@
   {
    "source": "batch-00.txt line 776",
    "text": "SourceMeter",
-   "under": "Wikipedia Category:Static program analysis (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Sourcetrail": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
-   "text": "Sourcetrail",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 680",
-   "text": "Sourcetrail",
-   "under": "Wikipedia Category:Static program analysis tools (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 777",
-   "text": "Sourcetrail",
    "under": "Wikipedia Category:Static program analysis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -2921,14 +2859,6 @@
    "when": "2026-12-07"
   }
  ],
- "cargo-spellcheck": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "cargo-spellcheck",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "cargo-udeps": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3471,14 +3401,6 @@
    "when": "2026-12-07"
   }
  ],
- "misspell": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "misspell ⚠️",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "mlint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3779,14 +3701,6 @@
    "when": "2026-12-07"
   }
  ],
- "rust-analyzer": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "rust-analyzer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "salt-lint": [
   {
    "source": "https://github.com/caramelomartins/awesome-linters",
@@ -3961,22 +3875,6 @@
    "text": "varcheck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "vscode-verilog-hdl-support": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "vscode-verilog-hdl-support",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "wasm-language-tools": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "wasm-language-tools",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "wemake-python-styleguide": [

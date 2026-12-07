@@ -171,3 +171,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/game-ai-technique.md: 41.
 - Left for you in the Inbox: 34 (33 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Best node search, Collaborative diffusion, MTD(f), Paranoid algorithm, SSS*.
+- Folded into an existing answer as an alias (1): Deep Q-learning -> Q-learning.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 1.
+- Left for you in the Inbox: 33 (32 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

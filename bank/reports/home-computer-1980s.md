@@ -326,3 +326,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (5): Apple IIc Plus -> Apple II, Mattel Aquarius II -> Mattel Aquarius, Data Applications International -> DAI Personal Computer, Laser 200 Lisa Lynx -> Laser 200, TRS-80 Color Computer 1 -> TRS-80 Color Computer.
 - Rejected to design/inbox-rejected/home-computer-1980s.md: 5.
 - Left for you in the Inbox: 37 (37 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (59): Elektor Junior Computer, Sord Micro Ace, Codimex CD-6809, IQ 151, Ferguson Big Board, ITT 2020, Alphatronic PC, AS-1000, Aamber Pegasus, Aster CT-80, CP-200, CP-500, Canon V-20, Canon X-07, Casio PV-7, Dynacom MX1600, Educator 64, FM-8, Hector, Hobby ZR-84, IBM JX, LZ Color 64, Lambda 8300, MAX Machine, MUPID, NE-Z80, NMS 8250, Orion-128, PV-2000, Panasonic FS-A1WSX, Philips NMS 8220, Philips NMS 8245, Philips NMS 8280, Philips VG 8230, Philips VG 8235, Philips VG 8000, Pravetz 82, Ringo R470, Spectravideo SVI-838, Sanyo PHC, Sistema 700, Specialist, Microdigital TK-3000 IIe, TK80, TK82, TK83, TK85, TK95, Thomson TO7/70, Thomson TO9, Toshiba Pasopia, Toshiba Pasopia 5, Toshiba Pasopia 7, Toshiba Pasopia IQ, Transam Triton, UKNC, UT-88, Varix VC 50, Vila Velebita.
+- Folded into an existing answer as an alias (2): MSX2+ -> MSX, Sinclair ZX Spectrum +2 -> ZX Spectrum.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 5.
+- Left for you in the Inbox: 54 (54 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

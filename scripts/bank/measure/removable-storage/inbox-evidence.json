@@ -1,32 +1,8 @@
 {
- "Advanced Digital Recording": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Advanced_Digital_Recording",
-   "text": "Magnetic tape data storage format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "ArVid": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ArVid",
-   "text": "Adaptation of VHS for data storage",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Astron Card": [
   {
    "source": "https://en.wikipedia.org/wiki/Astron_Card",
    "text": "Storage medium for computer software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Bee Card": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bee_Card_%28game_cartridge%29",
-   "text": "ROM cartridge medium for MSX computer software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -91,14 +67,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cantata 700": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cantata_700",
-   "text": "Background music system and tape format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Capacitance Electronic Disc (CED)": [
   {
    "source": "https://en.wikipedia.org/wiki/Capacitance_Electronic_Disc",
@@ -115,26 +83,10 @@
    "when": "2026-12-06"
   }
  ],
- "Commodore 1581": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Commodore_1581",
-   "text": "Commodore floppy disk drive",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Compact Disc Digital Audio (CD-DA)": [
   {
    "source": "https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio",
    "text": "Data format used for audio compact discs",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "DC-International": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DC-International",
-   "text": "Tape cassette format developed by Grundig",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -201,14 +153,6 @@
    "text": "Disk pack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Double-sided disk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Double-sided_disk",
-   "text": "Data storage device",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Famicom Disk System": [
@@ -321,14 +265,6 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "LS-120/LS-240": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
-   "text": "LS-120/LS-240",
-   "via": "authority-finds.py (removable-storage.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "LS-R": [
@@ -459,14 +395,6 @@
    "when": "2026-12-06"
   }
  ],
- "ProDigi": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ProDigi",
-   "text": "Japanese reel-to-reel digital tape format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "RDX": [
   {
    "source": "https://en.wikipedia.org/wiki/RDX_%28disk%29",
@@ -499,27 +427,19 @@
    "when": "2026-12-07"
   }
  ],
- "Sabamobil": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Sabamobil",
-   "text": "Audio tape format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Scalable Linear Recording": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Scalable_Linear_Recording",
-   "text": "Magnetic tape data storage format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Shaped compact disc": [
   {
    "source": "https://en.wikipedia.org/wiki/Shaped_compact_disc",
    "text": "Special variety of compact discs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SuperDisk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
+   "text": "LS-120/LS-240",
+   "via": "authority-finds.py (removable-storage.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -539,28 +459,12 @@
    "when": "2026-12-07"
   }
  ],
- "Triton Quick Disk Drive": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Triton_Quick_Disk_Drive",
-   "text": "Floppy disk drive",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "UDO": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Optical_storage_media",
    "text": "UDO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "V-Cord": [
-  {
-   "source": "https://en.wikipedia.org/wiki/V-Cord",
-   "text": "Short lived magnetic tape-based videocassette format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "VMD": [
@@ -579,6 +483,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Video CD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/White_Book_%28CD_standard%29",
+   "text": "CD standard for storing still pictures and motion video",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Videodisc": [
   {
    "source": "https://en.wikipedia.org/wiki/Videodisc",
@@ -593,14 +505,6 @@
    "text": "WORM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "White Book": [
-  {
-   "source": "https://en.wikipedia.org/wiki/White_Book_%28CD_standard%29",
-   "text": "CD standard for storing still pictures and motion video",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "XDCAM": [

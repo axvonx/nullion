@@ -200,6 +200,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 0.
 - Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:31 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): C. Mohan, Yinyu Ye, Harry Shum, Anant Agarwal, Anirudh Devgan, Bobby Murphy, Charles Wang, Gurtej Sandhu.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 3.
+- Left for you in the Inbox: 35 (35 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## aapi-computing-pioneer
 _Name an Asian American or Pacific Islander computing pioneer_
 

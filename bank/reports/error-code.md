@@ -236,3 +236,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Fletcher-4 -> Fletcher's checksum, Fletcher-8 -> Fletcher's checksum.
 - Rejected to design/inbox-rejected/error-code.md: 3.
 - Left for you in the Inbox: 10 (9 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Bacon–Shor code, CCIR 476, CSS code, Cyclic code, Even-weight code, Five-qubit error-correcting code, Gottesman–Kitaev–Preskill code, Hexacode, Lifted-product code, Online codes, Quantum convolutional code, Shor code, Space-time trellis code, Stabilizer code, Steane code, Sudoku code, Surface code, Two-out-of-five code.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 4.
+- Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -98,6 +98,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - DQC1 (auto)
 - Quantum Singular-Value Decomposition | QSVD Q. Singular-Value Decomposition (auto)
 - Grochow-Qiao group isomorphism algorithm | group isomorphism (auto)
+- Gradient Estimation and Learning Polynomials (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm
@@ -111,7 +112,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Adiabatic Algorithms (suggested: race)
 - Class Group (suggested: race)
 - Gaussian Boson Sampling | GBS Gaussian Boson Sampling (suggested: race)
-- Gradient Estimation and Learning Polynomials (suggested: heisenbug)
 - Hidden Nonlinear Structures (suggested: heisenbug)
 - Lattice Problems by Filtering (suggested: heisenbug)
 - Quantum Adiabatic Algorithm | QA Q. Adiabatic (suggested: leak)
@@ -119,7 +119,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - graph collision (suggested: race)
 - graph sparsification (suggested: heisenbug)
 - Principal ideal problem | principal ideal (suggested: race)
-- van Dam and Sasaki (suggested: heisenbug)
 - Counterfactual quantum computation (suggested: race)
 - Feynman's algorithm (suggested: race)
 - Quantum annealing (suggested: npe)

@@ -181,3 +181,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dec-computer.md: 43.
 - Left for you in the Inbox: 61 (61 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:31 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): PDP-16, VAX-11/700 series, AlphaServer 2000, VAXstation 3100 M30, VAXstation 3100 M38, AlphaStation 4/166, AlphaStation 4/233, AlphaStation 4/266, AlphaStation 4/275, AlphaStation 5/250, AlphaStation 5/300, AlphaStation 5/333, AlphaStation 5/350, AlphaStation 5/375, AlphaStation 5/400, AlphaStation 5/440, AlphaStation 5/466, AlphaStation 5/500, AlphaStation 5/533, AlphaStation 5/600, DEC Firefly, DEC Multia, Digital HiNote, PDP-11/73, PDP-14, VAX 6000.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dec-computer.md: 4.
+- Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -16,3 +16,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 10.1109/IEEESTD.2016.7786995 (suggested: heisenbug) — A DOI string, not a standard name.
 - Broadband Wireless Access (suggested: leak) — Generic descriptive term, not a numbered standard name.
 - 802 overall network management (suggested: race) — Description of 802.1 scope, not a standard name.
+
+## 2026-12-07
+
+- da (suggested: heisenbug) — Bare two-letter fragment, not a typeable standard name.
+- dd (suggested: heisenbug) — Bare two-letter fragment, not a typeable standard name.

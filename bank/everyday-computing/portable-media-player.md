@@ -4,7 +4,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - MP3 player | MP3 players | Digital audio player (auto)
-- iPod | Apple iPod | Apple iPod video | iPod video (auto)
+- iPod | Apple iPod | Apple iPod video | iPod video | iPod+HP (auto)
 - iPod Classic | Apple iPod classic (auto)
 - iPod Touch | Apple iPod touch (auto)
 
@@ -31,9 +31,12 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Discman | Sony Discman | Sony Multimedia CD-ROM Player | CD Walkman | Portable CD player (auto)
 - Archos | Archos AV series | Archos Generation 4 | Archos Generation 5 | Archos Generation 6 | Archos Generation 7 | Archos PMA400 (auto)
 - Sansa | SanDisk Sansa | Sansa Fuze | Sansa Fuze+ | Sansa c200 series | Sansa e200 series | SanDisk portable media players | SanDisk Sansa Clip | SanDisk Sansa Fuze | Sansa Express | Sansa View (auto)
-- Samsung Yepp | Yepp | Samsung YP-R0 | Samsung YP-R1 | Samsung YP-S3 | Samsung YP-P series (auto)
+- Samsung Yepp | Yepp | Samsung YP-R0 | Samsung YP-R1 | Samsung YP-S3 | Samsung YP-P series | Samsung Yepp U Series (auto)
 - FiiO | FiiO X Series | FiiO X3 Portable Music Player (auto)
 - HipZip (auto)
+- Playaway (auto)
+- Samsung Pebble (auto)
+- VideoNow (auto)
 
 ## Heisenbug
 - iPodLinux (auto)
@@ -79,41 +82,25 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - OpenNeo (auto)
 - Sûrtab (auto)
 - Talkgirl (auto)
+- Notel (auto)
+- Sony Rolly (auto)
+- Stereobelt (auto)
 
 ## Bit Flip
 - Personal Jukebox | Compaq PJB | PJB-100
 
 ## Inbox
 - S1 MP3 player (suggested: heisenbug)
-- Panasonic SL-CT series (suggested: heisenbug)
 - Toshiba Walky (suggested: heisenbug)
 - Panasonic Shockwave (suggested: heisenbug)
 - Rio Volt (suggested: heisenbug)
-- Podzilla (suggested: heisenbug)
 - Linux4Nano (suggested: heisenbug)
 - Lasonic (suggested: race)
-- Meizu (suggested: leak)
-- Agptek Rocker | Agptek Rocker / Benjie T6 (suggested: race)
-- DM270 (suggested: heisenbug)
 - iHiFi 760/960 (suggested: heisenbug)
 - iHiFi 770 (suggested: heisenbug)
 - iHiFi 770C (suggested: heisenbug)
 - iHiFi 800 (suggested: heisenbug)
 - Iriver E-series (suggested: race)
-- KingstonKPEX (suggested: heisenbug)
-- Majority Audio (suggested: heisenbug)
-- MobibluPort (suggested: leak)
-- RioKarmaPort (suggested: race)
-- S1mp3.org (suggested: heisenbug)
-- Towada Audio (suggested: heisenbug)
-- iPod+HP (suggested: race)
-- Notel (suggested: heisenbug)
 - Play-Yan (suggested: heisenbug)
-- Playaway (suggested: race)
 - Pocket Disc (suggested: heisenbug)
 - Pocket Rockers (suggested: heisenbug)
-- Samsung Pebble (suggested: race)
-- Samsung Yepp U Series (suggested: race)
-- Sony Rolly (suggested: heisenbug)
-- Stereobelt (suggested: heisenbug)
-- VideoNow (suggested: race)

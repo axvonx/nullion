@@ -41,6 +41,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Meltdown | Meltdown attack (auto)
 - Rowhammer (auto)
 - Logjam (auto)
+- Cache timing attack (auto)
 
 ## Memory leak
 - Adaptive chosen-ciphertext attack (auto)
@@ -49,6 +50,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Power analysis attack | Power Analysis Attacks (auto)
 - Fluhrer-Mantin-Shamir attack | RC4-Attack-FMS (auto)
 - SSL stripping (auto)
+- Coppersmith's method | Coppersmith method (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
@@ -57,6 +59,11 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - AlFardan RC4 attack | RC4-Attack-AlF (auto)
 - TIME (auto)
 - Zygalski sheets (auto)
+- Algebraic attack (auto)
+- Distinguishing attack (auto)
+- KRACK (auto)
+- Pohlig–Hellman algorithm (auto)
+- Reflection attack (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -136,6 +143,9 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Mantin attack | RC4-Attack-Man (auto)
 - Paul-Preneel attack | RC4-Attack-Pau (auto)
 - Hill climbing cryptanalysis (auto)
+- Bicycle attack (auto)
+- GoFetch (auto)
+- TLBleed (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
@@ -143,17 +153,6 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 ## Inbox
 - ROCA | ROCA vulnerability (suggested: leak)
 - Traffic analysis (suggested: leak)
-- Klima03 (suggested: heisenbug)
 - TEMPEST (suggested: leak)
-- Algebraic attack (suggested: race)
-- Bicycle attack (suggested: heisenbug)
-- Cache timing attack (suggested: npe)
-- Coppersmith's method | Coppersmith method (suggested: leak)
-- Distinguishing attack (suggested: race)
 - EFAIL (suggested: race)
-- GoFetch (suggested: heisenbug)
-- KRACK (suggested: race)
-- Pohlig–Hellman algorithm (suggested: race)
-- Reflection attack (suggested: race)
 - SigSpoof (suggested: heisenbug)
-- TLBleed (suggested: heisenbug)

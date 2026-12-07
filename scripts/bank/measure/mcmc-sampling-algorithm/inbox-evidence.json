@@ -15,22 +15,6 @@
    "when": "2026-12-06"
   }
  ],
- "Adaptive Persistent Sampling": [
-  {
-   "source": "https://blackjax-devs.github.io/blackjax/",
-   "text": "blackjax.smc blackjax.smc.adaptive_persistent_sampling",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Adaptive persistent sampling SMC": [
-  {
-   "source": "https://blackjax-devs.github.io/blackjax/",
-   "text": "adaptive_persistent_sampling_smc",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Barker proposal MCMC": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -103,22 +87,6 @@
    "when": "2026-12-07"
   }
  ],
- "Dynamic Adjusted MCLMC": [
-  {
-   "source": "https://blackjax-devs.github.io/blackjax/",
-   "text": "blackjax.mcmc.adjusted_mclmc_dynamic",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Dynamic Monte Carlo method": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dynamic_Monte_Carlo_method",
-   "text": "Dynamic Monte Carlo method",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Generalized Hamiltonian Monte Carlo": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -137,6 +105,24 @@
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "mhmc / multinomial_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "class UncalibratedHamiltonianMonteCarlo",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "windowed_adaptive_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "windowed_adaptive_hmc",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -186,6 +172,14 @@
    "source": "https://en.wikipedia.org/wiki/Leimkuhler%E2%80%93Matthews_method",
    "text": "Leimkuhler–Matthews method",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MCLMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.adjusted_mclmc_dynamic",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -251,12 +245,16 @@
    "text": "pymc.step_methods.hmc.NUTS",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Persistent Sampling": [
+  },
   {
-   "source": "https://blackjax-devs.github.io/blackjax/",
-   "text": "blackjax.smc.persistent_sampling",
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "windowed_adaptive_nuts",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "windowed_adaptive_nuts",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -413,22 +411,6 @@
    "when": "2026-12-07"
   }
  ],
- "Uncalibrated Hamiltonian Monte Carlo": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "class UncalibratedHamiltonianMonteCarlo",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Uncalibrated Random Walk": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "class UncalibratedRandomWalk",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "UncalibratedLangevin": [
   {
    "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
@@ -458,20 +440,6 @@
    "when": "2026-12-06"
   }
  ],
- "annealed importance sampling": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "sample_annealed_importance_chain",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
-   "text": "sample_annealed_importance_chain",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "differential evolution MCMC": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
@@ -494,20 +462,6 @@
    "when": "2026-12-06"
   }
  ],
- "msis": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "msis",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
-   "text": "msis",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "parallel tempering": [
   {
    "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
@@ -526,34 +480,6 @@
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "additive_step_random_walk / normal_random_walk",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "windowed adaptive HMC": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "windowed_adaptive_hmc",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
-   "text": "windowed_adaptive_hmc",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "windowed adaptive NUTS": [
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
-   "text": "windowed_adaptive_nuts",
-   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
-   "text": "windowed_adaptive_nuts",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

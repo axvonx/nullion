@@ -78,3 +78,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - freeino (suggested: heisenbug) — NetBSD config option, not a filesystem.
 - inot2ext2dt (suggested: heisenbug) — NetBSD config option, not a filesystem.
 - versioning file system (suggested: race) — Generic feature category, not a named filesystem implementation.
+
+## 2026-12-07
+
+- ext2fsx (suggested: heisenbug) — A macOS ext2 driver, not a file system itself.
+- CacheFS (suggested: race) — CacheFS is a caching layer over other file systems, not a standalone one.
+- Global Storage Architecture (suggested: heisenbug) — IBM distributed file system; out of scope.
+- Multi Protocol File System (suggested: heisenbug) — EMC network file system; out of scope.
+- Tagsistant (suggested: heisenbug) — FUSE-based semantic layer, a stacking layer that is out of scope.

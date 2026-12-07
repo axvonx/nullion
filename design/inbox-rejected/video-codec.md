@@ -18,3 +18,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - QDMC | AV_CODEC_ID_QDMC (suggested: heisenbug) — QDMC is an audio codec.
 - VPlayer | AV_CODEC_ID_VPLAYER (suggested: heisenbug) — VPlayer is a subtitle format, not a video codec.
 - zlib | AV_CODEC_ID_ZLIB (suggested: race) — zlib is a general data compression library, not video codec.
+
+## 2026-12-07
+
+- R210 | AV_CODEC_ID_R210 (suggested: heisenbug) — Uncompressed pixel format, not a compression codec
+- Raw Video | AV_CODEC_ID_RAWVIDEO (suggested: race) — Uncompressed video, not a named compression codec
+- B-MAC (suggested: heisenbug) — Analog satellite TV transmission system, not a compression codec.
+- TDVision (suggested: heisenbug) — A company, not a codec.

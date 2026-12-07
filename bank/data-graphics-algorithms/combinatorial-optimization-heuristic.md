@@ -46,6 +46,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Krill Herd Algorithm (auto)
 - Moth-Flame Optimization (auto)
 - Sine Cosine Algorithm (auto)
+- Adaptive simulated annealing (auto)
 
 ## Race condition
 - quantum annealing (auto)
@@ -84,6 +85,11 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Water Wave Optimization (auto)
 - Whale Optimization Algorithm (auto)
 - Backtracking Search Algorithm (auto)
+- Cellular evolutionary algorithm (auto)
+- Fiduccia–Mattheyses algorithm (auto)
+- Greedy number partitioning (auto)
+- Min-conflicts algorithm (auto)
+- Shifting bottleneck heuristic (auto)
 
 ## Heisenbug
 - Kernighan–Lin algorithm | Kernighan-Lin | Kernighan-Lin algorithm | KL heuristic (auto)
@@ -193,6 +199,9 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Key Cutting Algorithm (auto)
 - Special Forces Algorithm (auto)
 - Stellar Oscillation Optimizer (auto)
+- Mean field annealing (auto)
+- Recursive largest first algorithm (auto)
+- Very large-scale neighborhood search (auto)
 
 ## Bit Flip
 - min-conflicts heuristic
@@ -201,17 +210,8 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 ## Inbox
 - Evolutionary Algorithm (suggested: npe)
 - Dujiangyan Irrigation System (suggested: heisenbug)
-- Adaptive simulated annealing (suggested: leak)
 - Best-fit bin packing (suggested: leak)
-- Cellular evolutionary algorithm (suggested: race)
 - Espresso heuristic | Espresso heuristic logic minimizer (suggested: heisenbug)
-- Fiduccia–Mattheyses algorithm (suggested: race)
-- Greedy number partitioning (suggested: race)
 - Iterated conditional modes (suggested: heisenbug)
-- Mean field annealing (suggested: heisenbug)
-- Min-conflicts algorithm (suggested: race)
-- Recursive largest first algorithm (suggested: heisenbug)
 - Secretary bird optimization algorithm (suggested: heisenbug)
-- Shifting bottleneck heuristic (suggested: race)
 - Stochastic tunneling (suggested: heisenbug)
-- Very large-scale neighborhood search (suggested: heisenbug)

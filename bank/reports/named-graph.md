@@ -515,3 +515,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Bicolorable Graph -> bipartite graph, Hypercube Graphs -> hypercube graph, Triangulated Graph -> chordal graph.
 - Rejected to design/inbox-rejected/named-graph.md: 1.
 - Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (61): Determined by Resistance Graph, Diagonal Intersection Graph, H-star connected graphs, Imperfect Graphs, Nonplanar graphs, 1-planar graph, Aperiodic graph, BF-graph, β-skeleton, biclique-free graph, bipartite hypergraph, bounded expansion graph class, Calkin–Wilf tree, Cantor tree, causal graph, centered tree, χ-bounded graph class, clique graph, covering graph, d-interval hypergraph, deterministic scale-free network, Erdős–Diophantine graph, Gabriel graph, Games graph, geometric spanner, H-tree, Homogeneous tree, Hypertree network, k-outerplanar graph, Kramer graph, Levi graph, Line graph of a hypergraph, M22 graph, Magic graph, Marked graph, Matchstick graph, Moral graph, Nearest neighbor graph, Penny graph, Prime graph, Propositional directed acyclic graph, Pseudorandom graph, Quantum graph, Quasi-median networks, Recursive tree, Relative neighborhood graph, Semi-Yao graph, Sequence graph, Shift graph, Shortest-path tree, Smith graph, Square lattice, st-planar graph, Stepwise irregular graph, Temporal network, Thrackle, Berggren tree, Uniquely colorable graph, Unit distance graph, Urquhart graph, Yao graph.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/named-graph.md: 1.
+- Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

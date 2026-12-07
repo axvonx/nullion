@@ -289,3 +289,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): DCM -> DICOM, PTIF -> TIFF, Windows Metafile (WMF) -> WMF, Adobe Photoshop PSD -> PSD.
 - Rejected to design/inbox-rejected/image-file-format.md: 394.
 - Left for you in the Inbox: 75 (66 unsure, 9 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Exif (Exif is a metadata standard embedded in JPEG/TIFF, not a standalone image file format (Exif/JPEG is a variant of JPEG); not a distinct image format answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): AVCI, KTX2, Drawfile, FXG, MBM, MrSID, OTA, Segmented Hyper Graphics.
+- Folded into an existing answer as an alias (1): GeoTIFF -> TIFF.
+- Rejected to design/inbox-rejected/image-file-format.md: 9.
+- Left for you in the Inbox: 68 (59 unsure, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

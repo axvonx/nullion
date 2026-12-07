@@ -385,3 +385,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): MyST Markdown -> Markdown, Markdown Extra -> Markdown.
 - Rejected to design/inbox-rejected/markup-language.md: 3.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): Compact HTML, Office Open XML PresentationML, OBML, AnIML, BeerXML, CCXML, ChordPro, Commodity Product Markup Language, Common Alerting Protocol, Compiled Wireless Markup Language, DFXML, EML, Edge Side Includes, Electronic Commerce Modeling Language, XCCDF, FicML, Fuzzy Markup Language, GXL, IMS VDEX, IPTC 7901, ISO-TimeML, Interscript, JSML, JSDL, MARIA XML, MSCML, NLSML, NeuroML, PNML, PhyloXML, PLS, RDFa, RDDL, SABLE, SAML, SCXML, Strategy Markup Language, TeXML, TTML, TrigML, VTML, WTVML, WXXM, WITSML, XACML, XML Events, XrML.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/markup-language.md: 1.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

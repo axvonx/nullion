@@ -31,28 +31,12 @@
    "when": "2026-12-07"
   }
  ],
- "Amico 2000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Amico_2000",
-   "text": "6502-based computer from Italy",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Amiga 2000": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Amstrad NC100": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Amstrad_NC100",
-   "text": "Notebook computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Apple II": [
@@ -247,14 +231,6 @@
    "when": "2026-12-07"
   }
  ],
- "CompuMate": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
-   "text": "CompuMate",
-   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Compucolor": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -371,14 +347,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/E%27Lite",
    "text": "1982 microcomputer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "EDUC-8": [
-  {
-   "source": "https://en.wikipedia.org/wiki/EDUC-8",
-   "text": "Early Australian hobby computer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -595,14 +563,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Hector_%28microcomputer%29",
    "text": "Series of microcomputers produced in France in the early 1980s",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Hitachi Flora Prius": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Hitachi_Flora_Prius",
-   "text": "Hitachi Flora Prius",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -877,7 +837,7 @@
    "when": "2026-12-07"
   }
  ],
- "MSX2+": [
+ "MSX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
    "text": "MSX2+/TurboR",
@@ -1659,14 +1619,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sinclair ZX Spectrum +2": [
-  {
-   "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
-   "text": "Sinclair Spectrum +2 and +3",
-   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Sistema 700": [
   {
    "source": "https://en.wikipedia.org/wiki/Sistema_700",
@@ -2283,6 +2235,12 @@
    "text": "Spectrum 16K/48K",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
+   "text": "Sinclair Spectrum +2 and +3",
+   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Zenith Eazy PC": [

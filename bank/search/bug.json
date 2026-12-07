@@ -74,6 +74,13 @@
  "Algorithm downgrade": "algorithm downgrade attack TLS",
  "Type confusion": "type confusion memory vulnerability",
  "silent data corruption": "silent data corruption computing",
+ "thundering herd": "thundering herd problem software",
+ "Bridging fault": "bridging fault circuit testing",
+ "Byzantine fault": "Byzantine fault tolerance distributed systems",
+ "Halloween Problem": "Halloween Problem database update anomaly",
+ "Paper cut bug": "paper cut bug software usability",
+ "Poison message": "poison message queue messaging",
+ "Z-fighting": "Z-fighting computer graphics depth buffer",
  "Mandelbug": "Mandelbug software bug",
  "Schrödinbug": "Schrödinbug software bug Schrödinger",
  "Hindenbug": "Hindenbug software bug",
@@ -119,5 +126,9 @@
  "Japanese calendar era bug": "Japanese calendar era bug software",
  "catastrophic cancellation": "catastrophic cancellation floating-point arithmetic",
  "phase-of-the-moon bug": "phase of the moon software bug",
+ "Beaujolais effect": "Beaujolais effect software bug",
+ "Cupertino effect": "Cupertino effect software bug",
+ "Fandango on core": "Fandango on core software bug",
+ "Storage violation": "storage violation computer error",
  "moth": "moth first computer bug Grace Hopper"
 }

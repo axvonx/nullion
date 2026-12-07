@@ -222,6 +222,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 1.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:26 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): T5 (The evidence describes T5 as a series of large language models, which are trained models rather than an architecture. The scope excludes individual trained models. The underlying design is an encoder-decoder Transformer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Spatial neural network, Detection Transformer (DETR), Diffusion model, Flow-based generative model, Latent diffusion model, Mixture of experts, Neural field, Neural operators, RAMnets, State space model, StyleGAN, Unorganised machine, XLNet, YOLO.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
+- Left for you in the Inbox: 14 (13 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

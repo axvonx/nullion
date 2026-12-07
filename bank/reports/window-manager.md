@@ -293,3 +293,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Enlightenment (E16) -> Enlightenment.
 - Rejected to design/inbox-rejected/window-manager.md: 1.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): PlayWM (The listed string is 'PlayWM [ citation needed ]', a prose fragment with a Wikipedia annotation. The Comparison of X window managers page does list a PlayWM row, so it likely exists. But the unflagged name 'PlayWM' is a variant of the same entry, and I can't confirm it from the evidence given. Reject the entry as listed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Canoe.
+- Folded into an existing answer as an alias (2): eggwm-qt5 -> eggwm, ionwl-git -> IonWL.
+- Rejected to design/inbox-rejected/window-manager.md: 2.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

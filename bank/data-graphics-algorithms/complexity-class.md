@@ -123,6 +123,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - coUAM | UAM cc (auto)
 - coUSBP | USBP cc (auto)
 - coUWAPP | UWAPP cc (auto)
+- ⊕SAC^1 (auto)
 
 ## Heisenbug
 - QCMA | quantum classical MA (auto)
@@ -414,13 +415,13 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - frIP (auto)
 - para-NL[f(k) log n] | para-NL[f log] (auto)
 - coNP/one | cocap.NP/one (auto)
+- BNQP (auto)
 
 ## Bit Flip
 - BQP_CTC
   note: Aaronson and Watrous (2008) proved that quantum computers with access to closed timelike curves (time travel) decide exactly PSPACE, the same as classical computers with time travel.
 
 ## Inbox
-- ⊕SAC^1 (suggested: race)
 - ACC^0 (suggested: leak)
 - CL#P (suggested: heisenbug)
 - D#P (suggested: heisenbug)
@@ -429,12 +430,10 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - AC^0/poly (suggested: race)
 - APX (suggested: leak)
 - BH_2 (suggested: heisenbug)
-- BNQP (suggested: heisenbug)
 - BP·PP (suggested: heisenbug)
 - FO (suggested: race)
 - GI (suggested: race)
 - GapAC0 (suggested: heisenbug)
-- GapL (suggested: race)
 - IOP (suggested: race)
 - LogLog (suggested: heisenbug)
 - MAC^0 (suggested: race)
@@ -443,12 +442,8 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - MaxSNP_0 (suggested: heisenbug)
 - ModP (suggested: race)
 - NP/1 | NP/one (suggested: heisenbug)
-- OptP (suggested: race)
 - P-LOCAL (suggested: heisenbug)
 - P-RLOCAL (suggested: race)
-- PLS (suggested: race)
-- PPA (suggested: race)
-- PPADS (suggested: heisenbug)
 - QL (suggested: heisenbug)
 - SIZE (suggested: race)
 - XL (suggested: heisenbug)

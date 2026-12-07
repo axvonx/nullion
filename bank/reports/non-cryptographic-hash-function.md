@@ -80,3 +80,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (8): FNV-64 -> FNV-1a, MurmurHash2_160 -> MurmurHash, PMurHash32 -> MurmurHash, JenkinsOOAT_perl -> Jenkins One-at-a-Time, MetroHash128CRC_1 -> MetroHash, MetroHash128CRC_2 -> MetroHash, MetroHash64CRC_1 -> MetroHash, MetroHash64CRC_2 -> MetroHash.
 - Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 10.
 - Left for you in the Inbox: 21 (11 unsure, 10 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): MurmurOAAT, X17, FastestHash, FNV1A_Pippip_Yurii, FNV1A_Totenschiff, PMPML_32, PMPML_64, Nilsimsa, UUHash.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 1.
+- Left for you in the Inbox: 14 (4 unsure, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

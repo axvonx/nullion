@@ -117,6 +117,8 @@ id: css-framework · domain: languages-tools · status: approved
 - Basic.css (auto)
 - SASS-ZERO (auto)
 - SPCSS (auto)
+- Blades (auto)
+- dummy.css (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML
@@ -124,7 +126,4 @@ id: css-framework · domain: languages-tools · status: approved
 ## Inbox
 - Material Components for the Web (suggested: race)
 - Open Props (suggested: race)
-- Blades (suggested: heisenbug)
 - FONG (suggested: heisenbug)
-- dummy.css (suggested: heisenbug)
-- jQuery Mobile (suggested: race)

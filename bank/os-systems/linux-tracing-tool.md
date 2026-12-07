@@ -11,7 +11,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - ltrace (auto)
 - execsnoop (auto)
 - iolatency (auto)
-- ftrace (auto)
+- ftrace | dynamic ftrace (auto)
 - LTTng | Linux Trace Toolkit next generation (auto)
 - bpftrace (auto)
 - BCC | BPF Compiler Collection (auto)
@@ -230,6 +230,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - rtla hwnoise (auto)
 - System Trace Module (auto)
 - HiSilicon PCIe Tune and Trace (PTT) (auto)
+- DProbes (auto)
 
 ## Bit Flip
 - mmiotrace
@@ -264,10 +265,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - HiSilicon PCIe Tune and Trace device (suggested: heisenbug)
 - System Trace Module (STM) | System Trace Module stm_source (suggested: heisenbug)
 - BCC (BPF Compiler Collection) | The bcc frontend for eBPF (suggested: leak)
-- ftrace_ops | The ftrace_ops structure (suggested: heisenbug)
 - Trace performance monitoring and diagnostics monitor (suggested: heisenbug)
 - perf_event_open | You call the perf_event_open system call (suggested: heisenbug)
-- dynamic ftrace (suggested: race)
 - relayfs | relayfs or something (suggested: heisenbug)
 - SystemTap lwtools (suggested: heisenbug)
-- DProbes (suggested: heisenbug)

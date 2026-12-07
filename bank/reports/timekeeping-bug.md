@@ -210,6 +210,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 36.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:34 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): 2015 leap second, Years 32,768 and 65,536 problems, Japanese calendar era bug, Year 2011 problem.
+- Folded into an existing answer as an alias (1): leap second -> 2012 leap second.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

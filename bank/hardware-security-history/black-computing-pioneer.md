@@ -21,6 +21,8 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Nicki Washington | Alicia Nicki Washington (auto)
 - Kwabena Boahen | Boahen (auto)
 - Lisa Gelobter (auto)
+- Meredith Broussard (auto)
+- Yeshimabeit Milner (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -60,6 +62,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Miriam D. Mann (auto)
 - Victoria Chibuogu Nneji (auto)
 - Valencia Koomson (auto)
+- Nii Quaynor (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist)
@@ -69,12 +72,10 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Leilani Battle (suggested: race)
 - Angela Benton (suggested: race)
 - Janet Emerson Bashen (suggested: heisenbug)
-- Meredith Broussard (suggested: race)
 - Renetta Garrison Tull (suggested: race)
 - Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (suggested: race)
 - Talitha Washington (suggested: race)
 - Wendy Okolo (suggested: heisenbug)
-- Yeshimabeit Milner (suggested: race)
 - Evelyn Nicol (suggested: heisenbug)
 - Felecia Davis (suggested: heisenbug)
 - Geraldine Claudette Darden (suggested: heisenbug)
@@ -83,4 +84,3 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Omayra Ortega (suggested: heisenbug)
 - Ulrica Wilson (suggested: heisenbug)
 - Virginia Newell (suggested: heisenbug)
-- Nii Quaynor (suggested: heisenbug)

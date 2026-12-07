@@ -14,3 +14,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://doi.org/10.1090/S0025-5718-1973-0329236-7 (suggested: heisenbug) — A DOI URL, not a method name.
 - https://doi.org/10.1145/321850.321860 (suggested: heisenbug) — A DOI URL, not a method name.
 - https://doi.org/10.1145/363067.363115 (suggested: heisenbug) — A DOI URL, not a method name.
+
+## 2026-12-07
+
+- Stochastic approximation (suggested: race) — Broad family for stochastic optimization/root-finding; not a single named method.

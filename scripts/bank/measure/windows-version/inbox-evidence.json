@@ -582,6 +582,30 @@
    "text": "25H2",
    "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows_version_history",
+   "text": "26H1",
+   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Microsoft_Windows_versions",
+   "text": "26H1",
+   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows_version_history",
+   "text": "26H2",
+   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Microsoft_Windows_versions",
+   "text": "26H2",
+   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Windows 2.0": [
@@ -820,22 +844,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_Microsoft_Windows_versions",
    "text": "Windows CE 5.0",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Windows CE Handheld PC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Windows_Embedded_Compact",
-   "text": "Devices named \"handheld PC\"",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Windows CE Palm-size PC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Windows_Embedded_Compact",
-   "text": "Devices named \" Palm-size PC \"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1510,34 +1518,6 @@
    "text": "Windows for Pen Computing",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Windows version 26H1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows_version_history",
-   "text": "26H1",
-   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_Microsoft_Windows_versions",
-   "text": "26H1",
-   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Windows version 26H2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows_version_history",
-   "text": "26H2",
-   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_Microsoft_Windows_versions",
-   "text": "26H2",
-   "via": "authority-finds.py (windows-version.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

@@ -255,3 +255,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/testing-technique.md: 2.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 7/8; flagged (stayed in the Inbox): Attack patterns (Wikipedia article is about attack patterns (security exploit descriptions, as in CAPEC), not a testing technique per se; it is a catalog of attack types, closer to a bug/threat class. Tier 'Race condition' also too deep-ish but moot.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Agile testing, Continuous testing, Decision-to-decision (DD) path testing, Dynamic application security testing, Hardware-in-the-loop testing, Interactive application security testing, March test.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/testing-technique.md: 2.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

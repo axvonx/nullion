@@ -69,6 +69,9 @@ id: lock · domain: os-systems · status: approved
 - mandatory lock
 - ACCESS EXCLUSIVE lock | AccessExclusiveLock
 - Sleeping lock | Sleeping locks (auto)
+- Funnel (auto)
+- Index locking (auto)
+- Ricart–Agrawala algorithm (auto)
 
 ## Heisenbug
 - qrwlock | queued rwlock | queued read-write lock
@@ -133,6 +136,7 @@ id: lock · domain: os-systems · status: approved
 - fissile lock (auto)
   note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 - Robust Mutex | Setting the Mutex's Robust Attribute (auto)
+- Suzuki–Kasami algorithm (auto)
 
 ## Bit Flip
 - Malthusian lock
@@ -141,14 +145,8 @@ id: lock · domain: os-systems · status: approved
 ## Inbox
 - Code locking (suggested: race)
 - Data Locking (suggested: race)
-- Hardware Spinlock Framework (suggested: heisenbug)
 - Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (suggested: race)
 - mtx_pool (suggested: leak)
 - Automatic mutual exclusion (suggested: race)
 - Distributed lock manager (suggested: leak)
-- Double-checked locking (suggested: npe)
 - Double-ended synchronization (suggested: heisenbug)
-- Funnel (suggested: race)
-- Index locking (suggested: race)
-- Ricart–Agrawala algorithm (suggested: race)
-- Suzuki–Kasami algorithm (suggested: heisenbug)

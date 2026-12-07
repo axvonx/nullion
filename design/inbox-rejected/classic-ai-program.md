@@ -15,3 +15,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TPM Archive (suggested: heisenbug) — An archive website, not a program.
 - ChatterBot (suggested: leak) — Generic term for chatbots, not a named system.
 - pgnutil (suggested: heisenbug) — PGN utility for handling chess game files; not an AI program or engine.
+
+## 2026-12-07
+
+- Cepheus (suggested: heisenbug) — Cepheus, the poker bot, dates from 2015.
+- Discovery system (suggested: heisenbug) — Discovery system is a generic concept, not a named program.

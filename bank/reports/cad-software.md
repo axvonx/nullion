@@ -276,3 +276,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cad-software.md: 0.
 - Left for you in the Inbox: 20 (19 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:26 UTC (Sonnet; precision check 8/10, second sample 6/10; flagged (stayed in the Inbox): 3D Slash (Block-based 3D modeling for beginners and 3D printing. It is listed in the CAD category, but it is a casual voxel-style modeling tool rather than precise engineering design. The scope's Tinkercad precedent argues for member, so this is borderline; leaning false because it lacks precise modeling.); Qucs-S (Qucs-S is a circuit simulator GUI over SPICE engines. The scope excludes pure simulation tools without modeling, although it has a schematic editor. Listed on the EDA comparison page, but it is mainly simulation.); CityEngine (Procedural 3D city generator for urban visualization, not precise engineered CAD; the source line is only '3D modeling software' and it is not in the CAD category.); KOMPAS-Builder (No evidence; the real product is KOMPAS-3D (CAD) and 'KOMPAS-Builder' is not a known name, so likely invented or a variant; unsure it exists.); CLO3D (CLO is 3D garment/fashion design software (apparel simulation), not engineering CAD of precise physical models; no source line; unsure it fits scope.); TINA-TI (TINA-TI is a SPICE-based circuit simulator from TI (TINA-TI listed in EDA comparison); pure simulation, out of scope, and a variant of TINA.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cad-software.md: 2.
+- Left for you in the Inbox: 49 (48 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

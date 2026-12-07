@@ -9,3 +9,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - atrium AUR (suggested: heisenbug) — Package label 'atrium AUR' includes AUR marker, not a clean name.
+
+## 2026-12-07
+
+- COSMIC (suggested: leak) — COSMIC is a desktop environment as a whole; its compositor is cosmic-comp.
+- Skippy-XD (suggested: heisenbug) — Skippy-XD is a window switcher/expose tool, not a window manager.

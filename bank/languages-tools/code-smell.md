@@ -57,6 +57,7 @@ id: code-smell · domain: languages-tools · status: approved
 - erratic test | Flaky Test (auto)
 - Object Cesspool (auto)
 - Clever Code (auto)
+- Circular Dependency (auto)
 
 ## Race condition
 - slow tests (auto)
@@ -140,4 +141,3 @@ id: code-smell · domain: languages-tools · status: approved
 ## Inbox
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)
-- Circular Dependency (suggested: leak)

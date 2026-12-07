@@ -57,7 +57,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Ebitengine (auto)
 
 ## Race condition
-- id Tech | id Tech 4 | id Tech 7 | Id Tech 3 | Id Tech 5 | Id Tech 6 | Id Tech 8 | id Tech 2 | id Tech 2 Quake II engine | id Tech 6 / id Tech 7 | idTech 6/7 | id Tech 1 | Doom | ioquake3 (auto)
+- id Tech | id Tech 4 | id Tech 7 | Id Tech 3 | Id Tech 5 | Id Tech 6 | Id Tech 8 | id Tech 2 | id Tech 2 Quake II engine | id Tech 6 / id Tech 7 | idTech 6/7 | id Tech 1 | Doom | ioquake3 | Void Engine (auto)
 - Anvil | Anvil Engine | Anvil Next | Ubisoft Anvil | Anvil (game engine) | AnvilNext 2.0 (auto)
 - Infinity Engine | BioWare Infinity Engine (auto)
 - Gamebryo | Gamebryo Engine (auto)
@@ -312,7 +312,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
   note: Ultimate Play the Game's Filmation engine powered Knight Lore (1984) on the ZX Spectrum, which popularised the isometric 3D flip-screen adventure that many games then copied.
 
 ## Inbox
-- Void Engine (suggested: race)
 - Zero Engine (suggested: heisenbug)
 - DOME (suggested: race)
 - Dark Basic (suggested: race)
@@ -356,6 +355,5 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Episode Engine (suggested: race)
 - Fancade (suggested: race)
 - Hydra Engine (suggested: race)
-- Octeract Engine (suggested: heisenbug)
 - ParaEngine (suggested: heisenbug)
 - XnGine (suggested: heisenbug)

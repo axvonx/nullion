@@ -443,3 +443,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): X3D Fritz -> Fritz, Hiarcs Chess Explorer -> HIARCS.
 - Rejected to design/inbox-rejected/classic-ai-program.md: 4.
 - Left for you in the Inbox: 29 (28 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:24 UTC (Sonnet; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): POP-2 (POP-2 is a programming language from Edinburgh (1960s), used for AI work but not tied to a named AI system; scope excludes pure languages. No source line names it as AI.); Theorem Proving System (Generic description, not a name; the Wikipedia article is about Peter B. Andrews (a person), and TPS is only a loose label.))
+
+- Accepted into their suggested tiers as (auto), no source names them (49): Pocket Fritz, Speaktoit, Chess Champion 2175, Chess Player 2150, Fidelity Ultimate Chess Challenge, Fritz and Chesster, Hoyle Majestic Chess, Kasparov Chessmate, Kasparov's Gambit, Kasparov's Immortal, Virtual Chess 64, Virtual Kasparov, 20Q, AARON, Aleph, Anusaaraka, Crazy Stone, CuckooChess, D3web, Dipmeter Advisor, DART, FOIL, GIDEON, Golem, INGENIAS, IPPOLIT, Iamus, Ikarus, IsaPlanner, Jonny, LOLITA, Lisp-based Intelligent Software Agents, Mindpixel, MontyLingua, Naum, Nemesis, PROWLER, Progol, REBEL, Sigma knowledge engineering environment, SmarThink, Socrates, Spike, SNARC, Strelka, SystemOnTPTP, TAUM, WebCrow, Zappa.
+- Folded into an existing answer as an alias (3): Sargon 4 -> Sargon, Sargon III -> Sargon, Sargon V: World Class Chess -> Sargon.
+- Rejected to design/inbox-rejected/classic-ai-program.md: 2.
+- Left for you in the Inbox: 21 (20 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

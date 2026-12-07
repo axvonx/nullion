@@ -161,6 +161,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 28.
 - Left for you in the Inbox: 23 (23 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:33 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): Christopher Wylie (Cambridge Analytica whistleblower and data scientist; openly gay, listed in Category:Gay_scientists. Borderline notable in computing (data science), but he is mainly known as a whistleblower; I judge him a weak fit.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Edith Windsor, Peter Scott-Morgan, Maddy Thorson, Maia Arson Crimew.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 1.
+- Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 16/16 sampled answers are members (100%); 13/16 also have an acceptable tier. Not members: none.

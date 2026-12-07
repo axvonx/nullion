@@ -9,3 +9,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Mahr (suggested: heisenbug) — Mahr is the Islamic dowry, not a woman in computing.
+
+## 2026-12-07
+
+- Dame Rosie Stephenson-Goodknight (suggested: heisenbug) — Wikipedia editor and activist, not a computing role

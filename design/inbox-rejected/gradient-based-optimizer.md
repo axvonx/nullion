@@ -16,3 +16,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - OptimizationOptions (suggested: heisenbug) — tf.data options class, not an optimizer.
 - SyncReplicasOptimizer (suggested: heisenbug) — Distributed training wrapper for synchronous replicas, not an algorithm itself.
 - optax.SnapshotState (suggested: heisenbug) — State class API symbol, not an optimizer.
+
+## 2026-12-07
+
+- SdcaOptimizer (suggested: race) — SDCA is dual coordinate ascent, not a gradient-based parameter optimizer; also an API symbol.
+- Method of moving asymptotes (suggested: heisenbug) — MMA is a convex-approximation structural optimization method, not a gradient-update optimizer by scope.

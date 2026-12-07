@@ -204,3 +204,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/combinatorial-optimization-heuristic.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Espresso heuristic (Espresso is a heuristic logic minimizer, a program for two-level logic minimization; it is a tool/domain-specific, not a general combinatorial optimization metaheuristic, and the entry is a program description.); Best-fit bin packing (Online bin packing algorithm with approximation guarantees, and bin packing is a problem; best-fit is a simple greedy rule but listed as online algorithm, not a named metaheuristic/local-search heuristic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Adaptive simulated annealing, Cellular evolutionary algorithm, Fiduccia–Mattheyses algorithm, Greedy number partitioning, Mean field annealing, Min-conflicts algorithm, Recursive largest first algorithm, Shifting bottleneck heuristic, Very large-scale neighborhood search.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/combinatorial-optimization-heuristic.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

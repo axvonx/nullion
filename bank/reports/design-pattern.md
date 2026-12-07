@@ -309,3 +309,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/design-pattern.md: 3.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Sharding, Strangler Fig pattern, Test Double, Binding Properties, Canonical Protocol, Hierarchical Model–View–Controller, Immutable Interface, Join pattern, Logic Centralization, Post/Redirect/Get, Target–Action.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/design-pattern.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

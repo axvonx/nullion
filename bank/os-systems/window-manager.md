@@ -62,7 +62,7 @@ id: window-manager · domain: os-systems · status: approved
 - WMFS (auto)
 - aewm (auto)
 - Berry (auto)
-- eggwm (auto)
+- eggwm | eggwm-qt5 (auto)
 - emwm (auto)
 - hikari (auto)
 - jay (auto)
@@ -148,30 +148,26 @@ id: window-manager · domain: os-systems · status: approved
 - karmen (auto)
 - matwm2 (auto)
 - dkwm (auto)
-- IonWL | https://codeberg.org/ideasman42/IonWL (auto)
+- IonWL | https://codeberg.org/ideasman42/IonWL | ionwl-git (auto)
 - woodland | https://github.com/DiogenesN/woodland (auto)
 - wio | https://gitlab.com/Rubo/wio (auto)
+- Canoe | https://github.com/roblillack/canoe (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
   note: Scwm (Scheme Constraints Window Manager) used Greg Badros and Alan Borning's Cassowary linear-constraint solver to lay out windows, and Cassowary later became the basis of Apple's Auto Layout.
 
 ## Inbox
-- COSMIC (suggested: leak)
 - GNOME Shell (suggested: leak)
 - Mir (suggested: npe)
 - GNOME Kiosk (suggested: race)
 - ZWM: (suggested: heisenbug)
-- eggwm-qt5 (suggested: heisenbug)
-- ionwl-git (suggested: heisenbug)
 - OLWM/OLVWM (suggested: race)
 - PlayWM | PlayWM [ citation needed ] (suggested: heisenbug)
 - https://github.com/codic12/worm (suggested: heisenbug)
 - https://github.com/igalmarino/pila (suggested: heisenbug)
 - https://github.com/jcs/progman (suggested: heisenbug)
 - https://github.com/mangowm/mango (suggested: heisenbug)
-- Canoe | https://github.com/roblillack/canoe (suggested: heisenbug)
 - Noctalia | https://noctalia.dev/umbriel (suggested: heisenbug)
 - UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
 - steamcompmgr | steamcompmgr [ citation needed ] (suggested: race)
-- Skippy-XD (suggested: heisenbug)

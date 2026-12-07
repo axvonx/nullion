@@ -210,3 +210,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/package-manager.md: 10.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 7/10; flagged (stayed in the Inbox): Stable (The real name is pony-stable; 'Stable' is a generic word and the bare alias is too generic/common English. Evidence lines for 'Stable' are namesakes.); RepoFlow (RepoFlow is an artifact repository/registry service, not a package manager. Registries are out per scope.); #inqlude (Listed as '#inqlude' with a stray hash; the real name is inqlude (Qt library archive/package tool). Spelling variant with punctuation; the leading # makes this entry malformed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): rebar3, deps.clj, main.actor, Automatix, Listaller, M23 software distribution system, Optware.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/package-manager.md: 3.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

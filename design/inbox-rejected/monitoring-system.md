@@ -63,3 +63,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - IxChariot (suggested: race) — IxChariot is a network performance testing tool, a load tester.
 - mrtg-ping-probe | mrtg-ping-probe 2 (suggested: heisenbug) — A probe plugin for MRTG, not a system itself.
 - trafshow (suggested: race) — trafshow is an interactive console traffic viewer, not a monitoring system.
+
+## 2026-12-07
+
+- Brubeck (suggested: heisenbug) — Brubeck is a StatsD-compatible metrics aggregator, a component not a monitoring system.
+- Fing (suggested: leak) — Fing is a network scanner app, not a monitoring system.
+- LogLogic (suggested: heisenbug) — LogLogic is log management and SIEM, closer to security monitoring.
+- SNMP Informant (suggested: heisenbug) — SNMP Informant is a set of performance counters/agents, not a system.
+- AdventNet ManageEngine JMX Studio (suggested: race) — JMX Studio is a component/tool of ManageEngine, not a system itself.
+- MTD Netwiork Monioring Software (suggested: off-by-one) — Misspelled duplicate of MTD Network Monitoring Software.
+- MTD Network Monitring Software (suggested: off-by-one) — Misspelled variant of MTD Network Monitoring Software.
+- Procom+ ISDN/Modem monitoring (suggested: heisenbug) — Descriptive listing, not a clear product name.
+- System and Network Monitor (suggested: heisenbug) — Generic descriptive phrase, not a specific product name.
+- Chronograf | chronograf github (suggested: leak) — Chronograf is a dashboard UI for InfluxDB, but listing was a github link.
+- Alert on LAN (suggested: heisenbug) — Alert on LAN is a hardware management technology, not a monitoring system.
+- Conky (suggested: heisenbug) — Conky is a desktop system monitor display, not alerting system.
+- HP IT Management Software (suggested: heisenbug) — Umbrella product family, not a single monitoring system.
+- iftop (suggested: heisenbug) — iftop is an interactive process-viewer-like tool, not a monitoring system.
+- Net-SNMP (suggested: race) — Net-SNMP is an SNMP agent and tool suite implementing a protocol, not a monitoring system.
+- SpeedFan (suggested: leak) — SpeedFan is a local hardware sensor and fan control utility, not a monitoring system.
+- sysstat (suggested: race) — sysstat is a local performance statistics tool collection, not a monitoring system.

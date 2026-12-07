@@ -53,6 +53,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - VirtualLogix VLX (auto)
 - XenClient (auto)
 - IBM CP-40 (auto)
+- SmartOS (auto)
 
 ## Heisenbug
 - CP-67 (auto)
@@ -98,21 +99,19 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - VM/XA (auto)
 - Wind River Hypervisor (auto)
 - IBM M44/44X (auto)
+- VxWorks MILS Platform | Wind River VxWorks MILS Platform (auto)
 
 ## Bit Flip
 - Denali
 
 ## Inbox
-- SmartOS (suggested: race)
 - SubVirt (suggested: heisenbug)
 - VMware Infrastructure (suggested: leak)
 - VMware vSphere (suggested: npe)
 - vx32 (suggested: heisenbug)
-- VxWorks MILS Platform | Wind River VxWorks MILS Platform (suggested: heisenbug)
 - vkernel (suggested: heisenbug)
 - SIMMON (suggested: heisenbug)
 - SVISTA (suggested: heisenbug)
-- VMware ESX Server 3.0 atp (suggested: heisenbug)
 - Red Hat Virtualization (suggested: leak)
 - SVISTA 2004 (suggested: heisenbug)
 - Sun xVM (suggested: race)
@@ -121,4 +120,3 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Proxmox Virtual Environment (suggested: npe)
 - UTM (suggested: race)
 - Win4Lin (suggested: race)
-- ZeroVM (suggested: heisenbug)

@@ -75,3 +75,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (14): Research Unix (PDP-7) -> Research Unix, UNIX Third Edition -> Research Unix, OS/Net -> Solaris, 4.1BSD with BBN TCP/IP -> BSD, 4.3BSD from UWisc -> BSD, Research Unix 8th Edition -> Research Unix, Research Unix 5th Edition -> Research Unix, Research Unix 1st Edition -> Research Unix, Research Unix 4th Edition -> Research Unix, Net/2 -> BSD, Ninth Edition Unix -> Research Unix, Second Edition Unix -> Research Unix, Tenth Edition Unix -> Research Unix, Third Edition Unix -> Research Unix.
 - Rejected to design/inbox-rejected/operating-system.md: 2.
 - Left for you in the Inbox: 17 (14 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:26 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): TSS (Bare 'TSS' is an ambiguous disambiguation page. The real systems are TSS/360 and TSS/370, so this is an alias or abbreviation, not the product name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Pink, Aleph kernel, Cisco IOS XR, DOS XL, ICL Direct Machine Environment, Junos OS, Mbed OS, MicroEmpix, Mongoose OS, ND-COSMOS, PDP-8 4K Disk Monitor System, Pintos, RTLinux, Unraid, VP/MS.
+- Folded into an existing answer as an alias (2): Linux-libre -> Linux, Windows Server -> Windows.
+- Rejected to design/inbox-rejected/operating-system.md: 6.
+- Left for you in the Inbox: 26 (23 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

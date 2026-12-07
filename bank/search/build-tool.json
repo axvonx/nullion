@@ -37,6 +37,7 @@
  "Stack": "Stack Haskell build tool",
  "Buildr": "Buildr Ruby build tool",
  "Phing": "Phing PHP build tool",
+ "Buildroot": "Buildroot embedded Linux build system",
  "Premake": "Premake build configuration generator",
  "Just": "just command runner justfile",
  "Dune": "Dune OCaml build system",
@@ -54,6 +55,9 @@
  "DUB": "DUB D language build tool",
  "xbuild": "xbuild Mono build tool",
  "B2": "B2 Boost.Build build system",
+ "OpenEmbedded": "OpenEmbedded embedded Linux build framework",
+ "melange": "melange Chainguard package build tool",
+ "ASDF": "ASDF Common Lisp system definition facility",
  "remake": "remake GNU make debugger",
  "Bam": "Bam build system Lua",
  "Justbuild": "justbuild build system",
@@ -90,5 +94,7 @@
  "Altair FlowTracer": "Altair FlowTracer build tool",
  "OpenMake Meister": "OpenMake Meister build automation tool",
  "netsurf-buildsystem": "NetSurf buildsystem build tool",
+ "Blade": "Blade build system Tencent",
+ "LTIB": "LTIB Linux Target Image Builder",
  "redo": "redo recursive build system djb"
 }

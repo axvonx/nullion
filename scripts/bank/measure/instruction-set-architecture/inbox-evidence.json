@@ -64,6 +64,14 @@
    "when": "2026-12-07"
   }
  ],
+ "8051": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_MCS-51",
+   "text": "Single chip microcontroller series by Intel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AMD Am29000": [
   {
    "source": "https://people.computing.clemson.edu/~mark/architects.html",
@@ -85,14 +93,6 @@
    "text": "ARM/A32",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Alternate Instruction Set": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Alternate_Instruction_Set",
-   "text": "Instruction set architecture",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Apollo PRISM": [
@@ -888,14 +888,6 @@
    "when": "2026-12-07"
   }
  ],
- "IBM System i MI": [
-  {
-   "source": "https://handwiki.org/wiki/List_of_instruction_sets",
-   "text": "IBM System/38/IBM AS/400/ IBM System i MI code [ 68 ] [ 69 ]",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "IBM System/370-XA": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_System/370-XA",
@@ -974,14 +966,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Intel_MCS-48",
    "text": "Family of 8-bit microcontrollers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Intel MCS-51": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Intel_MCS-51",
-   "text": "Single chip microcontroller series by Intel",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1382,34 +1366,6 @@
    "when": "2026-12-06"
   }
  ],
- "PDP-4 / PDP-7 / PDP-9 / PDP-15": [
-  {
-   "source": "https://handwiki.org/wiki/List_of_instruction_sets",
-   "text": "PDP-4 / PDP-7 / PDP-9 / PDP-15",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.everybodywiki.com/List_of_instruction_sets",
-   "text": "PDP-4 / PDP-7 / PDP-9 / PDP-15",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "PDP-5 / PDP-8 / PDP-12": [
-  {
-   "source": "https://handwiki.org/wiki/List_of_instruction_sets",
-   "text": "PDP-5 / PDP-8 / PDP-12",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.everybodywiki.com/List_of_instruction_sets",
-   "text": "PDP-5 / PDP-8 / PDP-12",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "PDP-6": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -1422,20 +1378,6 @@
    "text": "PDP-6",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PDP-6 / PDP-10 / DECSYSTEM-20": [
-  {
-   "source": "https://handwiki.org/wiki/List_of_instruction_sets",
-   "text": "PDP-6 / PDP-10 / DECSYSTEM-20",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.everybodywiki.com/List_of_instruction_sets",
-   "text": "PDP-6 / PDP-10 / DECSYSTEM-20",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PDP-7": [
@@ -1821,26 +1763,6 @@
    "source": "https://en.wikipedia.org/wiki/Media-embedded_processor",
    "text": "Media-embedded processor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Transport-triggered architecture": [
-  {
-   "source": "https://handwiki.org/wiki/List_of_instruction_sets",
-   "text": "Transport-triggered",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.everybodywiki.com/List_of_instruction_sets",
-   "text": "Transport-triggered",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instruction_set_architectures",
-   "text": "Transport-triggered",
-   "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

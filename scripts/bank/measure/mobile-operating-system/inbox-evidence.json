@@ -236,26 +236,6 @@
    "when": "2026-12-06"
   }
  ],
- "Jolla Phone": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_open-source_mobile_phones",
-   "text": "Jolla Phone",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
-   "text": "Jolla",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_mobile_operating_systems",
-   "text": "Jolla",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Kin OS": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
@@ -368,22 +348,6 @@
    "when": "2026-12-06"
   }
  ],
- "Pocket PC 2000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Pocket_PC_2000",
-   "text": "Version of the Windows Mobile operating system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Pocket PC 2002": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Pocket_PC_2002",
-   "text": "Version of Windows Mobile, released in 2001",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "QtMoko": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
@@ -409,6 +373,26 @@
    "source": "https://wiki.debian.org/Mobile/",
    "text": "QuantumSTEP",
    "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sailfish OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_open-source_mobile_phones",
+   "text": "Jolla Phone",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
+   "text": "Jolla",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_mobile_operating_systems",
+   "text": "Jolla",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
@@ -470,37 +454,17 @@
    "text": "Pocket PC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Windows XP Tablet PC Edition": [
+  },
   {
-   "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
-   "text": "Windows XP Tablet PC Edition",
-   "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
+   "source": "https://en.wikipedia.org/wiki/Pocket_PC_2000",
+   "text": "Version of the Windows Mobile operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   },
   {
-   "source": "https://en.wikipedia.org/wiki/Category:Mobile_operating_systems",
-   "text": "Windows XP Tablet PC Edition",
-   "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_mobile_operating_systems",
-   "text": "Windows XP Tablet PC Edition",
-   "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Mobile_operating_systems",
-   "text": "Windows XP Tablet PC Edition",
-   "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_open-source_mobile_phones",
-   "text": "Windows XP Tablet PC Edition",
-   "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
+   "source": "https://en.wikipedia.org/wiki/Pocket_PC_2002",
+   "text": "Version of Windows Mobile, released in 2001",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -966,7 +930,7 @@
    "when": "2026-12-06"
   }
  ],
- "iPadOS 27": [
+ "iPadOS": [
   {
    "source": "https://en.wikipedia.org/wiki/IPadOS_27",
    "text": "2026 tablet operating system by Apple",

@@ -183,3 +183,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Simple Sloppy Semantic Database, Prefix hash tree.
+- Folded into an existing answer as an alias (1): Skip Graph -> skip graphs.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 4.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

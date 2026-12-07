@@ -72,6 +72,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - OSDN (auto)
 - git.postgresql.org | http://git.postgresql.org/ (auto)
 - repositoryhosting.com (auto)
+- Hugging Face (auto)
 
 ## Heisenbug
 - Apache Allura | Allura (auto)
@@ -92,6 +93,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Codebase | Codebase HQ (auto)
 - Codesion (auto)
 - OW2 (auto)
+- Springloops (auto)
 
 ## Bit Flip
 - GForge
@@ -100,10 +102,6 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Upsource (suggested: heisenbug)
 - Codehaus (suggested: leak)
 - Mozdev.org (suggested: heisenbug)
-- I-MATH GitLab Server | 2.4. I-MATH GitLab Server (suggested: heisenbug)
-- UZH GitLab Server | 2.5. UZH GitLab Server (suggested: heisenbug)
 - SEUL (suggested: heisenbug)
 - Disroot (suggested: race)
 - gitweb.freedesktop.org (suggested: heisenbug)
-- Hugging Face (suggested: race)
-- Springloops (suggested: heisenbug)

@@ -51,6 +51,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Commodore CDTV (auto)
 - Commodore 64 Games System (auto)
 - Super A'Can | Funtech Super A'Can (auto)
+- Design Master Denshi Mangajuku (auto)
+- Game Axe (auto)
+- Game Master (auto)
 
 ## Bit Flip
 - Casio Loopy | Loopy
@@ -64,10 +67,6 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Mattel Children's Discovery System (suggested: heisenbug)
 - Palmtex Portable Videogame System (suggested: heisenbug)
 - Dendy (suggested: race)
-- Design Master Denshi Mangajuku (suggested: heisenbug)
-- Game Axe (suggested: heisenbug)
-- Game Master (suggested: heisenbug)
-- L-Zone (suggested: heisenbug)
 - PC-50x family (suggested: heisenbug)
 - Pegasus (suggested: race)
 - TeraDrive (suggested: race)

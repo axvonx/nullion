@@ -121,16 +121,15 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - MARS (auto)
 - LOKI (auto)
 - RC2 | ARC2 (auto)
+- Intel Cascade Cipher (auto)
+- Iraqi block cipher (auto)
+- S-1 block cipher (auto)
 
 ## Bit Flip
 - Khufu
   note: Ralph Merkle's 1989 fast software block cipher with key-dependent S-boxes.
 
 ## Inbox
-- Common Scrambling Algorithm (suggested: race)
-- Intel Cascade Cipher (suggested: heisenbug)
-- Iraqi block cipher (suggested: heisenbug)
 - Khufu and Khafre (suggested: race)
 - PC1 cipher (suggested: heisenbug)
-- S-1 block cipher (suggested: heisenbug)
 - SDES (suggested: race)

@@ -56,6 +56,9 @@
  "mandatory lock": "mandatory file locking Linux",
  "ACCESS EXCLUSIVE lock": "PostgreSQL ACCESS EXCLUSIVE lock",
  "Sleeping lock": "sleeping lock thread blocking synchronization",
+ "Funnel": "Funnel kernel lock operating system",
+ "Index locking": "database index locking concurrency",
+ "Ricart–Agrawala algorithm": "Ricart Agrawala distributed mutual exclusion algorithm",
  "qrwlock": "Linux qrwlock queued reader-writer lock",
  "hierarchical backoff lock": "hierarchical backoff lock NUMA",
  "lock cohorting": "lock cohorting NUMA locks",
@@ -117,5 +120,6 @@
  "room synchronization": "room synchronization mutual exclusion concurrency",
  "fissile lock": "fissile lock NUMA",
  "Robust Mutex": "POSIX robust mutex owner died",
+ "Suzuki–Kasami algorithm": "Suzuki Kasami distributed mutual exclusion token algorithm",
  "Malthusian lock": "Malthusian lock concurrency restriction"
 }

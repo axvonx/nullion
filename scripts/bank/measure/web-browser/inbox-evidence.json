@@ -472,6 +472,18 @@
    "text": "www.mozilla.org/projects/minefield/",
    "via": "authority-finds.py (web-browser.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Firefox_Portable",
+   "text": "Portable version of Mozilla Firefox browser",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Firefox_for_Android",
+   "text": "Android web browser by Mozilla",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Firefox Lite": [
@@ -492,22 +504,6 @@
    "text": "Firefox Lite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Firefox Portable": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Firefox_Portable",
-   "text": "Portable version of Mozilla Firefox browser",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Firefox for Android": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Firefox_for_Android",
-   "text": "Android web browser by Mozilla",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Flow": [
@@ -827,6 +823,12 @@
    "text": "Internet Explorer 9",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Internet_Explorer_for_UNIX",
+   "text": "Web browser by Microsoft for UNIX systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Internet Explorer for Mac": [
@@ -854,14 +856,6 @@
    "under": "Wikipedia Category:MacOS web browsers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Internet Explorer for UNIX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Internet_Explorer_for_UNIX",
-   "text": "Web browser by Microsoft for UNIX systems",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Iris": [

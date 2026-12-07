@@ -3,8 +3,8 @@ id: operating-system · domain: os-systems · status: approved
 > Any operating system or OS kernel, current or historical.
 
 ## Off-by-one
-- Linux | GNU/Linux | Linux kernel | NUR Linux
-- Windows | Microsoft Windows | MS Win | Windows Vista | WinVista | Microsoft Windows Vista | Windows Longhorn | Microsoft Windows Longhorn | Windows Codename Longhorn
+- Linux | GNU/Linux | Linux kernel | NUR Linux | Linux-libre
+- Windows | Microsoft Windows | MS Win | Windows Vista | WinVista | Microsoft Windows Vista | Windows Longhorn | Microsoft Windows Longhorn | Windows Codename Longhorn | Windows Server
 - macOS | os x | mac os | Mac OS X | Mac OS X 10.2 | Mac OS X Jaguar | Architecture of macOS | Architecture of Mac OS X | Architecture of OS X
 - Android
 - iOS | IPhone OS
@@ -488,6 +488,14 @@ id: operating-system · domain: os-systems · status: approved
 - Exokernel (auto)
 - GEOS-SE (auto)
 - MontaVista Mobilinux (auto)
+- Pink (auto)
+- Cisco IOS XR (auto)
+- DOS XL (auto)
+- Junos OS (auto)
+- Mbed OS | Mbed (auto)
+- Mongoose OS (auto)
+- RTLinux (auto)
+- Unraid (auto)
 
 ## Heisenbug
 - THE multiprogramming system | the os
@@ -2227,6 +2235,13 @@ id: operating-system · domain: os-systems · status: approved
 - Interdata 7/32 Unix | Interdata 7/32 Port (auto)
 - nsys kernel | The 'nsys' Kernel (auto)
 - V7M | V7M 2.1 (auto)
+- Aleph kernel (auto)
+- ICL Direct Machine Environment (auto)
+- MicroEmpix (auto)
+- ND-COSMOS (auto)
+- PDP-8 4K Disk Monitor System (auto)
+- Pintos (auto)
+- VP/MS (auto)
 
 ## Bit Flip
 - Atlas Supervisor
@@ -2241,7 +2256,6 @@ id: operating-system · domain: os-systems · status: approved
 - ES/EVM (suggested: heisenbug)
 - EDX (Event Driven Executive) | IBM Series/1 EDX (suggested: heisenbug)
 - MAI Basic Four (suggested: heisenbug)
-- Pink (suggested: race)
 - Xerox Star (suggested: race)
 - μC/OS-III (suggested: heisenbug)
 - OIS (suggested: heisenbug)
@@ -2251,34 +2265,12 @@ id: operating-system · domain: os-systems · status: approved
 - PDP-11 3+2 (suggested: heisenbug)
 - UNIX Program Generic Issue 3 (suggested: heisenbug)
 - AIDA/Web (suggested: heisenbug)
-- Aleph kernel (suggested: heisenbug)
-- Cisco IOS XR (suggested: race)
 - Convergent Linux Platform (suggested: race)
-- DOS XL (suggested: race)
-- E2 Linux (suggested: race)
-- Enterprise Storage OS (suggested: race)
-- Glide OS (suggested: race)
 - IBM LAN Server (suggested: race)
 - IBM Remote Access Computing (suggested: heisenbug)
-- ICL Direct Machine Environment (suggested: heisenbug)
 - ITRON | ITRON project (suggested: race)
-- Junos OS (suggested: race)
 - Kerrighed (suggested: heisenbug)
-- Linux-libre (suggested: race)
-- MAX (suggested: heisenbug)
 - MOSIX (suggested: heisenbug)
-- Mbed OS | Mbed (suggested: race)
-- MicroEmpix (suggested: heisenbug)
-- Mongoose OS (suggested: race)
-- ND-COSMOS (suggested: heisenbug)
-- OSEK (suggested: heisenbug)
-- PDP-8 4K Disk Monitor System (suggested: heisenbug)
-- Pintos (suggested: heisenbug)
-- RTLinux (suggested: race)
 - Smartmovie (suggested: heisenbug)
 - TSS (suggested: race)
-- Unraid (suggested: race)
-- VP/MS (suggested: heisenbug)
-- Virtual Object System (suggested: heisenbug)
-- Windows Server (suggested: npe)
 - YouOS (suggested: heisenbug)

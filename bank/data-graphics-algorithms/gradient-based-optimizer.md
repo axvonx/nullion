@@ -18,6 +18,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 ## Memory leak
 - Levenberg-Marquardt | LM | damped least-squares (auto)
 - DP-SGD | optax.contrib.dpsgd (auto)
+- Subgradient method (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
@@ -90,6 +91,8 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Mechanic | optax.contrib.MechanicState (auto)
 - MoMo-Adam | optax.contrib.MomoAdamState (auto)
 - Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
+- Quickprop (auto)
+- Stochastic gradient Langevin dynamics (auto)
 
 ## Bit Flip
 - Shampoo
@@ -101,9 +104,4 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Kron (suggested: heisenbug)
 - Optimistic Adam v2 | optax.optimistic_adam_v2 (suggested: race)
 - Polyak step size | optax.scale_by_polyak (suggested: race)
-- SdcaOptimizer (suggested: race)
-- Method of moving asymptotes (suggested: heisenbug)
-- Quickprop (suggested: heisenbug)
 - Random coordinate descent (suggested: race)
-- Stochastic gradient Langevin dynamics (suggested: heisenbug)
-- Subgradient method (suggested: leak)

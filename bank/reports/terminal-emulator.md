@@ -233,3 +233,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): st-rs-git -> st, st-rs -> st.
 - Rejected to design/inbox-rejected/terminal-emulator.md: 17.
 - Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:31 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Deepin Terminal (GTK), Crosstalk Mk.4, Minicom, Relay Gold, WinComm.
+- Folded into an existing answer as an alias (1): Terminal -> Terminal.app.
+- Rejected to design/inbox-rejected/terminal-emulator.md: 1.
+- Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

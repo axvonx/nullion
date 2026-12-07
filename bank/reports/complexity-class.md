@@ -95,3 +95,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): coΣ2P -> Π2P, coΣ3P -> Π3P, coNP-complete -> coNP, coRE-complete -> coRE, NL-complete -> NL, NP-complete -> NP, P-complete -> P, PSPACE-complete -> PSPACE, RE-complete -> RE.
 - Rejected to design/inbox-rejected/complexity-class.md: 2.
 - Left for you in the Inbox: 42 (39 unsure, 1 titles to name, 2 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 4/7; flagged (stayed in the Inbox): NP/1 (No source line or article names it, and I am unsure it is an established class name. It is probably an ad hoc instance of NP with advice.); AC^0/poly (No source line or article names it, and I am unsure it is a distinct standard class. Nonuniform AC0 is just AC0 with nonuniform circuits.); BH_2 (BH_2 is the second level of the Boolean hierarchy, which equals DP. It is an alias of DP, and nothing in the evidence shows it as a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): ⊕SAC^1, BNQP.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/complexity-class.md: 5.
+- Left for you in the Inbox: 36 (33 unsure, 1 titles to name, 2 clash with a tiered name, 0 the matcher can't key: none).

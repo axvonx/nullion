@@ -1123,3 +1123,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 950 (suggested: heisenbug) — Bare SKU number, out of scope.
 - 9600 (suggested: heisenbug) — Bare SKU number, out of scope.
 - 965 (suggested: heisenbug) — Bare SKU number, out of scope.
+
+## 2026-12-07
+
+- Amber Lake Y (suggested: heisenbug) — Amber Lake Y is a SKU/variant segment of Amber Lake, not a design name.
+- AMD Barceló Ryzen 5000 series | Barceló Ryzen 5000 series (suggested: race) — Ryzen product series, which are SKU/brand grouping, not a design name.
+- AMD Barceló-R Ryzen 7030 series | Barceló-R Ryzen 7030 series (suggested: heisenbug) — Ryzen product series, which are SKU/brand grouping, not a design name.
+- SW-1 / SW-2 / SW-3 / SW1600 (suggested: heisenbug) — Combined slash list of several chips, not typeable single name.
+- SW-1 / SW-2 / SW-3 / SW1600 / SW26010 (suggested: heisenbug) — Combined slash list of several chips, not typeable single name.
+- Motorola 6801 | 6801 (suggested: race) — MC6801 is a single-chip microcontroller, which the scope excludes
+- ARM7500 | 7500 (suggested: race) — ARM7500 is an SoC, not listed as a microprocessor; 7500 is a bad match
+- 80686 (suggested: heisenbug) — Never a real Intel product; informal name for P6
+- 9100 (suggested: heisenbug) — Bare SKU-style number, no identifiable chip
+- 9300 (suggested: heisenbug) — Bare SKU-style number, no identifiable chip
+- 9500 (suggested: heisenbug) — Bare SKU-style number, no identifiable chip
+- 9700 (suggested: heisenbug) — Bare SKU-style number, no identifiable chip
+- AMD Athlon | Athlon (suggested: npe) — Athlon is a brand/product line, which the scope excludes
+- AMD Athlon 64 | Athlon 64 (suggested: npe) — Athlon 64 is a brand/product line, which the scope excludes
+- Intel 8061 (suggested: heisenbug) — Intel 8061 is a microcontroller for engine control.

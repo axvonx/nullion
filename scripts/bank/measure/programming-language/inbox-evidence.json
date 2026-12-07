@@ -69,46 +69,6 @@
    "when": "2026-12-07"
   }
  ],
- "Acornsoft LISP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Acornsoft_LISP",
-   "text": "Lisp dialect for the BBC Micro",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "AlphaBasic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaBasic",
-   "text": "AlphaBasic",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Amber Smalltalk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Amber_Smalltalk",
-   "text": "Implementation of Smalltalk-80",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Apple Business BASIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Apple_Business_BASIC",
-   "text": "Version of the BASIC programming language for the Apple III computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Apple Pascal": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Apple_Pascal",
-   "text": "Programming system for Apple II and III",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Arden Syntax": [
   {
    "source": "https://en.wikipedia.org/wiki/Arden_syntax",
@@ -133,74 +93,106 @@
    "when": "2026-12-07"
   }
  ],
- "Autocoder": [
+ "BASIC": [
   {
-   "source": "https://en.wikipedia.org/wiki/Autocoder",
-   "text": "Computer assembler",
+   "source": "https://en.wikipedia.org/wiki/AlphaBasic",
+   "text": "AlphaBasic",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "B32 Business Basic": [
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Apple_Business_BASIC",
+   "text": "Version of the BASIC programming language for the Apple III computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/B32_Business_Basic",
    "text": "B32 Business Basic",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "BASIC Atom": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/BASIC_Atom",
    "text": "BASIC Atom",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "BASIC-11": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/BASIC-11",
    "text": "BASIC-11",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "BASIC-256": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Basic-256",
    "text": "Computer programming language and learning project",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "BASICODE": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/BASICODE",
    "text": "Computer project",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Basic/Four": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Basic/Four",
    "text": "Business Basic variety",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Benton Harbor BASIC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Benton_Harbor_BASIC",
    "text": "Dialect of the BASIC programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Beta BASIC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Beta_BASIC",
    "text": "BASIC interpreter for the Sinclair Research ZX Spectrum microcomputer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Business_Basic",
+   "text": "Category of BASIC interpreters specialized for business use",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CALL/360%3ABASIC",
+   "text": "Programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Data_General_Extended_BASIC",
+   "text": "Version of the BASIC programming language developed by Data General",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacBASIC",
+   "text": "Programming language for the Mac",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mallard_BASIC",
+   "text": "Mallard BASIC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Multi-user_BASIC",
+   "text": "Multi-user BASIC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Wang_BASIC",
+   "text": "Wang BASIC",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -237,14 +229,6 @@
    "when": "2026-12-07"
   }
  ],
- "Business Basic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Business_Basic",
-   "text": "Category of BASIC interpreters specialized for business use",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Business Rules!": [
   {
    "source": "https://home.nvg.org/~sk/lang/lang.html",
@@ -261,18 +245,10 @@
    "when": "2026-12-07"
   }
  ],
- "CALL/360:BASIC": [
+ "C": [
   {
-   "source": "https://en.wikipedia.org/wiki/CALL/360%3ABASIC",
-   "text": "Programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "CLPython": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CLPython",
-   "text": "Programming language written in Lisp",
+   "source": "https://en.wikipedia.org/wiki/Deep_Blue_C",
+   "text": "Deep Blue C",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -309,14 +285,6 @@
    "when": "2026-12-07"
   }
  ],
- "CircuitPython": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CircuitPython",
-   "text": "Programming language for embedded electronics",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Concise Command Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Concise_Command_Language",
@@ -341,13 +309,6 @@
    "when": "2026-12-07"
   }
  ],
- "DAX": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Daplex": [
   {
    "source": "https://en.wikipedia.org/wiki/Daplex",
@@ -364,34 +325,10 @@
    "when": "2026-12-07"
   }
  ],
- "Data General Extended BASIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Data_General_Extended_BASIC",
-   "text": "Version of the BASIC programming language developed by Data General",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Deep Blue C": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Deep_Blue_C",
-   "text": "Deep Blue C",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Dialog Control Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Dialog_Control_Language",
    "text": "Language and interpreter within AutoCAD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "DialogOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DialogOS",
-   "text": "DialogOS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -590,6 +527,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Lisp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Acornsoft_LISP",
+   "text": "Lisp dialect for the BBC Micro",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PC-LISP",
+   "text": "PC-LISP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/S-1_Lisp",
+   "text": "S-1 Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/SIOD",
+   "text": "Programming language, dialect of Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/XLISP",
+   "text": "Programming language implementations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/XLispStat",
+   "text": "Statistical software package",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LispKit Lisp": [
   {
    "source": "https://en.wikipedia.org/wiki/Lispkit_Lisp",
@@ -606,15 +581,7 @@
    "when": "2026-12-07"
   }
  ],
- "ML/I": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ML/I",
-   "text": "ML/I",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MSWLogo": [
+ "Logo": [
   {
    "source": "https://en.wikipedia.org/wiki/MSWLogo",
    "text": "Programming language",
@@ -622,29 +589,12 @@
    "when": "2026-12-07"
   }
  ],
- "MacBASIC": [
+ "ML/I": [
   {
-   "source": "https://en.wikipedia.org/wiki/MacBASIC",
-   "text": "Programming language for the Mac",
+   "source": "https://en.wikipedia.org/wiki/ML/I",
+   "text": "ML/I",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Mallard BASIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Mallard_BASIC",
-   "text": "Mallard BASIC",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Maxima": [
-  {
-   "source": "batch-01.txt line 381",
-   "text": "Maxima (software)",
-   "under": "refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Mentat": [
@@ -659,14 +609,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Metafont",
    "text": "Description language used to define rastertype fonts",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Multi-user BASIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Multi-user_BASIC",
-   "text": "Multi-user BASIC",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -726,14 +668,6 @@
    "when": "2026-12-07"
   }
  ],
- "PC-LISP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PC-LISP",
-   "text": "PC-LISP",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "PEBL": [
   {
    "source": "https://en.wikipedia.org/wiki/PEBL_%28software%29",
@@ -754,6 +688,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/PLaSM",
    "text": "Scripting language designed for solid modeling",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pascal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apple_Pascal",
+   "text": "Programming system for Apple II and III",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -802,6 +744,20 @@
   {
    "source": "https://en.wikipedia.org/wiki/Prolog%2B%2B",
    "text": "Prolog++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Python": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CLPython",
+   "text": "Programming language written in Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/CircuitPython",
+   "text": "Programming language for embedded electronics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -878,14 +834,6 @@
    "when": "2026-12-07"
   }
  ],
- "S-1 Lisp": [
-  {
-   "source": "https://en.wikipedia.org/wiki/S-1_Lisp",
-   "text": "S-1 Lisp",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "S-BASIC": [
   {
    "source": "https://en.wikipedia.org/wiki/S-BASIC",
@@ -898,22 +846,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/SDS_BASIC",
    "text": "Dialect of the BASIC programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SIOD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SIOD",
-   "text": "Programming language, dialect of Lisp",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SOAP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Symbolic_Optimal_Assembly_Program",
-   "text": "Assembler for the IBM 650 computer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -934,7 +866,7 @@
    "when": "2026-12-06"
   }
  ],
- "Scheme 48": [
+ "Scheme": [
   {
    "source": "https://en.wikipedia.org/wiki/Scheme_48",
    "text": "Dialect of the Scheme programming language",
@@ -974,7 +906,13 @@
    "when": "2026-12-07"
   }
  ],
- "Smalltalk MT": [
+ "Smalltalk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amber_Smalltalk",
+   "text": "Implementation of Smalltalk-80",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Smalltalk_MT",
    "text": "Smalltalk MT",
@@ -1046,14 +984,6 @@
    "when": "2026-12-07"
   }
  ],
- "Tactile programming language": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tactile_programming_language",
-   "text": "Tactile programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ToneScript": [
   {
    "source": "https://en.wikipedia.org/wiki/ToneScript",
@@ -1115,36 +1045,12 @@
    "when": "2026-12-06"
   }
  ],
- "Wang BASIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Wang_BASIC",
-   "text": "Wang BASIC",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "WinBatch": [
   {
    "source": "https://home.nvg.org/~sk/lang/lang.html",
    "text": "WinBatch",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XLISP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XLISP",
-   "text": "Programming language implementations",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "XLISP-STAT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XLispStat",
-   "text": "Statistical software package",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Z-level programming language": [

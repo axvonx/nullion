@@ -246,3 +246,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Creative Zen Stone -> Creative Zen, Sansa Express -> Sansa, Sansa View -> Sansa.
 - Rejected to design/inbox-rejected/portable-media-player.md: 1.
 - Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Panasonic Shockwave (No source line; I recall Panasonic's Shockwave as a CD player line (SL-S series 'Shockwave') but can't confirm it as a distinct named line; unsure, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Notel, Playaway, Samsung Pebble, Sony Rolly, Stereobelt, VideoNow.
+- Folded into an existing answer as an alias (2): iPod+HP -> iPod, Samsung Yepp U Series -> Samsung Yepp.
+- Rejected to design/inbox-rejected/portable-media-player.md: 11.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

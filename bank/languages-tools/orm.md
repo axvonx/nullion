@@ -28,6 +28,7 @@ id: orm · domain: languages-tools · status: approved
 - Java Persistence API (auto)
 - Django (auto)
 - Java Persistence API (JPA) | JPA 2.0 (auto)
+- JPA (auto)
 
 ## Memory leak
 - OpenJPA | Apache OpenJPA (auto)
@@ -59,6 +60,7 @@ id: orm · domain: languages-tools · status: approved
 - Enterprise Objects Framework | Enterprise Objects (auto)
 - RedBeanPHP (auto)
 - Beanie (auto)
+- Apache OJB (auto)
 
 ## Race condition
 - Ormar (auto)
@@ -69,6 +71,8 @@ id: orm · domain: languages-tools · status: approved
 - gorp (auto)
 - Pop (auto)
 - TopLink for Smalltalk | TOPLink/Smalltalk (auto)
+- Base One Foundation Component Library (auto)
+- Apache Empire-db (auto)
 
 ## Heisenbug
 - Ming (auto)
@@ -105,6 +109,8 @@ id: orm · domain: languages-tools · status: approved
 - go-firestorm (auto)
 - go-queryset (auto)
 - SQLBoiler (auto)
+- .NET Persistence API (auto)
+- Batoo JPA (auto)
 
 ## Bit Flip
 - Java Data Objects | JDO
@@ -112,16 +118,10 @@ id: orm · domain: languages-tools · status: approved
 
 ## Inbox
 - CakePHP (suggested: leak)
-- JPA (suggested: npe)
 - WebObjects (suggested: race)
 - beego (suggested: race)
-- Base One Foundation Component Library (suggested: race)
 - go-store (suggested: heisenbug)
 - Prisma Client Go (suggested: race)
 - relate (suggested: heisenbug)
 - web2py (suggested: race)
-- .NET Persistence API (suggested: heisenbug)
-- Apache Empire-db (suggested: race)
-- Apache OJB (suggested: leak)
-- Batoo JPA (suggested: heisenbug)
 - CLSQL (suggested: heisenbug)

@@ -224,3 +224,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Meredith Broussard, Yeshimabeit Milner, Nii Quaynor.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

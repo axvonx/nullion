@@ -187,3 +187,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Binary LSH -> LSH, TOROS N2 -> N2.
 - Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 28.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:36 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): pgvectorscale.
+- Folded into an existing answer as an alias (1): IVFADC+R -> IVF-PQ.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 2.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

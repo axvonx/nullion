@@ -22,3 +22,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - GNU Emacs (suggested: npe) — GNU Emacs is a text editor; near miss needing owner ruling.
 - Visual Basic .NET (suggested: npe) — Visual Basic .NET is a language, not an IDE.
 - Integrated Project Support Environment (suggested: race) — Generic concept of project support environments, not a named product.
+
+## 2026-12-07
+
+- PyDev (suggested: race) — PyDev is an Eclipse plugin; plugins are out of scope.
+- D for Xcode (suggested: heisenbug) — D for Xcode is a plugin for Xcode.
+- Eclipse GDT (suggested: heisenbug) — Eclipse GDT is a plugin for Eclipse.
+- Integrated Project Support Environment (suggested: heisenbug) — Generic concept of project support environments, not a named product.

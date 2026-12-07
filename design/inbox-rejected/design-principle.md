@@ -24,3 +24,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Broken Windows | Broken Window Theorem (suggested: race) — Broken windows is a sociological theory applied to code quality, not a design principle.
 - Encapsulation (suggested: npe) — Encapsulation is a concept; information hiding is the named principle.
 - Privacy (suggested: race) — Privacy alone is a concept; the principle is privacy by design.
+
+## 2026-12-07
+
+- Coupling and Cohesion (suggested: npe) — Concepts without a principle name; scope excludes coupling and cohesion
+- Loose Coupling (suggested: leak) — Concept of coupling, not a named principle
+- Codd's 12 rules (suggested: race) — Relational database definition rules, not a software design principle
+- Principle of deferred decision (suggested: heisenbug) — Probability proof technique, not a software design principle

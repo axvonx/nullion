@@ -40,3 +40,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - eranroz (suggested: heisenbug) — A Wikimedia username, not a timekeeping bug.
 - freeze (suggested: heisenbug) — Generic symptom word, not a named time bug.
 - hoo (suggested: heisenbug) — A Wikimedia username fragment, not a timekeeping bug.
+
+## 2026-12-07
+
+- leap year (suggested: npe) — Leap year is a calendar concept, not a bug.

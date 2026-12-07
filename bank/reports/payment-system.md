@@ -702,3 +702,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Faster Payment System -> Faster Payments.
 - Rejected to design/inbox-rejected/payment-system.md: 5.
 - Left for you in the Inbox: 19 (17 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (61): ACI Worldwide, Alelo, Blackhawk Network, eServGlobal, PayPal Beacon, Bundle Africa, MMQR, AllPay, Access, Afriex, Antom, AstroPay, Atlantic Money, AzeriCard, Azimo, BC Card, Bank Clearing Center, Bank of America Merchant Services, Bankcard, Carte Bancaire (CB), Carte Bleue, Cayan, Dankort, Digital euro, Digital pound, Digital ruble, Digital rupee, e-Cedi, Electronic Payment Services, Elo, Eurocard, Geldkarte, Internet Open Trading Protocol, jPOS, LBCoin, Laser, mBridge, MyanmarPay, Nimoca, OPay, Ozow, PalmPay, PayDirect, Pepper, PiTaPa, PlaySpan, Qi Card, RecargaPay, Scalapay, Solo, StormPay, Suica, TOICA, Tarjeta Transporte Público, Tarjeta bip!, T-money, TrialPay, V PAY, Ventra, Visa Electron, YooKassa.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/payment-system.md: 2.
+- Left for you in the Inbox: 78 (75 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

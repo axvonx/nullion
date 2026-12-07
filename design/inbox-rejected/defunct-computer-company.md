@@ -30,3 +30,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Hitachi-LG Data Storage (suggested: heisenbug) — Still operating joint venture
 - NComputing (suggested: heisenbug) — Still operating
 - Ritek (suggested: heisenbug) — Still operating
+
+## 2026-12-07
+
+- Alps Electric | Alps (suggested: race) — Alps Alpine still operates, merged name continues
+- C-COR (suggested: race) — C-COR was cable equipment maker, not computer hardware
+- G-Technology (suggested: race) — G-Technology is a brand still owned by SanDisk
+- Bull | Groupe Bull (suggested: leak) — Bull still operates as Eviden/Atos brand; unclear, not clearly gone
+- IBM Personal Computer Company (suggested: npe) — A division sold to Lenovo, not an independent company
+- IBM Personal Systems Group (suggested: race) — IBM internal division, not a company
+- Plantronics (suggested: race) — Plantronics became Poly, then absorbed by HP; headsets not computers
+- Daintree Networks (suggested: heisenbug) — Daintree Networks is wireless controls, not computer hardware
+- Freecom (suggested: heisenbug) — Freecom still operates as Mobile brand under Mobiquity
+- PC Power and Cooling (suggested: heisenbug) — PC Power and Cooling brand still sold by Seasonic
+- TrekStor (suggested: heisenbug) — TrekStor still trading
+- IBM Microelectronics (suggested: race) — A division of IBM, not a standalone company.
+- ProCurve (suggested: leak) — Division of HP, not an independent company.

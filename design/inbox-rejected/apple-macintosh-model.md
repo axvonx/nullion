@@ -17,3 +17,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PowerBook G4 (suggested: npe) — Bare PowerBook G4 is a series name covering several models.
 - Macintosh Performa | Performa (suggested: leak) — Performa is a bare series name covering many models.
 - PowerBook (suggested: npe) — PowerBook is a bare series name covering many models.
+
+## 2026-12-07
+
+- Outrigger Macintosh (suggested: heisenbug) — Outrigger was an unreleased prototype Macintosh, not a shipped model.

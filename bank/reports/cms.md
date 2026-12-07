@@ -428,3 +428,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cms.md: 1.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Microsoft SharePoint, LiveStreet, Business Catalyst, Diaryland, FatWire, iWeb, Nuxeo, Posterous, Readymag, Squidoo, Viaweb, Vox, WebPlus, Windows Live Spaces, XMLNuke.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cms.md: 2.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

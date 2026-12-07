@@ -87,6 +87,13 @@ id: bug · domain: languages-tools · status: approved
 - Algorithm downgrade (auto)
 - Type confusion | object type confusion (auto)
 - silent data corruption (auto)
+- thundering herd (auto)
+- Bridging fault (auto)
+- Byzantine fault (auto)
+- Halloween Problem (auto)
+- Paper cut bug (auto)
+- Poison message (auto)
+- Z-fighting (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -134,25 +141,17 @@ id: bug · domain: languages-tools · status: approved
 - Japanese calendar era bug (auto)
 - catastrophic cancellation (auto)
 - phase-of-the-moon bug (auto)
+- Beaujolais effect (auto)
+- Cupertino effect (auto)
+- Fandango on core (auto)
+- Storage violation (auto)
 
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- thundering herd (suggested: race)
 - Freeze (suggested: npe)
-- Beaujolais effect (suggested: heisenbug)
-- Bridging fault (suggested: race)
 - Bufferbloat (suggested: race)
-- Byzantine fault (suggested: race)
-- Cupertino effect (suggested: heisenbug)
-- Fandango on core (suggested: heisenbug)
 - Green lightning (suggested: heisenbug)
-- Halloween Problem (suggested: race)
-- JASBUG (suggested: heisenbug)
-- Paper cut bug (suggested: race)
-- Poison message (suggested: race)
-- Storage violation (suggested: heisenbug)
 - Uncontrolled format string (suggested: race)
-- Z-fighting (suggested: race)

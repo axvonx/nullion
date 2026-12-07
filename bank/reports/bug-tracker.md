@@ -201,3 +201,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bug-tracker.md: 0.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Faveo Helpdesk, Gitee, SourceForge, Bugsted, GForge, Jira Studio.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bug-tracker.md: 0.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

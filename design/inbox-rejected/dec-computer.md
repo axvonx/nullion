@@ -63,3 +63,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 7200 (suggested: race) — Bare number; not a typeable machine name.
 - 75 (suggested: heisenbug) — Bare number; not a machine name.
 - 800 (suggested: heisenbug) — Bare number; not a machine name.
+
+## 2026-12-07
+
+- 1000 (suggested: heisenbug) — Bare number fragment; not typeable answer without AlphaServer prefix.
+- 2300 (suggested: heisenbug) — Bare number fragment; not a typeable model name.
+- 2400 (suggested: heisenbug) — Bare number fragment; not a typeable model name.
+- MicroVAX 78032 (suggested: race) — 78032 is the MicroVAX processor chip, excluded by scope.

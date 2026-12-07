@@ -44,6 +44,10 @@ id: code-formatter · domain: languages-tools · status: approved
 - JuliaFormatter.jl (auto)
 - refmt (auto)
 - conform.nvim | Vim / NeoVim conform.nvim (auto)
+- dart format (auto)
+- deno fmt (auto)
+- Terragrunt hclfmt (auto)
+- OpenTofu fmt | tofu:fmt (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)
@@ -87,6 +91,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - CSSTidy (auto)
 - add-trailing-comma (auto)
 - phpCB (auto)
+- sqlformat (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -223,13 +228,13 @@ id: code-formatter · domain: languages-tools · status: approved
 - Jindent (auto)
 - Poor Man's T-SQL Formatter (auto)
 - Tornado Async Transformer (auto)
+- terraform fmt (auto)
 
 ## Bit Flip
 - fourmolu
   note: Fourmolu is a fork of the Haskell formatter Ormolu, which deliberately offers almost no configuration; the fork exists to add configuration options, and its name puns on its default of four-space indentation.
 
 ## Inbox
-- terraform fmt (suggested: heisenbug)
 - pug-beautify (suggested: heisenbug)
 - Atom Beautify (suggested: race)
 - Atlas fmt (suggested: heisenbug)
@@ -240,28 +245,20 @@ id: code-formatter · domain: languages-tools · status: approved
 - crystal tool format | crystal:format (suggested: race)
 - cue fmt (suggested: race)
 - d2 fmt (suggested: race)
-- dart format (suggested: leak)
-- deno fmt (suggested: leak)
 - dhall format (suggested: race)
 - dune fmt (suggested: race)
 - dune format-dune-file (suggested: heisenbug)
 - Duster (suggested: heisenbug)
-- Duster fix (suggested: heisenbug)
 - forge fmt (suggested: heisenbug)
 - format-all | format-all.el (suggested: heisenbug)
 - futhark fmt (suggested: heisenbug)
 - gci (suggested: heisenbug)
 - Gdtoolkit (suggested: heisenbug)
 - goimports-reviser (suggested: heisenbug)
-- Grain (suggested: race)
-- Inko (suggested: race)
 - isort (suggested: leak)
 - Joker (suggested: race)
-- JSONA (suggested: heisenbug)
-- KCL (suggested: race)
 - Mago (suggested: race)
 - muon (suggested: leak)
-- Nickel (suggested: leak)
 - npm-groovy-lint (suggested: heisenbug)
 - sqlparse | python-sqlparse (suggested: race)
 - raco fmt (suggested: race)
@@ -270,10 +267,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - roc fmt (suggested: race)
 - rumdl (suggested: heisenbug)
 - rune fmt (suggested: heisenbug)
-- sqlformat (suggested: race)
 - Terraform (suggested: leak)
-- Terragrunt hclfmt (suggested: leak)
-- OpenTofu fmt | tofu:fmt (suggested: leak)
 - toml-sort (suggested: race)
 - TypeSpec | tsp (suggested: heisenbug)
 - uiua fmt (suggested: heisenbug)
@@ -287,7 +281,5 @@ id: code-formatter · domain: languages-tools · status: approved
 - shed (suggested: heisenbug)
 - PSScriptAnalyzer (suggested: race)
 - jupyterlab-code-formatter (suggested: race)
-- kwonly-transformer (suggested: heisenbug)
 - format-all-the-code | lassik / emacs-format-all-the-code (suggested: leak)
-- nbQA (suggested: race)
 - Pretty Diff (suggested: race)

@@ -731,3 +731,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Garmin -> Garmin BaseCamp.
 - Rejected to design/inbox-rejected/map-software.md: 1.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Trucker Path, PeakFinder, ArcGIS Editor for OpenStreetMap, One Navi, The Australian National Map, Yandex Directory, AAA Map 'n' Go, ATAK, Aspen Movie Map, Canada Geographic Information System, EJScreen, FIRMS, GIS Arta, GPlates, GeoAPI, GeoTime, HKmap.live, Libre Map Project, Liveuamap, NDrive, Navigon, Nukemap, Ocean Data View, OpenCPN, PC Globe, Platial, Ramani Huria, Street Atlas USA, Streetdirectory.com, TOXMAP, Tamil Nadu Landstack, TeleNav, TerraServer.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/map-software.md: 5.
+- Left for you in the Inbox: 42 (42 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

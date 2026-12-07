@@ -187,3 +187,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (7): Hamiltonian Monte Carlo (HMC) -> Hamiltonian Monte Carlo, Metropolis family -> Metropolis, Normal random walk Metropolis -> random-walk Metropolis, Replica Exchange Monte Carlo -> parallel tempering, Multinomial HMC -> Hamiltonian Monte Carlo, Metropolis-Hastings (MH) -> Metropolis-Hastings, No-U-Turn Sampler (NUTS) -> No-U-Turn Sampler.
 - Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 21.
 - Left for you in the Inbox: 20 (17 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Metropolis light transport (A rendering algorithm applying Metropolis-Hastings to light transport; an application, not a general MCMC sampler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): KBD algorithm, Leimkuhler–Matthews method, Pivot algorithm, Pseudo-marginal Metropolis–Hastings algorithm, Replica cluster move, Reptation Monte Carlo, Swendsen–Wang algorithm, Transition path sampling.
+- Folded into an existing answer as an alias (4): Dynamic Adjusted MCLMC -> MCLMC, Uncalibrated Hamiltonian Monte Carlo -> Hamiltonian Monte Carlo, windowed adaptive HMC -> Hamiltonian Monte Carlo, windowed adaptive NUTS -> No-U-Turn Sampler.
+- Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 7.
+- Left for you in the Inbox: 12 (9 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -115,6 +115,8 @@
  "Resource Standard Metrics": "Resource Standard Metrics code analysis",
  "SonarAnalyzer.CSharp": "SonarAnalyzer.CSharp Roslyn analyzer",
  "Veracode Static Analysis": "Veracode Static Analysis SAST",
+ "Gitleaks": "Gitleaks secret detection tool",
+ "cargo-audit": "cargo-audit Rust crate vulnerability scanner",
  "checkmake": "checkmake Makefile linter",
  "clazy": "clazy Qt static checker Clang",
  "rumdl": "rumdl Markdown linter",
@@ -246,6 +248,9 @@
  "twig-lint": "twig-lint Twig template linter",
  "wemake-python-styleguide": "wemake-python-styleguide flake8 plugin",
  "Xenon": "Xenon Python complexity monitoring",
+ "angr": "angr binary analysis framework",
+ "bundler-audit": "bundler-audit Ruby gem vulnerability scanner",
+ "Semmle": "Semmle code analysis QL",
  "CPAchecker": "CPAchecker configurable program analysis software verification",
  "Polyspace": "Polyspace MathWorks static analysis code verification",
  "BLAST": "BLAST Berkeley Lazy Abstraction Software verification model checker",
@@ -463,5 +468,7 @@
  "phpcs-security-audit": "phpcs-security-audit PHP_CodeSniffer security rules",
  "phpsa": "phpsa PHP static analyser",
  "postcss-bem-linter": "postcss-bem-linter BEM CSS linter",
+ "Java Pathfinder": "Java PathFinder model checker for Java bytecode",
+ "T2 Temporal Prover": "T2 Temporal Prover termination analyzer Microsoft Research",
  "Astrée": "Astrée abstract interpretation static analyser embedded C"
 }

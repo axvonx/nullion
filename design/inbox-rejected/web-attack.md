@@ -15,3 +15,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CPLINK (suggested: heisenbug) — Windows shortcut (.lnk) exploit, not a web attack.
 - Log4Shell (suggested: npe) — Single named vulnerability (CVE), excluded by scope.
 - Shellshock (suggested: npe) — Single named bug (Bash CVE), excluded by scope.
+
+## 2026-12-07
+
+- Denial of Service (suggested: off-by-one) — Generic attack, not web-specific; scope excludes generic attacks. Though OWASP lists it, DoS is general.
+- Web shell (suggested: leak) — A web shell is a malicious tool/payload planted after compromise, not an attack kind.

@@ -37,3 +37,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - eTree (suggested: race) — Music-trading community site, not a network or client.
 - sig2dat (suggested: heisenbug) — Utility tool for eDonkey signatures, not a network or client.
 - T411 (suggested: race) — T411 was a private tracker website, not a network or client.
+
+## 2026-12-07
+
+- / ˈ z oʊ l ɒ k s / (suggested: heisenbug) — IPA pronunciation fragment of Zolrox, not a name
+- Interlnk (suggested: heisenbug) — Interlnk is a DOS serial/parallel cable file transfer utility, not P2P
+- NewsLeecher (suggested: race) — Usenet client, client-server not P2P
+- Radar.net (suggested: heisenbug) — Radar.net was a file hosting site, cloud-style storage, out of scope
+- SendThisFile (suggested: heisenbug) — Client-server file transfer service, not P2P; effectively cloud-style transfer.
+- SkyGrabber (suggested: heisenbug) — Satellite data interception software, not a file-sharing network or client.
+- Smash (suggested: heisenbug) — Web file transfer service, not P2P.
+- XCOM Data Transport (suggested: heisenbug) — Mainframe client-server file transfer software, not P2P.

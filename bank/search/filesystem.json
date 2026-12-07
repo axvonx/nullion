@@ -25,6 +25,7 @@
  "devfs": "devfs device file system BSD",
  "EFS": "EFS Extent File System SGI IRIX",
  "ext": "ext extended file system Linux",
+ "LFS": "LFS log-structured file system",
  "SquashFS": "SquashFS compressed read-only file system",
  "autofs": "autofs Linux automounter file system",
  "ReFS": "ReFS Resilient File System Microsoft",
@@ -47,6 +48,9 @@
  "SPIFFS": "SPIFFS SPI flash file system",
  "Version 6 Unix file system": "Version 6 Unix file system",
  "Version 7 Unix file system": "Version 7 Unix file system",
+ "DFS": "Microsoft DFS distributed file system",
+ "Joliet": "Joliet file system CD-ROM extension",
+ "Extended file system": "Linux extended file system ext",
  "GFS2": "GFS2 Global File System 2 Red Hat",
  "F2FS": "F2FS Flash-Friendly File System",
  "Fossil": "Fossil file system Plan 9",
@@ -62,6 +66,8 @@
  "LittleFS": "LittleFS embedded file system",
  "WBFS": "WBFS Wii Backup File System",
  "DECtape": "DECtape tape file system Digital Equipment",
+ "Novell Storage Services": "Novell Storage Services NSS file system",
+ "Professional File System": "Professional File System PFS Amiga",
  "ntfs3": "ntfs3 Linux NTFS driver",
  "AFFS": "AFFS Amiga Fast File System",
  "configfs": "configfs Linux kernel file system",
@@ -183,5 +189,6 @@
  "Reliance Velocity": "Reliance Velocity file system",
  "SpadFS": "SpadFS file system",
  "IBM SFS": "IBM SFS file system",
+ "Microsoft Standalone Disk BASIC-86": "Microsoft Standalone Disk BASIC-86 disk file system",
  "spufs": "spufs Cell SPU file system Linux"
 }

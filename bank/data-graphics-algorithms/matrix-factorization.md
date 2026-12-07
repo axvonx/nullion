@@ -3,7 +3,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
 ## Off-by-one
-- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition (auto)
+- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition | LU reduction (auto)
 - singular value decomposition | SVD | singular value factorization (auto)
 
 ## Works on my machine
@@ -11,7 +11,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition | Cholesky (auto)
 - QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR | Givens QR | givens (auto)
-- eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition (auto)
+- eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition | Generalized eigendecomposition | GeneralizedEigen (auto)
 - non-negative matrix factorization | NMF | Sparse NMF (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
 
@@ -28,6 +28,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Smith normal form | SmithDecomposition (auto)
 - LQ (auto)
 - Generalized Schur (QZ) | LinearAlgebra.GeneralizedSchur (auto)
+- LQ factorization | LinearAlgebra.LQ (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -85,7 +86,6 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)
-- Generalized eigendecomposition | GeneralizedEigen (suggested: race)
 - SVD of bidiagonal matrix (bdsdc) | LinearAlgebra.LAPACK.bdsdc! (suggested: heisenbug)
 - SVD of bidiagonal matrix (bdsqr) | LinearAlgebra.LAPACK.bdsqr! (suggested: heisenbug)
 - banded LU (gbtrf) | LinearAlgebra.LAPACK.gbtrf! (suggested: heisenbug)
@@ -103,8 +103,5 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - RQ decomposition (gerqf) | LinearAlgebra.LAPACK.gerqf! (suggested: heisenbug)
 - singular value decomposition (gesdd) | LinearAlgebra.LAPACK.gesdd! (suggested: race)
 - LU decomposition (tridiagonal) | LinearAlgebra.LAPACK.gttrf! (suggested: heisenbug)
-- LQ factorization | LinearAlgebra.LQ (suggested: race)
 - Archetypal analysis (suggested: race)
-- K-SVD (suggested: race)
-- LU reduction (suggested: race)
 - Tomasi–Kanade factorization (suggested: heisenbug)

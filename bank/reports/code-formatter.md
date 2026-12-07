@@ -352,3 +352,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/code-formatter.md: 7.
 - Left for you in the Inbox: 61 (61 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:36 UTC (Sonnet; precision check 6/8; flagged (stayed in the Inbox): pug-beautify (No source evidence; from memory only. A pug-beautify npm/editor package exists but I am unsure it is a standalone named formatter, so not accepted.); Pretty Diff (Pretty Diff is a real tool (beautifier plus diff, Wikipedia article), but the evidence says the article may be a namesake; it is primarily a diff and minification tool, so the formatter fit is uncertain.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): terraform fmt, dart format, deno fmt, sqlformat, Terragrunt hclfmt, OpenTofu fmt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/code-formatter.md: 8.
+- Left for you in the Inbox: 48 (48 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

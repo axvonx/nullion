@@ -86,6 +86,4 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
 
 ## Inbox
-- Approximate sorting (suggested: race)
 - K-way merge | K-way merge algorithm (suggested: race)
-- Stroke-based sorting (suggested: heisenbug)

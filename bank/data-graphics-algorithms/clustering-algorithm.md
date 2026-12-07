@@ -8,7 +8,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - agglomerative clustering | agglomerative hierarchical clustering | hierarchical agglomerative clustering | agglomerative (auto)
 - DBSCAN | Density-Based Spatial Clustering of Applications with Noise (auto)
-- spectral clustering | spectral | Multiclass spectral clustering (auto)
+- spectral clustering | spectral | Multiclass spectral clustering | Normalized cuts (auto)
 - hierarchical clustering | hierarchical (auto)
 - Gaussian mixture model | GMM | EM clustering | Gaussian mixture | Expectation-Maximization | EM (auto)
 - k-means++ (auto)
@@ -27,6 +27,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - HCS clustering algorithm (auto)
 - Correlation clustering (auto)
 - Web-scale k-means clustering (auto)
+- Hybrid Kohonen self-organizing map (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -87,6 +88,9 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Nearest-neighbor chain algorithm (auto)
 - Normalized cut | Normalized cuts and image segmentation (auto)
 - Genie (auto)
+- KHOPCA | KHOPCA clustering algorithm (auto)
+- Suffix tree clustering (auto)
+- UCLUST (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies
@@ -97,11 +101,6 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Dendrite method | A Dendrite Method for Cluster Analysis (suggested: heisenbug)
 - Expectation–maximization algorithm (suggested: leak)
 - Information bottleneck method (suggested: race)
-- Normalized cuts (suggested: race)
 - Conceptual clustering (suggested: race)
 - Fuzzy clustering (suggested: npe)
-- Hybrid Kohonen self-organizing map (suggested: race)
-- KHOPCA | KHOPCA clustering algorithm (suggested: heisenbug)
 - Model-based clustering (suggested: race)
-- Suffix tree clustering (suggested: heisenbug)
-- UCLUST (suggested: heisenbug)

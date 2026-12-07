@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Definite clause grammar (suggested: race) — Definite clause grammar is a formalism, not a named tool.
 - PEG (suggested: npe) — PEG is a formalism, not a tool.
 - PyParsing | https://github.com/pyparsing/pyparsing (suggested: leak) — pyparsing is a hand-written parser combinator library, explicitly out of scope.
+
+## 2026-12-07
+
+- genturfa'i (suggested: heisenbug) — Lojban-specific parser, not a general parser generator.

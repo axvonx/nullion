@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - d:Q582159 (suggested: heisenbug) — Wikidata ID, not a name.
 - Snips | https://docs.snips.ai/ (suggested: race) — Voice assistant platform for developers, out of scope.
 - https://github.com/TREE-Ind/Wiktionary-Skill (suggested: race) — A GitHub URL for a Wiktionary skill, not a named assistant.
+
+## 2026-12-07
+
+- Kirobo (suggested: heisenbug) — Robot astronaut; a robot, not primarily a chatbot product.

@@ -20,6 +20,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - XtraDB | Percona XtraDB (auto)
 - MEMORY (auto)
 - CSV (auto)
+- DBM (auto)
 
 ## Memory leak
 - TokuDB (auto)
@@ -45,6 +46,9 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - DuckDB (auto)
 - MERGE (auto)
 - SEQUENCE | SEQUENCE Storage Engine (auto)
+- Verneuil (auto)
+- cdb (auto)
+- Hekaton (auto)
 
 ## Heisenbug
 - TempTable (auto)
@@ -95,13 +99,6 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - OQGRAPH
 
 ## Inbox
-- DBM (suggested: npe)
-- Verneuil (suggested: race)
 - whippet-db (suggested: heisenbug)
-- Apache Kudu (suggested: race)
-- cdb (suggested: race)
-- Hekaton (suggested: race)
 - InfinityDB (suggested: heisenbug)
 - Perst (suggested: heisenbug)
-- Simple Sloppy Semantic Database (suggested: heisenbug)
-- solidDB (suggested: race)

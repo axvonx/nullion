@@ -93,3 +93,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Boehm–Demers–Weiser garbage collector, Concurrent Mark Sweep (CMS) collector, Garbage-First (G1) collector, Mark-compact algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

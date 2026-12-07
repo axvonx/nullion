@@ -208,3 +208,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/programming-paradigm.md: 1.
 - Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Concurrent computing, Parallel computing, Signal programming, Message passing, Example-centric programming, Expression-oriented programming, Structured concurrency.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

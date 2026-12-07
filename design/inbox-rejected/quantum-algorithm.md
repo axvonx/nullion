@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://doi.org/10.1038%2Fs41567-023-02133-0 (suggested: heisenbug) — A DOI URL, not an algorithm name.
 - https://doi.org/10.1038%2Fs41586-023-06095-4 (suggested: heisenbug) — A DOI URL, not an algorithm name.
 - https://doi.org/10.1038/ncomms10138 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+
+## 2026-12-07
+
+- van Dam and Sasaki (suggested: heisenbug) — Author names only, not an algorithm name.

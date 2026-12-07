@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Base / Reset / Normalize (suggested: leak) — Category heading, not a named framework; resets/normalizers are out.
 - sanitize.css (suggested: leak) — sanitize.css is a normalizer/reset, which the scope excludes.
 - shadcn/ui (suggested: npe) — shadcn/ui is a React component collection, out of scope like MUI.
+
+## 2026-12-07
+
+- jQuery Mobile (suggested: race) — jQuery Mobile is a JavaScript UI framework, not primarily a stylesheet framework.

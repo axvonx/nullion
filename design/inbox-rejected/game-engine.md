@@ -86,3 +86,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - stevinz (suggested: heisenbug) — stevinz is a GitHub username, not an engine.
 - vg-renderer (suggested: heisenbug) — vg-renderer is a vector graphics renderer library, not an engine.
 - 🎉 h5 (suggested: race) — Emoji-prefixed list heading, not an engine name.
+
+## 2026-12-07
+
+- Octeract Engine (suggested: heisenbug) — Octeract Engine is a global optimization solver, not a game engine.

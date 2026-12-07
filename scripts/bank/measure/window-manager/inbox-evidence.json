@@ -43,14 +43,6 @@
    "when": "2026-12-06"
   }
  ],
- "COSMIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
-   "text": "COSMIC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Cage": [
   {
    "source": "https://wiki.archlinux.org/title/Wayland",
@@ -135,6 +127,12 @@
    "text": "https://codeberg.org/ideasman42/IonWL",
    "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://wiki.archlinux.org/title/Wayland",
+   "text": "ionwl-git",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ],
  "LeftWM": [
@@ -303,14 +301,6 @@
    "text": "SithWM:",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Skippy-XD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Skippy-xd",
-   "text": "Window management tool for X11",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "SwayFX": [
@@ -512,9 +502,7 @@
    "text": "eggwm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "eggwm-qt5": [
+  },
   {
    "source": "https://wiki.archlinux.org/title/Window_manager",
    "text": "eggwm-qt5",
@@ -582,14 +570,6 @@
    "text": "https://github.com/mangowm/mango",
    "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ionwl-git": [
-  {
-   "source": "https://wiki.archlinux.org/title/Wayland",
-   "text": "ionwl-git",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "japokwm": [

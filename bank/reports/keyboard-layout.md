@@ -169,6 +169,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 55.
 - Left for you in the Inbox: 105 (102 unsure, 3 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:33 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Arabic keyboard, ISIRI 9147, Thumb-shift keyboard.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 10.
+- Left for you in the Inbox: 96 (93 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

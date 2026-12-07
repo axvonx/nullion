@@ -234,6 +234,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/search-engine.md: 4.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (94): Bing Health, Bing Shopping, Justdial, Nate, PCH Search & Win, SearchGPT, Amatomu, Barnebys, BiblioQuest, Blogdex, BookFinder.com, ChaCha, Cheapflights, ChemRefer, Citebase, Clicker.com, Consensus, Cue, Dandelon.com, Daybees Search, Dragonfly, ERowz, Ecocho, EconBiz, Egerin, Elephind, Eniro, Ex.plode.us, FilesTube, Genspark, Google Music Search, Gopili, Halalgoogling, Hitta.se, Hoppit, Indian Kanoon, Istorrent, Jooble, JetRadar, Jinni, Jurn, Just Hear It, Knowledge Engine, Liligo, Live Search Academic, Macroglossa Visual Search, Masterseek, Mefeedia, MRQE, Munax, Nestoria, OAIster, Octopart, Olé, PimEyes, Polycola, Pricesearcher, Priceza, Reegle, Regator, Rollyo, RushmoreDrive, ScientificCommons, Scitopia, Scour, SearchFox, Sherlock, Simpli, Spock, Sputnik, Stock in the Channel, Tenor, TheFind, Theneeds, TicketIQ, Torrent Project, Trip, Trovit, Truveo, Tunebot, Twenga, Twing, VTap, WDYL, Wanderu, Wego, Wine-Searcher, WorldWideScience, Yasni, Yongzin, Yooz, YourBittorrent, Zanran, Zuula.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/search-engine.md: 5.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## search-engine
 _Name a search engine_
 

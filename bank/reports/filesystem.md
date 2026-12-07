@@ -75,3 +75,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): JFS1 -> JFS.
 - Rejected to design/inbox-rejected/filesystem.md: 16.
 - Left for you in the Inbox: 27 (26 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): LFS, DFS, Joliet, Microsoft Standalone Disk BASIC-86, Extended file system, Novell Storage Services, Professional File System.
+- Folded into an existing answer as an alias (3): Files-11 ODS-1 -> Files-11, Files-11 ODS-2 -> Files-11, Files-11 ODS-5 -> Files-11.
+- Rejected to design/inbox-rejected/filesystem.md: 5.
+- Left for you in the Inbox: 25 (24 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

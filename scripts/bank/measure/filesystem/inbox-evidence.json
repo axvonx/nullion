@@ -72,14 +72,6 @@
    "when": "2026-12-06"
   }
  ],
- "CacheFS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CacheFS",
-   "text": "File system technology",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Captive NTFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Captive_NTFS",
@@ -177,23 +169,19 @@
    "when": "2026-12-07"
   }
  ],
- "Files-11 ODS-1": [
+ "Files-11": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
    "text": "Files-11 ODS-1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Files-11 ODS-2": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
    "text": "Files-11 ODS-2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Files-11 ODS-5": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
    "text": "Files-11 ODS-5",
@@ -221,14 +209,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Global Storage Architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Global_Storage_Architecture",
-   "text": "Distributed file system by IBM",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "IBM SFS": [
@@ -374,14 +354,6 @@
    "text": "Minix V3 FS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Multi Protocol File System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Multi_Protocol_File_System",
-   "text": "Network filesystem technology developed and sold by EMC Corporation",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "NTFS": [
@@ -665,14 +637,6 @@
    "when": "2026-12-06"
   }
  ],
- "Tagsistant": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tagsistant",
-   "text": "Semantic file system for the Linux kernel",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "UniFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -717,14 +681,6 @@
   {
    "source": "https://handwiki.org/wiki/List_of_file_systems",
    "text": "WBFS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ext2fsx": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
-   "text": "ext2fsx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

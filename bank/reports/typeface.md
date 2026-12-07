@@ -3013,3 +3013,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): SignPainter-HouseScript -> SignPainter, Skia Regular 13.0d1e54 -> Skia.
 - Rejected to design/inbox-rejected/typeface.md: 165.
 - Left for you in the Inbox: 114 (113 unsure, 0 titles to name, 1 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 7/9; flagged (stayed in the Inbox): Humanist 521 (Source line is a fragment ('and clones like Humanist 521'); Humanist 521 is a Bitstream Gill Sans clone, but the listed answer is a prose fragment and the name is a clone/alias of Gill Sans.); IBM MDA (Listed under monospaced typefaces, but it is the IBM Monochrome Display Adapter's hardware text-mode font, a display adapter rather than a named typeface family; weak as a typeface answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Rotunda, Antiqua, Amar Nastaleeq, Frank-Rühl, Hiragino, MathTime.
+- Folded into an existing answer as an alias (9): Forgotten Futurist Bold Italic 13.0d1e3 -> Forgotten Futurist, Forgotten Futurist Italic 13.0d1e3 -> Forgotten Futurist, Forgotten Futurist Regular 13.0d1e3 -> Forgotten Futurist, Forgotten Futurist Shadow 13.0d1e3 -> Forgotten Futurist, Papyrus Condensed -> Papyrus, Sama Kannada Medium 20.0d1e2 -> Sama Kannada, Sama Kannada Regular 20.0d1e2 -> Sama Kannada, Sama Kannada SemiBold 20.0d1e2 -> Sama Kannada, Yu Mincho +36p Kana -> Yu Mincho.
+- Rejected to design/inbox-rejected/typeface.md: 34.
+- Left for you in the Inbox: 71 (70 unsure, 0 titles to name, 1 clash with a tiered name, 0 the matcher can't key: none).

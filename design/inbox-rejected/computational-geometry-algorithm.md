@@ -164,3 +164,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - shape assembly problems (suggested: race) — A topic area, not a named algorithm.
 - shape matching (suggested: leak) — A topic area, not a named algorithm.
 - shape matching problems (suggested: leak) — A topic area, not a named algorithm.
+
+## 2026-12-07
+
+- low-dimensional linear programming (suggested: race) — Descriptive phrase; Seidel's LP is the named method.
+- Pitteway triangulation (suggested: heisenbug) — Pitteway triangulation names a resulting triangulation object, not a method.

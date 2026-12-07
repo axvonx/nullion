@@ -12,3 +12,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - FMA | Fused Multiply Add (suggested: leak) — FMA is fused multiply-add instructions, scalar/vector arithmetic extension, not itself a SIMD extension name per scope.
 - AMX | AMX subset (suggested: leak) — AMX is a matrix/tile unit, explicitly out of scope.
+
+## 2026-12-07
+
+- MMX and iwMMXt (suggested: npe) — Combines two extensions in one phrase; iwMMXt would be its own answer.

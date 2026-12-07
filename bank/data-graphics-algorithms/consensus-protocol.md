@@ -65,7 +65,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Stellar Consensus Protocol | SCP | Federated Byzantine Agreement (auto)
 - dBFT | Delegated Byzantine fault tolerance | Delegated BFT (auto)
 - Istanbul BFT | IBFT | Istanbul Byzantine Fault Tolerance (auto)
-- Ben-Or | Ben-Or consensus (auto)
+- Ben-Or | Ben-Or consensus | Ben-Or's Randomized Consensus | Ben-Or's Binary Consensus (auto)
 - Dolev-Strong | Dolev-Strong protocol (auto)
 - Fast Paxos (auto)
 - EPaxos | Egalitarian Paxos (auto)
@@ -108,11 +108,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
   note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.
 
 ## Inbox
-- BEAT (suggested: heisenbug)
-- Ben-Or's Randomized Consensus (suggested: leak)
-- Ben-Or's Binary Consensus (suggested: race)
-- Interactive Consistency (suggested: race)
 - SecureRing | Kihlstrom et al (suggested: heisenbug)
 - OmniLedger | Kokoris-Kogias et al (suggested: race)
 - TTP | Kopetz and Grunsteidl (suggested: heisenbug)
-- XRP Ledger (suggested: race)

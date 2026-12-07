@@ -177,3 +177,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/graphics-api.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (28): Ab4d.SharpEngine, Core Image, HOOPS 3D Graphics System, OpenGL Performer, RAMSES, Rendition Verite, C++ AMP, Close to Metal, Coin3D, Core Animation, D3DX, DirectX Video Acceleration, EGL, Fahrenheit, Java 3D, JOGL, Managed DirectX, Matrox Simple Interface, Microsoft Talisman, M3G, O3D, OpenGL++, Quartz, ROCm, RenderMan Interface Specification, SceneKit, TIGA, WGL.
+- Folded into an existing answer as an alias (2): Core OpenGL -> OpenGL, DirectX 10 -> Direct3D.
+- Rejected to design/inbox-rejected/graphics-api.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,20 +1,4 @@
 {
- "3GPP HAL+JSON": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "3gppHal+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "3GPP HAL-FORMS+JSON": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "3gppHalForms+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "3MF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -47,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "AMLX": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "automationml-amlx+zip",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ANSI C12.19": [
   {
    "source": "https://en.wikipedia.org/wiki/ANSI_C12.19",
@@ -79,27 +55,11 @@
    "when": "2026-12-07"
   }
  ],
- "APE tag": [
-  {
-   "source": "https://en.wikipedia.org/wiki/APE_tag",
-   "text": "Metadata container",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ARINC 424": [
   {
    "source": "https://en.wikipedia.org/wiki/ARINC_424",
    "text": "International standard file format for aircraft navigation data",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "ASAM A2L": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/A2L",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -156,22 +116,6 @@
    "source": "https://en.wikipedia.org/wiki/ASTERIX",
    "text": "Standard for exchange of air traffic data",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "ASiC-E": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.etsi.asic-e+zip",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ASiC-S": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.etsi.asic-s+zip",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -351,14 +295,6 @@
    "when": "2026-12-07"
   }
  ],
- "AutomationML AMLX (ZIP)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/automationml-amlx+zip",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "BAG": [
   {
    "source": "https://en.wikipedia.org/wiki/Bathymetric_attributed_grid",
@@ -419,14 +355,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Broadcast_Exchange_Format",
    "text": "File format for broadcasting industry",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "BagIt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/BagIt",
-   "text": "Hierarchical file packaging format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -519,35 +447,11 @@
    "when": "2026-12-07"
   }
  ],
- "Bluetooth Extended Pairing OOB data": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.bluetooth.ep.oob",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Bluetooth LE OOB data": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.bluetooth.le.oob",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "CAEX": [
   {
    "source": "https://en.wikipedia.org/wiki/CAEX",
    "text": "Data format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "CALS-1840": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "CALS-1840",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -557,14 +461,6 @@
    "text": "vnd.ipld.car",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "CBOR Encoded Certificate": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-cose-cbor-encoded-cert-20",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "CBOR Sequence": [
@@ -597,14 +493,6 @@
    "text": "Electron density file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "CDA": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/cda+xml",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "CDFX": [
@@ -687,14 +575,6 @@
    "when": "2026-12-06"
   }
  ],
- "CMS": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "cms",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "COLLADA": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -751,14 +631,6 @@
    "when": "2026-12-06"
   }
  ],
- "CSTA data+XML": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "CSTAdata+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "CellML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -781,14 +653,6 @@
    "text": "vnd.chemdraw+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Citation Style Language (CSL)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.citationstyles.style+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "CityGML": [
@@ -919,22 +783,6 @@
    "when": "2026-12-07"
   }
  ],
- "DBF": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.dbf",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DEP-5": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "text/vnd.debian.copyright",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DGML": [
   {
    "source": "https://en.wikipedia.org/wiki/DGML",
@@ -1044,14 +892,6 @@
    "source": "https://en.wikipedia.org/wiki/Digital_Forensics_XML",
    "text": "Digital Forensics XML",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "DrawingML": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.openxmlformats-officedocument.drawing+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1294,14 +1134,6 @@
    "when": "2026-12-06"
   }
  ],
- "FIX": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "FictionBook": [
   {
    "source": "https://en.wikipedia.org/wiki/FictionBook",
@@ -1347,22 +1179,6 @@
    "source": "https://en.wikipedia.org/wiki/FundsXML",
    "text": "Data standard for fund managers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "FutoIn CBOR": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.futoin+cbor",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "FutoIn JSON": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.futoin+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1542,26 +1358,10 @@
    "when": "2026-12-07"
   }
  ],
- "Godot binary scene format (SCN)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "model/vnd.godot.scene.binary",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Godot text resource (.tres)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.godot.resource.text",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Godot text scene format (TSCN)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "model/vnd.godot.scene.text",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1653,14 +1453,6 @@
    "text": "application/hl7v2+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HandHeld Entertainment eXML": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.HandHeld-Entertainment+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Harwell-Boeing File Format": [
@@ -1791,14 +1583,6 @@
    "when": "2026-12-06"
   }
  ],
- "ISO 11783-10 task data (ISOBUS)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.iso11783-10+zip",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ISO 2709": [
   {
    "source": "https://en.wikipedia.org/wiki/ISO_2709",
@@ -1927,14 +1711,6 @@
    "when": "2026-12-07"
   }
  ],
- "JSON Merge Patch": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/merge-patch+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "JSON Patch": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2030,14 +1806,6 @@
    "when": "2026-12-07"
   }
  ],
- "JWS voucher": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-anima-jws-voucher-16",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "JWT": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2115,14 +1883,6 @@
    "source": "https://en.wikipedia.org/wiki/Keyhole_Markup_Language",
    "text": "XML notation for geographic features",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Kryo": [
-  {
-   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
-   "text": "https://github.com/EsotericSoftware/kryo",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2436,22 +2196,6 @@
    "when": "2026-12-06"
   }
  ],
- "MathML Content": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/mathml-content+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "MathML Presentation": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/mathml-presentation+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Matrix Market exchange format": [
   {
    "source": "https://en.wikipedia.org/wiki/Matrix_Market_exchange_formats",
@@ -2500,14 +2244,6 @@
    "when": "2026-12-07"
   }
  ],
- "MicroDVD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MicroDVD",
-   "text": "MicroDVD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Microsoft Bond": [
   {
    "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
@@ -2530,14 +2266,6 @@
    "text": "model/vnd.moml+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Molden": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Molden",
-   "text": "Molden",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Mork": [
@@ -2593,22 +2321,6 @@
    "source": "https://en.wikipedia.org/wiki/Nexus_file",
    "text": "File format used in bioinformatics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "NIFF": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.music-niff",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "NITF": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "text/vnd.IPTC.NITF",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2676,14 +2388,6 @@
    "when": "2026-12-07"
   }
  ],
- "NewsML": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "text/vnd.IPTC.NewsML",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Notation3": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2737,22 +2441,6 @@
    "source": "https://en.wikipedia.org/wiki/OIOXML",
    "text": "OIOXML",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "OMA LwM2M CBOR": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.oma.lwm2m+cbor",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "OMA LwM2M JSON": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.oma.lwm2m+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2896,14 +2584,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.openstreetmap.data+xml",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "OpenTimestamps proof": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.opentimestamps.ots",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -3156,14 +2836,6 @@
    "when": "2026-12-07"
   }
  ],
- "Problem Details (RFC 9457)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC 9457",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Protein Data Bank": [
   {
    "source": "https://en.wikipedia.org/wiki/Protein_Data_Bank_%28file_format%29",
@@ -3244,14 +2916,6 @@
    "when": "2026-12-07"
   }
  ],
- "QuarkXPress project file format": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.Quark.QuarkXPress",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Quicken Interchange Format": [
   {
    "source": "https://en.wikipedia.org/wiki/Quicken_Interchange_Format",
@@ -3276,22 +2940,6 @@
    "when": "2026-12-06"
   }
  ],
- "REPUTON": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/reputon+json",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "RFC 8366bis voucher artifact": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-anima-rfc8366bis-39",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RINEX": [
   {
    "source": "https://en.wikipedia.org/wiki/RINEX",
@@ -3313,14 +2961,6 @@
    "source": "https://en.wikipedia.org/wiki/RNDF",
    "text": "RNDF",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "RPKI CCR": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-sidrops-rpki-ccr-11",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -3377,14 +3017,6 @@
    "source": "https://en.wikipedia.org/wiki/RoadXML",
    "text": "RoadXML",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Rosette Annotated Data Model": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "model/vnd.rosette.annotated-data-model",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -3572,14 +3204,6 @@
    "when": "2026-12-07"
   }
  ],
- "ST2110-41": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "ST2110-41",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "STEP Part 21": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -3602,22 +3226,6 @@
    "text": "application/stix+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SUIT manifest": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-suit-manifest-34",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SUIT report": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-suit-report-19",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "SWID CBOR": [
@@ -3924,14 +3532,6 @@
    "when": "2026-12-06"
   }
  ],
- "TenDRA Distribution Format": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TenDRA_Distribution_Format",
-   "text": "TenDRA Distribution Format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TermBase eXchange": [
   {
    "source": "https://en.wikipedia.org/wiki/TermBase_eXchange",
@@ -3944,14 +3544,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/timestamped-data",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Token Status List": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "RFC-ietf-oauth-status-list-21",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -3985,14 +3577,6 @@
    "source": "https://en.wikipedia.org/wiki/TriX_%28serialization_format%29",
    "text": "TriX (serialization format)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Tripos Mol2": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.sybyl.mol2",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4036,22 +3620,6 @@
    "when": "2026-12-07"
   }
  ],
- "UIC DOSIPAS v1": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.uic.dosipas.v1",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "UIC DOSIPAS v2": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.uic.dosipas.v2",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "UN/EDIFACT": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -4074,14 +3642,6 @@
    "text": "Computer format representing a robot model",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "URI list": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "uri-list",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "URL-encoded form data": [
@@ -4153,14 +3713,6 @@
    "source": "https://en.wikipedia.org/wiki/Universal_Subtitle_Format",
    "text": "CoreCodec project",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "VML": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.openxmlformats-officedocument.vmlDrawing",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4509,14 +4061,6 @@
    "when": "2026-12-07"
   }
  ],
- "application/CALS-1840": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/CALS-1840",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "application/LXF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -4533,50 +4077,10 @@
    "when": "2026-12-07"
   }
  ],
- "application/PDX": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/PDX",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.openeye.oeb": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.openeye.oeb",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.uic.tlb-fcb": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.uic.tlb-fcb",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "application/x-www-form-urlencoded": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/x-www-form-urlencoded",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "eCall MSD": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "EmergencyCallData.eCall.MSD",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "eSzigno3": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.eszigno3+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -4619,14 +4123,6 @@
    "text": "application/vcard+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "khmer Countgraph": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.oxli.countgraph",
-   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "mbox": [

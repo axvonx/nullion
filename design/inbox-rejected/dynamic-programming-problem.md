@@ -16,3 +16,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - LR Simple (suggested: heisenbug) — A parser, not a DP problem.
 - Lucas (suggested: race) — Disambiguation page; a surname fragment, not a problem.
 - Exchange (suggested: npe) — Disambiguation fragment; a generic word, not a DP problem.
+
+## 2026-12-07
+
+- Optimal stopping (suggested: race) — Optimal stopping is a general theory with DP methods, not a standard named DP problem.
+- Shortest path problem (suggested: npe) — Shortest path is a broad problem; solved by greedy and DP variants, too generic.
+- Shortest path (suggested: npe) — Generic shortest path; evidence refers to BFS, not DP.
+- Interval scheduling (suggested: race) — Interval scheduling is solved greedily; the weighted variant is DP, but this is the unweighted problem.

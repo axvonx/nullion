@@ -272,3 +272,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Bon Echo -> Firefox, Firebird -> Firefox, Minefield -> Firefox.
 - Rejected to design/inbox-rejected/web-browser.md: 1.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): MSN TV (MSN TV is a web appliance/service (formerly WebTV) listed in browser lists, but it's a hardware/service product, not a browser by product name; treat as out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): 360 Secure Browser, 360 Web Browser, BumperCar, Flow, JioSphere, Kuniao Browser, MacChoro, Meta Quest Browser, MultiWeb Internet Browser, Naenara, Nokia Xpress, Redcore, SpaceTime, Voyager, XB Browser.
+- Folded into an existing answer as an alias (3): Firefox Portable -> Firefox, Firefox for Android -> Firefox, Internet Explorer for UNIX -> Internet Explorer.
+- Rejected to design/inbox-rejected/web-browser.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

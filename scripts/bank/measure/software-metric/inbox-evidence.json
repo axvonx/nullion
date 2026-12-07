@@ -1,12 +1,4 @@
 {
- "Code size": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "Code size",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Cohesion": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_metric",
@@ -115,14 +107,6 @@
    "when": "2026-12-07"
   }
  ],
- "EL": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "EL",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Executable Lines of Code (ELOC)": [
   {
    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
@@ -152,14 +136,6 @@
    "source": "https://en.wikipedia.org/wiki/Karp%E2%80%93Flatt_metric",
    "text": "Measure of parallelisation of code in parallel processor systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "LC": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "LC",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -200,14 +176,6 @@
    "source": "https://en.wikipedia.org/wiki/Proportional_set_size",
    "text": "Proportional set size",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Size": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "SIZE",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -256,10 +224,10 @@
    "when": "2026-12-06"
   }
  ],
- "propagating cascades": [
+ "lines of code": [
   {
    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "propagating cascades",
+   "text": "LC",
    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

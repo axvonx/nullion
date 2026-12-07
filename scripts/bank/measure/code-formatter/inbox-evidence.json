@@ -82,14 +82,6 @@
    "when": "2026-12-06"
   }
  ],
- "Duster fix": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "duster:fix",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Floskell": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -106,14 +98,6 @@
    "when": "2026-12-06"
   }
  ],
- "Grain": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "grain",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "HTML Tidy": [
   {
    "source": "https://github.com/jwiegley/emacs-format-all-the-code",
@@ -124,29 +108,6 @@
   {
    "source": "https://wiki.archlinux.org/title/Formatter",
    "text": "tidy",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Inko": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "inko",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 105",
-   "text": "inko",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "JSONA": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "jsona",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -204,21 +165,6 @@
    "when": "2026-12-06"
   }
  ],
- "KCL": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "kcl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 114",
-   "text": "kcl",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Mago": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -237,21 +183,6 @@
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
    "text": "NArrange",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Nickel": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "nickel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 140",
-   "text": "nickel",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -968,14 +899,6 @@
    "when": "2026-12-06"
   }
  ],
- "kwonly-transformer": [
-  {
-   "source": "https://github.com/life4/awesome-python-code-formatters",
-   "text": "kwonly-transformer",
-   "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "mbake": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -1027,14 +950,6 @@
    "text": "nasmfmt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "nbQA": [
-  {
-   "source": "https://github.com/life4/awesome-python-code-formatters",
-   "text": "nbQA",
-   "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "nginx-config-formatter": [

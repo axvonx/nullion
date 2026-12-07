@@ -243,6 +243,11 @@ id: unix-daemon · domain: os-systems · status: approved
 - nats-server (auto)
 - v2ray (auto)
 - crowdsec (auto)
+- biod | biod [ 3 ] (auto)
+- devfsd (auto)
+- esound | Enlightened Sound Daemon (auto)
+- fcron (auto)
+- spamd (auto)
 
 ## Heisenbug
 - auditdistd (auto)
@@ -1188,25 +1193,19 @@ id: unix-daemon · domain: os-systems · status: approved
 - libvirtd | libvirt-daemon (auto)
 - rpc.sprayd (auto)
   note: Answers the spray RPC, which floods a host with packets to measure network throughput.
+- amd | Berkeley Automounter (auto)
+- FAM | File Alteration Monitor (auto)
+- giFT (auto)
+- Kudzu (auto)
+- mrd6 | Multicast Routing Daemon v6 (auto)
+- OpenOSPFD (auto)
+- qpsmtpd (auto)
+- stratisd | Stratis (auto)
+- UnrealIRCd (auto)
 
 ## Bit Flip
 - endlessh
   note: Endlessh (Chris Wellons, 2019) is an SSH tarpit that sends an endless, randomly generated SSH banner very slowly, a line every 10 seconds by default, trapping automated SSH scanners for hours or days.
 
 ## Inbox
-- biod | biod [ 3 ] (suggested: race)
-- Automounter (suggested: race)
-- amd | Berkeley Automounter (suggested: heisenbug)
-- devfsd (suggested: race)
 - DeviceKit (suggested: heisenbug)
-- esound | Enlightened Sound Daemon (suggested: race)
-- fcron (suggested: race)
-- FAM | File Alteration Monitor (suggested: heisenbug)
-- giFT (suggested: heisenbug)
-- Kudzu (suggested: heisenbug)
-- mrd6 | Multicast Routing Daemon v6 (suggested: heisenbug)
-- OpenOSPFD (suggested: heisenbug)
-- qpsmtpd (suggested: heisenbug)
-- spamd (suggested: race)
-- stratisd | Stratis (suggested: heisenbug)
-- UnrealIRCd (suggested: heisenbug)

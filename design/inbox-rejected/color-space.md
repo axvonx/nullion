@@ -46,3 +46,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - BT.2100 PQ OOTF | colour.models.ootf_BT2100_PQ (suggested: race) — An OOTF function, not a color space.
 - Inverse BT.2100 HLG OOTF | colour.models.ootf_inverse_BT2100_HLG (suggested: race) — Inverse OOTF function, not a color space.
 - Inverse BT.2100 PQ OOTF | colour.models.ootf_inverse_BT2100_PQ (suggested: race) — Inverse OOTF function, not a color space.
+
+## 2026-12-07
+
+- MUSE (suggested: heisenbug) — MUSE is a Hi-Vision broadcast system, not a color space.
+- Hexagonal Efficient Coordinate System (suggested: heisenbug) — Hexagonal image sampling coordinate system, not a color space.
+- ICC profile (suggested: npe) — A file format for describing profiles, not a color space.

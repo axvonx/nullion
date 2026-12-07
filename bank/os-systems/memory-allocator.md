@@ -27,6 +27,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - jemalloc (auto)
   note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
 - Buddy system (auto)
+- obstack (auto)
 
 ## Memory leak
 - Worst fit (auto)
@@ -38,6 +39,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - rpmalloc (auto)
 - TLSF | two-level segregated fit (auto)
 - Electric Fence (auto)
+- Region-based memory management (auto)
 
 ## Heisenbug
 - zsmalloc (auto)
@@ -76,5 +78,3 @@ id: memory-allocator · domain: os-systems · status: approved
 
 ## Inbox
 - PostgreSQL memory contexts (suggested: race)
-- obstack (suggested: npe)
-- Region-based memory management (suggested: race)

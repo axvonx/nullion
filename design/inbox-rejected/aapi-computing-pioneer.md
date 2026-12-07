@@ -34,3 +34,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Yu Xie (suggested: heisenbug) — Sociologist.
 - Yuji Okumoto (suggested: heisenbug) — Yuji Okumoto is an actor (The Karate Kid Part II), not computing.
 - Yukio Okutsu (suggested: heisenbug) — Yukio Okutsu is a Japanese American WWII veteran/soldier, not notable in computing.
+
+## 2026-12-07
+
+- Irene Ng (suggested: heisenbug) — Irene Ng is an actress, not computing.
+- Ivan Shaw (suggested: heisenbug) — Ivan Shaw is a football player, not computing.
+- Kaleo Moylan (suggested: heisenbug) — Kaleo Moylan is an actor, not computing.

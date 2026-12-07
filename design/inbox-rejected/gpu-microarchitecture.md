@@ -91,3 +91,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - UHD Graphics 770 (suggested: leak) — Specific product SKU, out of scope.
 - US15L (suggested: heisenbug) — Chipset product code, not an architecture.
 - US15W (suggested: heisenbug) — Chipset product code, not an architecture.
+
+## 2026-12-07
+
+- Cell Broadband Engine (suggested: heisenbug) — Cell is a CPU architecture, not a GPU; scope allows SPE arrays only if named.
+- Nvidia RTX Spark (suggested: heisenbug) — RTX Spark is a product, not an architecture.
+- SER 1.0 (suggested: heisenbug) — SER is Shader Execution Reordering, a feature, not an architecture.
+- SER 2.0 (suggested: heisenbug) — SER 2.0 is a feature version, not an architecture.

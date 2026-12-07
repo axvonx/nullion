@@ -18,6 +18,9 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - AIMer | AIMer [ 101 ] (auto)
 - Enhanced pqsigRM (auto)
 - MIRITH | MiRitH [ 85 ] (auto)
+- DRS (auto)
+- 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (auto)
+- HuFu [ 75 ] (auto)
 
 ## Heisenbug
 - CROSS (auto)
@@ -82,10 +85,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
   note: Short Quaternion and Isogeny Signature — tiny signatures built from supersingular elliptic curves.
 
 ## Inbox
-- DRS (suggested: race)
 - HFE (suggested: heisenbug)
 - PRISM (suggested: heisenbug)
-- 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (suggested: race)
-- HuFu [ 75 ] (suggested: race)
 - LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)
 - PORS (suggested: heisenbug)

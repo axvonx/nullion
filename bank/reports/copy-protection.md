@@ -358,3 +358,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Product activation -> Microsoft Product Activation.
 - Rejected to design/inbox-rejected/copy-protection.md: 4.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Steam, Uplay, Web Environment Integrity, AudioLock, FinalCode, FlashCP, ISMACryp, EA Online Pass, System Locked Preinstallation.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/copy-protection.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

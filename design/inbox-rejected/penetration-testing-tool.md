@@ -795,3 +795,96 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - zerowine (suggested: heisenbug) — Malware analysis sandbox, not a pentest tool.
 - zonedb (suggested: heisenbug) — Domain zone data tool, not a pentest tool.
 - zonedb $ zonedb (suggested: heisenbug) — Malformed listing fragment containing a shell prompt.
+
+## 2026-12-07
+
+- Facebook Friend List Scraper (suggested: race) — Descriptive name of a scraper script, not a named pentest tool.
+- hb-honeypot | hb-honeypot $ hb-honeypot (suggested: heisenbug) — Honeypot is a defensive tool.
+- Local PHP Security Checker (suggested: heisenbug) — Defensive dependency vulnerability checker.
+- $ asn2deb (suggested: heisenbug) — asn2deb is a packaging helper for ASN.1, not a pentest tool; stray $ prefix.
+- $ base64conv (suggested: heisenbug) — base64conv is a conversion utility, not a pentest tool; stray $ prefix.
+- bulk_extractor (suggested: race) — Digital forensics extractor, not a penetration testing tool.
+- $ copy-router-config.pl (suggested: heisenbug) — Single Perl script, not a named tool.
+- $ decode-vaio (suggested: heisenbug) — Niche file decoder utility, not a pentest tool.
+- $ decryptdir (suggested: heisenbug) — eCryptfs helper command, not a pentest tool.
+- $ delpart (suggested: heisenbug) — Partition deletion utility, not a pentest tool.
+- $ dislocate (suggested: heisenbug) — Data recovery utility, not a pentest tool.
+- $ dltest (suggested: heisenbug) — Library load test helper, not a pentest tool.
+- dupemap (suggested: heisenbug) — File deduplication utility, not a pentest tool.
+- experttune (suggested: heisenbug) — Performance tuning utility, not a pentest tool.
+- Exploit-DB (suggested: leak) — Exploit database archive, not a program used to test.
+- $ hashdeep (suggested: leak) — File hashing and audit tool for forensics, not pentesting
+- $ hcitool (suggested: npe) — BlueZ utility for Bluetooth configuration, not a pentest tool
+- hmaptool (suggested: heisenbug) — LLVM/clang header map utility, not a pentest tool
+- OWASP Juice Shop | $ juice-shop (suggested: leak) — Deliberately vulnerable practice app, a target not a tool
+- merge-fdata (suggested: heisenbug) — LLVM BOLT profile utility, not a pentest tool
+- mraptor (suggested: heisenbug) — Macro-malware detection script in oletools; analysis tool, not pentest.
+- Bokken (suggested: race) — Bokken is a reverse-engineering GUI, not clearly a pentest tool; borderline
+- Capstone (suggested: leak) — Capstone is a disassembly library, not a pentest tool
+- Dshell (suggested: race) — Network forensic analysis framework, not pentest tool
+- Fibratus (suggested: race) — Windows kernel tracing/monitoring tool, defensive
+- IDA Free (suggested: npe) — Disassembler/debugger, a reverse-engineering tool, not pentest
+- Low Orbit Ion Cannon | Low Orbit Ion Canon (suggested: leak) — DoS stress tool, not pentest tool in scope
+- PacketTotal (suggested: race) — PCAP analysis web service, not pentest
+- PyREBox (suggested: heisenbug) — Reverse engineering sandbox, not pentest tool
+- Pyew (suggested: heisenbug) — Malware analysis/reverse engineering tool
+- SGX-Step (suggested: heisenbug) — SGX attack research framework, not pentest tool
+- SecApps (suggested: leak) — Collection of web apps, not clearly a pentest tool
+- StegOnline (suggested: race) — Steganography web tool, CTF utility
+- Sysinternals Suite (suggested: leak) — Windows admin utility suite, not pentest tool
+- TRRespass (suggested: heisenbug) — Rowhammer research fuzzer, not pentest tool
+- Thunderclap (suggested: race) — DMA attack research platform, not pentest tool
+- TraceWrangler (suggested: heisenbug) — PCAP anonymizer/editor, not pentest
+- UEFITool (suggested: leak) — Firmware editor, not pentest tool
+- Veles (suggested: heisenbug) — Binary data visualization tool, reverse engineering
+- VirusTotal (suggested: npe) — Malware scanning web service, not pentest tool
+- Voltron (suggested: heisenbug) — Debugger UI, not pentest tool
+- argus (suggested: heisenbug) — Argus is a network flow monitor, not a pentesting tool.
+- argus-clients (suggested: heisenbug) — argus-clients are flow analysis clients for monitoring, not pentesting.
+- beeswarm (suggested: race) — Honeypot, a defensive tool, not a pentest tool.
+- Checkov (suggested: leak) — Checkov is an infrastructure-as-code static scanner, defensive not pentesting.
+- chirp (suggested: heisenbug) — CHIRP is a radio programming tool, not pentesting.
+- chromensics (suggested: heisenbug) — Chromensics is a Chrome forensics tool, not pentesting.
+- Clair (suggested: leak) — Clair is a container vulnerability static analyzer, defensive.
+- cleverhans (suggested: heisenbug) — CleverHans is an adversarial ML library, not a pentest tool.
+- CodeQL (suggested: leak) — CodeQL is a code analysis engine, not pentesting tool.
+- codetective (suggested: heisenbug) — codetective is a code origin detection tool, not pentesting.
+- curl (suggested: npe) — curl is a general HTTP client, not a pentest tool per se.
+- CutyCapt (suggested: race) — CutyCapt is a web page screenshot utility, not pentesting.
+- exifprobe (suggested: heisenbug) — exifprobe is a metadata reader, not a pentest tool.
+- FLOSS | flare-floss (suggested: heisenbug) — Malware string-deobfuscation analysis tool, not a pentest tool.
+- fprotlogparser (suggested: heisenbug) — Antivirus log parser, not a pentest tool.
+- fred (suggested: heisenbug) — Forensic registry hive editor, not a pentest tool.
+- fssb (suggested: heisenbug) — Filesystem sandbox, not a pentest tool.
+- gene (suggested: heisenbug) — Windows event log generator for detection testing, not pentest.
+- ghidriff (suggested: heisenbug) — Binary diffing tool for reverse engineering, not pentest.
+- gostringsr2 (suggested: heisenbug) — Go binary string extraction for reverse engineering.
+- kali-autopilot $ (suggested: heisenbug) — Kali meta-package listing with price marker, not a pentest tool name
+- malware-check-tool (suggested: heisenbug) — Malware checker, defensive, generic name.
+- malwareanalyser (suggested: heisenbug) — Malware analysis tool, not pentest.
+- marc4dasm (suggested: heisenbug) — Disassembler for Intel MARC4; not pentest tool.
+- matroschka (suggested: heisenbug) — Steganography tool, not pentest.
+- MEAnalyzer (suggested: heisenbug) — Intel ME firmware analyzer, not pentest.
+- memdump (suggested: heisenbug) — Memory dumping utility, forensics rather than pentest.
+- memfetch (suggested: heisenbug) — Process memory dumper, forensics utility.
+- memimager (suggested: heisenbug) — Memory imaging forensics tool.
+- mitmap-old (suggested: heisenbug) — Old version of mitmap, a duplicate variant.
+- nsntrace (suggested: heisenbug) — nsntrace is a network tracing/capture utility, not clearly pentesting
+- NTFS Log Tracker (suggested: race) — NTFS Log Tracker is a forensics tool, not pentesting
+- oledump (suggested: race) — oledump analyzes OLE files; malware analysis, not pentesting
+- oletools (suggested: race) — oletools is a malware analysis toolkit, not pentesting
+- onioff (suggested: heisenbug) — onioff is an onion URL inspector, not pentesting
+- Origami (suggested: heisenbug) — Origami is a PDF parsing framework, mostly malware analysis
+- OutGuess (suggested: race) — OutGuess is steganography tool, not pentesting
+- PackerID (suggested: heisenbug) — PackerID identifies packers; malware analysis, not pentesting
+- packetq (suggested: heisenbug) — packetq is a pcap SQL query tool; analysis, not pentesting
+- pafish (suggested: heisenbug) — pafish detects sandboxes/VMs; malware analysis demo, not pentesting
+- pskracker-data (suggested: heisenbug) — Data package for a tool, not a tool.
+- uncompyle6 | python-uncompyle6 (suggested: leak) — Python decompiler, not a pentest tool.
+- python2-api-dnsdumpster (suggested: heisenbug) — API wrapper library package, not a standalone tool.
+- sickle-pdk $ (suggested: heisenbug) — Scrape artifact with trailing ' $'; not a typable name.
+- SNOW (suggested: race) — SNOW is whitespace steganography or a stream cipher, not pentest tool
+- Snyk (suggested: leak) — Snyk is a dev security/SCA platform, not a pentest tool
+- sshuttle (suggested: leak) — sshuttle is a VPN-like tunneling tool, not pentest tool per se
+- wordlistctl (suggested: race) — Wordlist manager, not a pentest tool itself; wordlists are out of scope
+- chkrootkit (suggested: race) — Defensive rootkit detector, not a pentest tool

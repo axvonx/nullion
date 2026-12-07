@@ -17,3 +17,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Suno | Suno AI (suggested: npe) — Prompt-to-audio AI song generator; scope excludes Suno until owner rules.
 - Udio (suggested: leak) — Prompt-to-audio AI song generator; scope excludes until owner rules.
 - Vegas Pro (suggested: leak) — Primarily video editing software; no distinct music-making focus.
+
+## 2026-12-07
+
+- Calf Studio Gear (suggested: race) — Effects plugin suite mostly; effects-only out of scope
+- EyeHarp (suggested: heisenbug) — Hardware-style eye-controlled instrument, not clearly software
+- Melomics109 (suggested: heisenbug) — A computer cluster (hardware), not a program
+- Microsoft Musical Instruments (suggested: race) — Educational software teaching about instruments, not music-making
+- Roland Cloud (suggested: npe) — Subscription service/distribution platform, not a single program.
+- Scorewriter (suggested: heisenbug) — Generic category term, not a specific program.
+- Suno (suggested: npe) — Prompt-to-audio AI generator; scope leaves Suno out until owner rules.
+- Udio (suggested: npe) — Prompt-to-audio AI generator; scope leaves Udio out until owner rules.

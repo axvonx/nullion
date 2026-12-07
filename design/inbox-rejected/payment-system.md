@@ -30,3 +30,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Caper AI (suggested: heisenbug) — Caper AI makes smart shopping carts; not a payment system.
 - Skaleet (suggested: heisenbug) — Skaleet is a core banking software vendor, not a payment system.
 - Paymium Paytunia (suggested: heisenbug) — Paymium Paytunia is bitcoin exchange related; cryptocurrency out of scope.
+
+## 2026-12-07
+
+- BitPay (suggested: race) — BitPay is a Bitcoin processor; cryptocurrency payments are excluded by scope.
+- Sarafu-Credit (suggested: heisenbug) — Community currency, not a payment system.

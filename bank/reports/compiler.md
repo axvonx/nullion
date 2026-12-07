@@ -250,3 +250,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 0.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): A-0 System, XLA, Atari Pascal, Borland C++, Clipper, DAP FORTRAN, Deep Blue C, Excelsior JET, GNU Prolog, HLSL2GLSL, IBM XL C/C++ Compilers, IP Pascal, JAL, JRT Pascal, KOMPILER, Laning and Zierler system, Norcroft C compiler, ORCA/Modula-2, Pascal/MT+, PascalABC.NET, PlaidML, Rakudo, shc, TDM-GCC, TenDRA Compiler, Turbo51, VAX Common Lisp, Visual J++, WATFIV, Z88DK, ZBasic.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 1.
+- Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

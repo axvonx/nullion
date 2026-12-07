@@ -180,3 +180,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): YDbDr (SECAM) -> YDbDr, YUV (PAL) -> YUV, DCI-P3 D65 -> DCI-P3.
 - Rejected to design/inbox-rejected/color-space.md: 35.
 - Left for you in the Inbox: 57 (54 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): PAL, SECAM, Log3G10 encoding, DCI-P3+, SMPTE ST 2084, Adams chromatic valence color space, Hybrid log-gamma, LMS color space, Practical Color Coordinate System.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/color-space.md: 3.
+- Left for you in the Inbox: 51 (48 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

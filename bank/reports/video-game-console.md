@@ -362,3 +362,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Xbox Series X/S -> Xbox Series X, NEC PC-FX -> PC-FX.
 - Rejected to design/inbox-rejected/video-game-console.md: 1.
 - Left for you in the Inbox: 116 (116 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Chameleon, Anbernic RG351, Anbernic RG35XXSP, Anbernic RG552, Ayn Odin, GPD XD, JXD S5100, Retroid Pocket 2, TRDR Pocket, Computer Mah-jong Yakuman, EVO Smart Console, PSP Go, Pong, TV Scoreboard 60-9005, Convoy 7706, Federal 7620, Gamatic 7704, Coleco Gemini, Mega Kid MK-1000, MoMA Eve, OMNI Entertainment System, Power Player Super Joy III, Retro Duo, TeraDrive, ZX Touch, Zemmix.
+- Folded into an existing answer as an alias (1): Twin Famicom -> Nintendo Entertainment System.
+- Rejected to design/inbox-rejected/video-game-console.md: 2.
+- Left for you in the Inbox: 102 (102 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

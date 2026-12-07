@@ -221,7 +221,6 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Operator splitting | OrdinaryDiffEqOperatorSplitting (suggested: leak)
 - PRK | OrdinaryDiffEqPRK (suggested: heisenbug)
-- Taylor series (suggested: npe)
 - predictor–corrector method (suggested: npe)
 - GeometricIntegratorsDiffEq.GIRK416 (suggested: heisenbug)
 - CASH_5_2_4 (suggested: heisenbug)

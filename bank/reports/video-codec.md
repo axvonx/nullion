@@ -217,3 +217,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (12): Indeo Video 3.1 -> Indeo 3, MainConcept M-JPEG -> Motion JPEG, MainConcept MPEG-1 -> MPEG-1, MainConcept MPEG-2 -> MPEG-2, Microsoft H.263 -> H.263, H.263I -> H.263, H.263+ -> H.263, Motion JPEG B -> Motion JPEG, VP6A -> VP6, VP6F -> VP6, H.264/MPEG-4 AVC -> H.264, HEVC-SCC -> HEVC.
 - Rejected to design/inbox-rejected/video-codec.md: 14.
 - Left for you in the Inbox: 53 (53 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): DVI, SMC, Windows Media Video 9 Image v2, Windows Media Video 9 Image, Xan Wing Commander III, Xan Wing Commander IV, Avid DNx, Display Stream Compression (DSC), OMS Video, QuickTime Graphics, TICO, YULS.
+- Folded into an existing answer as an alias (1): XAVC-I -> XAVC.
+- Rejected to design/inbox-rejected/video-codec.md: 4.
+- Left for you in the Inbox: 49 (49 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -20,3 +20,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Vim distribution optimized for writing (suggested: race) — A description of a Vim distribution, not a name a player would type.
+
+## 2026-12-07
+
+- Coda (suggested: leak) — Coda is a web development IDE-like tool; ambiguous namesakes; not plain text editor.
+- CSS HTML Validator (suggested: heisenbug) — HTML validator and editor; web development tool, not plain text editor.
+- CoffeeCup HTML Editor (suggested: race) — HTML WYSIWYG-style web development software, out of scope.

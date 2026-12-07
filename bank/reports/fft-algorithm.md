@@ -178,3 +178,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Chirp-z algorithm -> Bluestein's algorithm.
 - Rejected to design/inbox-rejected/fft-algorithm.md: 10.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Radix-2 decimation in frequency FFT -> Cooley-Tukey.
+- Rejected to design/inbox-rejected/fft-algorithm.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

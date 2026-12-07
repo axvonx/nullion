@@ -489,14 +489,6 @@
    "when": "2026-12-07"
   }
  ],
- "B-MAC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/B-MAC",
-   "text": "Analog video encoding system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BBN NRV": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -1741,20 +1733,6 @@
    "when": "2026-12-07"
   }
  ],
- "R210": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_R210",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_R210",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RASC": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -1839,20 +1817,6 @@
    "text": "RTVideo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Raw Video": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_RAWVIDEO",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_RAWVIDEO",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "RealVideo 1": [
@@ -2256,14 +2220,6 @@
    "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
    "text": "AV_CODEC_ID_SP5X",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TDVision": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TDVision",
-   "text": "Mexican-American stereoscopic video coding company",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2799,9 +2755,7 @@
    "text": "XAVC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XAVC-I": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "XAVC-I",

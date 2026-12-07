@@ -14,3 +14,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Alexa Internet (suggested: race) — Alexa Internet is a web traffic analytics company, not a query search engine.
 - Evi (suggested: heisenbug) — Evi was a question-answering engine, not a web search index.
 - World Wide Web Wanderer (suggested: heisenbug) — Crawler that measured web growth; it did not answer queries, so out of scope.
+
+## 2026-12-07
+
+- Wide Area Information Server (suggested: race) — WAIS is a text search protocol/server system, not a web search engine.
+- Akwan Information Technologies (suggested: heisenbug) — Akwan is a company, not an engine name (its engine was TodoBR).
+- Astalavista | Astalavista.box.sk (suggested: race) — Astalavista is a security website with a search function, not a general engine.
+- TEK search engine (suggested: heisenbug) — Generic title for a search engine technology, not a named product.
+- TREX search engine (suggested: heisenbug) — SAP TREX is an enterprise search library/server component, out of scope.

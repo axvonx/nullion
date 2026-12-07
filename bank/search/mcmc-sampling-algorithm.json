@@ -1,6 +1,7 @@
 {
  "Metropolis": "Metropolis algorithm Markov chain Monte Carlo",
  "Metropolis-Hastings": "Metropolis-Hastings algorithm MCMC",
+ "Swendsen–Wang algorithm": "Swendsen-Wang cluster algorithm MCMC",
  "Gibbs sampling": "Gibbs sampling MCMC",
  "Hamiltonian Monte Carlo": "Hamiltonian Monte Carlo sampler",
  "No-U-Turn Sampler": "No-U-Turn Sampler NUTS Hamiltonian Monte Carlo",
@@ -18,6 +19,8 @@
  "Slice Simplex": "slice simplex sampler MCMC",
  "Stochastic Gradient MCMC": "stochastic gradient MCMC sampling",
  "Independent Metropolis-Hastings (IMH)": "independent Metropolis-Hastings IMH MCMC",
+ "Leimkuhler–Matthews method": "Leimkuhler-Matthews method Langevin MCMC",
+ "Pseudo-marginal Metropolis–Hastings algorithm": "pseudo-marginal Metropolis-Hastings MCMC",
  "demon algorithm": "Demon algorithm Creutz microcanonical Monte Carlo",
  "Barker proposal": "Barker proposal MCMC",
  "periodic orbital MCMC": "periodic orbital MCMC sampler",
@@ -86,5 +89,10 @@
  "CSGLD": "CSGLD contour stochastic gradient Langevin dynamics",
  "IRMH": "IRMH Metropolis-Hastings MCMC sampler",
  "CategoricalGibbsMetropolis": "CategoricalGibbsMetropolis PyMC step method",
+ "KBD algorithm": "KBD algorithm MCMC sampling",
+ "Pivot algorithm": "Madras-Sokal pivot algorithm polymer Monte Carlo",
+ "Replica cluster move": "replica cluster move Monte Carlo",
+ "Reptation Monte Carlo": "reptation quantum Monte Carlo RMC",
+ "Transition path sampling": "transition path sampling Monte Carlo molecular dynamics",
  "coupling from the past": "coupling from the past perfect sampling Markov chain"
 }

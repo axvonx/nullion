@@ -1,12 +1,4 @@
 {
- "3D Rage": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "3D Rage",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AMD Horus": [
   {
    "source": "https://en.wikipedia.org/wiki/AMD_Horus",
@@ -21,6 +13,14 @@
    "text": "ATI Mach",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ATI Rage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "3D Rage",
+   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "ATI Rage 128": [
@@ -77,14 +77,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "CDNA 4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Cell Broadband Engine": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -409,20 +401,6 @@
    "when": "2026-12-07"
   }
  ],
- "Nvidia RTX Spark": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_eponyms_of_Nvidia_GPU_microarchitectures",
-   "text": "Nvidia RTX Spark",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "Nvidia RTX Spark",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "PICA200": [
   {
    "source": "https://en.wikipedia.org/wiki/PICA200",
@@ -558,22 +536,6 @@
    "source": "https://en.wikipedia.org/wiki/S3_ViRGE",
    "text": "Accelerator graphics chipset",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SER 1.0": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "SER 1.0",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SER 2.0": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "SER 2.0",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

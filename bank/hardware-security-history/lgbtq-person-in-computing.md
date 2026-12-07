@@ -21,6 +21,8 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Kate Starbird (auto)
 - Pamela Zave (auto)
 - Sarah Jamie Lewis (auto)
+- Edith Windsor (auto)
+- Peter Scott-Morgan (auto)
 
 ## Heisenbug
 - Luca Trevisan (auto)
@@ -33,6 +35,8 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Danielle Bunten Berry | Dani Bunten Berry | Dani Bunten | Danielle Bunten (auto)
 - Tim Gill (auto)
 - Emma Haruka Iwao (auto)
+- Maddy Thorson (auto)
+- Maia Arson Crimew (auto)
 
 ## Bit Flip
 - Rebecca Heineman
@@ -50,19 +54,14 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Arlene Halko (suggested: heisenbug)
 - Christopher Wylie (suggested: leak)
 - Clara Willdenow (suggested: heisenbug)
-- Edith Windsor (suggested: race)
 - Estelle Asmodelle (suggested: heisenbug)
 - J. C. C. McKinsey (suggested: race)
 - Marina Logares (suggested: heisenbug)
 - Michael Francis Fay (suggested: heisenbug)
 - Nua Fuentes (suggested: heisenbug)
 - Olive Webb (suggested: heisenbug)
-- Peter Scott-Morgan (suggested: race)
 - Robert M. Anderson (suggested: heisenbug)
 - Robyn Leigh Tanguay (suggested: heisenbug)
 - Robyn McCutcheon (suggested: heisenbug)
 - Rochelle Diamond (suggested: heisenbug)
 - Andrew Hodges (suggested: race)
-- Larry Tesler (suggested: race)
-- Maddy Thorson (suggested: heisenbug)
-- Maia Arson Crimew (suggested: heisenbug)

@@ -35,6 +35,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - peephole optimization (auto)
   note: The classic sliding-window instruction tweak everyone recalls from compilers class.
 - induction variable elimination | Induction variable (auto)
+- Loop optimization (auto)
 
 ## Memory leak
 - escape analysis (auto)
@@ -44,6 +45,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
 - superoptimization (auto)
 - partial evaluation (auto)
+- Loop fission and fusion (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -123,6 +125,8 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - Block Placement (auto)
 - Internalize Global Symbols | internalize (auto)
 - MemCpyOpt (auto)
+- Enabling transformation (auto)
+- Loop perforation (auto)
 
 ## Bit Flip
 - DFA jump threading
@@ -130,13 +134,5 @@ id: compiler-optimization · domain: languages-tools · status: approved
 
 ## Inbox
 - Constant folding and propagation (suggested: off-by-one)
-- Aggressive Instruction Combining | aggressive-instcombine (suggested: heisenbug)
-- MemPGO (suggested: heisenbug)
-- Sandbox Vectorizer | The Sandbox Vectorizer (suggested: race)
-- rel-lookup-table-converter (suggested: heisenbug)
 - Defunctionalization (suggested: heisenbug)
-- Enabling transformation (suggested: heisenbug)
 - Inline caching (suggested: race)
-- Loop fission and fusion (suggested: race)
-- Loop optimization (suggested: npe)
-- Loop perforation (suggested: heisenbug)

@@ -9,3 +9,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Common Firmware Environment (suggested: heisenbug) — CFE is Broadcom firmware, which scope excludes as running before any loader.
+
+## 2026-12-07
+
+- Common Firmware Environment (CFE) | Common Firmware Environment (suggested: race) — CFE is firmware (Broadcom), which scope excludes as running before any loader.

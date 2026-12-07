@@ -1,12 +1,4 @@
 {
- "7c": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "7c",
-   "via": "authority-finds.py (system-on-chip.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "APQ8009": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -29,9 +21,7 @@
    "text": "APQ8064 [ 34 ] [ 37 ]",
    "via": "authority-finds.py (system-on-chip.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "APQ8064T": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "APQ8064T",
@@ -41,6 +31,45 @@
   {
    "source": "batch-02.txt line 920",
    "text": "APQ8064T",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "APQ8064-1AA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 918",
+   "text": "APQ8064-1AA (DEB/FLO)",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "APQ8064AB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 921",
+   "text": "APQ8064AB",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "APQ8064M",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 919",
+   "text": "APQ8064M",
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -2668,14 +2697,6 @@
    "when": "2026-12-06"
   }
  ],
- "MSM8953 Pro": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "MSM8953 Pro",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MSM8960DT": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -4139,51 +4160,6 @@
    "when": "2026-12-06"
   }
  ],
- "Qualcomm APQ8064-1AA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "APQ8064-1AA",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 918",
-   "text": "APQ8064-1AA (DEB/FLO)",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Qualcomm APQ8064AB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "APQ8064AB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 921",
-   "text": "APQ8064AB",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Qualcomm APQ8064M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "APQ8064M",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 919",
-   "text": "APQ8064M",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Qualcomm Lemans": [
   {
    "source": "batch-00.txt line 73",
@@ -5336,66 +5312,6 @@
    "when": "2026-12-06"
   }
  ],
- "SM8150P": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "SM8150P",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 1004",
-   "text": "SM8150P",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SM8250-AB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "SM8250-AB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 1006",
-   "text": "SM8250-AB",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SM8250-AC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "SM8250-AC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 1007",
-   "text": "SM8250-AC",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SM8350-AC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "SM8350-AC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 1009",
-   "text": "SM8350-AC",
-   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SM8425": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -5678,6 +5594,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Snapdragon 625": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "MSM8953 Pro",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Snapdragon 7 Gen 1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -5871,6 +5795,19 @@
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "SM8150P",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 1004",
+   "text": "SM8150P",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Snapdragon 855A": [
@@ -5898,6 +5835,49 @@
   {
    "source": "batch-02.txt line 1003",
    "text": "Snapdragon 860",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Snapdragon 865": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "SM8250-AB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 1006",
+   "text": "SM8250-AB",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "SM8250-AC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 1007",
+   "text": "SM8250-AC",
+   "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Snapdragon 888": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "SM8350-AC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 1009",
+   "text": "SM8350-AC",
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"

@@ -47,3 +47,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): raw_spinlock_t -> spinlock, Generic Mutex Subsystem -> mutex, Lightweight PI-futex -> futex, Per-CPU read-write semaphores -> percpu rwsem.
 - Rejected to design/inbox-rejected/lock.md: 7.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): Wound-Wait (Wound-wait is a deadlock-prevention scheme, which the scope puts out. The kernel doc is about ww_mutex, so that is the lock type, and 'Wound-Wait' itself is not.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Funnel, Index locking, Ricart–Agrawala algorithm, Suzuki–Kasami algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lock.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

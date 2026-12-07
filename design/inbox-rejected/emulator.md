@@ -19,3 +19,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Dartmouth Time-Sharing System Emulator (suggested: heisenbug) — Generic description, not a project name.
 - IBM 7094 Emulator (suggested: heisenbug) — Generic description, not a project name.
 - Virtual DOS machine (suggested: race) — Virtual DOS machine is a generic technique, not a named emulator.
+
+## 2026-12-07
+
+- LDPlayer | LDPlayer [ 10 ] (suggested: heisenbug) — Android player that virtualises x86 Android, not hardware emulation.
+- Nox App Player | Nox App Player [ 9 ] (suggested: race) — Android player that virtualises Android, not hardware emulation.
+- Box86 (suggested: heisenbug) — User-space x86 translator, excluded like Box64 and FEX.
+- https://hcs64.com/efp.html (suggested: race) — A URL, not a name a player could type.

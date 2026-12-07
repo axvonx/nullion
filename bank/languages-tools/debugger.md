@@ -40,6 +40,7 @@ id: debugger · domain: languages-tools · status: approved
 - Lauterbach TRACE32 | TRACE32 (auto)
 - DDT | Dynamic Debugging Technique (auto)
 - Debugging Tools for Windows (auto)
+- Dr. Watson (auto)
 
 ## Race condition
 - KDbg (auto)
@@ -119,5 +120,4 @@ id: debugger · domain: languages-tools · status: approved
 - OLIVER (suggested: heisenbug)
 - Bochs (suggested: race)
 - Cheat Engine (suggested: race)
-- Dr. Watson (suggested: leak)
 - Script Debugger (suggested: race)

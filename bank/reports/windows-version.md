@@ -149,6 +149,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 9.
 - Left for you in the Inbox: 50 (50 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:35 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Windows NT, Windows Storage Server 2008.
+- Folded into an existing answer as an alias (2): Windows version 26H1 -> Windows 11, Windows version 26H2 -> Windows 11.
+- Rejected to design/inbox-rejected/windows-version.md: 2.
+- Left for you in the Inbox: 45 (45 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## windows-version
 _Name a Windows version_
 

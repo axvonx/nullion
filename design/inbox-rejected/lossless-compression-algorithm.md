@@ -38,3 +38,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - XZ | xz 5.8.4 (suggested: npe) — A program and format; its algorithm is LZMA.
 - zlib-ng | zlib-ng 2.3.3 (suggested: race) — An implementation of DEFLATE, not a separate algorithm.
 - zlib-turbo | zlib-turbo 1.2.2 (suggested: heisenbug) — An implementation of DEFLATE, not a separate algorithm.
+
+## 2026-12-07
+
+- LZ77/LZSS (suggested: npe) — Combined label of two answers, not a single name
+- AppleLink Package (suggested: heisenbug) — File format/archive container, not an algorithm
+- CWI-2 (suggested: heisenbug) — Character encoding, not compression
+- LZ77 and LZ78 (suggested: off-by-one) — Combined name of two answers, not a single algorithm

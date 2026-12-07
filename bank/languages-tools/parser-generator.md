@@ -70,6 +70,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - TP Yacc (auto)
 - Toy Parser Generator (auto)
 - Parsley | https://parsley.readthedocs.io/en/latest/ (auto)
+- Arpeggio (auto)
 
 ## Heisenbug
 - JetPAG (auto)
@@ -139,6 +140,8 @@ id: parser-generator · domain: languages-tools · status: approved
 - Visual BNF (auto)
 - peg/leg (auto)
 - vembyr (auto)
+- cpp-peglib (auto)
+- Essence | Essence [ 14 ] (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language
@@ -147,20 +150,16 @@ id: parser-generator · domain: languages-tools · status: approved
 - LPeg (suggested: race)
 - Parboiled (suggested: leak)
 - Boost.Spirit 2 | Spirit2 (suggested: heisenbug)
-- cpp-peglib (suggested: heisenbug)
 - CSLY (suggested: heisenbug)
 - PyLeri (suggested: heisenbug)
 - PyPEG (suggested: race)
 - neogeny (suggested: heisenbug)
-- Arpeggio (suggested: race)
-- Essence | Essence [ 14 ] (suggested: heisenbug)
 - Lambda PEG (suggested: heisenbug)
 - Orlando Hill (suggested: heisenbug)
 - Parser Objects (suggested: heisenbug)
 - PyPy rlib (suggested: race)
 - Tunnel Parsing (suggested: heisenbug)
 - chilon (suggested: heisenbug)
-- genturfa'i (suggested: heisenbug)
 - grammar::peg (suggested: heisenbug)
 - PLY (Python Lex-Yacc) | http://www.dabeaz.com/ply/ (suggested: leak)
 - lrparsing | https://pypi.org/project/lrparsing/ (suggested: race)

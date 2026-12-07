@@ -487,3 +487,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/unix-command.md: 11.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (50): linux32, linux64, md5, apropos, arping, badblocks, bioctl, chsh, clear, crypt, cu, dig, doas, Dsw, dump, eqn, Graph, groff, hdparm, ifconfig, info, iostat, lastlog, lsof, lspci, modprobe, mpstat, netcat, nroff, objdump, pgrep, ping, portsnap, pstree, rdate, refer, rsh, route, sar, spell, ssh-keygen, sysctl, tc, tcpdump, tnftp, vipw, watch, xinit, xrdb, xwd.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

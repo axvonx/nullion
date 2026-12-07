@@ -96,7 +96,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - LEACH | Low-Energy Adaptive Clustering Hierarchy (auto)
 - directed diffusion (auto)
 - SRv6 | Segment Routing over IPv6 (auto)
-- SR-MPLS | Segment Routing over MPLS (auto)
+- SR-MPLS | Segment Routing over MPLS | Segment Routing (auto)
 - OLSRv2 (auto)
 - DYMO (auto)
 - Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
@@ -107,6 +107,10 @@ id: routing-protocol · domain: os-systems · status: approved
 - MCEDAR (auto)
 - GeoTORA (auto)
 - Terminode Routing (auto)
+- FSPF | Fabric Shortest Path First (auto)
+- GGP | Gateway-to-Gateway Protocol (auto)
+- Netsukuku (auto)
+- PAROLI (auto)
 
 ## Bit Flip
 - DCN Hello
@@ -117,12 +121,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - DSDV (Destination-Sequenced Distance-Vector) | Destination Sequence Distance Vector (suggested: leak)
 - GSR (Global State Routing) | GSR (suggested: race)
 - HARP (Hybrid Ad-hoc Routing Protocol) | HARP (suggested: race)
-- FSPF | Fabric Shortest Path First (suggested: heisenbug)
-- GGP | Gateway-to-Gateway Protocol (suggested: heisenbug)
 - LISP | Locator/Identifier Separation Protocol (suggested: race)
 - MORE | MORE protocol (suggested: heisenbug)
 - MeshCore (suggested: heisenbug)
-- Netsukuku (suggested: heisenbug)
-- PAROLI (suggested: heisenbug)
-- Segment Routing (suggested: leak)
 - Server Routing Protocol (suggested: heisenbug)

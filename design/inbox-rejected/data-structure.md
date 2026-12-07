@@ -31,3 +31,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - k-ary Huffman encoding | k-ary Hufman encoding (suggested: race) — Huffman encoding is an encoding algorithm, not a data structure.
 - order-preserving Huffman compression (suggested: race) — Compression algorithm, not a data structure.
 - order-preserving Huffman coding (suggested: race) — Coding algorithm, not a data structure.
+
+## 2026-12-07
+
+- jump list (suggested: race) — Jump list is a disambiguation page, not clearly a data structure.
+- Square matrix (suggested: npe) — Square matrix is a mathematical object, not a named data structure.
+- Upper triangular matrix (suggested: heisenbug) — Upper triangular matrix is a mathematical matrix type, not a data structure.
+- Win32 Thread Information Block (suggested: race) — A specific Windows per-thread struct; an instance-like system structure, not a recognized general design.

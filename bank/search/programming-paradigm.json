@@ -29,6 +29,9 @@
  "Higher-order programming": "higher-order programming paradigm",
  "Parallel programming model": "parallel programming model",
  "Visual programming": "visual programming paradigm",
+ "Concurrent computing": "concurrent computing",
+ "Parallel computing": "parallel computing",
+ "Expression-oriented programming": "expression-oriented programming paradigm",
  "communicating sequential processes": "communicating sequential processes CSP",
  "inductive logic programming": "inductive logic programming",
  "generative programming": "generative programming paradigm",
@@ -53,6 +56,9 @@
  "Point-free style": "point-free style programming",
  "Programming by demonstration": "programming by demonstration",
  "Programming by example": "programming by example",
+ "Signal programming": "Signal synchronous dataflow programming language",
+ "Message passing": "message passing concurrency programming",
+ "Structured concurrency": "structured concurrency programming",
  "concurrent constraint logic programming": "concurrent constraint logic programming",
  "probabilistic logic programming": "probabilistic logic programming",
  "macroprogramming": "macroprogramming paradigm",
@@ -105,5 +111,6 @@
  "Invariant-based": "invariant-based programming paradigm",
  "von Neumann languages": "von Neumann programming languages",
  "Attribute-oriented": "attribute-oriented programming paradigm",
+ "Example-centric programming": "example-centric programming paradigm",
  "choreographic programming": "choreographic programming paradigm"
 }

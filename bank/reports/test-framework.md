@@ -248,3 +248,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/test-framework.md: 41.
 - Left for you in the Inbox: 55 (55 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:26 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Capybara (Capybara is an acceptance-test helper library for web apps that drives browsers (a DSL on top of Selenium/rack_test), run via RSpec/Cucumber; it is not itself a test runner. Listed in the Wikipedia category, but its role is a driver/DSL, so it is borderline; excluded as a browser-driving helper.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Robolectric, SeaTest, TUnit, Bach, lime, Expectations, FORT, FUTS, ObjexxFTK UnitTest, RK Test, WHITE, RestQA, Maestro, Behat, Cram, Galen Framework, Gauge, JavaTest harness, Linux Desktop Testing Project (LDTP), TestStand, WinRunner.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/test-framework.md: 7.
+- Left for you in the Inbox: 55 (53 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

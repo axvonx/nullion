@@ -1,12 +1,4 @@
 {
- "3270 emulator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3270_emulator",
-   "text": "Terminal emulator",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AbsoluteTelnet": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
@@ -382,7 +374,7 @@
    "when": "2026-12-06"
   }
  ],
- "Terminal": [
+ "Terminal.app": [
   {
    "source": "https://en.wikipedia.org/wiki/Terminal_%28macOS%29",
    "text": "Default macOS terminal emulator",

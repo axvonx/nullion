@@ -24,3 +24,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Azure DevOps Server (suggested: race) — Azure DevOps Server is an ALM platform/server, not itself a VCS; it hosts TFVC/Git.
 - Gitorious (suggested: race) — Gitorious was a Git hosting site, a forge, which scope excludes.
+
+## 2026-12-07
+
+- Jamison (suggested: heisenbug) — Jamison is a surname/disambiguation page, not a version control system.
+- VisualSVN (suggested: race) — VisualSVN is a Visual Studio Subversion plugin, not a VCS itself.
+- VisualSVN Server (suggested: race) — VisualSVN Server is a Subversion server package, not a separate VCS.

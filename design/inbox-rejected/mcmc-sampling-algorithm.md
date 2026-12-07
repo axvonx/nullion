@@ -34,3 +34,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - random_walk_uniform_fn (suggested: heisenbug) — TFP proposal function, not an algorithm
 - snaper_criterion (suggested: heisenbug) — Adaptation criterion, not a sampler
 - window_adaptation_low_rank (suggested: heisenbug) — Adaptation routine in a library, not a named algorithm
+
+## 2026-12-07
+
+- Adaptive persistent sampling SMC (suggested: race) — SMC method, no MCMC move named; out of scope
+- Adaptive Persistent Sampling | blackjax.smc blackjax.smc.adaptive_persistent_sampling (suggested: heisenbug) — SMC method, not MCMC
+- Persistent Sampling | blackjax.smc.persistent_sampling (suggested: heisenbug) — SMC method, not MCMC
+- Uncalibrated Random Walk | class UncalibratedRandomWalk (suggested: race) — Generic random walk proposal kernel class; excluded
+- msis (suggested: heisenbug) — msis is a multiple-try/importance function, not an MCMC sampler; unclear library function
+- annealed importance sampling | sample_annealed_importance_chain (suggested: race) — Annealed importance sampling is importance sampling, not MCMC proper
+- Dynamic Monte Carlo method (suggested: race) — Kinetic Monte Carlo for chemical dynamics; not a target-distribution sampler

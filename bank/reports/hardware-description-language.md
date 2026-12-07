@@ -193,3 +193,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Amaranth HDL -> Amaranth, Bluespec SystemVerilog -> Bluespec.
 - Rejected to design/inbox-rejected/hardware-description-language.md: 25.
 - Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): HWT, PyMTL3, DHDL, DFiant HDL, SCALD.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 1.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

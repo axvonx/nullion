@@ -31,3 +31,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - mdformat (suggested: heisenbug) — mdformat is a Markdown formatter, out of scope.
 - nimfmt (suggested: heisenbug) — nimfmt is a formatter, out of scope.
 - php-static-analysis-tools (suggested: heisenbug) — A list of tools, not a tool.
+
+## 2026-12-07
+
+- CodeRush (suggested: heisenbug) — IDE refactoring/inspection plugin; IDE inspections are out of scope.
+- OpenRewrite (suggested: race) — Automated refactoring tool, not an analyser for finding bugs.
+- Sourcetrail (suggested: leak) — Source code explorer, not a bug-finding analyser.
+- rust-analyzer (suggested: leak) — Language server; IDE diagnostics are out of scope.
+- PHP Coding Standards Fixer (suggested: leak) — PHP-CS-Fixer is a formatter, excluded.
+- cargo-spellcheck (suggested: race) — Spell checker, not code analysis for bugs.
+- misspell (suggested: leak) — Spelling corrector, not static analysis.
+- vscode-verilog-hdl-support (suggested: race) — IDE extension, out of scope.
+- wasm-language-tools (suggested: race) — Language server tooling; IDE feature.
+- Code Insight (suggested: race) — Delphi IDE code completion feature.
+- Radare2 (suggested: race) — Reverse-engineering framework and disassembler, not primarily a static analysis tool for bugs.

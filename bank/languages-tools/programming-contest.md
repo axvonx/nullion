@@ -26,6 +26,7 @@ id: programming-contest · domain: languages-tools · status: approved
 - UVa Online Judge | UVa | Valladolid Online Judge (auto)
 - Codewars (auto)
 - Hash Code | Google Hash Code (auto)
+- Imagine Cup (auto)
 
 ## Memory leak
 - Kattis (auto)
@@ -79,6 +80,7 @@ id: programming-contest · domain: languages-tools · status: approved
 - Tsinghua DSA Online Judge | http://dsa.cs.tsinghua.edu.cn/oj/ (auto)
 - IARCS Online Programming Contest | http://opc.iarcs.org.in/index.php/problems/ (auto)
 - A2OJ | https://a2oj.com/ (auto)
+- Gomocup (auto)
 
 ## Heisenbug
 - Obfuscated Perl Contest | OPC (auto)
@@ -156,6 +158,9 @@ id: programming-contest · domain: languages-tools · status: approved
 - Adjule | https://adjule.pl/ (auto)
 - Qualified | https://qualified.io/ (auto)
 - RACSO Juez | https://racso.lsi.upc.edu/juez/ (auto)
+- Generative Design in Minecraft (auto)
+- Gridwars (auto)
+- Master the Mainframe Contest (auto)
 
 ## Bit Flip
 - Zero Robotics
@@ -185,8 +190,3 @@ id: programming-contest · domain: languages-tools · status: approved
 - Cobalt | https://sourceforge.net/projects/cobalt/ (suggested: heisenbug)
 - CrowdANALYTIX | https://www.crowdanalytix.com/ (suggested: race)
 - https://www.teddyonlinejudge.net/ (suggested: heisenbug)
-- Generative Design in Minecraft (suggested: heisenbug)
-- Gomocup (suggested: race)
-- Gridwars (suggested: heisenbug)
-- Imagine Cup (suggested: npe)
-- Master the Mainframe Contest (suggested: heisenbug)

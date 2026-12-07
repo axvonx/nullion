@@ -276,14 +276,6 @@
    "when": "2026-12-07"
   }
  ],
- "dynamic ftrace": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "dynamic ftrace",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "fatrace": [
   {
    "source": "model memory",
@@ -300,18 +292,18 @@
    "when": "2026-12-07"
   }
  ],
- "ftrace histogram triggers": [
+ "ftrace": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "2. Histogram Trigger Command",
+   "text": "dynamic ftrace",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
- "ftrace_ops": [
+ "ftrace histogram triggers": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "The ftrace_ops structure",
+   "text": "2. Histogram Trigger Command",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

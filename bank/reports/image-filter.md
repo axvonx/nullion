@@ -179,3 +179,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): erode -> erosion, Equalize -> histogram equalization, Local gradient -> morphological gradient.
 - Rejected to design/inbox-rejected/image-filter.md: 30.
 - Left for you in the Inbox: 25 (23 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Phase congruency, Majority filter, Modal filter, Mean shift filtering, BM3D, COSFIRE, FXAA, General mn-type image filter, Homomorphic filtering, hqx, Optimum "L" filter, Oriented energy filters, Steerable filter.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/image-filter.md: 1.
+- Left for you in the Inbox: 26 (24 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

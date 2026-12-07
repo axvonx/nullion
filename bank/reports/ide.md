@@ -389,3 +389,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): IntelliJ IDEA Community Edition -> IntelliJ IDEA, IntelliJ IDEA Ultimate Edition -> IntelliJ IDEA, Metrowerks CodeWarrior Pro for Java -> CodeWarrior.
 - Rejected to design/inbox-rejected/ide.md: 5.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:24 UTC (Sonnet; precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): IBM Rational Software Modeler (A UML modeling tool, not an editor with build and debug; listed in the IDE category but it is not an IDE for programming.); Rodin Platform (Eclipse-based modelling and proof tool for Event-B; a formal-methods tool, not a programming IDE with build and debug.); Adobe Dreamweaver (Dreamweaver is a web design/HTML editor, though listed on the Wikipedia IDE list; borderline. Listed on the Wikipedia IDE list and comparison, so accept as a named product; tier leak is slightly high, race fits better.); CodePen (Online social code playground/front-end editor, not generally an IDE; listed on the Wikipedia IDE list but it is a browser snippet sandbox rather than a project IDE with build/debug. Borderline, rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (35): JDoodle, Oracle Forms, ToonTalk, ASP.NET Web Matrix, Architect, Carbide.c++, Codea, Dashcode, DataFlex, EasyEclipse, GPHPEdit, Keysight VEE, LANSA, LINQPad, Macintosh Common Lisp, Macintosh Programmer's Workshop, Maestro I, MetaCard, Visual Studio Express, Microsoft WebMatrix, MolIDE, Oracle SQL Developer, PL/SQL Developer, PeopleTools, Project Builder, QB64, RKWard, Script Debugger, Strongtalk, TeXnicCenter, TeXstudio, Text Adventure Development System, Turbo C Sharp, Visual Smalltalk Enterprise, XMLSpy.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/ide.md: 4.
+- Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

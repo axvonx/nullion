@@ -106,6 +106,10 @@ id: design-pattern · domain: languages-tools · status: approved
 - Connection Pool (auto)
 - Promise (auto)
 - Throttling (auto)
+- Sharding (auto)
+- Strangler Fig pattern (auto)
+- Hierarchical Model–View–Controller (auto)
+- Target–Action (auto)
 
 ## Race condition
 - identity map (auto)
@@ -145,6 +149,13 @@ id: design-pattern · domain: languages-tools · status: approved
 - Table Data Gateway (auto)
 - Two Step View (auto)
 - Transactional Inbox/Outbox | Inbox and outbox pattern (auto)
+- Test Double (auto)
+- Binding Properties | Binding properties pattern (auto)
+- Canonical Protocol | Canonical protocol pattern (auto)
+- Immutable Interface (auto)
+- Join pattern (auto)
+- Logic Centralization | Logic centralization pattern (auto)
+- Post/Redirect/Get (auto)
 
 ## Heisenbug
 - factory kit (auto)
@@ -225,16 +236,5 @@ id: design-pattern · domain: languages-tools · status: approved
 ## Inbox
 - Enterprise Integration Patterns (suggested: race)
 - Mixin (suggested: leak)
-- Sharding (suggested: leak)
-- Strangler Fig pattern (suggested: leak)
-- Test Double (suggested: race)
 - Point of delivery (suggested: heisenbug)
-- Binding Properties | Binding properties pattern (suggested: race)
-- Canonical Protocol | Canonical protocol pattern (suggested: race)
-- Hierarchical Model–View–Controller (suggested: leak)
-- Immutable Interface (suggested: race)
-- Join pattern (suggested: race)
-- Logic Centralization | Logic centralization pattern (suggested: race)
-- Post/Redirect/Get (suggested: race)
 - Skeleton (suggested: race)
-- Target–Action (suggested: leak)

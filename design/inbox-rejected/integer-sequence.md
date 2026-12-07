@@ -1057,3 +1057,29 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - OEIS A100097 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
 - OEIS A100098 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
 - OEIS A100099 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+
+## 2026-12-07
+
+- A000668 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000945 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001013 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001190 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001348 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001497 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001611 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A001855 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A002201 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A002559 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A002858 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A002863 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A002997 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003154 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003261 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003436 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003459 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003601 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A003713 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A004490 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A005224 (suggested: race) — Bare A-number, not a typeable name.
+- A005439 (suggested: race) — Bare A-number, not a typeable name.
+- A006003 (suggested: race) — Bare A-number, not a typeable name.

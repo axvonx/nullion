@@ -44,3 +44,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - pymarkdownlnt (suggested: heisenbug) — Markdown linter; linters with fix are out.
 - rustywind (suggested: race) — rustywind sorts Tailwind classes only; not a layout formatter.
 - Fortitude | fortitude:check:fix:unsafe (suggested: heisenbug) — Fortitude is a Fortran linter; the listed string is an autofix invocation.
+
+## 2026-12-07
+
+- Duster fix (suggested: heisenbug) — Single invocation of Duster, not a separate tool.
+- Grain (suggested: race) — Names the Grain language, not its formatter.
+- Inko (suggested: race) — Names the Inko language, not its formatter.
+- JSONA (suggested: heisenbug) — JSONA is a language or tool, not clearly a formatter.
+- KCL (suggested: race) — KCL is a configuration language, not a formatter.
+- Nickel (suggested: leak) — Names the Nickel language, not its formatter.
+- kwonly-transformer (suggested: heisenbug) — Transforms code to keyword-only arguments; not a layout formatter.
+- nbQA (suggested: race) — Runs other tools on notebooks; a wrapper, not a formatter.

@@ -21,3 +21,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Hybrid automatic repeat request (suggested: leak) — HARQ is a retransmission protocol combining ARQ and FEC, not a code itself.
 - ISBN (suggested: leak) — Bare ISBN is the identifier; the check digit scheme is the answer, not the ISBN.
 - Wozencraft ensemble (suggested: heisenbug) — Wozencraft ensemble is a family of codes used in proofs, not a named code.
+
+## 2026-12-07
+
+- Casting out nines (suggested: leak) — Arithmetic check technique by hand, not a named code or scheme for data.
+- ISMN (suggested: race) — ISMN is an identifier standard; its check digit is not separately named.
+- Time triple modular redundancy (suggested: heisenbug) — Redundancy technique in time, not a code.
+- Kasami code (suggested: heisenbug) — Kasami sequences are for spread spectrum, not error correction.

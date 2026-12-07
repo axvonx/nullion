@@ -37,6 +37,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 
 ## Memory leak
 - Charles B. Wang (auto)
+- Harry Shum (auto)
 
 ## Race condition
 - Frances Yao (auto)
@@ -49,6 +50,11 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ping Fu (auto)
 - Steve Sanghi (auto)
 - Teresa H. Meng (auto)
+- C. Mohan (auto)
+- Anant Agarwal (auto)
+- Anirudh Devgan (auto)
+- Bobby Murphy (auto)
+- Charles Wang (auto)
 
 ## Heisenbug
 - Ravindra K. Ahuja (auto)
@@ -142,15 +148,15 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Weili Dai (auto)
 - Niniane Wang (auto)
 - Subrah Iyar (auto)
+- Yinyu Ye (auto)
+- Gurtej Sandhu (auto)
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)
 
 ## Inbox
-- C. Mohan (suggested: race)
 - Dennis Hong (suggested: heisenbug)
 - Syed Jafar (suggested: heisenbug)
-- Yinyu Ye (suggested: heisenbug)
 - Prabhat Mishra (suggested: heisenbug)
 - Ashutosh Saxena (suggested: heisenbug)
 - Amar Gupta (suggested: heisenbug)
@@ -164,7 +170,6 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Apoorva Mehta (suggested: race)
 - Baiju Bhatt (suggested: race)
 - Guy Kawasaki (suggested: leak)
-- Harry Shum (suggested: leak)
 - Jianlin Cheng (suggested: race)
 - Sebastian Seung (suggested: race)
 - Thomas Zacharia (suggested: race)
@@ -175,21 +180,13 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Flora Chan (suggested: heisenbug)
 - Florence Choe (suggested: heisenbug)
 - Irene Mei Zhi Shum (suggested: heisenbug)
-- Irene Ng (suggested: heisenbug)
 - Ivan Dorschner (suggested: heisenbug)
-- Ivan Shaw (suggested: heisenbug)
 - Jack Hsu (suggested: heisenbug)
 - Jade Wu (suggested: heisenbug)
 - Kai Huang (suggested: heisenbug)
 - Kaitlyn Chen (suggested: heisenbug)
-- Kaleo Moylan (suggested: heisenbug)
 - Kinjiro Matsudaira (suggested: heisenbug)
 - Kris Dim (suggested: heisenbug)
 - Liu Jipiao (suggested: heisenbug)
-- Anant Agarwal (suggested: race)
-- Anirudh Devgan (suggested: race)
-- Bobby Murphy (suggested: race)
-- Charles Wang (suggested: race)
 - Divya Narendra (suggested: heisenbug)
-- Gurtej Sandhu (suggested: heisenbug)
 - Kavita Bala (suggested: race)

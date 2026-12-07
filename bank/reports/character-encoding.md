@@ -672,3 +672,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): IBM CCSID 813 (ISO 8859-7 Greek) -> ISO 8859-7, IBM CCSID 819 (ISO 8859-1) -> ISO 8859-1, CP923 -> ISO 8859-15.
 - Rejected to design/inbox-rejected/character-encoding.md: 100.
 - Left for you in the Inbox: 268 (251 unsure, 17 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (42): Mojikyō, x-user-defined, IA5 IRV, IA5 German, IA5 Norwegian, IBM CP893, CP1008, CP1009, CP1010, CP1012, CP1013, CP1014, CP1015, CP1016, CP1017, CP1018, CP1019, Code page 1058, CP1098, CP1116, CP1117, CP1118, CP1124, CP1133, Code page 867, CP895, Code page 896, Code page 899, CP912, CP915, Extended Latin-8, GB 12052, ISO-IR-182, Iran System, KPS 9566, KS X 1001, KS X 1002, Kamenický encoding, Mazovia, NEC APC character set, RACE encoding, RPL character set.
+- Folded into an existing answer as an alias (7): 1106 -> Code page 1106, 1107 -> code page 1107, 111 -> ECMA-Cyrillic, 1115 -> code page 1115, 1127 -> code page 1127, ISO-8859-6-I -> ISO 8859-6, Universal Character Set (UCS) -> Unicode.
+- Rejected to design/inbox-rejected/character-encoding.md: 5.
+- Left for you in the Inbox: 261 (244 unsure, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

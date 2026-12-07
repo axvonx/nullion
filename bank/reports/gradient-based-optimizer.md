@@ -139,3 +139,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): ProximalGradientDescentOptimizer -> proximal gradient descent, Centered RMSProp -> RMSProp, MomentumOptimizer -> SGD, Simplified AdEMAMix -> AdEMAMix.
 - Rejected to design/inbox-rejected/gradient-based-optimizer.md: 7.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): Random coordinate descent (Gradient-free-capable coordinate descent is a generic optimization scheme, not a named gradient-based optimizer; listed in Gradient methods category but not a named parameter-update optimizer like Adam. Tier 'race' also too high for its generality.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Quickprop, Stochastic gradient Langevin dynamics, Subgradient method.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 2.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

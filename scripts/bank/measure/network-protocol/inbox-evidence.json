@@ -95,14 +95,6 @@
    "when": "2026-12-07"
   }
  ],
- "3G": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3G",
-   "text": "Third-generation mobile telecommunications standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "3G-324M": [
   {
    "source": "https://en.wikipedia.org/wiki/3G-324M",
@@ -123,14 +115,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/4over6",
    "text": "Internet transition mechanism",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "5G": [
-  {
-   "source": "https://en.wikipedia.org/wiki/5G",
-   "text": "Fifth-generation mobile telecommunications standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -471,14 +455,6 @@
    "when": "2026-12-07"
   }
  ],
- "Automated Updates of DNSSEC Trust Anchors": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 5011",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Automatic Link Establishment (ALE)": [
   {
    "source": "https://en.wikipedia.org/wiki/Automatic_link_establishment",
@@ -524,6 +500,12 @@
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1771",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiprotocol_BGP",
+   "text": "Extension to the Border Gateway Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1095,14 +1077,6 @@
    "when": "2026-12-07"
   }
  ],
- "DIGEST-MD5": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2831",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DIS": [
   {
    "source": "https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation",
@@ -1332,14 +1306,6 @@
    "source": "https://en.wikipedia.org/wiki/Distributed_Social_Networking_Protocol",
    "text": "Distributed Social Networking Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Duplicate Address Detection Proxy": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 4630",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2077,22 +2043,6 @@
    "when": "2026-12-07"
   }
  ],
- "HTTP State Management Mechanism": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2109",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "HTTP cookies": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 6265",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Hessian": [
   {
    "source": "https://en.wikipedia.org/wiki/Hessian_%28Web_service_protocol%29",
@@ -2395,14 +2345,6 @@
    "source": "https://en.wikipedia.org/wiki/IPoE",
    "text": "Digital networking protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "IPv4 Address Conflict Detection": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 5227",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2773,14 +2715,6 @@
    "when": "2026-12-07"
   }
  ],
- "LDAP StartTLS": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2830",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "LEACH": [
   {
    "source": "https://en.wikipedia.org/wiki/Low-energy_adaptive_clustering_hierarchy",
@@ -2890,14 +2824,6 @@
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4204",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Linkback": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Linkback",
-   "text": "Method of notifications for web authors",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -3325,14 +3251,6 @@
    "when": "2026-12-07"
   }
  ],
- "Message Submission (SMTP)": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 6409",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Message Transfer Part": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -3525,14 +3443,6 @@
    "when": "2026-12-07"
   }
  ],
- "Multiprotocol BGP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Multiprotocol_BGP",
-   "text": "Extension to the Border Gateway Protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Multiprotocol Encapsulation": [
   {
    "source": "https://en.wikipedia.org/wiki/Multiprotocol_Encapsulation",
@@ -3546,14 +3456,6 @@
    "source": "https://en.wikipedia.org/wiki/Multiprotocol_Encapsulation_over_ATM",
    "text": "Multiprotocol Encapsulation over ATM",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Multiprotocol Interconnect over X.25 and ISDN": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1356",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -3746,34 +3648,10 @@
    "when": "2026-12-07"
   }
  ],
- "NTP over OSI": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1165",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "NVMe over TCP": [
   {
    "source": "https://en.wikipedia.org/wiki/NVMe_over_TCP",
    "text": "Network transport protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "NWLink": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NWLink",
-   "text": "Implementation of IPX/SPX protocols",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Narrowband ISDN": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Narrowband_ISDN",
-   "text": "Failed digital telephony initiative",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -3986,14 +3864,6 @@
    "when": "2026-12-07"
   }
  ],
- "OSI CLTS over UDP": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1240",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "OStatus": [
   {
    "source": "https://en.wikipedia.org/wiki/OStatus",
@@ -4177,14 +4047,6 @@
    "when": "2026-12-07"
   }
  ],
- "P3P": [
-  {
-   "source": "https://en.wikipedia.org/wiki/P3P",
-   "text": "Platform for website privacy preferences",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "P4P": [
   {
    "source": "https://en.wikipedia.org/wiki/Proactive_network_provider_participation_for_P2P",
@@ -4249,7 +4111,7 @@
    "when": "2026-12-07"
   }
  ],
- "PIM-SM": [
+ "PIM": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2117",
@@ -4262,14 +4124,6 @@
    "source": "https://en.wikipedia.org/wiki/PKI_Resource_Query_Protocol",
    "text": "PKI Resource Query Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "PLAIN (SASL)": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 4616",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4350,14 +4204,6 @@
    "source": "https://en.wikipedia.org/wiki/PROFIenergy",
    "text": "PROFIenergy",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "PWE3 Fragmentation and Reassembly": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 4623",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4489,7 +4335,7 @@
    "when": "2026-12-07"
   }
  ],
- "RADIUS Accounting": [
+ "RADIUS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2059",
@@ -4877,14 +4723,6 @@
    "when": "2026-12-07"
   }
  ],
- "S/MIME": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2311",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SAE": [
   {
    "source": "https://en.wikipedia.org/wiki/Simultaneous_Authentication_of_Equals",
@@ -5035,14 +4873,6 @@
    "when": "2026-12-07"
   }
  ],
- "SIP-Specific Event Notification": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 6665",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SITOR": [
   {
    "source": "https://en.wikipedia.org/wiki/SITOR",
@@ -5083,14 +4913,6 @@
    "when": "2026-12-07"
   }
  ],
- "SMS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SMS",
-   "text": "Text messaging service component",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SMTPS": [
   {
    "source": "https://en.wikipedia.org/wiki/SMTPS",
@@ -5111,30 +4933,6 @@
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1227",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SNMP over Ethernet": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1089",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SNMP over OSI": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1161",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SNMP security protocols": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1352",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5167,14 +4965,6 @@
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1928",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SOCKS5 Username/Password Authentication": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1929",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5682,14 +5472,6 @@
    "when": "2026-12-07"
   }
  ],
- "TADIL-J": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TADIL-J",
-   "text": "J-series message standard for Link 16 tactical data links",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TAIP": [
   {
    "source": "https://en.wikipedia.org/wiki/Trimble_ASCII_Interface_Protocol",
@@ -5730,51 +5512,11 @@
    "when": "2026-12-07"
   }
  ],
- "TELNET CHARSET Option": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2066",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TELNET KERMIT Option": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2840",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "TETRAPOL": [
   {
    "source": "https://en.wikipedia.org/wiki/TETRAPOL",
    "text": "TETRAPOL",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "TFTP Blocksize Option": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1783",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TFTP Option Extension": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1782",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TFTP Timeout Interval and Transfer Size Options": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1784",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -6006,14 +5748,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/UnAPI",
    "text": "UnAPI",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Uni-DSL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Uni-DSL",
-   "text": "Uni-DSL",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -6319,14 +6053,6 @@
    "source": "https://en.wikipedia.org/wiki/Web_Single_Sign-On_Metadata_Exchange_Protocol",
    "text": "Web Single Sign-On Metadata Exchange Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "WebDAV SEARCH": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 5323",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

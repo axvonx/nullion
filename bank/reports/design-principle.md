@@ -236,3 +236,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/design-principle.md: 3.
 - Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Design by contract, Fundamental theorem of software engineering, Horton principle, Privilege separation, Service abstraction, Service autonomy principle, Service composability principle, Service granularity principle, Service reusability principle, Service statelessness principle.
+- Folded into an existing answer as an alias (1): Behavioral subtyping -> Liskov substitution principle.
+- Rejected to design/inbox-rejected/design-principle.md: 4.
+- Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

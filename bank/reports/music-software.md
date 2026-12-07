@@ -411,3 +411,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/music-software.md: 7.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): DrumCore, ScoreCloud Express, Serato DJ, AIVA, Aoki Lapis, Auxy Beat Studio, Bloom, CLAM, Cheetah Sound Sampler, Chika, Cross-platform Audio Creation Tool, Diva, E-mu Emulator X, Final Scratch, Fronimo, Gig Performer, Hiyama Kiyoteru, Kokone, MUCOM88, MainStage, Melomics, Merli, MusicKit, PetSynth, Professional Music Driver, PxTone, RipX DAW, Scala, SimTunes, U-MYX, WavePad Audio Editor.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/music-software.md: 8.
+- Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

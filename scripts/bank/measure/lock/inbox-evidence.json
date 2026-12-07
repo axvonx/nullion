@@ -31,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "Double-checked locking": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Double-checked_locking",
-   "text": "Software design pattern",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Double-ended synchronization": [
   {
    "source": "https://en.wikipedia.org/wiki/Double-ended_synchronization",
@@ -52,14 +44,6 @@
    "source": "https://en.wikipedia.org/wiki/Funnel_%28concurrent_computing%29",
    "text": "Synchronization primitive used in kernel development",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Hardware Spinlock Framework": [
-  {
-   "source": "https://docs.kernel.org/locking/index.html",
-   "text": "Hardware Spinlock Framework",
-   "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

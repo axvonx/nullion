@@ -66,6 +66,8 @@ id: profiler · domain: languages-tools · status: approved
 - PyCharm Profiler (auto)
 - Pyroscope (auto)
 - PyTorch Profiler (auto)
+- Rational PurifyPlus (auto)
+- JDK Mission Control (auto)
 
 ## Race condition
 - bpftrace (auto)
@@ -95,6 +97,10 @@ id: profiler · domain: languages-tools · status: approved
 - JRockit Mission Control (auto)
 - PyTorch Memory Profiler (auto)
 - BCC | https://github.com/iovisor/bcc (auto)
+- GlowCode | GlowCode by Electric Software (auto)
+- Intel Parallel Studio (auto)
+- Adobe Scout (auto)
+- CodeXL (auto)
 
 ## Heisenbug
 - Bootchart (auto)
@@ -148,18 +154,12 @@ id: profiler · domain: languages-tools · status: approved
   note: Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.
 
 ## Inbox
-- GlowCode | GlowCode by Electric Software (suggested: race)
 - JConsole (suggested: race)
 - BitDive (suggested: heisenbug)
 - echo-pprof (suggested: heisenbug)
 - Cpuusage (suggested: heisenbug)
-- Intel Parallel Studio (suggested: race)
 - JS-Profiler (suggested: race)
 - Performance Analyzer (suggested: race)
 - PyLiveUpdate (suggested: heisenbug)
-- Rational PurifyPlus (suggested: leak)
 - Roofline (suggested: heisenbug)
-- Adobe Scout (suggested: race)
-- CodeXL (suggested: race)
-- JDK Mission Control (suggested: leak)
 - Test & Performance Tools Platform (suggested: heisenbug)

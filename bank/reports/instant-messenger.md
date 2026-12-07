@@ -175,6 +175,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/instant-messenger.md: 22.
 - Left for you in the Inbox: 53 (53 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:22 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Zumbl (Zumbl was a web browser/search toolbar service rather than a messenger, though Wikipedia's one-line description says online chat service; unsure it is an IM. Rejected.); BitchX (IRC client listed in Wikipedia's IRC clients category and the messaging comparison. IRC clients run on a chat protocol, but the scope covers messengers people chatted through; BitchX is a real IRC client, so it counts as a client. Marked true below.); OSCAR TOC (TOC is the simplified AIM protocol layered over the OSCAR network. It is listed on the protocol comparison, so it is real, but it is a variant of the OSCAR protocol, which is the kept entry. Treat it as an alias, not a new entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (81): IRCCloud, IRCX, Ircle, Irssi, KVIrc, Konversation, Linkinus, Mibbit, Microsoft Comic Chat, PIRCH, PJIRC, Quassel IRC, Visual IRC, WeeChat, XChat, ircII, Nettalk, Snak, 2go, AIM+, aMSN, Arattai, Ayoba, Bale Messenger, Boljoo, Bridgefy, Camfrog, ChatON, Chikka, ChitChat, Climm, Confide, Couple, CryptoGraf, Cryptocat, Direct End to End Secure Chat Protocol, Eitaa, Exclu, Facebook Slingshot, Fetion, FireChat, Gizmo5, Google Allo, Grove.io, Guilded, HipChat, Jimm, KDE Telepathy, Keybase, MailTime, MessageMe, Microsoft Kaizala, Microsoft Messaging, Microsoft V-Chat, Momo, MySpace IM, Odigo Messenger, PictoChat, PowWow, SOMA Messenger, Sandes, SimpleX Chat, Skype for Business, Soroush Plus, StICQ, Stride, TOC protocol, TalkBox Voice Messenger, Talkomatic, Tawkers, Teamwire, TextSecure, Thomson Reuters Messenger, TigerConnect, Tlen.pl, ToTok, TorChat, WASTE, Windows Chat, Wireless Village, Xx messenger.
+- Folded into an existing answer as an alias (1): Messages -> iMessage.
+- Rejected to design/inbox-rejected/instant-messenger.md: 13.
+- Left for you in the Inbox: 51 (51 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## instant-messenger
 _Name an instant messenger_
 

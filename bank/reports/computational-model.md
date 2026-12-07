@@ -322,3 +322,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Deterministic context-free automaton -> pushdown automaton.
 - Rejected to design/inbox-rejected/computational-model.md: 1.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:22 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): CARDIAC (CARDIAC is a cardboard teaching computer, listed in Wikipedia's Models of computation category, but it is a specific teaching device/simulated machine rather than a formal model; the alias is its expanded name. Borderline, but out as a specific product/instance.))
+
+- Accepted into their suggested tiers as (auto), no source names them (40): E-LOTOS, Abstract rewriting machine, Aperiodic finite-state automaton, Attributed graph grammar, Bigraph, Bird–Meertens formalism, Boson sampling, Bridging model, CO-OPN, Circuits over sets of natural numbers, Cirquent calculus, Co-Büchi automaton, CoDi, Continuous automaton, Double pushout graph rewriting, Dualistic Petri nets, Filtered-popping recursive transition network, Fork–join model, General purpose analog computer, General recursive function, Generalized nondeterministic finite automaton, Globally asynchronous locally synchronous, HBJ model, HighLife, Input/output automaton, Kappa calculus, Nobili cellular automata, One clean qubit model, Population protocol, Prioritized Petri net, Pure type system, Real RAM, Recursive transition network, Relational transducer, Seeds, Semi-Thue system, System U, Unambiguous finite automaton, Wolfram's 2-state 3-symbol Turing machine, ZX-calculus.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computational-model.md: 9.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

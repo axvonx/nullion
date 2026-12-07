@@ -168,3 +168,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/parsing-algorithm.md: 22.
 - Left for you in the Inbox: 13 (12 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): SLL, Augmented transition network, Burke–Fisher error repair, Scannerless parsing.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/parsing-algorithm.md: 1.
+- Left for you in the Inbox: 11 (10 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

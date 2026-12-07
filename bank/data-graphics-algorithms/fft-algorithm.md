@@ -3,7 +3,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
 
 ## Off-by-one
-- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson (auto)
+- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson | Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (auto)
 - decimation-in-time FFT | DIT FFT (auto)
 
 ## Works on my machine
@@ -82,6 +82,4 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Group FFT | Group FFTs (suggested: race)
-- Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (suggested: leak)
-- Fast Fourier transform (suggested: off-by-one)
 - Sparse Fourier transform (suggested: race)

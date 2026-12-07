@@ -34,6 +34,10 @@
  "JuliaFormatter.jl": "JuliaFormatter.jl Julia code formatter",
  "refmt": "refmt ReasonML formatter",
  "conform.nvim": "conform.nvim Neovim formatter plugin",
+ "dart format": "Dart format Dart language code formatter",
+ "deno fmt": "Deno fmt code formatter",
+ "Terragrunt hclfmt": "Terragrunt hclfmt HCL formatter",
+ "OpenTofu fmt": "OpenTofu fmt HCL formatter",
  "pg_format": "pgFormatter pg_format PostgreSQL SQL formatter",
  "cmake-format": "cmake-format CMake file formatter",
  "verible": "Verible SystemVerilog formatter",
@@ -75,6 +79,7 @@
  "CSSTidy": "CSSTidy CSS formatter",
  "add-trailing-comma": "add-trailing-comma Python formatter tool",
  "phpCB": "phpCB PHP code beautifier",
+ "sqlformat": "sqlformat Python SQL formatter",
  "cabal-fmt": "cabal-fmt Haskell cabal file formatter",
  "hindent": "hindent Haskell code formatter",
  "gdformat": "gdformat GDScript formatter Godot",
@@ -209,5 +214,6 @@
  "Jindent": "Jindent Java code indenter",
  "Poor Man's T-SQL Formatter": "Poor Man's T-SQL Formatter SQL formatter",
  "Tornado Async Transformer": "Tornado Async Transformer Python",
+ "terraform fmt": "terraform fmt HashiCorp Terraform formatter",
  "fourmolu": "Fourmolu Haskell code formatter"
 }

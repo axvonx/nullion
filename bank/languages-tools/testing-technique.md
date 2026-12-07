@@ -83,6 +83,8 @@ id: testing-technique · domain: languages-tools · status: approved
 - Happy path testing | Happy path (auto)
 - Static program analysis (auto)
 - Benchmark testing | Benchmark (auto)
+- Agile testing (auto)
+- Continuous testing (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing (auto)
@@ -104,6 +106,10 @@ id: testing-technique · domain: languages-tools · status: approved
 - Cause–effect graph (auto)
 - Concurrency testing | Concurrent testing (auto)
 - Test Template Framework (auto)
+- Decision-to-decision (DD) path testing | Decision-to-decision path (auto)
+- Dynamic application security testing (auto)
+- Hardware-in-the-loop testing | Hardware-in-the-loop simulation (auto)
+- Interactive application security testing (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -140,6 +146,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - approval testing (auto)
 - shadow testing (auto)
 - Runtime predictive analysis (auto)
+- March test | March algorithm (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
@@ -148,21 +155,12 @@ id: testing-technique · domain: languages-tools · status: approved
 - Loop coverage (suggested: race)
 - Attack patterns (suggested: race)
 - Static code analysis (suggested: npe)
-- Cleanroom (suggested: race)
 - Spiral testing | Spiral (suggested: leak)
 - V-model (suggested: npe)
-- Agile testing (suggested: npe)
 - Component-based usability testing (suggested: race)
-- Continuous testing (suggested: npe)
-- Decision-to-decision (DD) path testing | Decision-to-decision path (suggested: race)
 - Delta debugging (suggested: race)
-- Dynamic application security testing (suggested: race)
 - Fagan inspection (suggested: race)
-- Hardware-in-the-loop testing | Hardware-in-the-loop simulation (suggested: race)
-- Interactive application security testing (suggested: race)
 - Lightweight software test automation (suggested: race)
-- March test | March algorithm (suggested: heisenbug)
-- Partial concurrent thinking aloud (suggested: race)
 - Pluralistic walkthrough (suggested: race)
 - RITE Method (suggested: race)
 - Self-healing test automation (suggested: race)

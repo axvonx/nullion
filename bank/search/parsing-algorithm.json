@@ -23,6 +23,9 @@
  "Canonical LR(1) parser": "canonical LR(1) parsing Knuth algorithm",
  "GLL": "GLL parsing generalized LL algorithm",
  "ALL(*)": "ALL(*) adaptive LL(*) parsing algorithm ANTLR",
+ "SLL": "SLL parsing ANTLR ALL(*) prediction",
+ "Burke–Fisher error repair": "Burke-Fisher error repair parsing",
+ "Scannerless parsing": "scannerless parsing without lexer",
  "tail recursive parser": "tail recursive parser parsing technique",
  "Pika parsing": "Pika parsing algorithm dynamic programming",
  "Unger's parsing method": "Unger's parsing method context-free parsing",
@@ -46,5 +49,6 @@
  "packrat parser": "packrat parsing memoization algorithm",
  "GLL parser": "GLL generalized LL parsing algorithm",
  "Left-corner chart parser": "left corner chart parsing algorithm",
+ "Augmented transition network": "augmented transition network parsing",
  "parsing with derivatives": "parsing with derivatives Brzozowski context-free"
 }

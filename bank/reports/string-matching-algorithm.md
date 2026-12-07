@@ -177,3 +177,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/string-matching-algorithm.md: 2.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Simon algorithm (Simon's algorithm is a quantum algorithm (Simon's problem) for finding a hidden XOR period of a function. It is not a string matching method, and no source line lists it for this category.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -3,8 +3,8 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 > Any named programming interface for issuing GPU rendering or compute commands, historical or current, including console-specific APIs.
 
 ## Off-by-one
-- Direct3D | D3D | Direct3D 11 | Direct3D 12 | D3D11 | D3D12 | Direct3D 9 | D3D9 | Direct3D 10 | D3D10 | Direct3D 8 | D3D8 | DirectX | Microsoft DirectX | DirectX 12 | DirectX 11 | DirectX 9 (auto)
-- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC (auto)
+- Direct3D | D3D | Direct3D 11 | Direct3D 12 | D3D11 | D3D12 | Direct3D 9 | D3D9 | Direct3D 10 | D3D10 | Direct3D 8 | D3D8 | DirectX | Microsoft DirectX | DirectX 12 | DirectX 11 | DirectX 9 | DirectX 10 | DX10 (auto)
+- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC | Core OpenGL (auto)
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 
 ## Works on my machine
@@ -39,6 +39,14 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - SFML | Simple and Fast Multimedia Library (auto)
 - WPF 3D (auto)
 - WPF | Windows Presentation Foundation (auto)
+- C++ AMP (auto)
+- D3DX (auto)
+- EGL (auto)
+- Java 3D (auto)
+- Quartz (auto)
+- ROCm (auto)
+- SceneKit (auto)
+- WGL (auto)
 
 ## Race condition
 - SDL_gpu | SDL3 GPU (auto)
@@ -59,6 +67,13 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - LWJGL (auto)
 - Open Inventor (auto)
 - RenderMan | RenderMan aimed at offline rendering for CG films (auto)
+- Core Image (auto)
+- Rendition Verite (auto)
+- Core Animation (auto)
+- DirectX Video Acceleration (auto)
+- JOGL | Java OpenGL (auto)
+- M3G | Mobile 3D Graphics API (auto)
+- RenderMan Interface Specification (auto)
 
 ## Heisenbug
 - GX2 | Wii U GX2 | Nintendo GX2 (auto)
@@ -81,44 +96,27 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Thor Vector Graphics (auto)
 - Utah GLX (auto)
 - Magnum (auto)
+- Ab4d.SharpEngine (auto)
+- HOOPS 3D Graphics System (auto)
+- OpenGL Performer (auto)
+- RAMSES (auto)
+- Close to Metal (auto)
+- Coin3D (auto)
+- Fahrenheit (auto)
+- Managed DirectX (auto)
+- Matrox Simple Interface (auto)
+- Microsoft Talisman (auto)
+- O3D (auto)
+- OpenGL++ (auto)
+- TIGA | Texas Instruments Graphics Architecture (auto)
 
 ## Bit Flip
 - deko3d
   note: devkitPro's open-source low-level API for the Nintendo Switch GPU, written by homebrew developers.
 
 ## Inbox
-- Ab4d.SharpEngine (suggested: heisenbug)
-- Core Image (suggested: race)
-- HOOPS 3D Graphics System (suggested: heisenbug)
-- OpenGL Performer (suggested: heisenbug)
-- RAMSES (suggested: heisenbug)
-- Rendition Verite (suggested: race)
 - Renesis Player (suggested: heisenbug)
 - VTK (suggested: heisenbug)
 - X11 (suggested: leak)
-- C++ AMP (suggested: leak)
-- Close to Metal (suggested: heisenbug)
-- Coin3D (suggested: heisenbug)
-- Core Animation (suggested: race)
-- Core OpenGL (suggested: race)
-- D3DX (suggested: leak)
-- DirectX 10 | DX10 (suggested: npe)
-- DirectX Video Acceleration (suggested: race)
 - Direct Graphics Access (suggested: heisenbug)
-- EGL (suggested: leak)
-- Fahrenheit (suggested: heisenbug)
-- Java 3D (suggested: leak)
-- JOGL | Java OpenGL (suggested: race)
-- Managed DirectX (suggested: heisenbug)
-- Matrox Simple Interface (suggested: heisenbug)
-- Microsoft Talisman (suggested: heisenbug)
-- M3G | Mobile 3D Graphics API (suggested: race)
-- O3D (suggested: heisenbug)
-- OpenGL++ (suggested: heisenbug)
-- Quartz (suggested: leak)
-- ROCm (suggested: leak)
-- RenderMan Interface Specification (suggested: race)
-- SceneKit (suggested: leak)
-- TIGA | Texas Instruments Graphics Architecture (suggested: heisenbug)
 - VDPAU (suggested: race)
-- WGL (suggested: leak)

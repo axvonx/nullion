@@ -1258,3 +1258,40 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RFC 981 (suggested: heisenbug) — An RFC number, which is a standards document number and out of scope.
 - RFC 982 (suggested: heisenbug) — An RFC number, which is a standards document number and out of scope.
 - RFC 984 (suggested: heisenbug) — An RFC number, which is a standards document number and out of scope.
+
+## 2026-12-07
+
+- SNMP over Ethernet | RFC 1089 (suggested: heisenbug) — RFC title descriptor, not a protocol name.
+- SNMP over OSI | RFC 1161 (suggested: heisenbug) — RFC title descriptor, not a protocol name.
+- NTP over OSI | RFC 1165 (suggested: heisenbug) — RFC title descriptor, not a protocol name.
+- OSI CLTS over UDP | RFC 1240 (suggested: race) — RFC title descriptor, not a protocol name.
+- SNMP security protocols | RFC 1352 (suggested: race) — RFC title descriptor, not a protocol name.
+- Multiprotocol Interconnect over X.25 and ISDN | RFC 1356 (suggested: race) — RFC title descriptor, not a protocol name.
+- TFTP Option Extension | RFC 1782 (suggested: heisenbug) — RFC title descriptor for an extension, not a protocol name.
+- TFTP Blocksize Option | RFC 1783 (suggested: heisenbug) — Option extension title, not a standalone protocol; TFTP extension.
+- TFTP Timeout Interval and Transfer Size Options | RFC 1784 (suggested: heisenbug) — Option extension title, not a standalone protocol name.
+- SOCKS5 Username/Password Authentication | RFC 1929 (suggested: race) — Authentication sub-method of SOCKS5, not separate protocol.
+- TELNET CHARSET Option | RFC 2066 (suggested: heisenbug) — Telnet option, not a standalone protocol.
+- HTTP State Management Mechanism | RFC 2109 (suggested: heisenbug) — HTTP cookies mechanism; a mechanism, not a protocol.
+- S/MIME | RFC 2311 (suggested: race) — Message format/encoding standard, not a communication protocol.
+- LDAP StartTLS | RFC 2830 (suggested: race) — Extension operation of LDAP, not separate protocol.
+- DIGEST-MD5 | RFC 2831 (suggested: race) — SASL authentication mechanism, not network protocol.
+- TELNET KERMIT Option | RFC 2840 (suggested: heisenbug) — Telnet option, not standalone protocol.
+- PLAIN (SASL) | RFC 4616 (suggested: race) — SASL mechanism, not network protocol.
+- PWE3 Fragmentation and Reassembly | RFC 4623 (suggested: heisenbug) — Descriptive title of an encapsulation extension, not a protocol name.
+- Duplicate Address Detection Proxy | RFC 4630 (suggested: heisenbug) — Descriptive title; proxy mechanism, not named protocol.
+- Automated Updates of DNSSEC Trust Anchors | RFC 5011 (suggested: race) — Descriptive title; DNSSEC trust anchor mechanism.
+- IPv4 Address Conflict Detection | RFC 5227 (suggested: heisenbug) — Descriptive title; mechanism using ARP.
+- WebDAV SEARCH | RFC 5323 (suggested: heisenbug) — WebDAV method extension, not standalone protocol.
+- HTTP cookies | RFC 6265 (suggested: leak) — HTTP cookies are a state mechanism/header, not a protocol itself.
+- Message Submission (SMTP) | RFC 6409 (suggested: race) — Descriptive RFC title for SMTP submission; a variant of SMTP, not own name.
+- SIP-Specific Event Notification | RFC 6665 (suggested: race) — Descriptive RFC title for SIP extension framework, not a protocol name.
+- 3G (suggested: npe) — 3G is a mobile generation, not a single protocol.
+- 5G (suggested: npe) — 5G is a mobile generation, not a single protocol.
+- Linkback (suggested: heisenbug) — Umbrella term for notification methods (Pingback, Trackback), not a protocol.
+- NWLink (suggested: race) — NWLink is Microsoft's implementation of IPX/SPX, not the protocol itself.
+- Narrowband ISDN (suggested: leak) — ISDN is a service/standard suite, not a network protocol; failed initiative description
+- P3P (suggested: race) — P3P is a privacy policy language, not a communication protocol.
+- SMS (suggested: npe) — Messaging service, not a network protocol itself
+- TADIL-J (suggested: heisenbug) — TADIL-J is a message standard, not a protocol itself.
+- Uni-DSL (suggested: heisenbug) — Uni-DSL is a DSL technology/chipset family, not a protocol.

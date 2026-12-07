@@ -104,3 +104,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 88 (suggested: heisenbug) — Bare two-digit number; Video Trek 88 is unrelated
 - 89 (suggested: heisenbug) — Bare two-digit number, not a code page; disambiguation namesake
 - 94 (suggested: heisenbug) — 94 is a charset size, not an encoding.
+
+## 2026-12-07
+
+- 38 (suggested: heisenbug) — Fragment of GSM 03.38, not a name on its own.
+- 999 (suggested: heisenbug) — Disambiguation page, bare number, not an encoding name.
+- Casio calculator character sets (suggested: heisenbug) — Collective article on several calculator character sets, not one encoding.
+- Chen–Ho encoding (suggested: heisenbug) — Encodes decimal digits only, not text characters.
+- DIN 91379 (suggested: heisenbug) — Unicode character subset standard, not an encoding.

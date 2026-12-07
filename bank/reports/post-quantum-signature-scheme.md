@@ -66,3 +66,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): HuFu by Markku-Juhani O. Saarinen [ 123 ] -> HuFu, PQOV -> UOV.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 7.
 - Left for you in the Inbox: 6 (5 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): DRS, 3WISE, HuFu [ 75 ].
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 4 (3 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

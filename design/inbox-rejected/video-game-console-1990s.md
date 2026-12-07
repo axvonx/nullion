@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SNK PRO-B0 (suggested: heisenbug) — SNK PRO-B0 is a chip, not a console.
 - Sega CD (suggested: npe) — Sega CD is an add-on, which the scope excludes.
 - Super 8 (suggested: race) — Disambiguation page, not a known console.
+
+## 2026-12-07
+
+- L-Zone (suggested: heisenbug) — A 1992 video game, not a console.

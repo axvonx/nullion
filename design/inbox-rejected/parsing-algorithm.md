@@ -53,3 +53,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tree-sitter (suggested: race) — Tree-sitter is a parser generator tool
 - yapp [ 15 ] (suggested: heisenbug) — yapp is a parser generator tool
 - yecc (suggested: heisenbug) — yecc is a parser generator tool
+
+## 2026-12-07
+
+- SPPF-Style Parsing from Earley Recognisers (suggested: race) — Paper title, not an algorithm name; describes SPPF construction for Earley.

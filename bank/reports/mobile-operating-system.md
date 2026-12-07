@@ -201,6 +201,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/mobile-operating-system.md: 5.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:31 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): BREW (Binary Runtime Environment for Wireless is an application platform/runtime for feature phones (Qualcomm), not an OS itself, so it is out under app platforms; listed on Wikipedia mobile OS pages but scope excludes app platforms.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Fuchsia, NITDroid, Cherry OS, Moebian, Fira OS, LeWa OS, SavaJe, Uhuru Mobile.
+- Folded into an existing answer as an alias (4): Jolla Phone -> Sailfish OS, iPadOS 27 -> iPadOS, Pocket PC 2000 -> Windows CE, Pocket PC 2002 -> Windows CE.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.

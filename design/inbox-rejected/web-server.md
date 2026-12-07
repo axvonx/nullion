@@ -17,3 +17,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - mod_wsgi (suggested: leak) — Apache module, not standalone server; module names are out of scope.
 - Werkzeug development server | werkzeug.serving (suggested: race) — Dev-only server, excluded by scope.
 - wsgiref (suggested: leak) — Reference WSGI module in stdlib, a dev-only reference server.
+
+## 2026-12-07
+
+- XAMPP (suggested: npe) — XAMPP is a bundled stack distribution, not itself a web server.
+- AlphaKnot (suggested: heisenbug) — AlphaKnot is a protein-knot database site, not web server software.
+- GeoServer (suggested: race) — GeoServer is a GIS server running in a servlet container, not a web server.
+- WampServer (suggested: npe) — WampServer is a stack bundle (Apache, MySQL, PHP), not a server itself.

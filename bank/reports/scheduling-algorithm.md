@@ -126,6 +126,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/scheduling-algorithm.md: 4.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:29 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Leaky bucket, Aging, Generic Cell Rate Algorithm, Hilbert curve scheduling, Low-latency queuing, Processor sharing, Time-driven priority.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 2.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

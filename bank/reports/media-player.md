@@ -258,6 +258,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:27 UTC (Sonnet; precision check 6/10, second sample 4/6; flagged (stayed in the Inbox): QuickTime Alternative (A codec pack/installer that lets media players play QuickTime files, not a player application itself; it bundles Media Player Classic.); Freemake Music Box (Wikipedia describes it only as a software app; it was a music streaming/video-search front-end for online content, closer to a streaming service client than a player of files. Not clearly a media player.); Xawtv (Xawtv is a TV viewing application for TV tuner cards; listed in Repology Video/Players, but it displays live TV capture rather than playing media files or streams. Borderline; excluded.); AntennaPod (Podcast manager/player for Android; Wikipedia describes it as a podcast app. Arguably an audio player app, but it is primarily a podcast client; borderline. Scope says any audio player app on any platform, so it is a real app that plays audio. Reconsidered: accepted as member.); Style Jukebox (Wikipedia describes it as a former high-resolution audio cloud music streaming and storage player, listed in Windows media players category. It is a streaming service front-end, which is out of scope as a streaming service.); Gnash (Listed in Wikipedia Category:Media players, but it is a Flash/SWF player, not an audio or video media player. Wait: it is categorized as a media player and plays SWF media files, but as a Flash player it is a borderline case, so the category listing is relied on.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 5.
+- Left for you in the Inbox: 23 (23 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

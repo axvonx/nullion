@@ -49,14 +49,6 @@
    "when": "2026-12-06"
   }
  ],
- "Boot ROM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "Boot ROM",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "CAMM": [
   {
    "source": "https://en.wikipedia.org/wiki/CAMM_%28memory_module%29",
@@ -85,14 +77,6 @@
    "when": "2026-12-06"
   }
  ],
- "CMOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "CMOS",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "CRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Data_storage",
@@ -105,30 +89,6 @@
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Cache-only memory architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "Cache-only memory architecture",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Carousel memory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Carousel_memory",
-   "text": "Early type of computer external data storage",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Cathode ray tube": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "cathode ray tubes",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
  ],
@@ -176,14 +136,6 @@
    "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
    "text": "Content-addressable memory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Content-addressable parallel processor": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "Content-addressable parallel processor",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
  ],
@@ -481,22 +433,6 @@
    "when": "2026-12-07"
   }
  ],
- "Flash Core Module": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Flash_Core_Module",
-   "text": "IBM data storage technology that uses PCI Express and NVMe",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Flip-flop": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "Flip-flop",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Floating-gate MOS memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_memory",
@@ -559,9 +495,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "GDDR SDRAM": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/GDDR_SDRAM",
    "text": "Type of memory used on graphics cards",
@@ -656,34 +590,6 @@
    "source": "https://en.wikipedia.org/wiki/Metal%E2%80%93nitride%E2%80%93oxide%E2%80%93semiconductor_transistor",
    "text": "Metal–nitride–oxide–semiconductor transistor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MOS memory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
-   "text": "MOS memory",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "MOS memory",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "MOS memory",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Magnetic tunnel junction": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "magnetic tunnel junctions",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -837,36 +743,12 @@
    "when": "2026-12-06"
   }
  ],
- "Nano Memory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nano_Memory",
-   "text": "Memory card format created by Huawei",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "NoRMA": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
    "text": "NoRMA",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "P2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/P2_%28storage_media%29",
-   "text": "Memory card format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Parity RAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "RAM parity",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Pipelined burst SRAM": [
@@ -938,14 +820,6 @@
    "when": "2026-12-06"
   }
  ],
- "QDR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "QDR",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "QDR SRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -990,26 +864,6 @@
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ROM cartridge": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
-   "text": "ROM cartridge",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "ROM cartridge",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "ROM cartridge",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
  ],
@@ -1270,14 +1124,6 @@
    "when": "2026-12-06"
   }
  ],
- "Thermal-assisted switching": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "Thermal-assisted switching",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Thin film": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Data_storage",
@@ -1395,26 +1241,6 @@
    "text": "Specification for DIMMs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Universal Flash Storage": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
-   "text": "Universal Flash Storage",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "Universal Flash Storage",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "Universal Flash Storage",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Williams tube": [

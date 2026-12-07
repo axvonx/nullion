@@ -4,10 +4,6 @@
  "Blowfish": "Blowfish block cipher",
  "Triple DES": "Triple DES 3DES block cipher",
  "Twofish": "Twofish block cipher",
- "REDOC": "REDOC block cipher",
- "MARS": "MARS block cipher IBM",
- "LOKI": "LOKI block cipher",
- "RC2": "RC2 block cipher Rivest",
  "XTEA": "XTEA block cipher",
  "XXTEA": "XXTEA block cipher",
  "Anubis": "Anubis block cipher",
@@ -110,5 +106,12 @@
  "IDEA NXT": "IDEA NXT FOX block cipher",
  "Cellular Message Encryption Algorithm": "CMEA cellular message encryption algorithm block cipher",
  "LED": "LED Light Encryption Device block cipher",
+ "REDOC": "REDOC block cipher",
+ "MARS": "MARS block cipher IBM",
+ "LOKI": "LOKI block cipher",
+ "RC2": "RC2 block cipher Rivest",
+ "Intel Cascade Cipher": "Intel Cascade Cipher block cipher",
+ "Iraqi block cipher": "Iraqi block cipher cryptography",
+ "S-1 block cipher": "S-1 block cipher cryptography",
  "Khufu": "Khufu block cipher Merkle"
 }

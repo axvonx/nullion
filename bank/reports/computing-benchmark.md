@@ -288,3 +288,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): SPEC -> SPEC CPU, stress -> stress-ng, Grafana Cloud k6 -> k6.
 - Rejected to design/inbox-rejected/computing-benchmark.md: 0.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): hdparm, inundator, vLLM Performance Benchmark, Bencher, Rally, openssl speed, Application Center Test, BWPing, CUTEr, DxOMark, Face Recognition Vendor Test, Flood.io, Fraps, FrontierMath, IBM TPNS, LiveBench, LoadUI, Man or boy test, NetPIPE, Nolot, Oracle Application Testing Suite, Rational Performance Tester, SemEval, Silk Performer, WebLOAD.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 1.
+- Left for you in the Inbox: 9 (8 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

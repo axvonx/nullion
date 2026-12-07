@@ -218,3 +218,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (35): Hitachi S-3800/380 -> Hitachi S-3800, Hitachi S-3800/480 -> Hitachi S-3800, IBM SP2/160 -> IBM SP2, IBM SP2/256 -> IBM SP2, IBM SP2/400 -> IBM SP2, IBM SP2/512 -> IBM SP2, IBM SP2/55 -> IBM SP2, T3D MC1024-8, -> Cray T3D, T3D MC128-8, -> Cray T3D, T3D MC256-8, -> Cray T3D, T3D MC320-8, -> Cray T3D, T3D MC512-8, -> Cray T3D, T3D MCA128-2, -> Cray T3D, T3D MCA128-8, -> Cray T3D, T3D SC192-8/464, -> Cray T3D, T3D SC256-8/264, -> Cray T3D, T3D SC256-8/364, -> Cray T3D, T3D SC256-8/464, -> Cray T3D, Fujitsu VPP500/10 -> Fujitsu VPP500, Fujitsu VPP500/16 -> Fujitsu VPP500, Fujitsu VPP500/28 -> Fujitsu VPP500, Fujitsu VPP500/30 -> Fujitsu VPP500, Fujitsu VPP500/42 -> Fujitsu VPP500, Fujitsu VPP500/7 -> Fujitsu VPP500, Fujitsu VPP500/80 -> Fujitsu VPP500, Intel Paragon XP/S-MP 14 -> Intel Paragon, Intel Paragon XP/S-MP 150 -> Intel Paragon, Intel Paragon XP/S-MP 41 -> Intel Paragon, Intel Paragon XP/S 140 -> Intel Paragon, Intel Paragon XP/S 25 -> Intel Paragon, Intel Paragon XP/S 30 -> Intel Paragon, Intel Paragon XP/S 35 -> Intel Paragon, Cray Y-MP C916/1024 -> Cray Y-MP, Cray Y-MP C916/256 -> Cray Y-MP, Cray Y-MP C916/512 -> Cray Y-MP.
 - Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 8.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): ASCI Blue Mountain, ASCI Blue Pacific, Blitzen, Cray APP, GRAPE, IBM Naval Ordnance Research Calculator, IBM System/360 Model 195, ILLIAC II.
+- Folded into an existing answer as an alias (2): CDC 6000 series -> CDC 6600, IBM RS/6000 SP -> IBM SP2.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 4.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

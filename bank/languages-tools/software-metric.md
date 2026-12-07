@@ -3,7 +3,7 @@ id: software-metric · domain: languages-tools · status: approved
 > Any named quantitative measure of a software artefact or process that has a published definition in the software engineering literature.
 
 ## Off-by-one
-- lines of code | LOC | SLOC | source lines of code (auto)
+- lines of code | LOC | SLOC | source lines of code | LC (auto)
 - code coverage | test coverage (auto)
 - error rate (auto)
 - Lines of code (LOC) | Number of lines of code (auto)
@@ -53,6 +53,8 @@ id: software-metric · domain: languages-tools · status: approved
 - requests per second (auto)
 - Line coverage | LC = covered lines = lines_to_cover (auto)
 - Technical debt (auto)
+- Cohesion (auto)
+- Coupling (auto)
 
 ## Memory leak
 - Comment density | Comment density [ 3 ] (auto)
@@ -61,6 +63,7 @@ id: software-metric · domain: languages-tools · status: approved
 - HIS Source Code Metrics (auto)
 - Comment lines (auto)
 - Duplicated Lines | Duplications (auto)
+- Duplicated Lines and Blocks (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
@@ -70,6 +73,9 @@ id: software-metric · domain: languages-tools · status: approved
 - Software package metrics (auto)
 - burnup chart (auto)
 - Executable Lines of Code (ELOC) | EL = total number of executable lines (auto)
+- Cost per line of code | Cost to develop one line of code (auto)
+- Karp–Flatt metric (auto)
+- Object point (auto)
 
 ## Heisenbug
 - number of arguments | NARGS (auto)
@@ -114,17 +120,6 @@ id: software-metric · domain: languages-tools · status: approved
 
 ## Inbox
 - WEAVE score (suggested: heisenbug)
-- Code size (suggested: off-by-one)
-- Cohesion (suggested: npe)
 - Complexity (suggested: npe)
-- Cost per line of code | Cost to develop one line of code (suggested: race)
-- Coupling (suggested: npe)
-- Duplicated Lines and Blocks (suggested: leak)
-- EL (suggested: heisenbug)
-- LC (suggested: race)
 - Maintainability (suggested: npe)
-- Size (suggested: npe)
-- propagating cascades (suggested: race)
-- Karp–Flatt metric (suggested: race)
-- Object point (suggested: race)
 - Proportional set size (suggested: heisenbug)

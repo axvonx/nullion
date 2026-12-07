@@ -11,7 +11,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Excel 1900 leap year bug | Excel 1900 date bug (auto)
 - GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover (auto)
 - Year 10,000 problem | Y10K (auto)
-- 2012 leap second | leap second 2012 | 2012 leap second bug | June 2012 leap second (auto)
+- 2012 leap second | leap second 2012 | 2012 leap second bug | June 2012 leap second | leap second (auto)
 - Cloudflare 2017 leap second (auto)
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze | Zune 30 leap-year freeze | Zune 30 (auto)
 - 2106 problem (auto)
@@ -26,6 +26,9 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 ## Race condition
 - Year 2010 problem (auto)
 - Year 1000 problem (auto)
+- 2015 leap second (auto)
+- Japanese calendar era bug (auto)
+- Year 2011 problem (auto)
 
 ## Heisenbug
 - Y2K22 bug | Y2K22 | Y22K | Y2K22 problem (auto)
@@ -33,19 +36,14 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - NTP era rollover 2036 | Network Time Protocol era rollover (auto)
 - NTP era rollover (auto)
 - HFS+ 2040 date rollover | HFS+ (auto)
+- Years 32,768 and 65,536 problems (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover
 
 ## Inbox
-- 2015 leap second (suggested: race)
 - Boeing 787 (suggested: race)
 - HP 3000 (suggested: heisenbug)
 - Lotus 1-2-3 (suggested: race)
-- Years 32,768 and 65,536 problems (suggested: heisenbug)
-- leap second (suggested: npe)
-- leap year (suggested: npe)
 - leap years (suggested: npe)
-- Japanese calendar era bug (suggested: race)
 - Year 2007 problem (suggested: race)
-- Year 2011 problem (suggested: race)

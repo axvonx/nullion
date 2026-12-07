@@ -107,6 +107,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Equo (auto)
 - psc-package (auto)
 - smackage (auto)
+- Automatix (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -166,6 +167,12 @@ id: package-manager · domain: languages-tools · status: approved
 - pacm (auto)
 - govendor (auto)
 - grt.frege (auto)
+- rebar3 (auto)
+- deps.clj (auto)
+- main.actor (auto)
+- Listaller (auto)
+- M23 software distribution system (auto)
+- Optware (auto)
 
 ## Bit Flip
 - Cabal
@@ -173,27 +180,17 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Inbox
 - CPM (suggested: leak)
-- Cygwin (suggested: leak)
 - Leiningen (suggested: leak)
 - PlatformIO | PlatformaIO (suggested: race)
-- rebar3 (suggested: heisenbug)
 - RepoFlow (suggested: heisenbug)
 - XPM (suggested: heisenbug)
 - #inqlude (suggested: heisenbug)
-- Application Packaging Standard (suggested: heisenbug)
 - Cygwin Package Manager | Cygwin 's package manager (suggested: race)
-- Deno (suggested: leak)
 - OST (suggested: heisenbug)
-- deps.clj (suggested: heisenbug)
-- main.actor (suggested: heisenbug)
 - Stable | pony-stable (suggested: race)
 - progsbase (suggested: heisenbug)
-- Automatix (suggested: race)
 - EDOS (suggested: heisenbug)
 - GNOME Software (suggested: race)
-- Listaller (suggested: heisenbug)
-- M23 software distribution system (suggested: heisenbug)
-- Optware (suggested: heisenbug)
 - Rpmdrake (suggested: race)
 - Software Updater (suggested: race)
 - Ubuntu Software Center (suggested: race)

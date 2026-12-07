@@ -56,6 +56,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache StreamPipes (auto)
 - IBM Streams (SPL) | SPL (auto)
 - Streamiz.Kafka.Net (auto)
+- Apama (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
@@ -118,6 +119,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - RapidMind (auto)
 - BrookGPU | Stanford Brook language framework (auto)
 - Samza-Luwak (auto)
+- Tremor (auto)
+- Truviso (auto)
 
 ## Bit Flip
 - Gigascope
@@ -150,7 +153,4 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - mq-bridge (suggested: heisenbug)
 - Straw (suggested: heisenbug)
 - yasdb (suggested: heisenbug)
-- Apama (suggested: race)
 - MOA (Massive Online Analysis) | Massive Online Analysis (suggested: heisenbug)
-- Tremor (suggested: heisenbug)
-- Truviso (suggested: heisenbug)

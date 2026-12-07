@@ -19,6 +19,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Race condition
 - FISH (auto)
 - XChaCha20 (auto)
+- CipherSaber (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -103,6 +104,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - MAG (auto)
 - TPy | TPy limited to 2^64 bytes per key (auto)
 - TPy6 | TPy6 limited to 2^64 bytes per key (auto)
+- CJCSG (auto)
+- DICING (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher
@@ -110,8 +113,4 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - self-shrinking generator | self-shrinking (suggested: race)
-- A12 Authentication (suggested: heisenbug)
-- CJCSG (suggested: heisenbug)
-- CipherSaber (suggested: race)
-- DICING (suggested: heisenbug)
 - SAVILLE (suggested: heisenbug)

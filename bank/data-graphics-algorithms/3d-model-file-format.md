@@ -7,7 +7,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - STL | Stereolithography (auto)
 
 ## Null pointer exception
-- DXF | Drawing Exchange Format | ASCII Drawing Interchange file format (auto)
+- DXF | Drawing Exchange Format | ASCII Drawing Interchange file format | AutoCAD DXF (auto)
 - BLEND | Blender (auto)
 - MAX | 3ds Max (auto)
 - 3DS | 3D Studio (auto)
@@ -39,6 +39,8 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - LDraw (auto)
 - Universal 3D (auto)
 - NWD (auto)
+- DGN (auto)
+- HIP (auto)
 
 ## Race condition
 - SMD | Studiomdl Data (auto)
@@ -84,6 +86,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - EGG | Egg Files (auto)
 - MD5CAMERA (auto)
 - Panda3D EGG (auto)
+- CityGML (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -158,10 +161,8 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
 - ANIM (suggested: heisenbug)
 - BREP (suggested: leak)
-- DGN (suggested: leak)
 - DSF (suggested: race)
 - F3D (suggested: leak)
-- HIP (suggested: leak)
 - Inventor Presentation (IPN) | IPN (suggested: leak)
 - MD5 Anim (suggested: race)
 - MRML (suggested: heisenbug)
@@ -207,7 +208,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - UNR (suggested: race)
 - UPK (suggested: race)
 - VMF (suggested: race)
-- WINGS 3D | WINGS (suggested: heisenbug)
 - LVL (suggested: heisenbug)
 - PEZ (suggested: heisenbug)
 - USX (suggested: heisenbug)
@@ -215,11 +215,9 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - ANIMSET_INGAME (suggested: race)
 - AREXPORT (suggested: race)
 - ARPROJPKG (suggested: heisenbug)
-- AutoCAD DXF (suggested: leak)
 - BasicSkel (suggested: heisenbug)
 - IQBLOCKS (suggested: heisenbug)
 - LAWRENCE (suggested: heisenbug)
-- MakerBot (suggested: leak)
 - MCTEMPLATE (suggested: heisenbug)
 - MELWORLD (suggested: heisenbug)
 - MIFRAMES (suggested: heisenbug)
@@ -231,7 +229,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - USGS DEM (suggested: race)
 - 3DML (suggested: heisenbug)
 - CGNS (suggested: race)
-- CityGML (suggested: race)
 - XMT | Extensible MPEG-4 Textual Format (suggested: heisenbug)
 - MTV | MTV Ray Tracer graphic file (suggested: heisenbug)
 - PLOT3D | PLOT3D file format (suggested: race)

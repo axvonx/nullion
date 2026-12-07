@@ -58,28 +58,6 @@
    "when": "2026-12-06"
   }
  ],
- "ALF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
-   "text": "ALF",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 10",
-   "text": "ALF (proof assistant)",
-   "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 972",
-   "text": "ALF (proof assistant)",
-   "under": "Wikipedia Category:Specification languages (article titles)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "ALFA": [
   {
    "source": "https://en.wikipedia.org/wiki/Abbreviated_Language_for_Authorization",
@@ -958,15 +936,6 @@
    "when": "2026-12-07"
   }
  ],
- "GYP": [
-  {
-   "source": "batch-00.txt line 262",
-   "text": "gyp",
-   "under": "vim/vim/runtime/syntax (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GameMaker Language": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1505,14 +1474,6 @@
    "when": "2026-12-07"
   }
  ],
- "OData": [
-  {
-   "source": "https://dbpedia.org/page/Category:Domain-specific_programming_languages",
-   "text": "OData:",
-   "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "OPS5": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1611,14 +1572,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/P4_%28programming_language%29",
    "text": "Language for controlling network data forwarding",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "PEBL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PEBL_%28software%29",
-   "text": "PEBL the open source software program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1827,14 +1780,6 @@
    "when": "2026-12-07"
   }
  ],
- "RDFS": [
-  {
-   "source": "https://dbpedia.org/page/Category:Domain-specific_programming_languages",
-   "text": "rdfs",
-   "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RDQL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1945,14 +1890,6 @@
    "source": "https://en.wikipedia.org/wiki/Semantic_Application_Design_Language",
    "text": "Semantic Application Design Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SKOS": [
-  {
-   "source": "https://dbpedia.org/page/Category:Domain-specific_programming_languages",
-   "text": "skos",
-   "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

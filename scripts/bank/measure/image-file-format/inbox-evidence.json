@@ -554,14 +554,6 @@
    "when": "2026-12-06"
   }
  ],
- "FISHSCALES": [
-  {
-   "source": "https://graphicsmagick.sourceforge.io/formats.html",
-   "text": "FISHSCALES",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "FLIC": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -621,14 +613,6 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.g3pix.g3fc",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "GeoTIFF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GeoTIFF",
-   "text": "Georefence standard for TIFF file format",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1197,14 +1181,6 @@
    "when": "2026-12-07"
   }
  ],
- "OpenDocument Graphics Template": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.oasis.opendocument.graphics-template",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "OpenDocument Image": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1217,14 +1193,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.oasis.opendocument.image",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "OpenDocument Image Template": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.oasis.opendocument.image-template",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1391,14 +1359,6 @@
    "when": "2026-12-06"
   }
  ],
- "RIGHTSHINGLE": [
-  {
-   "source": "https://graphicsmagick.sourceforge.io/formats.html",
-   "text": "RIGHTSHINGLE",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RIPscrip": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1540,6 +1500,12 @@
    "text": "PTIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoTIFF",
+   "text": "Georefence standard for TIFF file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TIFF/EP": [
@@ -1713,46 +1679,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.xara",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vec+xml": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vec+xml",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.cel": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.cel",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.dgl": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.dgl",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.drawoble.drawing+zip": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.drawoble.drawing+zip",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "application/vnd.dzr": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.dzr",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

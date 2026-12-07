@@ -351,3 +351,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/process-vm.md: 0.
 - Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:28 UTC (Sonnet; precision check 7/9; flagged (stayed in the Inbox): Adobe Flash Player (The Flash Player is a browser plugin/runtime; the bytecode VM is AVM2/Tamarin, which is the named entry. Flash Player is a product, so it is an alias/wrong kind.); IronPython (IronPython is a Python implementation on the .NET CLR that compiles to CIL and has no VM of its own. It is a language implementation rather than a bytecode VM, so it is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Microsoft P-code, HotRuby, IJVM, Jython, MagLev, phoneME, Strongtalk.
+- Folded into an existing answer as an alias (1): MRI -> YARV.
+- Rejected to design/inbox-rejected/process-vm.md: 2.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

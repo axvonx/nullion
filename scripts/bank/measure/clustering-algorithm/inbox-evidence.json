@@ -130,14 +130,6 @@
    "when": "2026-12-06"
   }
  ],
- "Normalized cuts": [
-  {
-   "source": "https://scikit-learn.org/stable/modules/clustering.html",
-   "text": "normalized cuts",
-   "via": "authority-finds.py (clustering-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Sequence clustering": [
   {
    "source": "unknown",
@@ -188,6 +180,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://scikit-learn.org/stable/modules/clustering.html",
+   "text": "normalized cuts",
+   "via": "authority-finds.py (clustering-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ]
 }

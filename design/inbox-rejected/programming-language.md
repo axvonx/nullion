@@ -9,3 +9,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - YQL (suggested: heisenbug) — Yahoo Query Language is a query language, which the scope excludes.
+
+## 2026-12-07
+
+- DAX (suggested: leak) — DAX is a formula/query language for Power BI, not general programming language
+- Maxima (suggested: race) — Maxima is computer algebra software; the language is not separately named
+- Autocoder (suggested: heisenbug) — Autocoder is an assembler, out of scope
+- DialogOS (suggested: heisenbug) — DialogOS is a graphical dialog-design tool, not a language.
+- SOAP | Symbolic Optimal Assembly Program (suggested: heisenbug) — SOAP is an assembler, not a programming language per scope.
+- Tactile programming language (suggested: heisenbug) — A paradigm category, not a single named language.

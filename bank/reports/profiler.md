@@ -209,3 +209,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Intel VTune Amplifier -> VTune.
 - Rejected to design/inbox-rejected/profiler.md: 2.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): GlowCode, Intel Parallel Studio, Rational PurifyPlus, Adobe Scout, CodeXL, JDK Mission Control.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/profiler.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

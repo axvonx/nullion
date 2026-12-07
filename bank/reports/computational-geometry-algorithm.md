@@ -196,3 +196,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Vatti clipping algorithm -> Vatti clipping.
 - Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 140.
 - Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Best bin first, Bitonic tour, Kabsch algorithm, Kirkpatrick's point location algorithm, Newell's algorithm, Boustrophedon cell decomposition, Catmull–Clark subdivision, Delaunay refinement, Greedy triangulation, Greiner–Hormann clipping, Iterative closest point, Kinetic closest pair, Kinetic convex hull, Kinetic smallest enclosing disk, Loop subdivision, Newest vertex bisection, Progressive meshes, Tutte embedding.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 2.
+- Left for you in the Inbox: 30 (30 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

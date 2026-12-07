@@ -22,7 +22,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Konsole | KDE Konsole (auto)
 - Alacritty | Alacritty terminal (auto)
 - kitty | kitty terminal (auto)
-- Terminal.app | Apple Terminal | macOS Terminal (auto)
+- Terminal.app | Apple Terminal | macOS Terminal | Terminal (auto)
 - iTerm2 | iTerm (auto)
 - Hyper | Hyper terminal | Hyper.js (auto)
 - ConEmu | Console Emulator (auto)
@@ -53,6 +53,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Kermit (auto)
 - IBM Personal Communications (auto)
 - Termius | https://termius.com (auto)
+- Minicom (auto)
 
 ## Race condition
 - Yakuake | Yakuake terminal (auto)
@@ -89,6 +90,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - CoreTerminal | https://gitlab.com/cubocore/coreapps/coreterminal (auto)
 - Maui Station | https://mauikit.org/apps/station/ (auto)
 - jQuery Terminal | jQuery Terminal Emulator (auto)
+- Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (auto)
 
 ## Heisenbug
 - mlterm (auto)
@@ -134,6 +136,9 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - QMLKonsole (auto)
 - CuteCom (auto)
 - VTM | https://vtm.netxs.online/ (auto)
+- Crosstalk Mk.4 (auto)
+- Relay Gold (auto)
+- WinComm (auto)
 
 ## Bit Flip
 - x3270
@@ -145,7 +150,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Kaku (suggested: heisenbug)
 - https://apps.kde.org/kwi/ (suggested: heisenbug)
 - https://github.com/endaaman/tym/ (suggested: heisenbug)
-- Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (suggested: race)
 - https://gitlab.com/dphillips/paramano (suggested: heisenbug)
 - https://gt5.sourceforge.net (suggested: heisenbug)
 - https://maxmcd.github.io/webtty/ (suggested: heisenbug)
@@ -157,11 +161,5 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - https://wess.io/sinclair/ (suggested: heisenbug)
 - https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug)
 - https://www.nongnu.org/gap/terminal/ (suggested: heisenbug)
-- 3270 emulator (suggested: race)
 - AlphaCom (suggested: heisenbug)
 - CBterm (suggested: heisenbug)
-- Crosstalk Mk.4 (suggested: heisenbug)
-- Minicom (suggested: leak)
-- Relay Gold (suggested: heisenbug)
-- Terminal (suggested: off-by-one)
-- WinComm (suggested: heisenbug)

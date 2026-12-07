@@ -325,6 +325,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/social-network.md: 5.
 - Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (149): Amiguinhos, koottam, Travel Companion Exchange, S Plus, 23snaps, 3FUN, 43 Things, Abjjad, Ablo, Act.IL, After School, Airtime, Amen, Amunzi, Anonplus, Are.na, Avatars United, Bainu, Bandmix, Beli, Beme, Biip.no, Blippy, Bolt, BookLikes, Bragster, CUNY Academic Commons, Chime.in, Circalit, ClaimID, Clapper, Classical Lounge, ComicSpace, Culture Inside, DOWN, Diary-X, Dipdive, Dispo, DontStayIn, ECRUSH, Emojli, Everloop, Eyegroove, FabSwingers, Face-pic, FaceGlat, FaceKoo, Faces, FitFinder, Fitlads, Game Jolt, Gay.com, Gays.com, Geomium, GetBack, Gurl.com, Harringay Online, HealthUnlocked, Homeis, Hospitality Club, IRC-Galleria, IdeaPlane, Imzy, Jumo, KILTR, Knetwit, Koinup, Koprol, Kumu, Lang-8, Lex, Litsy, Loops, Lost Zombies, Lunchclub, MEETin, Magnet.me, Mamba, Manjam.com, MapHook, MapWith.Us, MassRoots, Matmice, MemeStreams, Migme, Miitomo, Mivasocial, MyMFB, Natter, Netropolitan Club, OfficeArrow, Ogle app, PLUN.ASIA, Paktor, Peanut, PicDial, Piictu, pixiv, Planet Cancer, Poupéegirl, Quepasa, RareConnect, RockLive, Rock City Club, Romeo, Rupture, Secret, Secure Scuttlebutt, SettleForLove, Shabbat.com, Sharesome, Shooting People, Sidechat, Simply Local, Skout, Smule, Snooth, Socialcam, Soul, SoundClick, Spire, Spool, Starbright World, StockTwits, Streamzoo, Switter, TV Time, Tal Canal, Talkbiznow, tbh, Tea Party Community, Togetherville, Tout, Trusera, Tsuita, Twister, UpScrolled, VRChat, VTime XR, WebChat Broadcasting System, Where I've Been, Woo Media, Woozworld, Workplace, Xiha Life, Yahoo Kickstart, YouTube, Zimcelebs, Zoop.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/social-network.md: 5.
+- Left for you in the Inbox: 69 (69 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

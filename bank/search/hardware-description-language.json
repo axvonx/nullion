@@ -4,6 +4,7 @@
  "SystemVerilog": "SystemVerilog hardware description language",
  "SystemC": "SystemC hardware modeling language C++",
  "MyHDL": "MyHDL Python hardware description language",
+ "PyMTL3": "PyMTL3 Python hardware description language",
  "Bluespec": "Bluespec SystemVerilog hardware description language",
  "SpinalHDL": "SpinalHDL Scala hardware description language",
  "Migen": "Migen Python hardware description language",
@@ -14,6 +15,7 @@
  "Verik": "Verik Kotlin hardware description language",
  "Kaze": "Kaze hardware construction language FPGA",
  "DFHDL": "DFHDL Dataflow Hardware Description Language Scala",
+ "HWT": "HWT Python hardware description language",
  "AHPL": "AHPL A Hardware Programming Language",
  "VerilogCSP": "VerilogCSP hardware description language",
  "Ruby HDL": "Ruby HDL hardware description language",
@@ -79,5 +81,8 @@
  "Yale LUX": "Yale LUX hardware description language",
  "PSHDL": "PSHDL hardware description language",
  "HDLRuby": "HDLRuby hardware description language Ruby",
+ "DHDL": "DHDL Stanford hardware description language",
+ "DFiant HDL": "DFiant HDL hardware description language",
+ "SCALD": "SCALD Structured Computer-Aided Logic Design hardware description language",
  "Lola": "Lola hardware description language"
 }

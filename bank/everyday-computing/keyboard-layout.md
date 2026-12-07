@@ -25,6 +25,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Armenian Phonetic (auto)
 - Armenian Typewriter (auto)
 - Armenian Western (auto)
+- Arabic keyboard (auto)
 
 ## Race condition
 - JCUKEN | ЙЦУКЕН | YCUKEN | Russian layout | ЙЦУКЕН layout | Russian (JCUKEN) | Russian (auto)
@@ -53,6 +54,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Traditional Mongolian (auto)
 - United Kingdom Extended (auto)
 - United States-International (auto)
+- ISIRI 9147 (auto)
 
 ## Heisenbug
 - Blickensderfer | Blickensderfer typewriter (auto)
@@ -117,6 +119,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Sorbian Extended (auto)
 - Sorbian Standard (auto)
 - Swedish with Sami (auto)
+- Thumb-shift keyboard (auto)
 
 ## Bit Flip
 - bit-paired keyboard
@@ -209,25 +212,12 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Skolt Sámi (suggested: heisenbug)
 - Sora (suggested: heisenbug)
 - Southern Sámi (suggested: heisenbug)
-- 2-touch input (suggested: race)
-- 2-touch input [ ja ] (suggested: race)
 - Arabic Intellark (suggested: race)
 - Central Atlas Tamazight (suggested: race)
 - Nico Touch | Nico Touch [ ja ] (suggested: heisenbug)
 - Printing Telegraph (suggested: heisenbug)
 - Sesotho sa Leboa (suggested: heisenbug)
 - Tai Le (suggested: race)
-- US English Table for IBM Arabic 238_L (suggested: heisenbug)
-- ady (suggested: heisenbug)
 - OADG 109A (Japanese) | apple:jp_oadg109a (suggested: heisenbug)
 - PC 106 (Japanese) | apple:jp_pc106 (suggested: race)
-- DZS (suggested: heisenbug)
-- Esperanto Colemak (suggested: heisenbug)
-- Esperanto Dvorak (suggested: heisenbug)
-- Esperanto QWERTY (suggested: race)
-- thorn (suggested: heisenbug)
-- underdots (suggested: heisenbug)
-- Arabic keyboard (suggested: leak)
 - ETAOI keyboard (suggested: race)
-- ISIRI 9147 (suggested: race)
-- Thumb-shift keyboard (suggested: heisenbug)

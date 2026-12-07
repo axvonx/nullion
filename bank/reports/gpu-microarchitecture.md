@@ -198,3 +198,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Intel Graphics Technology Gen11 -> Gen11, Intel Larrabee -> Larrabee, RSX Reality Synthesizer -> RSX.
 - Rejected to design/inbox-rejected/gpu-microarchitecture.md: 58.
 - Left for you in the Inbox: 43 (42 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): PICA200 (PICA200 is Digital Media Professionals' specific GPU chip for the 3DS, a single chip/product rather than a named architecture generation. Evidence line is a description, not a name.); ATI Rage Pro (Rage Pro is a specific chip/product within the Rage family; the architecture/family is Rage. Scope names Rage as the legacy design, so this is a product variant.); Riva TNT2 (TNT2 is a specific product line/chip; the family is Riva TNT. Scope excludes product and SKU names.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Arm Mali, ATI Mach, Arctic Islands, NV1, Radeon R400, ATI Rage 128, Riva 128, Riva TNT, UDNA, Intel Extreme Graphics, Intel Extreme Graphics 2, GeForce FX, GMA, Intel Graphics Technology, Intel Graphics Technology Gen12, Intel Graphics Technology Gen5, Intel Graphics Technology Gen6, Intel Graphics Technology Gen7, Intel Graphics Technology Gen7.5, Intel Graphics Technology Gen8, Intel Graphics Technology Gen9, RealityEngine, S3 Savage, S3 ViRGE.
+- Folded into an existing answer as an alias (1): 3D Rage -> ATI Rage.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 4.
+- Left for you in the Inbox: 19 (18 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

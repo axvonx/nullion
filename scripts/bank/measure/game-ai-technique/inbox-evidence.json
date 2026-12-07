@@ -127,14 +127,6 @@
    "when": "2026-12-07"
   }
  ],
- "Deep Q-learning": [
-  {
-   "source": "https://github.com/404area/awesome-game-ai",
-   "text": "Deep Q-learning",
-   "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Deep learning": [
   {
    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
@@ -411,6 +403,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Q-learning": [
+  {
+   "source": "https://github.com/404area/awesome-game-ai",
+   "text": "Deep Q-learning",
+   "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rubber banding": [
   {
    "source": "https://www.gameaipro.com/",
@@ -487,14 +487,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
    "text": "World models",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "actor-critic": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

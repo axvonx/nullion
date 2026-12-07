@@ -316,3 +316,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): 840AV -> Macintosh Quadra 840AV.
 - Rejected to design/inbox-rejected/apple-macintosh-model.md: 4.
 - Left for you in the Inbox: 18 (11 unsure, 7 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): PowerBook 550 (Not a known Apple model: the PowerBook 500 series had the 520, 520c, 540, 540c, 550c. 'PowerBook 550' is not Apple's name and the list entry was reconstructed, so unreliable; at best a variant of the 550c.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): 12-inch MacBook.
+- Folded into an existing answer as an alias (1): Power Mac G4 -> Power Macintosh G4.
+- Rejected to design/inbox-rejected/apple-macintosh-model.md: 1.
+- Left for you in the Inbox: 17 (10 unsure, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

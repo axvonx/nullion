@@ -44,6 +44,7 @@ id: process-vm · domain: languages-tools · status: approved
 - Tcl | tcl interpreter (auto)
 - GHCi bytecode interpreter | GHCi (auto)
 - MSJVM (auto)
+- Jython (auto)
 
 ## Race condition
 - JamVM (auto)
@@ -52,7 +53,7 @@ id: process-vm · domain: languages-tools · status: approved
 - MoarVM | Metamodel On A Runtime (auto)
 - Squirrel | Squirrel VM (auto)
 - GNU Guile | Guile (auto)
-- YARV | Yet Another Ruby VM | Ruby VM (auto)
+- YARV | Yet Another Ruby VM | Ruby VM | MRI | Ruby MRI (auto)
 - Rhino | Mozilla Rhino (auto)
 - Warren Abstract Machine | WAM (auto)
 - TinyVM (auto)
@@ -86,6 +87,9 @@ id: process-vm · domain: languages-tools · status: approved
 - Azul Platform Prime (auto)
 - LibJS (auto)
 - UCSD Pascal P-machine | p-code of UCSD Pascal implementation of the Pascal language (auto)
+- Microsoft P-code (auto)
+- MagLev (auto)
+- phoneME (auto)
 
 ## Heisenbug
 - Glulx (auto)
@@ -145,6 +149,9 @@ id: process-vm · domain: languages-tools · status: approved
 - Waba (auto)
 - XS (auto)
 - O-code machine (auto)
+- HotRuby (auto)
+- IJVM (auto)
+- Strongtalk (auto)
 
 ## Bit Flip
 - SWEET16
@@ -154,24 +161,14 @@ id: process-vm · domain: languages-tools · status: approved
 - Adobe Flash Player | Adobe Flash (suggested: leak)
 - IronPython (suggested: race)
 - IronRuby (suggested: heisenbug)
-- Microsoft P-code (suggested: race)
 - SQLite (suggested: heisenbug)
 - SWI-Prolog (suggested: race)
 - StoffelVM [ 3 ] (suggested: heisenbug)
 - StoffelVM [ 8 ] (suggested: heisenbug)
 - Common Intermediate Language (suggested: leak)
 - O-code | O-code of the BCPL programming language (suggested: heisenbug)
-- Arden2ByteCode (suggested: heisenbug)
 - Common Language Infrastructure (suggested: leak)
 - DoJa (suggested: heisenbug)
-- Excelsior JET (suggested: race)
 - Genetix (suggested: heisenbug)
-- HotRuby (suggested: heisenbug)
-- IJVM (suggested: heisenbug)
 - Java Optimized Processor (suggested: heisenbug)
-- Jython (suggested: leak)
-- MagLev (suggested: race)
-- phoneME (suggested: race)
 - RiscLua (suggested: heisenbug)
-- MRI | Ruby MRI (suggested: leak)
-- Strongtalk (suggested: heisenbug)

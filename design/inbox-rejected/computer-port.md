@@ -25,3 +25,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MIL-DTL-24308 (suggested: heisenbug) — A military specification number for D-sub connectors, not a connector name.
 - PC Card (suggested: leak) — PC Card is an expansion card slot/bus standard, an internal bus slot.
 - Line-out (suggested: npe) — Line-out is a signal function of a jack, not a connector type.
+
+## 2026-12-07
+
+- ExpressCard (suggested: leak) — ExpressCard is an internal expansion slot card standard, out of scope.

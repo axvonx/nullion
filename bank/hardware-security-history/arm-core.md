@@ -69,6 +69,8 @@ id: arm-core · domain: hardware-security-history · status: approved
 - X-Gene (auto)
 - Qualcomm Scorpion (auto)
 - Exynos M1 | Samsung Exynos M1 (auto)
+- ARM710a (auto)
+- Sheeva (auto)
 
 ## Heisenbug
 - C1-Nano (auto)
@@ -92,7 +94,7 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Cortex-M35P | CM35P (auto)
 - SC000 | SecurCore SC000 (auto)
 - SC300 | SecurCore SC300 (auto)
-- ARM2 (auto)
+- ARM2 | ARM2aS (auto)
 - ARM3 (auto)
 - ARM6 (auto)
 - Icestorm | Apple Icestorm (auto)
@@ -154,13 +156,6 @@ id: arm-core · domain: hardware-security-history · status: approved
 
 ## Inbox
 - Mongoose (suggested: race)
-- ARM2aS (suggested: race)
-- ARM710a (suggested: race)
-- ARM9E (suggested: race)
-- ARM9T (suggested: race)
-- SecurCore (suggested: leak)
-- Sheeva (suggested: race)
 - X-Gene 2 (suggested: heisenbug)
 - X-Gene 3 | X-Gene 3 [ 76 ] (suggested: heisenbug)
-- Avalanche and Blizzard (suggested: leak)
 - AMULET (suggested: heisenbug)

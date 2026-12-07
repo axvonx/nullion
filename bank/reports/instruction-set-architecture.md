@@ -96,3 +96,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (16): ARM A32 -> ARM, Itanium (IA-64) -> IA-64, MIPS II -> MIPS, MIPS V -> MIPS, MIPS I -> MIPS, SH2A-FPU -> SuperH, SH4AL-DSP -> SuperH, VelociTI VLIW architecture -> TI C6000, 360/195 -> System/360, Motorola 68000 family -> Motorola 68000, Motorola 68020 -> Motorola 68000, Motorola 68030 -> Motorola 68000, Motorola 68040 -> Motorola 68000, Motorola 68060 -> Motorola 68000, Intel 80186 -> x86, Intel 80188 -> x86.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 5.
 - Left for you in the Inbox: 60 (60 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Eclipse (No source line; Wikipedia 'Eclipse' is a namesake (IDE/astronomy). Data General Eclipse ISA exists, but the bare name is ambiguous and unsupported by evidence, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Honeywell 6000, Mill architecture, Mitsubishi 740 family, Infineon C166, Ferranti F100-L, Freescale RS08, HP Saturn, IBM ESA/390, IBM System/370-XA, Intel MCS-48, Intel MCS-96, Intel i860, Toshiba MeP, Motorola DSP56000, Motorola S08, NCR/32, NEC V60, NS32000, Rekursiv, ST200, ZPU, Zilog Z800, Zilog Z8000.
+- Folded into an existing answer as an alias (1): Intel MCS-51 -> 8051.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 6.
+- Left for you in the Inbox: 55 (55 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

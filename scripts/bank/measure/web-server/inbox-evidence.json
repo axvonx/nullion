@@ -1,12 +1,4 @@
 {
- "AlphaKnot": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaKnot",
-   "text": "Database and web server for analyzing knots in protein structures",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BusyBox httpd": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -44,14 +36,6 @@
    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
    "text": "eventlet",
    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "GeoServer": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GeoServer",
-   "text": "Geographic information system server",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -311,6 +295,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Oracle iPlanet Web Server": [
+  {
+   "source": "https://packages.gentoo.org/categories/www-servers",
+   "text": "Planet",
+   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Sun_Java_System",
+   "text": "Sun Java System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Orion Application Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
@@ -339,14 +337,6 @@
    "under": "Wikipedia Category:Free web server software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Planet": [
-  {
-   "source": "https://packages.gentoo.org/categories/www-servers",
-   "text": "Planet",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Plexus": [
@@ -410,14 +400,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sun Java System Web Server": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Sun_Java_System",
-   "text": "Sun Java System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TivoWeb": [
   {
    "source": "https://en.wikipedia.org/wiki/TivoWeb",
@@ -462,14 +444,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/WWW_Interactive_Multipurpose_Server",
    "text": "WWW Interactive Multipurpose Server",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "WampServer": [
-  {
-   "source": "https://en.wikipedia.org/wiki/WampServer",
-   "text": "Web server software stack",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -539,34 +513,6 @@
    "source": "batch-01.txt line 1259",
    "text": "Wt (web toolkit)",
    "under": "Wikipedia Category:Web server software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "XAMPP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
-   "text": "XAMPP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
-   "text": "XAMPP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 1260",
-   "text": "XAMPP",
-   "under": "Wikipedia Category:Web server software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 1306",
-   "text": "XAMPP",
-   "under": "Wikipedia Category:Free web server software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

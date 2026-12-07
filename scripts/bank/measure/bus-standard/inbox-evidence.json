@@ -239,14 +239,6 @@
    "when": "2026-12-07"
   }
  ],
- "Amstrad CPC cassette interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Amstrad CPC tape",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Analog Expansion Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -261,14 +253,6 @@
    "text": "Expansion data interface in Apple Macintosh computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Apple II cassette interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Apple II cassette tape interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "AppleBus": [
@@ -425,20 +409,12 @@
    "when": "2026-12-06"
   }
  ],
- "CAN FD": [
+ "CAN bus": [
   {
    "source": "https://en.wikipedia.org/wiki/CAN_FD",
    "text": "Data protocol for motor vehicles",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "CAPI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "CAPI",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "CBM Bus": [
@@ -579,14 +555,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "C2N Commodore Datasette 1530 cassette tape interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Commodore Datasette": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Commodore Datasette",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -809,20 +777,22 @@
    "text": "Direct Media Interface",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Direct Media Interface 2.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Direct Media Interface 2.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Direct Media Interface 3.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Direct Media Interface 3.0",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Enterprise Southbridge Interface",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -915,14 +885,6 @@
    "when": "2026-12-07"
   }
  ],
- "EIA-422": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "EIA-422",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "EIA-530": [
   {
    "source": "https://en.wikipedia.org/wiki/EIA-530",
@@ -985,14 +947,6 @@
    "text": "EnergyBus",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Enterprise Southbridge Interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Enterprise Southbridge Interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "EtherCAT": [
@@ -1075,9 +1029,7 @@
    "text": "External PCIe",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "External PCI Express 2.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "External PCI Express 2.0 ×2",
@@ -1155,49 +1107,37 @@
    "text": "Fibre Channel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 16GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 16GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 1GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 1GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 2GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 2GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 32GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 32GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 4GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 4GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fibre Channel 8GFC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Fibre Channel 8GFC",
@@ -1603,14 +1543,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 696": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "IEEE-696",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "IFSP": [
   {
    "source": "https://en.wikipedia.org/wiki/IFSP",
@@ -1821,17 +1753,13 @@
    "text": "IrDA -VFIR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IrDA Control": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "IrDA -Control",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IrDA FIR": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "IrDA -FIR",
@@ -2691,6 +2619,12 @@
    "text": "RS-422",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "EIA-422",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "RS-423": [
@@ -2791,6 +2725,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
    "text": "S-100 bus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "IEEE-696",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

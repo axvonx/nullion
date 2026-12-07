@@ -653,14 +653,6 @@
    "when": "2026-12-06"
   }
  ],
- "Itiner-e": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Itiner-e",
-   "text": "Web mapping dataset for Roman roads",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Kalypso": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -733,22 +725,6 @@
    "when": "2026-12-06"
   }
  ],
- "Mapcode": [
-  {
-   "source": "batch-01.txt line 654",
-   "text": "Denso mapcode",
-   "under": "Wikipedia Category:Geographical technology (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 873",
-   "text": "Mapcode",
-   "under": "Wikipedia Category:Geographical technology (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Mapcreator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -809,14 +785,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/MoPilot",
    "text": "MoPilot",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MountainsMap": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MountainsMap",
-   "text": "MountainsMap",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1336,22 +1304,6 @@
    "under": "Wikipedia Category:GIS software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Vector Map": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Vector_Map",
-   "text": "Vector-based collection of geographic information system (GIS) data about Earth",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "VisionMap A3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/VisionMap_A3_Digital_Mapping_System",
-   "text": "VisionMap A3 Digital Mapping System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "WeoGeo": [

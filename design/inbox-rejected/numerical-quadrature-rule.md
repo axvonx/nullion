@@ -26,3 +26,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - QUADPACK (suggested: race) — Library name, out of scope
 - Cumulative trapezoidal rule | cumulative_trapezoid (suggested: leak) — SciPy routine name, out of scope; rule is trapezoidal
 - scipy.integrate.quad (suggested: race) — Library API name, explicitly out of scope
+
+## 2026-12-07
+
+- Quasi-Monte Carlo integration (suggested: leak) — General QMC method; specific point sets are the answers.
+- Quasi-Monte Carlo methods (suggested: leak) — General method family, not a specific named rule.
+- Cubature (suggested: leak) — Generic term for multidimensional quadrature, not a specific named rule.
+- Radau (suggested: leak) — SciPy Radau is an ODE solver; Gauss–Radau is the quadrature.
+- Quasi-Monte Carlo method (suggested: race) — General QMC method, not a specific rule; page title only.
+- Tai's model (suggested: heisenbug) — Tai's model is a rediscovered trapezoidal rule for glucose curves, not a rule name.

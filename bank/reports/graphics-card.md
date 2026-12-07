@@ -446,3 +446,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (5): Arc 3 -> Intel Arc, Arc 5 -> Intel Arc, Arc 7 -> Intel Arc, Intel HD Graphics 2000/3000/4000/5000/6000 -> Intel Graphics Technology, Radeon HD 5870 Eyefinity Edition -> Radeon HD 5000.
 - Rejected to design/inbox-rejected/graphics-card.md: 11.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): TXGA, ULTRAY2000, i810-DC100, Hitachi HD63484 ACRTC, Cromemco Octart, MOS Technology 8568, Matrox Graphics eXpansion Module, Motorola 6847, NVIDIA Ion, Texas Instruments Graphics Architecture, Yamaha V9958.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/graphics-card.md: 3.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

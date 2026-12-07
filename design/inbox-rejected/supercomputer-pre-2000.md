@@ -20,3 +20,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MEX (suggested: heisenbug) — MEX is a Cray software component, not a machine.
 - MX (suggested: heisenbug) — MX is not a supercomputer.
 - Sun Enterprise 10000 (suggested: race) — Sun Enterprise 10000 is a server, excluded by the scope.
+
+## 2026-12-07
+
+- LineShine (suggested: heisenbug) — LineShine is a 2020s machine, so out of scope.
+- Bull Gamma 60 (suggested: heisenbug) — 1960 business mainframe, not a supercomputer.
+- FPS AP-120B (suggested: heisenbug) — Array processor attached to hosts, not a supercomputer.
+- Galeb (suggested: heisenbug) — Yugoslav home computer.

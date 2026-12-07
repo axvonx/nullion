@@ -32,6 +32,7 @@
  "SSL stripping": "SSL stripping HTTPS downgrade attack",
  "Code injection": "code injection web attack",
  "Drive-by download": "drive-by download web attack",
+ "HTTP flood": "HTTP flood DDoS attack",
  "mass assignment": "mass assignment web application vulnerability",
  "Blind XPath Injection": "Blind XPath injection web attack",
  "Content Spoofing": "Content spoofing web attack",
@@ -49,6 +50,7 @@
  "Self-XSS": "Self-XSS self cross-site scripting attack",
  "Server-Side Includes": "Server-Side Includes SSI injection",
  "Man-in-the-browser attack": "man-in-the-browser attack browser malware",
+ "Man-in-the-Browser": "Man-in-the-Browser attack malware",
  "DNS rebinding": "DNS rebinding web attack",
  "prototype pollution": "JavaScript prototype pollution web attack",
  "HTTP request smuggling": "HTTP request smuggling web attack",
@@ -69,6 +71,7 @@
  "Web skimming": "Web skimming formjacking attack",
  "FREAK": "FREAK Factoring Attack on RSA-EXPORT Keys TLS",
  "Logjam": "Logjam attack TLS Diffie-Hellman export",
+ "Slow DoS attack": "slow denial of service attack web server",
  "XSLT injection": "XSLT injection web attack",
  "dangling markup injection": "dangling markup injection web attack",
  "LaTeX injection": "LaTeX injection web attack",
@@ -120,5 +123,9 @@
  "QRLJacking": "QRLJacking QR code login hijacking",
  "RSQL injection": "RSQL injection REST query language attack",
  "Setting Manipulation": "Setting manipulation web attack",
+ "Cross-application scripting": "cross-application scripting web attack",
+ "Pixel stealing attack": "pixel stealing attack web browser",
+ "Semantic URL attack": "semantic URL attack web application",
+ "Session poisoning": "session poisoning web attack",
  "JSON hijacking": "JSON hijacking web attack"
 }

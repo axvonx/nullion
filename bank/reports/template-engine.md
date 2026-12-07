@@ -209,3 +209,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Blade One -> Blade, Apache FreeMarker -> FreeMarker.
 - Rejected to design/inbox-rejected/template-engine.md: 3.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): PHP Text Template, XSP, Facelets, JsRender, Markaby, Spyce.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/template-engine.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

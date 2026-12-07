@@ -71,14 +71,6 @@
    "when": "2026-12-07"
   }
  ],
- "Method of moving asymptotes": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Method_of_moving_asymptotes",
-   "text": "Optimization algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "MoMo-Adam": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
@@ -176,14 +168,6 @@
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
    "text": "optax.contrib.schedule_free_sgd",
-   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SdcaOptimizer": [
-  {
-   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
-   "text": "sdca_optimizer",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

@@ -113,6 +113,12 @@
    "text": "faiss-ivfpqfs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "IVFADC+R",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "IVF-SQ": [
@@ -126,14 +132,6 @@
   {
    "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
    "text": "IVFADC",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "IVFADC+R": [
-  {
-   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
-   "text": "IVFADC+R",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -268,14 +266,6 @@
    "when": "2026-12-06"
   }
  ],
- "PatchMatch": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PatchMatch",
-   "text": "Algorithm for manipulating images",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "PilotANN": [
   {
    "source": "https://github.com/dangkhoasdc/awesome-vector-database",
@@ -358,14 +348,6 @@
   {
    "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
    "text": "Scalar quantizer",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Unsupervised Online Hashing with Multi-Bit Quantization": [
-  {
-   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
-   "text": "Unsupervised Online Hashing with Multi-Bit Quantization",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

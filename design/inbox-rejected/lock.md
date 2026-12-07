@@ -16,3 +16,8 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 - Priority Inheritance Protocol | Setting the Mutex Attribute's Protocol (suggested: race) — Priority-inversion protocol, explicitly out of scope.
 - mutex/rw (suggested: race) — Heading fragment combining mutex and rw, not a single answer.
 - rw_sleep (suggested: heisenbug) — FreeBSD function that sleeps on an rwlock; an API call.
+
+## 2026-12-07
+
+- Hardware Spinlock Framework (suggested: heisenbug) — Kernel framework/API for hardware spinlocks, not a lock type itself.
+- Double-checked locking (suggested: npe) — Software design pattern for lazy init, not a lock type.

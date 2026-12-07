@@ -100,3 +100,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): ECMA-404 -> JSON, STD 67 -> XML.
 - Rejected to design/inbox-rejected/serialization-format.md: 1111.
 - Left for you in the Inbox: 285 (248 unsure, 37 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (43): LuaJIT Serializer, DOT, USD, JSON:API, Collection+JSON, HAL+JSON, HDF4, CAR, Mapbox Vector Tile, ASDF, Apache CarbonData, Apache ORC, BiM, Extensible Binary Meta Language, JSON Feed, KLV, LDAP Data Interchange Format (LDIF), NZB, NDR, OIOXML, Office Open XML, ODDL, PVL, PFIF, PNML, PhyloXML, PAD, QuakeML, Quicken Interchange Format, RINEX, RailML, Requirements Interchange Format, Resource Interchange File Format, RoadXML, SXML, Self-defining Text Archive and Retrieval, SensorML, Short Payment Descriptor, Simple Outline XML, TriX, URDF, XML Telemetric and Command Exchange (XTCE), Zarr.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 63.
+- Left for you in the Inbox: 414 (373 unsure, 41 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

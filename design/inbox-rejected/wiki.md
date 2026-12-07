@@ -13,3 +13,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CompareWikis (suggested: heisenbug) — WikiMatrix's comparison tool name, not a wiki.
 - Guided Wizard (suggested: heisenbug) — WikiMatrix wizard feature, not a wiki.
 - Imprint (suggested: heisenbug) — Website imprint link on WikiMatrix, not a wiki.
+
+## 2026-12-07
+
+- WikiIslam (suggested: race) — Single-topic ideological wiki site, not a famous wiki in its own right.
+- WikiVet (suggested: heisenbug) — Single-topic veterinary wiki on MediaWiki; out of scope.
+- Wikibase (suggested: race) — MediaWiki extension suite, not a wiki itself; extensions are out.
+- Wikitorial (suggested: heisenbug) — Experiment/concept (LA Times editorial), not a wiki engine or site.
+- Wolof Wikipedia (suggested: heisenbug) — Language edition of Wikipedia, not a separately named wiki; duplicate of Wikipedia.

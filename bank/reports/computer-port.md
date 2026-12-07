@@ -211,6 +211,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 4.
 - Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:25 UTC (Sonnet; precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SHV (SHV is a high-voltage RF coax connector (Safe High Voltage) used in lab and detector equipment, not a computer port; the D-sub page mention is a passing reference. Out of the computer connector scope.); MHF (Source is the D-subminiature page, where MHF is a Hirose micro RF coax connector series, not a computer port; weak evidence, the Wikipedia namesake is a virus. Likely not a computer port and unclear.); SMC (SMC is a small RF coaxial connector (Sub-Miniature C), not a computer port or connector; the kernel line smc_pnetid_by_dev_port is an unrelated function. Ambiguous short name.); RP-SMA (Reverse-polarity variant of SMA; a variant of another answer, so an alias rather than a new entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): 6P2C, FME, Hirose W.FL, RP-TNC, SMA, SMB, 3.5mm TRS, 7/16 DIN, DIN 1.0/2.3, DockPort, Enhanced mini-USB, FC connector, GG45, Keystone module, MMJ, Motorola connector, Multimedia extension connector, Palm Multi-Connector, Palm Universal Connector, Pin header, PoweredUSB, TERA, TagConnect, VESA Plug and Display.
+- Folded into an existing answer as an alias (1): Twin BNC -> BNC connector.
+- Rejected to design/inbox-rejected/computer-port.md: 1.
+- Left for you in the Inbox: 33 (33 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

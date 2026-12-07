@@ -246,6 +246,7 @@
  "thread-priority": "thread-priority Rust crate thread scheduling priority",
  "mac_address": "mac_address Rust crate MAC address",
  "gix": "gix Rust crate gitoxide",
+ "Polars": "Polars DataFrame library Rust",
  "resvg": "resvg Rust crate SVG rendering",
  "glib": "glib Rust crate GLib bindings gtk-rs",
  "json5": "json5 Rust crate JSON5 parser",
@@ -283,6 +284,7 @@
  "wayland-client": "wayland-client Rust crate",
  "wayland-server": "wayland-server Rust crate",
  "bstr": "bstr Rust crate byte strings",
+ "gitignore": "gitignore Rust crate",
  "wit-dylib": "wit-dylib Rust crate WebAssembly interface types",
  "wit-encoder": "wit-encoder Rust crate WebAssembly interface types",
  "wasm-smith": "wasm-smith Rust crate WebAssembly fuzzing generator",
@@ -889,5 +891,6 @@
  "c3": "c3 Rust crate",
  "c4": "c4 Rust crate",
  "db-dump": "db-dump Rust crate crates.io database dump",
+ "concat": "concat Rust crate",
  "wycheproof": "wycheproof Rust crate test vectors"
 }

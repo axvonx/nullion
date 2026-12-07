@@ -31,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "Generalized eigendecomposition": [
-  {
-   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
-   "text": "GeneralizedEigen",
-   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Hermite decomposition": [
   {
    "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
@@ -79,14 +71,6 @@
    "when": "2026-12-06"
   }
  ],
- "K-SVD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/K-SVD",
-   "text": "Dictionary learning algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "LDLᵀ": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -119,19 +103,19 @@
    "when": "2026-12-07"
   }
  ],
+ "LU decomposition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LU_reduction",
+   "text": "Matrix reduction algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LU decomposition (tridiagonal)": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gttrf!",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "LU reduction": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LU_reduction",
-   "text": "Matrix reduction algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -291,6 +275,14 @@
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.geqrt!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eigendecomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "GeneralizedEigen",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

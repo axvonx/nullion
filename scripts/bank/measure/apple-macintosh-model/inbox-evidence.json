@@ -479,14 +479,6 @@
    "when": "2026-12-06"
   }
  ],
- "Outrigger Macintosh": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Outrigger_Macintosh",
-   "text": "Outrigger Macintosh",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Performa 200": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
@@ -1015,14 +1007,6 @@
    "when": "2026-12-06"
   }
  ],
- "Power Mac G4": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Power Mac G4 Graphite": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -1301,6 +1285,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
    "text": "G4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

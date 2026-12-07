@@ -178,3 +178,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): GNU AGPL -> AGPL, Expat No Attribution License -> MIT-0, GNU GPL -> GPL.
 - Rejected to design/inbox-rejected/software-license.md: 2.
 - Left for you in the Inbox: 40 (40 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Zend Public License, AROS Public License, Flora License, German Free Software License, Java Research License, Licence Ouverte.
+- Folded into an existing answer as an alias (2): SIL Open Font License 1.1 with Reserved Font Name -> SIL Open Font License 1.1, SIL Open Font License 1.1 with no Reserved Font Name -> SIL Open Font License 1.1.
+- Rejected to design/inbox-rejected/software-license.md: 2.
+- Left for you in the Inbox: 40 (40 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -23,3 +23,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CE-1600F (suggested: race) — CE-1600F is a Sharp PC-1600 floppy drive unit, not a medium.
 - CE-1650F (suggested: race) — CE-1650F is a Sharp PC-1600 drive unit, not a medium.
 - PC Card (suggested: leak) — PC Card is an expansion card interface, not a disc medium.
+
+## 2026-12-07
+
+- Advanced Digital Recording (suggested: heisenbug) — Magnetic tape format, out of scope
+- ArVid (suggested: heisenbug) — VHS tape-based storage, magnetic tape, out of scope
+- Bee Card (suggested: heisenbug) — ROM cartridge, memory chip media, out of scope
+- Cantata 700 (suggested: heisenbug) — Tape format for background music, out of scope
+- Commodore 1581 (suggested: heisenbug) — A disk drive, not the medium
+- DC-International (suggested: race) — Tape cassette format, out of scope
+- Double-sided disk (suggested: npe) — Generic descriptive concept, not a named format
+- ProDigi (suggested: heisenbug) — Reel-to-reel digital tape, out of scope
+- Sabamobil (suggested: heisenbug) — Audio tape format, magnetic tape is out of scope.
+- Scalable Linear Recording (suggested: heisenbug) — Magnetic tape data storage format; tape is out.
+- Triton Quick Disk Drive (suggested: race) — A drive, not the medium; drives are out.
+- V-Cord (suggested: race) — Magnetic tape videocassette format; tape is out.

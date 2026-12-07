@@ -35,7 +35,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Power Macintosh 8500 (auto)
 - PowerBook G3 (auto)
 - iBook (auto)
-- Power Macintosh G4 | G4 (auto)
+- Power Macintosh G4 | G4 | Power Mac G4 (auto)
 
 ## Memory leak
 - Xserve (auto)
@@ -157,6 +157,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook 520 (auto)
 - PowerBook 520c (auto)
 - iBook G3 Dual USB (auto)
+- 12-inch MacBook (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II (auto)
@@ -236,7 +237,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Macintosh XL
 
 ## Inbox
-- Power Mac G4 (suggested: npe)
 - Macintosh NC | Mac NC (suggested: race)
 - MacBook (12-inch) | MacBook 12 (suggested: leak)
 - MacBook (13-inch) | MacBook 13 (suggested: race)
@@ -254,5 +254,3 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - iBook G3 Snow 14-inch | iBook G3 "Snow" 14 (suggested: race)
 - iMac (Aluminum) (suggested: leak)
 - iMac G3 (Slot Loading) (suggested: leak)
-- 12-inch MacBook (suggested: race)
-- Outrigger Macintosh (suggested: heisenbug)

@@ -75,6 +75,8 @@
  "Happy path testing": "happy path testing software",
  "Static program analysis": "static program analysis software testing",
  "Benchmark testing": "benchmark testing software performance",
+ "Agile testing": "Agile testing software development practice",
+ "Continuous testing": "continuous testing software delivery",
  "symbolic execution": "symbolic execution software testing",
  "model checking": "model checking software verification",
  "Destructive testing": "destructive software testing",
@@ -92,6 +94,10 @@
  "Cause–effect graph": "cause effect graph software testing",
  "Concurrency testing": "concurrency testing multithreaded software",
  "Test Template Framework": "Test Template Framework TTF software testing",
+ "Decision-to-decision (DD) path testing": "DD-path testing decision-to-decision path coverage",
+ "Dynamic application security testing": "DAST dynamic application security testing",
+ "Hardware-in-the-loop testing": "hardware-in-the-loop HIL testing",
+ "Interactive application security testing": "IAST interactive application security testing",
  "lazy systematic unit testing": "lazy systematic unit testing",
  "decision-to-decision path testing": "decision-to-decision path testing DD-path",
  "elementary comparison testing": "elementary comparison testing MC/DC",
@@ -126,5 +132,6 @@
  "approval testing": "approval testing golden master",
  "shadow testing": "shadow testing software deployment",
  "Runtime predictive analysis": "runtime predictive analysis software testing",
+ "March test": "March test memory fault testing algorithm",
  "X-machine testing": "X-machine testing stream X-machines"
 }

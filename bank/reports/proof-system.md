@@ -189,3 +189,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/proof-system.md: 15.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:32 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Paramodulation, ACL2, LEGO, Logic of Computable Functions (LCF), Prototype Verification System (PVS), Twelf.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/proof-system.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

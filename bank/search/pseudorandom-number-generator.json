@@ -18,6 +18,7 @@
  "Rule 30": "Rule 30 cellular automaton random number generator",
  "Knuth ran": "Donald Knuth ran pseudorandom number generator",
  "xorshiftr+": "xorshiftr plus pseudorandom number generator",
+ "Alternating step generator": "alternating step generator pseudorandom number generator",
  "Tausworthe generator": "Tausworthe generator pseudorandom number",
  "combined multiple recursive generator": "combined multiple recursive generator L'Ecuyer random number",
  "RANLUX": "RANLUX random number generator Luscher",
@@ -96,5 +97,10 @@
  "TT800": "TT800 twisted generalized feedback shift register generator",
  "Waterman14": "Waterman14 pseudorandom number generator",
  "ZUF": "ZUF pseudorandom number generator",
+ "uni": "uni pseudorandom number generator",
+ "VAX": "VAX random number generator VMS",
+ "Generalized inversive congruential generator": "generalized inversive congruential generator pseudorandom number generator",
+ "Summation generator": "summation generator pseudorandom number generator",
+ "Vector inversion generator": "vector inversion generator pseudorandom number generator",
  "R250": "R250 lagged Fibonacci random number generator"
 }

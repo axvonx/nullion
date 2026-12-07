@@ -5,9 +5,9 @@ id: web-browser · domain: everyday-computing · status: approved
 ## Off-by-one
 - Safari | Safari (web browser) | Apple Safari | Mobile Safari (auto)
 - Microsoft Edge | MS Edge | Project Spartan | Edge | Microsoft Edge Legacy | Edge Legacy (auto)
-- Internet Explorer | MSIE | Windows Internet Explorer | Microsoft Internet Explorer | Internet Explorer 10 | IE10 | Internet Explorer 9 | IE9 | Internet Explorer 1 | Internet Explorer 11 | Internet Explorer 2 | Internet Explorer 3 | Internet Explorer 4 | Internet Explorer 5 | Internet Explorer 5 for Macintosh (auto)
+- Internet Explorer | MSIE | Windows Internet Explorer | Microsoft Internet Explorer | Internet Explorer 10 | IE10 | Internet Explorer 9 | IE9 | Internet Explorer 1 | Internet Explorer 11 | Internet Explorer 2 | Internet Explorer 3 | Internet Explorer 4 | Internet Explorer 5 | Internet Explorer 5 for Macintosh | Internet Explorer for UNIX (auto)
 - Google Chrome | Chrome (auto)
-- Firefox | MozillaFirefox | Phoenix | Bon Echo | www.mozilla.org/projects/bonecho/ | Firebird | www.mozilla.org/projects/firebird/ | Minefield | www.mozilla.org/projects/minefield/ (auto)
+- Firefox | MozillaFirefox | Phoenix | Bon Echo | www.mozilla.org/projects/bonecho/ | Firebird | www.mozilla.org/projects/firebird/ | Minefield | www.mozilla.org/projects/minefield/ | Firefox Portable | Firefox for Android (auto)
 
 ## Works on my machine
 - Lynx | Lynx (web browser) | Lynx browser
@@ -114,6 +114,13 @@ id: web-browser · domain: everyday-computing · status: approved
 - Torch Browser (auto)
 - DuckDuckGo Private Browser (auto)
 - Wii Internet Channel | wii.nintendo.com/ (auto)
+- 360 Secure Browser (auto)
+- Meta Quest Browser (auto)
+- MultiWeb Internet Browser (auto)
+- Naenara (auto)
+- Nokia Xpress (auto)
+- Redcore (auto)
+- Voyager (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -224,6 +231,14 @@ id: web-browser · domain: everyday-computing · status: approved
 - Agora (auto)
 - ZAC (auto)
 - Moozilla | www.moo.ca/moozilla (auto)
+- 360 Web Browser (auto)
+- BumperCar (auto)
+- Flow (auto)
+- JioSphere (auto)
+- Kuniao Browser (auto)
+- MacChoro (auto)
+- SpaceTime (auto)
+- XB Browser (auto)
 
 ## Bit Flip
 - Erwise
@@ -233,23 +248,5 @@ id: web-browser · domain: everyday-computing · status: approved
 - Activate (suggested: heisenbug)
 - MSN TV (suggested: race)
 - WebTV | www.webtv.com/ (suggested: leak)
-- 360 Secure Browser (suggested: race)
-- 360 Web Browser (suggested: heisenbug)
-- BumperCar (suggested: heisenbug)
-- Firefox Portable (suggested: race)
-- Firefox for Android (suggested: race)
-- Flow (suggested: heisenbug)
-- Internet Explorer for UNIX (suggested: race)
-- JioSphere (suggested: heisenbug)
-- Kuniao Browser (suggested: heisenbug)
-- MacChoro (suggested: heisenbug)
-- Meta Quest Browser (suggested: race)
-- MultiWeb Internet Browser (suggested: race)
-- Naenara (suggested: race)
-- Nokia Xpress (suggested: race)
 - PlayStation Broadband Navigator (suggested: race)
-- Redcore (suggested: race)
-- SpaceTime (suggested: heisenbug)
 - Tuber (suggested: heisenbug)
-- Voyager (suggested: race)
-- XB Browser (suggested: heisenbug)

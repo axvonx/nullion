@@ -17,8 +17,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 ## Memory leak
 - Trachtenberg system (auto)
 - Shift-and-add algorithm | Shift-and-add algorithms (auto)
-- Schönhage–Strassen (auto)
+- Schönhage–Strassen | Schönhage (auto)
 - grid method (auto)
+- Kochanski multiplication (auto)
 
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
@@ -79,6 +80,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Systolic array multiplier (auto)
 - CORDIC-based multiplication | CORDIC multiplication (auto)
 - Prosthaphaeresis (auto)
+- Irish logarithm (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
@@ -87,7 +89,3 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Harvey–Hoeven algorithm (suggested: heisenbug)
 - Mixed-level Toom–Cook (suggested: heisenbug)
 - Number-theoretic transform (suggested: leak)
-- FEE method (suggested: heisenbug)
-- Schönhage (suggested: race)
-- Irish logarithm (suggested: heisenbug)
-- Kochanski multiplication (suggested: leak)

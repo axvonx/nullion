@@ -1,12 +1,4 @@
 {
- "23snaps": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "23snaps",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "2go": [
   {
    "source": "https://en.wikipedia.org/wiki/2go",
@@ -194,14 +186,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
    "text": "Bitmessage",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Blather": [
-  {
-   "source": "https://xmpp.org/software",
-   "text": "Blather",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -409,14 +393,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Cryptocat",
    "text": "Open source encrypted chat application",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "DALnet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DALnet",
-   "text": "Major IRC network, established 1994",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1263,26 +1239,6 @@
    "when": "2026-12-06"
   }
  ],
- "MLS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "text": "MLS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
-   "text": "MLS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "MLS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MSN Chat": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -1365,33 +1321,6 @@
    "text": "Instant messaging software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Messages": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "text": "Messages",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
-   "text": "Messages",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "Messages",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 178",
-   "text": "Messages (Apple)",
-   "under": "Wikipedia Category:XMPP clients (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Messenger": [
@@ -1566,14 +1495,6 @@
    "when": "2026-12-07"
   }
  ],
- "OFTC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Open_and_Free_Technology_Community",
-   "text": "Internet Relay Chat (IRC) network",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OSCAR TOC": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -1693,22 +1614,6 @@
    "when": "2026-12-06"
   }
  ],
- "Quack.com": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quack.com",
-   "text": "Quack.com",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "QuakeNet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/QuakeNet",
-   "text": "IRC network",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Quassel IRC": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -1720,20 +1625,6 @@
    "source": "batch-00.txt line 225",
    "text": "Quassel IRC",
    "under": "Wikipedia Category:IRC clients (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RCS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "text": "RCS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
-   "text": "RCS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1756,14 +1647,6 @@
    "text": "Retroshare",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Rich Communication Services": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "Rich Communication Services",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "RingCentral Glip": [
@@ -2101,14 +1984,6 @@
    "when": "2026-12-07"
   }
  ],
- "Talkatone": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Talkatone",
-   "text": "Mobile app",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Talkomatic": [
   {
    "source": "https://en.wikipedia.org/wiki/Talkomatic",
@@ -2209,14 +2084,6 @@
    "when": "2026-12-07"
   }
  ],
- "Userplane": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Userplane",
-   "text": "Service for social messaging websites",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "V&V Messenger": [
   {
    "source": "https://xmpp.org/software",
@@ -2312,14 +2179,6 @@
    "under": "Wikipedia Category:IRC clients (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XiRCON": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XiRCON",
-   "text": "Internet Relay Chat (IRC) client",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Xx messenger": [
@@ -2422,14 +2281,6 @@
    "when": "2026-12-07"
   }
  ],
- "hackint": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "hackint",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "iGap": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -2446,6 +2297,33 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
    "text": "iGap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "iMessage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+   "text": "Messages",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
+   "text": "Messages",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+   "text": "Messages",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 178",
+   "text": "Messages (Apple)",
+   "under": "Wikipedia Category:XMPP clients (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

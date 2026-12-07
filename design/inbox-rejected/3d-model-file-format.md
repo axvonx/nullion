@@ -49,3 +49,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - object file (suggested: off-by-one) — Generic compiled object code term, not a 3D model format
 - pfstream (suggested: heisenbug) — Panda3D stream class, not a file format
 - Shapefile (suggested: race) — GIS vector format, not a 3D model format
+
+## 2026-12-07
+
+- WINGS 3D | WINGS (suggested: heisenbug) — Wings 3D is a modeler program; its format is .wings
+- MakerBot (suggested: leak) — MakerBot is a company/printer brand, not a format name

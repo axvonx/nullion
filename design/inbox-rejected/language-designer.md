@@ -65,3 +65,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - VK (suggested: heisenbug) — Disambiguation page title, not an identifiable language designer.
 - Vidmeter (suggested: heisenbug) — Vidmeter is a website, not a language designer.
 - WAKE (suggested: heisenbug) — Disambiguation title, not a person or design group.
+
+## 2026-12-07
+
+- User:Aadenboy (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Camto (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Ch44d (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Deltayelta (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:DifferentDance8 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Europe2048 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Faian36 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Flandre-chan (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:GDavid (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:GiratronKode (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:HeckYeah100 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Iddi01 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:KatrinaKitten (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Malbranche (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:MaowImpl (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:McChuck (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:MihaiEso (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:None1 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:PIIton345 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+- User:Palaiologos (suggested: heisenbug) — Wiki user-page title, not a typable designer name.

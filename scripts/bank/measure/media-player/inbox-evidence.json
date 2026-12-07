@@ -89,14 +89,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cortado": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cortado_%28software%29",
-   "text": "Java applet for streaming media playback in web browsers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Creative MediaSource": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -211,14 +203,6 @@
    "when": "2026-12-06"
   }
  ],
- "Electric Jukebox": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Electric_Jukebox",
-   "text": "Digital media player",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "EyeTV": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -272,49 +256,6 @@
   {
    "source": "batch-00.txt line 1341",
    "text": "InterActual Player",
-   "under": "Wikipedia Category:Windows media players (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "JW Player": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Media_players",
-   "text": "JW Player",
-   "via": "authority-finds.py (media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Jellyfin Media Player": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
-   "text": "Jellyfin",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
-   "text": "Jellyfin",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 981",
-   "text": "Jellyfin",
-   "under": "Wikipedia Category:Media players (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1261",
-   "text": "Jellyfin",
-   "under": "Wikipedia Category:MacOS media players (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1342",
-   "text": "Jellyfin",
    "under": "Wikipedia Category:Windows media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -389,41 +330,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
    "text": "MediaPortal",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Mixxx": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
-   "text": "Mixxx",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Linux_media_players",
-   "text": "Mixxx",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 681",
-   "text": "mixxx",
-   "under": "Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 755",
-   "text": "mixxx",
-   "under": "Repology mageia_cauldron category Sound/Players (package names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1010",
-   "text": "Mixxx",
-   "under": "Wikipedia Category:Media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

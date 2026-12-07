@@ -143,3 +143,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): Core rope memory -> core rope, Domain-wall memory -> Racetrack memory, Dual-ported RAM -> Dual-port RAM, Electrochemical RAM -> ECRAM, Ferrite core memory -> core memory, Williams–Kilburn tube -> Williams tube, Resistive random-access memory -> ReRAM, Cache -> cache memory, Mercury delay line memory -> Delay-line memory.
 - Rejected to design/inbox-rejected/memory-technology.md: 119.
 - Left for you in the Inbox: 41 (41 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM) listed on Computer memory page; an alias/sub-variant of MRAM, not a separate entry under the alias rule.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Transformer ROM, IBM Millipede, Mellon optical memory, Floating-gate transistor, CAMM, DDR6 SDRAM, FJG RAM, Ferroelectric flash memory, MNOS, Molecular memory, Polyfuse, Redundant array of independent memory, SIPP memory, Transformer read-only storage, UniDIMM.
+- Folded into an existing answer as an alias (1): GDDR SDRAM -> GDDR.
+- Rejected to design/inbox-rejected/memory-technology.md: 17.
+- Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

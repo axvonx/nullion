@@ -75,50 +75,10 @@
    "when": "2026-12-07"
   }
  ],
- "80686": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "80686",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "9100": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "9100",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "9300": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "9300",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "9440": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
    "text": "9440",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "9500": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "9500",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "9700": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "9700",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -160,38 +120,6 @@
    "source": "https://en.wikipedia.org/wiki/AMD_Am9080",
    "text": "AMD's version of the Intel 8080",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD Athlon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Athlon",
-   "text": "Brand of microprocessors by AMD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD Athlon 64": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Athlon_64",
-   "text": "Series of CPUs by AMD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD Barceló Ryzen 5000 series": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "Barceló Ryzen 5000 series",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD Barceló-R Ryzen 7030 series": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "Barceló-R Ryzen 7030 series",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -529,14 +457,6 @@
    "when": "2026-12-06"
   }
  ],
- "ARM7500": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "7500",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "AT&T Hobbit": [
   {
    "source": "https://en.wikipedia.org/wiki/AT%26T_Hobbit",
@@ -711,14 +631,6 @@
    "when": "2026-12-06"
   }
  ],
- "Amber Lake Y": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Amber Lake Y",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "American Microsystems S2000": [
   {
    "source": "https://en.wikipedia.org/wiki/American_Microsystems_S2000",
@@ -811,20 +723,22 @@
    "text": "Arrow Lake-U",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Arrow Lake Refresh": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Arrow Lake Refresh",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Arrow Lake-HX Refresh": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Arrow Lake-HX Refresh",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "Arrow Lake-S Refresh",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1017,6 +931,12 @@
    "text": "Cell",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
+   "text": "PowerXCell 8i",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Cell Broadband Engine": [
@@ -1097,17 +1017,13 @@
    "text": "Conroe",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Conroe-CL": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Conroe-CL",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Conroe-L": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Conroe-L",
@@ -1129,14 +1045,6 @@
    "text": "Coppermine",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Core Penryn": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Core Penryn",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Cranford": [
@@ -1241,9 +1149,7 @@
    "text": "Dunnington",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Dunnington-QC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Dunnington-QC",
@@ -1569,39 +1475,31 @@
    "when": "2026-12-06"
   }
  ],
- "Haswell-E": [
+ "Haswell": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Haswell-E",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Haswell-EN": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Haswell-EN",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Haswell-EP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Haswell-EP",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Haswell-EX": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Haswell-EX",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Haswell-H": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Haswell-H",
@@ -1869,14 +1767,6 @@
    "when": "2026-12-07"
   }
  ],
- "Intel 8061": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Intel_8061",
-   "text": "Microcontroller for automotive engine control unit",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Intel 80C186": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -1891,14 +1781,6 @@
    "text": "Intel AZ210",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Intel Arrow Lake-S Refresh": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Arrow Lake-S Refresh",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Intel Atom CE": [
@@ -1947,25 +1829,19 @@
    "text": "Broadwell",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Intel Broadwell-E": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Broadwell-E",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Intel Broadwell-EP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Broadwell-EP",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Intel Broadwell-Y": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Broadwell-Y",
@@ -2197,14 +2073,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Yonah",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Intel i960CA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
-   "text": "i960CA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2768,14 +2636,6 @@
    "when": "2026-12-07"
   }
  ],
- "Motorola 6801": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
-   "text": "6801",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "Motorola 68010": [
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_68010",
@@ -3295,6 +3155,12 @@
    "text": "Penryn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "Core Penryn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Penryn-QC": [
@@ -3543,9 +3409,7 @@
    "text": "PowerPC 970",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PowerPC 970MP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "PowerPC 970MP",
@@ -3599,14 +3463,6 @@
    "text": "Name of several microcontrollers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "PowerXCell 8i": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
-   "text": "PowerXCell 8i",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Prescott": [
@@ -3942,22 +3798,6 @@
    "source": "https://en.wikipedia.org/wiki/SPARClite",
    "text": "SPARClite",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SW-1 / SW-2 / SW-3 / SW1600": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "SW-1 / SW-2 / SW-3 / SW1600",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SW-1 / SW-2 / SW-3 / SW1600 / SW26010": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "SW-1 / SW-2 / SW-3 / SW1600 / SW26010",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4806,6 +4646,14 @@
    "text": "8-bit microprocessor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "i960": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
+   "text": "i960CA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "iAPX 432": [

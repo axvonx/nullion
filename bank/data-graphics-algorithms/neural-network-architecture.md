@@ -35,6 +35,8 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - WaveNet (auto)
 - Bidirectional RNN (auto)
 - Seq2seq (auto)
+- Diffusion model (auto)
+- YOLO | You Only Look Once (auto)
 
 ## Memory leak
 - Growing self-organizing map (auto)
@@ -42,6 +44,10 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Neuro-fuzzy (auto)
 - Quantum neural network (auto)
 - Sparse Distributed Memory (auto)
+- Mixture of experts (auto)
+- State space model (auto)
+- StyleGAN (auto)
+- XLNet (auto)
 
 ## Race condition
 - efficiently updatable neural network | NNUE (auto)
@@ -63,6 +69,11 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Integral neural operator | integral neural operators (auto)
 - Optical neural network (auto)
 - Dehaene–Changeux model (auto)
+- Detection Transformer (DETR) | Detection Transformer (auto)
+- Flow-based generative model (auto)
+- Latent diffusion model (auto)
+- Neural field (auto)
+- Neural operators (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -150,36 +161,25 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Outstar (auto)
 - SNARC | Stochastic Neural Analog Reinforcement Calculator (auto)
 - Leabra (auto)
+- Spatial neural network | dbr :Spatial_neural_network (auto)
+- RAMnets (auto)
+- Unorganised machine | Unorganized machine (auto)
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN
 
 ## Inbox
 - dbr :Neural_field (suggested: race)
-- Spatial neural network | dbr :Spatial_neural_network (suggested: heisenbug)
 - Fast weights (suggested: heisenbug)
 - CoDi (suggested: heisenbug)
 - DeepFace (suggested: race)
-- Detection Transformer (DETR) | Detection Transformer (suggested: race)
-- Diffusion model (suggested: npe)
 - FaceNet (suggested: race)
-- Flow-based generative model (suggested: race)
-- Latent diffusion model (suggested: race)
 - LipNet (suggested: heisenbug)
-- Mixture of experts (suggested: leak)
 - NETtalk (suggested: heisenbug)
-- Neural field (suggested: race)
 - Neural modeling fields (suggested: heisenbug)
-- Neural operators (suggested: race)
 - Neural radiance field (NeRF) | Neural radiance field (suggested: leak)
 - PVLV (suggested: heisenbug)
-- RAMnets (suggested: heisenbug)
-- State space model (suggested: leak)
-- StyleGAN (suggested: leak)
 - T5 (suggested: leak)
 - TabPFN (suggested: heisenbug)
-- Unorganised machine | Unorganized machine (suggested: heisenbug)
 - VALL-E (suggested: heisenbug)
 - Word2Vec (suggested: race)
-- XLNet (suggested: leak)
-- YOLO | You Only Look Once (suggested: npe)

@@ -271,14 +271,6 @@
    "when": "2026-12-06"
   }
  ],
- "BSD licenses": [
-  {
-   "source": "https://en.wikipedia.org/wiki/BSD_licenses",
-   "text": "Type of free software license",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BSD+Patent": [
   {
    "source": "https://opensource.org/licenses",
@@ -672,14 +664,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Creative Commons license": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Creative_Commons_license",
-   "text": "Copyright license for free use of a work",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Cryptix General License": [
@@ -3347,17 +3331,13 @@
    "text": "SIL Open Font License 1.1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SIL Open Font License 1.1 with Reserved Font Name": [
+  },
   {
    "source": "https://spdx.org/licenses/",
    "text": "SIL Open Font License 1.1 with Reserved Font Name",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SIL Open Font License 1.1 with no Reserved Font Name": [
+  },
   {
    "source": "https://spdx.org/licenses/",
    "text": "SIL Open Font License 1.1 with no Reserved Font Name",

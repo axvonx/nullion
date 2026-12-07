@@ -48,3 +48,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - eBay’s Blazingly Fast Billion-Scale Vector Similarity Engine (suggested: race) — Blog/article title about a company system, not a named index.
 - http://arxiv.org/abs/2501.17788 (suggested: heisenbug) — A URL, not an answer.
 - Image Retrieval in the Wild (suggested: heisenbug) — Paper/article title, not an index.
+
+## 2026-12-07
+
+- Unsupervised Online Hashing with Multi-Bit Quantization (suggested: heisenbug) — Paper title on online hashing for retrieval; not a named index
+- PatchMatch (suggested: race) — PatchMatch is an image patch correspondence algorithm, not an ANN index

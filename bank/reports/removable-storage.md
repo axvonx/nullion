@@ -248,3 +248,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/removable-storage.md: 4.
 - Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Famicom Disk System, WORM, Blue Book, CD-i Ready, CDVU+, Capacitance Electronic Disc (CED), Compact Disc Digital Audio (CD-DA), DVD+R DS, DVD-D, DVD-R DS, DVDplus, High Fidelity Pure Audio, Hybrid disc, LV-ROM, Mixed-mode CD, Nintendo optical discs, PMCD, RDX, SD Blu-ray, Television Electronic Disc, Versatile Multilayer Disc, Videodisc.
+- Folded into an existing answer as an alias (2): LS-120/LS-240 -> SuperDisk, White Book -> Video CD.
+- Rejected to design/inbox-rejected/removable-storage.md: 12.
+- Left for you in the Inbox: 16 (15 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

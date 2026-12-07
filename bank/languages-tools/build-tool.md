@@ -26,7 +26,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Parcel (auto)
 - Turborepo (auto)
 - NMAKE (auto)
-- Autotools (auto)
+- Autotools | GNU Build System (auto)
 
 ## Memory leak
 - Automake (auto)
@@ -45,6 +45,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Stack | Haskell Stack (auto)
 - Buildr (auto)
 - Phing (auto)
+- Buildroot (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -64,6 +65,9 @@ id: build-tool · domain: languages-tools · status: approved
 - DUB (auto)
 - xbuild (auto)
 - B2 (auto)
+- OpenEmbedded (auto)
+- melange (auto)
+- ASDF | Another System Definition Facility (auto)
 
 ## Heisenbug
 - remake (auto)
@@ -102,20 +106,15 @@ id: build-tool · domain: languages-tools · status: approved
 - Altair FlowTracer (auto)
 - OpenMake Meister | OpenMake Software Meister (auto)
 - netsurf-buildsystem (auto)
+- Blade (auto)
+- LTIB (auto)
 
 ## Bit Flip
 - redo | goredo
   note: Daniel J. Bernstein designed redo and published only its design notes on cr.yp.to, without ever releasing code; Avery Pennarun (apenwarr) and others later built working versions from those notes.
 
 ## Inbox
-- Buildroot (suggested: leak)
-- OpenEmbedded (suggested: race)
 - Yocto Project (suggested: leak)
-- melange (suggested: race)
-- GNU Build System (suggested: leak)
 - Open Build Service (suggested: heisenbug)
 - OpenWrt Buildroot (suggested: heisenbug)
-- ASDF | Another System Definition Facility (suggested: race)
-- Blade (suggested: heisenbug)
 - Incredibuild (suggested: race)
-- LTIB (suggested: heisenbug)

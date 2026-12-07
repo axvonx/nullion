@@ -33,6 +33,7 @@
  "FarmHash64": "FarmHash64 hash function Google",
  "HighwayHash64": "HighwayHash64 hash function Google",
  "multiply-shift": "multiply-shift hashing",
+ "MurmurOAAT": "MurmurOAAT hash function",
  "Chaskey": "Chaskey lightweight MAC algorithm",
  "Edon-R": "Edon-R cryptographic hash function",
  "a5hash": "a5hash hash function",
@@ -116,5 +117,13 @@
  "GoodOAAT": "GoodOAAT one-at-a-time hash function",
  "MUM/mir": "mir MUM multiply-mix hash function",
  "JSHash": "JSHash Justin Sobel hash function",
+ "X17": "X17 hash function",
+ "FastestHash": "FastestHash hash function",
+ "FNV1A_Pippip_Yurii": "FNV1A Pippip Yurii hash function",
+ "FNV1A_Totenschiff": "FNV1A Totenschiff hash function",
+ "PMPML_32": "PMPML_32 multilinear hash function",
+ "PMPML_64": "PMPML_64 multilinear hash function",
+ "Nilsimsa": "Nilsimsa locality sensitive hash",
+ "UUHash": "UUHash hash function",
  "MeowHash": "MeowHash hash function"
 }

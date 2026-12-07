@@ -1281,3 +1281,69 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - vnd.shana.informed.formdata (suggested: race) — IANA media type subtype for form data, out as a MIME type
 - vnd.shana.informed.formtemplate (suggested: race) — IANA media type subtype for a form template, out as a MIME type
 - vnd.shana.informed.interchange (suggested: race) — IANA media type subtype, out as a MIME type
+
+## 2026-12-07
+
+- FIX (suggested: race) — Disambiguation namesake; not a serialization format (FIX protocol is different, unsourced).
+- CDA | application/cda+xml (suggested: heisenbug) — Ambiguous CDA; media type listing, not a clear serialization format.
+- CMS | application/cms (suggested: heisenbug) — Cryptographic Message Syntax is a message standard; ambiguous name, borderline.
+- DBF | application/vnd.dbf (suggested: race) — dBase database file format; database storage out of scope
+- AMLX | automationml-amlx+zip (suggested: heisenbug) — Zip package for AutomationML; archive container, not serialization
+- URI list | text/uri-list (suggested: heisenbug) — Plain text list of URIs; media type, not a structured serialization format
+- 3GPP HAL+JSON (suggested: heisenbug) — Media type for a 3GPP HAL profile, not a standalone format.
+- 3GPP HAL-FORMS+JSON (suggested: heisenbug) — Media type for a 3GPP HAL-FORMS profile, not a standalone format.
+- CALS-1840 (suggested: heisenbug) — Raster graphics format, not a data serialization format.
+- CSTA data+XML (suggested: heisenbug) — XML message schema for telephony protocol, not a format.
+- eCall MSD | EmergencyCallData.eCall.MSD (suggested: heisenbug) — Emergency data payload carried in ASN.1; not its own format.
+- Problem Details (RFC 9457) | RFC 9457 (suggested: heisenbug) — Error-reporting convention using JSON/XML, not a format.
+- JWS voucher | RFC-ietf-anima-jws-voucher-16 (suggested: heisenbug) — Voucher artifact type, not a general serialization format.
+- RFC 8366bis voucher artifact | RFC-ietf-anima-rfc8366bis-39 (suggested: heisenbug) — Voucher artifact draft identifier, not a serialization format.
+- CBOR Encoded Certificate | RFC-ietf-cose-cbor-encoded-cert-20 (suggested: heisenbug) — Certificate encoding profile, not a standalone serialization format.
+- Token Status List | RFC-ietf-oauth-status-list-21 (suggested: heisenbug) — Status list token type, not a serialization format.
+- RPKI CCR | RFC-ietf-sidrops-rpki-ccr-11 (suggested: race) — RPKI-specific content type, not a general format.
+- SUIT manifest | RFC-ietf-suit-manifest-34 (suggested: race) — Firmware update manifest document type, not a serialization format.
+- SUIT report | RFC-ietf-suit-report-19 (suggested: heisenbug) — Firmware update report type, not a serialization format.
+- ST2110-41 (suggested: heisenbug) — SMPTE RTP metadata standard, not a serialization format.
+- ASAM A2L | application/A2L (suggested: heisenbug) — ECU description file type, not a serialization format.
+- application/CALS-1840 (suggested: heisenbug) — MIME type string for a raster graphics format.
+- application/PDX (suggested: heisenbug) — Package descriptor MIME type, not a serialization format.
+- AutomationML AMLX (ZIP) | application/automationml-amlx+zip (suggested: heisenbug) — ZIP container package, not a serialization format.
+- MathML Content | application/mathml-content+xml (suggested: race) — MathML markup subset, not a serialization format.
+- MathML Presentation | application/mathml-presentation+xml (suggested: race) — MathML markup subset, not a serialization format.
+- JSON Merge Patch | application/merge-patch+json (suggested: race) — Patch semantics for JSON, not a serialization format.
+- REPUTON | application/reputon+json (suggested: race) — Reputation data media type, not a general serialization format.
+- QuarkXPress project file format | application/vnd.Quark.QuarkXPress (suggested: race) — Application document file format, not a general serialization format
+- Bluetooth Extended Pairing OOB data | application/vnd.bluetooth.ep.oob (suggested: heisenbug) — Bluetooth OOB data record, not a serialization format
+- Bluetooth LE OOB data | application/vnd.bluetooth.le.oob (suggested: heisenbug) — Bluetooth OOB data record, not a serialization format
+- eSzigno3 | application/vnd.eszigno3+xml (suggested: heisenbug) — XML signature container for a specific application
+- ASiC-E | application/vnd.etsi.asic-e+zip (suggested: heisenbug) — ZIP-based signature container, not a serialization format
+- ASiC-S | application/vnd.etsi.asic-s+zip (suggested: heisenbug) — ZIP-based signature container, not a serialization format
+- FutoIn CBOR | application/vnd.futoin+cbor (suggested: heisenbug) — Media type for CBOR use in a protocol, not its own format
+- FutoIn JSON | application/vnd.futoin+json (suggested: heisenbug) — Media type for JSON use in a protocol, not its own format
+- ISO 11783-10 task data (ISOBUS) | application/vnd.iso11783-10+zip (suggested: heisenbug) — Agricultural task data zip package, not a serialization format
+- NIFF | application/vnd.music-niff (suggested: race) — Music notation file format, domain-specific document
+- OMA LwM2M CBOR | application/vnd.oma.lwm2m+cbor (suggested: race) — Media type for CBOR use in LwM2M, not its own format
+- OMA LwM2M JSON | application/vnd.oma.lwm2m+json (suggested: race) — Media type for JSON use in LwM2M, not its own format
+- application/vnd.openeye.oeb (suggested: heisenbug) — Chemistry application file format
+- OpenTimestamps proof | application/vnd.opentimestamps.ots (suggested: race) — Timestamp proof file, not a general serialization format
+- DrawingML | application/vnd.openxmlformats-officedocument.drawing+xml (suggested: heisenbug) — Office document drawing markup, not a serialization format
+- VML | application/vnd.openxmlformats-officedocument.vmlDrawing (suggested: heisenbug) — Drawing markup language, not a serialization format
+- khmer Countgraph | application/vnd.oxli.countgraph (suggested: heisenbug) — Bioinformatics tool data file
+- Tripos Mol2 | application/vnd.sybyl.mol2 (suggested: race) — Molecular structure file format, domain-specific
+- UIC DOSIPAS v1 | application/vnd.uic.dosipas.v1 (suggested: heisenbug) — Rail ticket data spec, not a general serialization format
+- UIC DOSIPAS v2 | application/vnd.uic.dosipas.v2 (suggested: heisenbug) — Rail ticket data spec, not a general serialization format
+- application/vnd.uic.tlb-fcb (suggested: heisenbug) — Rail ticket barcode data spec, not a general serialization format
+- Kryo | https://github.com/EsotericSoftware/kryo (suggested: race) — Java serialization library, out of scope
+- Godot binary scene format (SCN) | model/vnd.godot.scene.binary (suggested: heisenbug) — Game-engine scene file, not a general serialization format
+- Godot text scene format (TSCN) | model/vnd.godot.scene.text (suggested: heisenbug) — Game-engine scene file, not a general serialization format
+- Rosette Annotated Data Model | model/vnd.rosette.annotated-data-model (suggested: race) — Vendor-specific NLP data model media type
+- NITF | text/vnd.IPTC.NITF (suggested: heisenbug) — News markup document standard, not a serialization format
+- NewsML | text/vnd.IPTC.NewsML (suggested: heisenbug) — News markup document standard, not a serialization format
+- DEP-5 | text/vnd.debian.copyright (suggested: heisenbug) — Debian copyright file convention, not a serialization format
+- HandHeld Entertainment eXML | vnd.HandHeld-Entertainment+xml (suggested: heisenbug) — Entertainment metadata XML media type, not a serialization format
+- Citation Style Language (CSL) | vnd.citationstyles.style+xml (suggested: race) — Describes citation styles; a styling language, not a data encoding.
+- APE tag (suggested: heisenbug) — Audio metadata tag, not a general serialization format.
+- BagIt (suggested: heisenbug) — File packaging convention, not a serialization encoding.
+- MicroDVD (suggested: heisenbug) — Subtitle file format, not data serialization.
+- Molden (suggested: heisenbug) — Quantum chemistry output file format; not general serialization.
+- TenDRA Distribution Format (suggested: heisenbug) — Compiler intermediate representation, not a data serialization format.

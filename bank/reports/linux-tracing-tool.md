@@ -73,3 +73,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (7): ftrace function graph tracer -> function_graph, Fprobe-based Event Tracing -> fprobe, Function Tracer -> function, Hardware Latency Detector -> hwlat, Kprobe-based Event Tracing -> kprobes, Linux kernel tracepoints -> tracepoints, function graph tracer -> function_graph.
 - Rejected to design/inbox-rejected/linux-tracing-tool.md: 11.
 - Left for you in the Inbox: 34 (33 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): trace_printk (trace_printk is a kernel function/macro for writing to the trace buffer, not a named tool or tracer; the 'Using trace_printk' doc page title is a prose fragment. Functions and macros never count.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): DProbes.
+- Folded into an existing answer as an alias (1): dynamic ftrace -> ftrace.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 1.
+- Left for you in the Inbox: 32 (31 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

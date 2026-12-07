@@ -172,3 +172,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Microsoft Azure Stream Analytics -> Azure Stream Analytics.
 - Rejected to design/inbox-rejected/stream-processing-system.md: 5.
 - Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:33 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): Apache NiFi (NiFi is a dataflow automation/routing tool listed on the Wikipedia Stream processing page, but it is not a stream processing engine for unbounded data streams; it moves data between systems. Borderline, but out of scope; tier Memory leak would also be plausible if kept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Apama, Tremor, Truviso.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 0.
+- Left for you in the Inbox: 28 (27 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

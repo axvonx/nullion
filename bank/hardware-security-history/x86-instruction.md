@@ -55,6 +55,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PREFETCH (auto)
 - CRC32 (auto)
 - RDRAND (auto)
+- FCMOV (auto)
 
 ## Race condition
 - CLFLUSH (auto)
@@ -72,6 +73,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - CLZERO | CLZERO Zero out full cache line (auto)
 - MCOMMIT | MCOMMIT Commit Stores To Memory (auto)
 - MONITORX | MONITORX Monitor a memory location for writes in user mode (auto)
+- DECSTP | Decrement x87 FPU Register Stack Pointer (auto)
 
 ## Heisenbug
 - AAA (auto)
@@ -1126,10 +1128,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - SVTS | A.250 SVTS (suggested: heisenbug)
 - UMOV | A.258 UMOV (suggested: heisenbug)
 - XBTS | A.267 XBTS (suggested: heisenbug)
-- FUCOMxx | A.84 FUCOMxx (suggested: race)
 - IBTS | A.93 IBTS (suggested: heisenbug)
-- DECSTP | Decrement x87 FPU Register Stack Pointer (suggested: race)
 - PREFETCHI Instruction prefetch (suggested: heisenbug)
 - REP MONTMUL2 (suggested: heisenbug)
 - REP XRNG2 (suggested: heisenbug)
-- FCMOV (suggested: leak)

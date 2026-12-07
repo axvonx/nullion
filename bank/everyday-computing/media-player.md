@@ -191,15 +191,10 @@ id: media-player · domain: everyday-computing · status: approved
 
 ## Inbox
 - DVD Player (suggested: npe)
-- Jellyfin Media Player | Jellyfin (suggested: npe)
-- Mixxx (suggested: race)
-- JW Player (suggested: leak)
 - Juice Box (suggested: heisenbug)
 - AntennaPod (suggested: race)
 - aplay (suggested: heisenbug)
 - CinePlayer (suggested: heisenbug)
-- Cortado (suggested: heisenbug)
-- Electric Jukebox (suggested: heisenbug)
 - Freemake Music Box (suggested: heisenbug)
 - Gnash (suggested: heisenbug)
 - MX Player (suggested: npe)

@@ -73,22 +73,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bambara Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bambara_Wikipedia",
-   "text": "Bambara-language version of Wikipedia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Bhojpuri Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bhojpuri_Wikipedia",
-   "text": "Bhojpuri-language edition of Wikipedia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Bitbucket Wiki": [
   {
    "source": "model memory",
@@ -118,14 +102,6 @@
    "source": "https://en.wikipedia.org/wiki/Central_Desktop",
    "text": "Wiki hosting service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Chinese Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
-   "text": "on the Chinese Wikipedia",
-   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -410,14 +386,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Glottopedia",
    "text": "Wiki project devoted to linguistics",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Gujarati Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gujarati_Wikipedia",
-   "text": "Gujarati Wikipedia",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -765,14 +733,6 @@
    "when": "2026-12-06"
   }
  ],
- "Russian Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Russian_Wikipedia",
-   "text": "Russian-language edition of Wikipedia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SCP Foundation": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wikis",
@@ -1087,14 +1047,6 @@
    "when": "2026-12-06"
   }
  ],
- "WikiIslam": [
-  {
-   "source": "https://en.wikipedia.org/wiki/WikiIslam",
-   "text": "Anti-Muslim and anti-Islam website",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "WikiNi": [
   {
    "source": "unknown",
@@ -1162,22 +1114,6 @@
    "when": "2026-12-07"
   }
  ],
- "WikiVet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/WikiVet",
-   "text": "Wiki of veterinary content based on the MediaWiki platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Wikibase": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Wikibase",
-   "text": "MediaWiki software extensions",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "WikidPad": [
   {
    "source": "model memory",
@@ -1223,6 +1159,36 @@
    "text": "English Wikipedia",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bambara_Wikipedia",
+   "text": "Bambara-language version of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bhojpuri_Wikipedia",
+   "text": "Bhojpuri-language edition of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "on the Chinese Wikipedia",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Gujarati_Wikipedia",
+   "text": "Gujarati Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Russian_Wikipedia",
+   "text": "Russian-language edition of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wikispecies": [
@@ -1231,14 +1197,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Wikitorial": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Wikitorial",
-   "text": "Experimental editorial edited as a wiki",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Wikiversity": [
@@ -1255,14 +1213,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Wolof Wikipedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Wolof_Wikipedia",
-   "text": "Wolof-language edition of Wikipedia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Yellowikis": [

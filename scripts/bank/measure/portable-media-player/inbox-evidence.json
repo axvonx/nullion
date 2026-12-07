@@ -1,12 +1,4 @@
 {
- "Agptek Rocker": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "Agptek Rocker / Benjie T6",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Aiwa CassetteBoy": [
   {
    "source": "model memory",
@@ -64,14 +56,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DM270": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "DM270",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "HiBy": [
@@ -159,14 +143,6 @@
    "when": "2026-12-06"
   }
  ],
- "KingstonKPEX": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "KingstonKPEX",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Lasonic": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Portable_audio_players",
@@ -198,30 +174,6 @@
    "when": "2026-12-06"
   }
  ],
- "Majority Audio": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Portable_audio_player_manufacturers",
-   "text": "Majority Audio",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Meizu": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Portable_audio_player_manufacturers",
-   "text": "Meizu",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "MobibluPort": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "MobibluPort",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Neuros": [
   {
    "source": "model memory",
@@ -243,13 +195,6 @@
    "source": "https://www.rockbox.org/wiki/TargetStatus",
    "text": "OpenNeo",
    "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Panasonic SL-CT series": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
@@ -308,28 +253,12 @@
    "when": "2026-12-07"
   }
  ],
- "Podzilla": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Rio Volt": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "RioKarmaPort": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "RioKarmaPort",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "S1 MP3 player": [
@@ -348,14 +277,6 @@
    "when": "2026-12-06"
   }
  ],
- "S1mp3.org": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "S1mp3.org",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Samsung Pebble": [
   {
    "source": "https://en.wikipedia.org/wiki/Samsung_Pebble",
@@ -369,9 +290,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Samsung Yepp U Series": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Samsung_Yepp_U_series",
    "text": "Series of MP3 players",
@@ -461,14 +380,6 @@
    "when": "2026-12-06"
   }
  ],
- "Towada Audio": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Portable_audio_player_manufacturers",
-   "text": "Towada Audio",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "VAIO Pocket": [
   {
    "source": "model memory",
@@ -537,9 +448,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "iPod+HP": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/IPod%2BHP",
    "text": "Line of HP-branded iPods",

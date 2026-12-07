@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Winograd algorithm | Winograd (suggested: leak) — Matrix multiplication related; out of scope.
 - communication-avoiding matrix multiplication | communication-avoiding algorithm (suggested: race) — Matrix multiplication; out of scope.
 - tiled (suggested: leak) — Matrix tiling fragment; out of scope.
+
+## 2026-12-07
+
+- FEE method (suggested: heisenbug) — FEE method evaluates E-functions fast, not a multiplication algorithm.

@@ -20,6 +20,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - CMY | CMY color model (auto)
 - Rec. 2020 (BT.2020) | colour.models.RGB_COLOURSPACE_BT2020 (auto)
 - Rec. 709 (BT.709) | colour.models.RGB_COLOURSPACE_BT709 (auto)
+- SECAM (auto)
 
 ## Memory leak
 - NTSC | NTSC color | NTSC 1953 | National Television System Committee (auto)
@@ -40,6 +41,8 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - RED Wide Gamut RGB | colour.models.RGB_COLOURSPACE_RED_WIDE_GAMUT_RGB (auto)
 - Canon Log | colour.models.log_decoding_CanonLog (auto)
 - Cineon | colour.models.log_decoding_Cineon (auto)
+- PAL (auto)
+- LMS color space (auto)
 
 ## Race condition
 - Rec. 2020 | BT.2020 | ITU-R BT.2020 | itur_bt_2020 (auto)
@@ -94,6 +97,10 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - S-Log | colour.models.log_decoding_SLog (auto)
 - V-Log | colour.models.log_decoding_VLog (auto)
 - rg chromaticity (auto)
+- Log3G10 encoding | colour.models.LOG3G10_ENCODING_METHODS (auto)
+- DCI-P3+ | colour.models.RGB_COLOURSPACE_DCI_P3_P (auto)
+- SMPTE ST 2084 | colour.models.eotf_ST2084 (auto)
+- Hybrid log-gamma (auto)
 
 ## Heisenbug
 - Best RGB (auto)
@@ -183,18 +190,17 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Viper Log | colour.models.log_decoding_ViperLog (auto)
 - LLog | colour.models.log_encoding_LLog (auto)
 - Log3G10 | colour.models.log_encoding_Log3G10 (auto)
+- Adams chromatic valence color space (auto)
+- Practical Color Coordinate System (auto)
 
 ## Bit Flip
 - CIE RGB | CIE 1931 RGB
   note: The 1931 CIE RGB space, the root of nearly all colorimetry, was built from color-matching experiments by W. D. Wright and John Guild on just 17 observers (10 and 7).
 
 ## Inbox
-- MUSE (suggested: heisenbug)
-- PAL (suggested: leak)
 - PAL-M (suggested: race)
 - PQ (Perceptual Quantizer) | PQ (suggested: race)
 - Precise Color Communication (PCC) | Precise Color Communication (suggested: heisenbug)
-- SECAM (suggested: npe)
 - YCbCr (Rec. 601) (suggested: leak)
 - Coding-independent code points (CICP) | Coding-independent code points (suggested: race)
 - Multiplexed Analogue Components (MAC) | Multiplexed Analogue Components (suggested: heisenbug)
@@ -209,10 +215,8 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - RLAB | colour.XYZ_to_RLAB (suggested: heisenbug)
 - UCS | colour.XYZ_to_UCS (suggested: race)
 - ZCAM | colour.XYZ_to_ZCAM (suggested: heisenbug)
-- Log3G10 encoding | colour.models.LOG3G10_ENCODING_METHODS (suggested: race)
 - BT.470 525 | colour.models.RGB_COLOURSPACE_BT470_525 (suggested: race)
 - BT.470 625 | colour.models.RGB_COLOURSPACE_BT470_625 (suggested: race)
-- DCI-P3+ | colour.models.RGB_COLOURSPACE_DCI_P3_P (suggested: race)
 - G18 Rec.709 Scene | colour.models.RGB_COLOURSPACE_G18_REC709_SCENE (suggested: heisenbug)
 - G22 Adobe RGB Scene | colour.models.RGB_COLOURSPACE_G22_ADOBERGB_SCENE (suggested: heisenbug)
 - G22 ACES AP1 Scene | colour.models.RGB_COLOURSPACE_G22_AP1_SCENE (suggested: heisenbug)
@@ -232,7 +236,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - PQ (BT.2100) | colour.models.eotf_BT2100_PQ (suggested: race)
 - DICOM GSDF | colour.models.eotf_DICOMGSDF (suggested: heisenbug)
 - H.273 / SMPTE ST 428-1 | colour.models.eotf_H273_ST428_1 (suggested: heisenbug)
-- SMPTE ST 2084 | colour.models.eotf_ST2084 (suggested: race)
 - ITU-R BT.2100 HLG | colour.models.eotf_inverse_BT2100_HLG (suggested: race)
 - ITU-R BT.2100 PQ | colour.models.eotf_inverse_BT2100_PQ (suggested: race)
 - SMPTE ST 428-1 | colour.models.eotf_inverse_H273_ST428_1 (suggested: heisenbug)
@@ -246,9 +249,3 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Blackmagic Film Generation 5 OETF | colour.models.oetf_BlackmagicFilmGeneration5 (suggested: heisenbug)
 - DaVinci Intermediate OETF | colour.models.oetf_DaVinciIntermediate (suggested: race)
 - Component video (suggested: leak)
-- Adams chromatic valence color space (suggested: heisenbug)
-- Hexagonal Efficient Coordinate System (suggested: heisenbug)
-- Hybrid log-gamma (suggested: race)
-- ICC profile (suggested: npe)
-- LMS color space (suggested: leak)
-- Practical Color Coordinate System (suggested: heisenbug)

@@ -254,6 +254,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - thread-priority (auto)
 - mac_address (auto)
 - gix | gitoxide (auto)
+- Polars (auto)
 
 ## Race condition
 - resvg (auto)
@@ -293,6 +294,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - wayland-client | wayland-client-0.29 (auto)
 - wayland-server | wayland-server-0.29 (auto)
 - bstr (auto)
+- gitignore (auto)
 
 ## Heisenbug
 - wit-dylib (auto)
@@ -901,6 +903,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - c3 (auto)
 - c4 (auto)
 - db-dump (auto)
+- concat (auto)
 
 ## Bit Flip
 - wycheproof
@@ -947,7 +950,3 @@ id: rust-crate · domain: languages-tools · status: approved
 - bt (suggested: heisenbug)
 - bu (suggested: heisenbug)
 - chart (suggested: heisenbug)
-- concat (suggested: heisenbug)
-- crate‑downloads (suggested: heisenbug)
-- gitignore (suggested: race)
-- Polars (suggested: leak)

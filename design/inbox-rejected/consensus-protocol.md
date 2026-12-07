@@ -162,3 +162,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - State machine replication (suggested: leak) — A replication approach, not a named consensus protocol.
 - Virtual synchrony | virtually synchronous (suggested: race) — A group communication model, not a consensus protocol.
 - CD1 (suggested: heisenbug) — A stray list label, not a known consensus protocol.
+
+## 2026-12-07
+
+- BEAT (suggested: heisenbug) — Not a known consensus protocol; BEAT is a namesake with no evidence.
+- Interactive Consistency (suggested: race) — Interactive consistency is a problem/property, not a named protocol.
+- XRP Ledger (suggested: race) — XRP Ledger is a product; its protocol is RPCA, not this name.

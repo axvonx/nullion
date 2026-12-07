@@ -211,3 +211,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Maven Javadoc Plugin -> Javadoc.
 - Rejected to design/inbox-rejected/documentation-generator.md: 2.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:35 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): dartdoc_modern (Appears to be a package/fork variant of dartdoc (the Dart documentation generator), not a distinct, commonly named tool; an alias of dartdoc. Listed on awesome-documentation, but the name is a variant of another answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Mkd.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

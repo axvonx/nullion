@@ -533,34 +533,6 @@
    "when": "2026-12-07"
   }
  ],
- "1106": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "1106",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "1106",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "1107": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "1107",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "1107",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "1108": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -585,14 +557,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "1109",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "111": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "111",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -649,20 +613,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "1114",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "1115": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "1115",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "1115",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -747,20 +697,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "1126",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "1127": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "1127",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "1127",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -1649,20 +1585,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "371",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "38": [
-  {
-   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
-   "text": "38",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "38",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -2605,14 +2527,6 @@
    "when": "2026-12-07"
   }
  ],
- "999": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "999",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
  "ANSI": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -3130,27 +3044,25 @@
    "when": "2026-12-07"
   }
  ],
- "Casio calculator character sets": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Casio_calculator_character_sets",
-   "text": "Character sets used by Casio computers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Chen–Ho encoding": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Chen%E2%80%93Ho_encoding",
-   "text": "Memory-efficient binary encoding of decimal digits",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Code page 1058": [
   {
    "source": "https://en.wikipedia.org/wiki/Code_page_1058",
    "text": "Character encoding specified by IBM",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Code page 1106": [
+  {
+   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "text": "1106",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_page",
+   "text": "1106",
+   "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
  ],
@@ -3174,14 +3086,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page_899",
    "text": "Mathematical character set for DOS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "DIN 91379": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DIN_91379",
-   "text": "Unicode subset for Europe",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -3214,6 +3118,14 @@
    "under": "Wikipedia Category:Encodings (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ECMA-Cyrillic": [
+  {
+   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "text": "111",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
   }
  ],
  "EUC-JP (IBM CCSID 954)": [
@@ -3994,6 +3906,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ISO 8859-6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_page",
+   "text": "38596",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
  "ISO 8859-6 (Arabic)": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -4054,14 +3974,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "28599",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "ISO-8859-6-I": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_page",
-   "text": "38596",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -4434,7 +4346,7 @@
    "when": "2026-12-06"
   }
  ],
- "Universal Character Set (UCS)": [
+ "Unicode": [
   {
    "source": "https://en.wikipedia.org/wiki/Universal_Character_Set_characters",
    "text": "Complete list of the characters available on most computers",
@@ -4462,6 +4374,48 @@
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "1362",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "code page 1107": [
+  {
+   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "text": "1107",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_page",
+   "text": "1107",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "code page 1115": [
+  {
+   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "text": "1115",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_page",
+   "text": "1115",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "code page 1127": [
+  {
+   "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "text": "1127",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_page",
+   "text": "1127",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }

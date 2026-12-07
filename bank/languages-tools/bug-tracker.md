@@ -23,6 +23,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - SourceForge trackers (auto)
 - Remedy | BMC Remedy (auto)
 - Azure DevOps Server (auto)
+- SourceForge (auto)
 
 ## Memory leak
 - Request Tracker | RT (auto)
@@ -51,6 +52,9 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Axosoft (auto)
 - Fossil (auto)
 - Assembla Tickets (auto)
+- Gitee (auto)
+- GForge (auto)
+- Jira Studio (auto)
 
 ## Heisenbug
 - GNATS (auto)
@@ -83,6 +87,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Helix ALM (auto)
 - Endeavour Software Project Management (auto)
 - TrackerSuite.Net (auto)
+- Faveo Helpdesk (auto)
+- Bugsted (auto)
 
 ## Bit Flip
 - TicGit
@@ -90,21 +96,15 @@ id: bug-tracker · domain: languages-tools · status: approved
 ## Inbox
 - Targetprocess (suggested: heisenbug)
 - Azure DevOps Services (suggested: npe)
-- Faveo Helpdesk (suggested: heisenbug)
 - GLPI (suggested: leak)
-- Gitee (suggested: race)
 - HP Quality Center (suggested: race)
 - OTRS (suggested: race)
 - OpenText Quality Center (suggested: race)
-- SourceForge (suggested: npe)
 - StarTeam (suggested: leak)
 - TeamForge (suggested: heisenbug)
 - Networked Help Desk (suggested: heisenbug)
 - HP Application Lifecycle Management (suggested: race)
 - OTOBO (suggested: heisenbug)
 - Zammad (suggested: race)
-- Bugsted (suggested: heisenbug)
-- GForge (suggested: race)
-- Jira Studio (suggested: race)
 - Omnitracker (suggested: heisenbug)
 - PTC Integrity (suggested: heisenbug)

@@ -37,14 +37,6 @@
    "when": "2026-12-06"
   }
  ],
- "Arden2ByteCode": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Arden2ByteCode",
-   "text": "Arden2ByteCode",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Azul Platform Prime": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
@@ -185,14 +177,6 @@
    "when": "2026-12-06"
   }
  ],
- "Excelsior JET": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Excelsior_JET",
-   "text": "Excelsior JET",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Genetix": [
   {
    "source": "https://en.wikipedia.org/wiki/Genetix",
@@ -316,14 +300,6 @@
    "text": "LibJS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MRI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Ruby_MRI",
-   "text": "Interpreter for the Ruby programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "MSJVM": [
@@ -638,6 +614,14 @@
    "text": "XS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "YARV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ruby_MRI",
+   "text": "Interpreter for the Ruby programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Zing": [

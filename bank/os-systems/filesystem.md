@@ -34,6 +34,7 @@ id: filesystem · domain: os-systems · status: approved
 - devfs (auto)
 - EFS | Extent File System (auto)
 - ext (auto)
+- LFS (auto)
 
 ## Memory leak
 - SquashFS (auto)
@@ -58,6 +59,9 @@ id: filesystem · domain: os-systems · status: approved
 - SPIFFS (auto)
 - Version 6 Unix file system (auto)
 - Version 7 Unix file system (auto)
+- DFS (auto)
+- Joliet (auto)
+- Extended file system (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System (auto)
@@ -75,6 +79,8 @@ id: filesystem · domain: os-systems · status: approved
 - LittleFS (auto)
 - WBFS (auto)
 - DECtape (auto)
+- Novell Storage Services (auto)
+- Professional File System (auto)
 
 ## Heisenbug
 - ntfs3 (auto)
@@ -156,7 +162,7 @@ id: filesystem · domain: os-systems · status: approved
 - AdvFS (auto)
 - LogFS (auto)
 - YAFFS (auto)
-- Files-11 (auto)
+- Files-11 | Files-11 ODS-1 | Files-11 ODS-2 | Files-11 ODS-5 (auto)
 - TiVo Media File System (auto)
 - NetWare File System (auto)
 - Smart File System (auto)
@@ -198,31 +204,24 @@ id: filesystem · domain: os-systems · status: approved
 - Reliance Velocity (auto)
 - SpadFS (auto)
 - IBM SFS (auto)
+- Microsoft Standalone Disk BASIC-86 (auto)
 
 ## Bit Flip
 - spufs
   note: The Cell Broadband Engine's virtual filesystem for driving PlayStation 3 SPU cores.
 
 ## Inbox
-- LFS (suggested: npe)
 - RFS (suggested: race)
 - MVFS (suggested: heisenbug)
 - specfs (suggested: heisenbug)
 - GFS | Clustered Global (suggested: leak)
-- DFS (suggested: leak)
-- Files-11 ODS-1 (suggested: race)
-- Files-11 ODS-2 (suggested: race)
-- Files-11 ODS-5 (suggested: race)
 - JXFS (suggested: heisenbug)
-- Joliet (suggested: leak)
-- Microsoft Standalone Disk BASIC-86 (suggested: heisenbug)
 - PolyServe File System (suggested: heisenbug)
 - QDOS (suggested: heisenbug)
 - QNX (suggested: leak)
 - StorNext File System | SNFS (suggested: race)
 - ScoutFS (suggested: race)
 - SFS (Self-certifying File System) | Self-certifying File System (suggested: race)
-- ext2fsx (suggested: heisenbug)
 - Blue Whale Clustered file system (suggested: heisenbug)
 - Swiss Vault (suggested: heisenbug)
 - UniFS (suggested: heisenbug)
@@ -231,16 +230,9 @@ id: filesystem · domain: os-systems · status: approved
 - inpp2 (suggested: heisenbug)
 - lncntp (suggested: heisenbug)
 - maxino (suggested: heisenbug)
-- CacheFS (suggested: race)
 - Captive NTFS (suggested: race)
 - CrossDOS (suggested: heisenbug)
-- Extended file system (suggested: leak)
 - FatFs (suggested: race)
-- Global Storage Architecture (suggested: heisenbug)
 - Linear Tape File System (suggested: race)
-- Multi Protocol File System (suggested: heisenbug)
-- Novell Storage Services (suggested: race)
-- Professional File System (suggested: race)
 - Semantic File System (suggested: heisenbug)
-- Tagsistant (suggested: heisenbug)
 - VDA-FS (suggested: heisenbug)

@@ -23,15 +23,22 @@ id: error-code · domain: hardware-security-history · status: approved
 - cksum | POSIX checksum (auto)
 - CRC-16-CCITT (auto)
 - Linear code (auto)
+- Even-weight code | Even code (auto)
 
 ## Memory leak
 - Adler-32 | Adler checksum (auto)
+- Cyclic code (auto)
+- Two-out-of-five code (auto)
 
 ## Race condition
 - low-density parity-check code | LDPC | LDPC code | low-density parity-check (auto)
 - BCH code | BCH | Bose-Chaudhuri-Hocquenghem (auto)
 - binary Golay code | Golay code | Golay (auto)
 - Perfect code (auto)
+- Shor code (auto)
+- Stabilizer code (auto)
+- Steane code (auto)
+- Surface code (auto)
 
 ## Heisenbug
 - alternant code (auto)
@@ -108,39 +115,28 @@ id: error-code · domain: hardware-security-history · status: approved
 - Binary Goppa code (auto)
 - Serially concatenated convolutional codes | Serial concatenated convolutional codes (auto)
 - ISO/IEC 7064 (auto)
+- Bacon–Shor code (auto)
+- CCIR 476 (auto)
+- CSS code (auto)
+- Five-qubit error-correcting code (auto)
+- Gottesman–Kitaev–Preskill code (auto)
+- Hexacode (auto)
+- Lifted-product code (auto)
+- Online codes (auto)
+- Quantum convolutional code (auto)
+- Space-time trellis code (auto)
+- Sudoku code (auto)
 
 ## Bit Flip
 - Nordstrom-Robinson code
   note: Found in 1967 by Alan Nordstrom, then a high-school student working with John P. Robinson, it is a nonlinear (16, 256, 6) binary code with more codewords than any linear code of the same length and distance.
 
 ## Inbox
-- Casting out nines (suggested: leak)
 - Chipkill (suggested: leak)
-- ISMN (suggested: race)
 - Memory ProteXion (suggested: heisenbug)
 - RAIM | Redundant array of independent memory (suggested: heisenbug)
 - SFV (Simple File Verification) | SFV (suggested: race)
 - Summation check (suggested: leak)
-- Time triple modular redundancy (suggested: heisenbug)
 - Triple modular redundancy (suggested: npe)
 - Snake-in-the-box code | Snake-in-the-box (suggested: heisenbug)
-- Bacon–Shor code (suggested: heisenbug)
-- CCIR 476 (suggested: heisenbug)
-- CSS code (suggested: heisenbug)
-- Cyclic code (suggested: leak)
-- Even-weight code | Even code (suggested: npe)
-- Five-qubit error-correcting code (suggested: heisenbug)
-- Gottesman–Kitaev–Preskill code (suggested: heisenbug)
-- Hexacode (suggested: heisenbug)
-- Kasami code (suggested: heisenbug)
-- Lifted-product code (suggested: heisenbug)
 - Modulo-N code (suggested: leak)
-- Online codes (suggested: heisenbug)
-- Quantum convolutional code (suggested: heisenbug)
-- Shor code (suggested: race)
-- Space-time trellis code (suggested: heisenbug)
-- Stabilizer code (suggested: race)
-- Steane code (suggested: race)
-- Sudoku code (suggested: heisenbug)
-- Surface code (suggested: race)
-- Two-out-of-five code (suggested: leak)

@@ -1229,13 +1229,6 @@
    "when": "2026-12-06"
   }
  ],
- "Square matrix": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "String": [
   {
    "source": "batch-00.txt line 555",
@@ -1403,13 +1396,6 @@
    "when": "2026-12-07"
   }
  ],
- "Upper triangular matrix": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Use-define chain": [
   {
    "source": "https://en.wikipedia.org/wiki/Use-define_chain",
@@ -1449,14 +1435,6 @@
    "when": "2026-12-06"
   }
  ],
- "Win32 Thread Information Block": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Win32_Thread_Information_Block",
-   "text": "Data structure in Microsoft Windows programming",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "XML tree": [
   {
    "source": "https://en.wikipedia.org/wiki/XML_tree",
@@ -1469,6 +1447,13 @@
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "binary tree": [
+  {
+   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1655,13 +1640,6 @@
   }
  ],
  "jagged array": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jump list": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -1876,13 +1854,6 @@
   {
    "source": "https://www.nist.gov/dads/ui.html",
    "text": "point access method",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "proper binary tree": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

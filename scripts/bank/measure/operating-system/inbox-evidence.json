@@ -145,14 +145,6 @@
    "when": "2026-12-06"
   }
  ],
- "E2 Linux": [
-  {
-   "source": "https://en.wikipedia.org/wiki/E2_Linux",
-   "text": "Linux distribution",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "EDX (Event Driven Executive)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -189,14 +181,6 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Enterprise Storage OS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Enterprise_Storage_OS",
-   "text": "Linux distribution",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Epoch": [
@@ -242,14 +226,6 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Glide OS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Glide_OS",
-   "text": "Web desktop",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "HT-11": [
@@ -375,7 +351,7 @@
    "when": "2026-12-06"
   }
  ],
- "Linux-libre": [
+ "Linux": [
   {
    "source": "https://en.wikipedia.org/wiki/Linux-libre",
    "text": "Version of the Linux kernel without proprietary code",
@@ -396,14 +372,6 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MAX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MAX_%28operating_system%29",
-   "text": "Spanish Linux distribution",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "MERLIN": [
@@ -557,14 +525,6 @@
    "text": "OSE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OSEK": [
-  {
-   "source": "https://en.wikipedia.org/wiki/OSEK",
-   "text": "Specifications for embedded operating systems within automotives",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "PDP-11 3+2": [
@@ -888,15 +848,7 @@
    "when": "2026-12-06"
   }
  ],
- "Virtual Object System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Virtual_Object_System",
-   "text": "Virtual Object System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Windows Server": [
+ "Windows": [
   {
    "source": "https://en.wikipedia.org/wiki/Windows_Server",
    "text": "Group of server operating systems by Microsoft",

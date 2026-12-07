@@ -110,3 +110,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (7): Geheimfernschreiber -> Siemens T-52, CSP-1500 -> M-209, CSP-2900 -> SIGABA, CSP-888/889 -> SIGABA, Geheimschreiber -> Siemens T-52, STURGEON -> Siemens T-52, Schreibende Enigma -> Enigma.
 - Rejected to design/inbox-rejected/historical-cipher.md: 33.
 - Left for you in the Inbox: 114 (112 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Commercial Enigma, Cipher runes, HC-9, HX-63, JADE, Japanese M-1 cipher machine, Jötunvillur, KW-37, Poem code, Rockex, Short Weather Cipher, Syko Cipher Device, Theban alphabet, Type B Cipher Machine, Wadsworth's cipher.
+- Folded into an existing answer as an alias (1): Lorenz SZ42 -> Lorenz cipher.
+- Rejected to design/inbox-rejected/historical-cipher.md: 5.
+- Left for you in the Inbox: 119 (117 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

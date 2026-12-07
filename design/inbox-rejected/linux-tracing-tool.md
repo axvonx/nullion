@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tracefs ring-buffer memory mapping (suggested: heisenbug) — Documentation page title describing a feature, not a named tool.
 - flame graph (suggested: leak) — Flame graph is a visualization technique, not a tracing tool.
 - timerlat and osnoise (suggested: heisenbug) — Combined title of two tracers; each is its own answer.
+
+## 2026-12-07
+
+- ftrace_ops | The ftrace_ops structure (suggested: heisenbug) — Internal kernel struct, not a tool

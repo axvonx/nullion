@@ -38,3 +38,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bilateral sum filter | skimage.filters.rank.sum_bilateral (suggested: heisenbug) — skimage function variant; API name only
 - Percentile sum filter | skimage.filters.rank.sum_percentile (suggested: heisenbug) — skimage percentile variant; API name only
 - sum bilateral (suggested: heisenbug) — Raw skimage function name fragment
+
+## 2026-12-07
+
+- exponential filters (suggested: race) — Generic phrase, no specific named algorithm.

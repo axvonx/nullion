@@ -205,6 +205,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 5.
 - Left for you in the Inbox: 18 (17 unsure, 1 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:25 UTC (Sonnet; precision check 8/10, second sample 2/3; flagged (stayed in the Inbox): LCD rear-projection (Listed on Comparison of display technology, but it is an LCD-based projection TV product type, a variant of LCD/projection rather than its own technology.); Quattron (Sharp's marketing name for a four-colour LCD subpixel scheme (adds yellow), a product feature rather than a distinct display technology.); 9-segment (A 9-segment display is a segment layout of character display, not a distinct display technology; the technology is e.g. LED, VFD or LCD. Evidence is only a Display device page mention. Too niche and not a technology name, so it is not a member.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/display-technology.md: 1.
+- Left for you in the Inbox: 52 (51 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

@@ -48,3 +48,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - X Lai (suggested: heisenbug) — Xuejia Lai is a person, not a cipher.
 - concealment cipher | concealment ciphers (suggested: race) — Generic class of ciphers, not a named system.
 - Polyalphabetic substitution cipher (suggested: leak) — Generic class of ciphers, not a named system.
+
+## 2026-12-07
+
+- Zellweger (suggested: heisenbug) — Manufacturer name, not a cipher system
+- Cyclometer (suggested: heisenbug) — Cryptanalysis device, not a cipher
+- Enigmarelle (suggested: heisenbug) — Hoax robot, not a cipher
+- Pinwheel (suggested: heisenbug) — Pinwheel is a machine component, not a named cipher system.
+- Syllabical and Steganographical Table (suggested: heisenbug) — A cryptography chart or work, not a cipher system.

@@ -258,3 +258,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): PCSX-R -> PCSX-Reloaded.
 - Rejected to design/inbox-rejected/emulator.md: 8.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): A64, Charon, CherryOS, Q, VirtualAcorn.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 4.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

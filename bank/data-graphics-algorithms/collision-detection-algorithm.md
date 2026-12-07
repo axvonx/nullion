@@ -66,7 +66,3 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Bit Flip
 - Tight-Inclusion CCD
   note: Its 2021 ACM TOG paper (Wang, Ferguson, Schneider, Jiang, Attene, Panozzo) built a large continuous-collision benchmark and showed that established CCD methods could miss real collisions; Tight-Inclusion was designed to guarantee no false negatives.
-
-## Inbox
-- Sweep line algorithm (suggested: npe)
-- Rotating calipers (suggested: race)

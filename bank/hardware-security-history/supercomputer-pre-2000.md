@@ -12,9 +12,9 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 ## Null pointer exception
 - Cray Y-MP | Cray Y-MP/832 | Y-MP/832 | Cray Y-MP C916/1024 | Y-MP C916/161024, | Cray Y-MP C916/256 | Y-MP C916/16256, | Cray Y-MP C916/512 | Y-MP C916/16512, (auto)
 - CDC 7600 | Control Data 7600 (auto)
-- IBM SP2 | SP2 | IBM SP2/160 | SP2/160, | IBM SP2/256 | SP2/256, | IBM SP2/400 | SP2/400, | IBM SP2/512 | SP2/512, | IBM SP2/55 | SP2/55, (auto)
+- IBM SP2 | SP2 | IBM SP2/160 | SP2/160, | IBM SP2/256 | SP2/256, | IBM SP2/400 | SP2/400, | IBM SP2/512 | SP2/512, | IBM SP2/55 | SP2/55, | IBM RS/6000 SP (auto)
 - Intel ASCI Red | ASCI Option Red | ASCI Red (auto)
-- CDC 6600 | Control Data 6600 (auto)
+- CDC 6600 | Control Data 6600 | CDC 6000 series (auto)
 - Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 (auto)
 - Cray X-MP | Cray X-MP/4 | X-MP/4 (auto)
 - Cray C90 (auto)
@@ -31,6 +31,9 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 ## Race condition
 - Atlas (auto)
 - Connection Machine CM-200 | CM-200/64k, (auto)
+- ASCI Blue Mountain (auto)
+- ASCI Blue Pacific (auto)
+- IBM System/360 Model 195 (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -107,6 +110,11 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray EL90 (auto)
 - Supertek S-1 | Supertek (auto)
 - Fujitsu VP2600/10 | VP2600/10 (auto)
+- Blitzen (auto)
+- Cray APP (auto)
+- GRAPE (auto)
+- IBM Naval Ordnance Research Calculator (auto)
+- ILLIAC II (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
@@ -122,22 +130,8 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - SGI Origin 2000 (suggested: leak)
 - 1600SW (suggested: heisenbug)
 - Colossus (suggested: leak)
-- LineShine (suggested: heisenbug)
 - AN/FSQ-32 (suggested: heisenbug)
-- ASCI Blue Mountain (suggested: race)
-- ASCI Blue Pacific (suggested: race)
-- Blitzen (suggested: heisenbug)
-- Bull Gamma 60 (suggested: heisenbug)
-- CDC 6000 series (suggested: npe)
 - CDC Cyber (suggested: race)
-- Cray APP (suggested: heisenbug)
 - Cray XMS (suggested: race)
-- FPS AP-120B (suggested: heisenbug)
-- GRAPE (suggested: heisenbug)
-- Galeb (suggested: heisenbug)
 - IBM 7950 Harvest (suggested: heisenbug)
-- IBM Naval Ordnance Research Calculator (suggested: heisenbug)
-- IBM RS/6000 SP (suggested: race)
-- IBM System/360 Model 195 (suggested: race)
-- ILLIAC II (suggested: heisenbug)
 - STARAN (suggested: race)

@@ -58,12 +58,12 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Juan Linietsky (auto)
 - Fernando Pérez (auto)
 - M. Angélica Salazar Aguilar (auto)
+- Alejandro López-Ortiz (auto)
 
 ## Bit Flip
 - Manuel Sadosky
 
 ## Inbox
-- Alejandro López-Ortiz (suggested: heisenbug)
 - Alexander Gelbukh (suggested: race)
 - Ali Guarneros Luna (suggested: heisenbug)
 - Amri Hernández-Pellerano (suggested: heisenbug)

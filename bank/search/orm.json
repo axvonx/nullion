@@ -20,6 +20,7 @@
  "Java Persistence API": "Java Persistence API ORM",
  "Django": "Django Python web framework",
  "Java Persistence API (JPA)": "Java Persistence API JPA",
+ "JPA": "JPA Java Persistence API",
  "OpenJPA": "Apache OpenJPA Java ORM",
  "DataNucleus": "DataNucleus Java ORM",
  "TopLink": "Oracle TopLink Java ORM",
@@ -49,6 +50,7 @@
  "Enterprise Objects Framework": "Enterprise Objects Framework Apple NeXT ORM",
  "RedBeanPHP": "RedBeanPHP PHP ORM",
  "Beanie": "Beanie ODM MongoDB Python",
+ "Apache OJB": "Apache OJB Object Relational Bridge Java",
  "Ormar": "Ormar Python async ORM",
  "Storm": "Storm Python ORM Canonical",
  "Bookshelf": "Bookshelf.js Node.js ORM",
@@ -57,6 +59,8 @@
  "gorp": "gorp Go ORM",
  "Pop": "Pop gobuffalo Go ORM",
  "TopLink for Smalltalk": "TopLink for Smalltalk object-relational mapping",
+ "Base One Foundation Component Library": "BaseOne Foundation Component Library Java ORM",
+ "Apache Empire-db": "Apache Empire-db Java relational database library",
  "Ming": "Ming MongoDB Python ODM",
  "Bun": "Bun Go SQL ORM",
  "Ent": "Ent Go entity framework ORM",
@@ -91,5 +95,7 @@
  "go-firestorm": "go-firestorm Go Firestore ORM",
  "go-queryset": "go-queryset Go ORM",
  "SQLBoiler": "SQLBoiler Go ORM code generator",
+ ".NET Persistence API": ".NET Persistence API ORM",
+ "Batoo JPA": "Batoo JPA Java Persistence API implementation",
  "Java Data Objects": "Java Data Objects JDO ORM"
 }

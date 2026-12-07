@@ -84,3 +84,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Forgy's algorithm -> k-means.
 - Rejected to design/inbox-rejected/clustering-algorithm.md: 4.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:31 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): Expectation–maximization algorithm (EM is a general parameter-estimation method, not itself a clustering algorithm; the scope names Gaussian mixture models fit by EM as the clustering entry. Listing in the Cluster analysis category does not make it a clustering algorithm by name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Hybrid Kohonen self-organizing map, KHOPCA, Suffix tree clustering, UCLUST.
+- Folded into an existing answer as an alias (1): Normalized cuts -> spectral clustering.
+- Rejected to design/inbox-rejected/clustering-algorithm.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

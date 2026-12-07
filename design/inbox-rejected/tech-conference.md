@@ -9,3 +9,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Da Vinci Days (suggested: heisenbug) — Da Vinci Days was a general arts and science festival, not computing.
+
+## 2026-12-07
+
+- Unite (suggested: heisenbug) — Ambiguous disambiguation title; Unity's Unite is separate and this line is not specific.

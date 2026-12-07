@@ -19,7 +19,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Convention over configuration | Convention over code | CoC (auto)
 - Privacy by design | PbD (auto)
 - Law of Demeter | Principle of least knowledge (auto)
-- Liskov substitution principle | Liskov substitution | LSP (auto)
+- Liskov substitution principle | Liskov substitution | LSP | Behavioral subtyping (auto)
 - Principle of least privilege | least privilege | PoLP | Principle of least authority (auto)
 - Data minimization | Data minimisation (auto)
 - Single source of truth | SSOT (auto)
@@ -67,6 +67,7 @@ id: design-principle · domain: languages-tools · status: approved
 - GRASP (auto)
 - Minimize the accessibility of classes and members | Minimize accessibility of classes and members (auto)
 - Everything is a file (auto)
+- Privilege separation (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -74,6 +75,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Abstraction principle (auto)
 - Boy Scout Rule (auto)
 - Separation of mechanism and policy (auto)
+- Design by contract (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -103,6 +105,14 @@ id: design-principle · domain: languages-tools · status: approved
 - Uniform access principle (auto)
 - Deutsch limit (auto)
 - Handle text streams (auto)
+- Fundamental theorem of software engineering (auto)
+- Horton principle (auto)
+- Service abstraction (auto)
+- Service autonomy principle (auto)
+- Service composability principle (auto)
+- Service granularity principle (auto)
+- Service reusability principle (auto)
+- Service statelessness principle (auto)
 
 ## Bit Flip
 - Mechanical sympathy
@@ -110,25 +120,10 @@ id: design-principle · domain: languages-tools · status: approved
 
 ## Inbox
 - Avoid premature optimization (suggested: npe)
-- Coupling and Cohesion (suggested: npe)
 - DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
 - Local-first software (suggested: race)
-- Loose Coupling (suggested: leak)
 - Offensive programming (suggested: race)
 - Tolerant Reader (suggested: race)
 - The Zen of Python | Zen of Python (suggested: leak)
-- Behavioral subtyping (suggested: race)
-- Codd's 12 rules (suggested: race)
 - Crash-only software (suggested: heisenbug)
-- Design by contract (suggested: race)
-- Fundamental theorem of software engineering (suggested: heisenbug)
-- Horton principle (suggested: heisenbug)
 - Open implementation (suggested: heisenbug)
-- Principle of deferred decision (suggested: heisenbug)
-- Privilege separation (suggested: leak)
-- Service abstraction (suggested: heisenbug)
-- Service autonomy principle (suggested: heisenbug)
-- Service composability principle (suggested: heisenbug)
-- Service granularity principle (suggested: heisenbug)
-- Service reusability principle (suggested: heisenbug)
-- Service statelessness principle (suggested: heisenbug)

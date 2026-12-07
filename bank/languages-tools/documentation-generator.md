@@ -67,6 +67,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 - ESDoc (auto)
 - CWEB (auto)
 - protoc-gen-doc (auto)
+- Mkd (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -104,7 +105,6 @@ id: documentation-generator · domain: languages-tools · status: approved
 ## Inbox
 - JDiff (suggested: heisenbug)
 - NSwag (suggested: race)
-- Storybook (suggested: leak)
 - drf-yasg (suggested: race)
 - DocOps Collection (suggested: heisenbug)
 - Flexible REST API Visualizer (suggested: heisenbug)
@@ -116,4 +116,3 @@ id: documentation-generator · domain: languages-tools · status: approved
 - SourceKitten | sourcekitten 1 (suggested: heisenbug)
 - swagger-oss | swagger-oss 2 (suggested: heisenbug)
 - xyd (suggested: heisenbug)
-- Mkd (suggested: race)

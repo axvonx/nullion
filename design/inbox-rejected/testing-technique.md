@@ -22,3 +22,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Aspect-oriented (suggested: heisenbug) — Aspect-oriented is a programming paradigm, not a testing technique by itself.
 - Search (suggested: leak) — Bare 'Search' is too generic; it is not a technique name.
+
+## 2026-12-07
+
+- Cleanroom (suggested: race) — Cleanroom is a development methodology, not a testing technique.
+- Partial concurrent thinking aloud (suggested: race) — Usability think-aloud protocol variant, not a software defect testing technique.

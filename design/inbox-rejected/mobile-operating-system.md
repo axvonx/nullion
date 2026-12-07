@@ -21,3 +21,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TCL Wearable Real Time Operating System (suggested: heisenbug) — Wearable OS, excluded by scope.
 - SFDroid (suggested: heisenbug) — Android compatibility layer for Sailfish, a component, not an OS.
 - utagboot (suggested: heisenbug) — Boot utility tool, not an OS.
+
+## 2026-12-07
+
+- Windows XP Tablet PC Edition (suggested: race) — Desktop Windows XP edition, a desktop OS variant for tablet PCs, not phones.

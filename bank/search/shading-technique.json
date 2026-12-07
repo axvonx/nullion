@@ -15,6 +15,7 @@
  "volumetric lighting": "volumetric lighting computer graphics rendering",
  "color bleeding": "color bleeding global illumination rendering",
  "Microfacet model": "microfacet reflectance model rendering",
+ "Cube mapping": "cube mapping computer graphics",
  "deferred shading": "deferred shading rendering G-buffer",
  "shadow mapping": "shadow mapping computer graphics depth map",
  "parallax mapping": "parallax mapping computer graphics texture",
@@ -32,6 +33,9 @@
  "global illumination": "global illumination rendering",
  "Ward anisotropic model": "Ward anisotropic reflectance model BRDF",
  "Hanrahan–Krueger": "Hanrahan-Krueger subsurface scattering model rendering",
+ "Schlick's approximation": "Schlick's approximation Fresnel reflectance shading",
+ "Spectral rendering": "spectral rendering computer graphics light wavelengths",
+ "Sphere mapping": "sphere mapping environment mapping computer graphics",
  "visibility buffer": "visibility buffer rendering deferred shading",
  "spherical harmonic lighting": "spherical harmonic lighting computer graphics",
  "Minnaert shading": "Minnaert reflectance model shading",
@@ -101,5 +105,6 @@
  "bidirectional path tracing": "bidirectional path tracing rendering",
  "horizon-based ambient occlusion": "Horizon-based ambient occlusion HBAO rendering",
  "Hanrahan–Krueger model": "Hanrahan Krueger subsurface scattering model",
+ "Shader lamps": "Shader lamps projector augmented reality",
  "Lommel-Seeliger": "Lommel-Seeliger reflectance model shading"
 }

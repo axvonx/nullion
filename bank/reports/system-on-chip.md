@@ -606,6 +606,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/system-on-chip.md: 19.
 - Left for you in the Inbox: 58 (56 unsure, 2 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (41): MediaTek MT6769, MSM7225AB, MSM8230AB, MSM8630AB, MSM8909AA, MSM8930AA, MSM8930AB, MSM8960DT, SM4250-AA, SM4350-AC, SM4450-AF, SM6115-AC, Qualcomm SM7435, Qualcomm SM7635, Qualcomm SM7750, AT91CAP, Intel Atom, Baikal-T1, DIGIC, DS80C390, ELVEES Multicore, IXP1200, Intel Timna, MT6235, MediaGX, Milbeaut, Milkymist SoC, NVIDIA BlueField, NVIDIA RTX Spark, PowerQUICC, Rabbit 2000, SiRFstarIII, Single-chip Cloud Computer, TILE-Gx, TILE64, TILEPro64, Texas Instruments AR7, Texas Instruments DaVinci, Tolapai, Vybrid, Xilleon.
+- Folded into an existing answer as an alias (9): Qualcomm APQ8064-1AA -> APQ8064, Qualcomm APQ8064AB -> APQ8064, Qualcomm APQ8064M -> APQ8064, APQ8064T -> APQ8064, MSM8953 Pro -> Snapdragon 625, SM8150P -> Snapdragon 855, SM8250-AB -> Snapdragon 865, SM8250-AC -> Snapdragon 865, SM8350-AC -> Snapdragon 888.
+- Rejected to design/inbox-rejected/system-on-chip.md: 1.
+- Left for you in the Inbox: 40 (38 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.

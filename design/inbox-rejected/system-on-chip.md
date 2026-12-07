@@ -27,3 +27,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Snapdragon X75 5G | X75 5G (suggested: race) — Cellular modem, not a full SoC.
 - Snapdragon X80 5G | X80 5G (suggested: race) — Cellular modem, not a full SoC.
 - Snapdragon X85 5G | X85 5G (suggested: race) — Cellular modem, not a full SoC.
+
+## 2026-12-07
+
+- 7c (suggested: off-by-one) — Fragment of Snapdragon 7c; not a typable full name.

@@ -1164,14 +1164,6 @@
    "when": "2026-12-06"
   }
  ],
- "L-Zone": [
-  {
-   "source": "https://en.wikipedia.org/wiki/L-Zone",
-   "text": "1992 video game",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Magnavox Odyssey 100": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -1410,6 +1402,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
    "text": "New-Style NES",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
+   "text": "Twin Famicom",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1893,14 +1891,6 @@
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console_generations",
    "text": "RDI Halcyon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Radofin": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
-   "text": "Radofin",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3324,14 +3314,6 @@
   {
    "source": "https://www.Wikipedia.org/wiki/Game_consoles_sales",
    "text": "PC Engine/TurboGrafx-16",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Twin Famicom": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
-   "text": "Twin Famicom",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

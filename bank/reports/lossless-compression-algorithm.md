@@ -130,3 +130,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): LZH -> LZSS, lzlib -> LZMA.
 - Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 16.
 - Left for you in the Inbox: 33 (33 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:30 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Context tree weighting.
+- Folded into an existing answer as an alias (3): zlib -> DEFLATE, wlz4/wlz4hc 1.3.0 -> LZ4, x-compress -> LZW.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 4.
+- Left for you in the Inbox: 35 (35 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

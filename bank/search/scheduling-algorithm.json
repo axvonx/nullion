@@ -29,6 +29,8 @@
  "Fixed-priority preemptive": "fixed priority preemptive scheduling real-time",
  "Cilk": "Cilk work-stealing runtime scheduler",
  "Tokio scheduler": "Tokio Rust async runtime scheduler",
+ "Leaky bucket": "leaky bucket scheduling algorithm network traffic",
+ "Processor sharing": "processor sharing scheduling queueing theory",
  "scx_rusty": "scx_rusty sched_ext Linux scheduler",
  "scx_bpfland": "scx_bpfland sched_ext Linux scheduler",
  "scx_lavd": "scx_lavd sched_ext Linux scheduler",
@@ -38,6 +40,9 @@
  "CoDel": "CoDel controlled delay active queue management",
  "Two-level scheduling": "two-level scheduling user-level kernel threads",
  "4BSD scheduler": "4BSD scheduler Unix CPU scheduling",
+ "Aging": "aging scheduling starvation prevention algorithm",
+ "Generic Cell Rate Algorithm": "Generic Cell Rate Algorithm GCRA ATM",
+ "Low-latency queuing": "low latency queuing LLQ Cisco QoS",
  "Proportional-fair scheduling": "proportional fair scheduling wireless base station",
  "Generalized processor sharing": "generalized processor sharing fair queuing",
  "Adaptive partition scheduler": "QNX adaptive partition scheduler",
@@ -134,5 +139,7 @@
  "Interleaved polling with adaptive cycle time": "interleaved polling with adaptive cycle time IPACT PON",
  "Drift plus penalty": "drift plus penalty Lyapunov optimization scheduling",
  "DRM scheduler": "Linux DRM GPU scheduler Direct Rendering Manager",
+ "Hilbert curve scheduling": "Hilbert curve scheduling algorithm",
+ "Time-driven priority": "time-driven priority scheduling algorithm",
  "Anticipatory scheduler": "Anticipatory I/O scheduler Linux block layer"
 }

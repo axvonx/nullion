@@ -23,3 +23,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Smartflip (suggested: heisenbug) — Phone device codename, not a Windows version.
 - TG01 (suggested: heisenbug) — Phone model, not a Windows version.
 - thin-client (suggested: race) — Generic device category, not a Windows version.
+
+## 2026-12-07
+
+- Windows CE Palm-size PC | Devices named " Palm-size PC (suggested: heisenbug) — Constructed fragment of a device class, not a Windows version name.
+- Windows CE Handheld PC | Devices named "handheld PC (suggested: heisenbug) — Constructed fragment of a device class, not a Windows version name.

@@ -30,6 +30,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Rule 30 (auto)
 - Knuth ran | gsl_rng_knuthran (auto)
 - xorshiftr+ (auto)
+- Alternating step generator (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
@@ -110,6 +111,11 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - TT800 | gsl_rng_tt800 (auto)
 - Waterman14 | gsl_rng_waterman14 (auto)
 - ZUF | gsl_rng_zuf (auto)
+- uni | gsl_rng_uni (auto)
+- VAX | gsl_rng_vax (auto)
+- Generalized inversive congruential generator | Generalized inversive congruential pseudorandom numbers (auto)
+- Summation generator (auto)
+- Vector inversion generator (auto)
 
 ## Bit Flip
 - R250
@@ -119,12 +125,6 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Maximally periodic reciprocals (suggested: heisenbug)
 - Park–Miller generator (suggested: leak)
 - rand48 | gsl_rng_rand48 (suggested: leak)
-- uni | gsl_rng_uni (suggested: heisenbug)
 - uni32 | gsl_rng_uni32 (suggested: heisenbug)
-- VAX | gsl_rng_vax (suggested: heisenbug)
-- Alternating step generator (suggested: race)
-- Generalized inversive congruential generator | Generalized inversive congruential pseudorandom numbers (suggested: heisenbug)
 - Maximum-length sequence (suggested: race)
 - Pseudorandom binary sequence (suggested: race)
-- Summation generator (suggested: heisenbug)
-- Vector inversion generator (suggested: heisenbug)

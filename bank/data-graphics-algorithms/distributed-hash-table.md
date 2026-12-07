@@ -28,6 +28,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - ScyllaDB (auto)
 - BATON | BATON Overlay (auto)
 - TomP2P (auto)
+- Prefix hash tree (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -51,7 +52,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Pastry | Pastry DHT | FreePastry (auto)
 - Viceroy (auto)
 - Tapestry | Tapestry DHT | OceanStore Tapestry (auto)
-- skip graphs (auto)
+- skip graphs | Skip Graph (auto)
 - bounded-load consistent hashing (auto)
 - Pastry routing table (auto)
 - PAST (auto)
@@ -78,28 +79,22 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Maglev hashing | Maglev (auto)
 - Kelips (auto)
 - OpenStack Swift ring (auto)
+- Simple Sloppy Semantic Database (auto)
 
 ## Bit Flip
 - Overnet
   note: Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.
 
 ## Inbox
-- Vivaldi (suggested: heisenbug)
 - BitTorrent (suggested: npe)
 - Freenet (suggested: npe)
 - GNUnet (suggested: race)
 - I2P (suggested: race)
 - IPFS (suggested: npe)
-- JXTA (suggested: leak)
-- LBRY (suggested: race)
 - Tox (suggested: race)
 - YaCy (suggested: race)
 - Chimera (suggested: race)
-- Simple Sloppy Semantic Database (suggested: heisenbug)
-- Osiris (suggested: heisenbug)
 - Tuotu (suggested: heisenbug)
-- Prefix hash tree (suggested: race)
 - etree (suggested: heisenbug)
 - Cjdns (suggested: race)
 - Elliptics (suggested: race)
-- Skip Graph (suggested: npe)

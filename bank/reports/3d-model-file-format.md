@@ -126,3 +126,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 28.
 - Left for you in the Inbox: 75 (72 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:31 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): DGN, HIP, CityGML.
+- Folded into an existing answer as an alias (1): AutoCAD DXF -> DXF.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 2.
+- Left for you in the Inbox: 77 (74 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

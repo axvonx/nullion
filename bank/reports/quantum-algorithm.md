@@ -213,3 +213,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Trotterized Hamiltonian simulation -> Trotter-based simulation.
 - Rejected to design/inbox-rejected/quantum-algorithm.md: 26.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:34 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Quantum annealing (Quantum annealing is a metaheuristic and a hardware computing paradigm (adiabatic/annealer devices), not a specific named quantum algorithm like those in the scope spec, despite appearing in Wikipedia's Category:Quantum algorithms. Treat it as out of scope; if kept, its tier would be too obscure for npe, which suggests it is mis-tiered.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Gradient Estimation and Learning Polynomials.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/quantum-algorithm.md: 1.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

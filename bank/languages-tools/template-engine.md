@@ -41,6 +41,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Emblem.js (auto)
 - Maud (auto)
 - Volt (auto)
+- PHP Text Template (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -74,6 +75,8 @@ id: template-engine · domain: languages-tools · status: approved
 - Trimou (auto)
 - Whisker (auto)
 - Consolidate.js (auto)
+- Facelets (auto)
+- JsRender | JsRender/JsViews (auto)
 
 ## Heisenbug
 - Open Power Template (auto)
@@ -121,17 +124,13 @@ id: template-engine · domain: languages-tools · status: approved
 - Raymond (auto)
 - lua-resty-template (auto)
 - mstch (auto)
+- XSP | EXtensible Server Pages (auto)
+- Markaby (auto)
+- Spyce (auto)
 
 ## Bit Flip
 - WebMacro
 
 ## Inbox
 - Barber (suggested: heisenbug)
-- PHP Text Template (suggested: leak)
-- XSLT (suggested: race)
 - Manifold | manifold-systems (suggested: race)
-- XSP | EXtensible Server Pages (suggested: heisenbug)
-- Facelets (suggested: race)
-- JsRender | JsRender/JsViews (suggested: race)
-- Markaby (suggested: heisenbug)
-- Spyce (suggested: heisenbug)

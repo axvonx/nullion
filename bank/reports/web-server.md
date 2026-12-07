@@ -252,3 +252,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-server.md: 5.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:29 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): Mobile Web Server (Wikipedia article is about Nokia's software for hosting web servers on smartphones, but the title is a generic description rather than a clear product name; the Wikipedia category lists it under web server software, though.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Eclipse Grizzly, TivoWeb, WWW Interactive Multipurpose Server, Webduino.
+- Folded into an existing answer as an alias (2): Planet -> Oracle iPlanet Web Server, Sun Java System Web Server -> Oracle iPlanet Web Server.
+- Rejected to design/inbox-rejected/web-server.md: 4.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

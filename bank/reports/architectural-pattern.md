@@ -179,3 +179,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Publisher-Subscriber -> publish–subscribe.
 - Rejected to design/inbox-rejected/architectural-pattern.md: 1.
 - Left for you in the Inbox: 43 (43 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 20:25 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Circuit Breaker (Listed in microservices.io and Azure pattern catalogues, but it is a resilience/fault-handling pattern within a component's calls, not a structure of the whole system; closer to a design-level pattern.); Front controller (Fowler PoEAA web presentation pattern, in the Wikipedia architectural pattern category; it is a single-handler structure inside a web tier, closer to a component-level design pattern. Excluded as not whole-system shape.); JAMstack (A web development stack/branded approach (JavaScript, APIs, Markup), closer to a technology stack than an architectural pattern; out as product/stack. Tier moot.))
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Saga, Scheduler Agent Supervisor, Sidecar, ANSI-SPARC architecture, Broker, Data, Context and Interaction, Database-centric architecture, Federated architecture, Hierarchical control system, JSP Model 1 architecture, JSP Model 2 architecture, Resource-oriented architecture, Service layer, Software bus, Subsumption architecture, System prevalence, Unidirectional data flow, Web-oriented architecture, XRX.
+- Folded into an existing answer as an alias (1): Three-layer architecture -> layered architecture.
+- Rejected to design/inbox-rejected/architectural-pattern.md: 0.
+- Left for you in the Inbox: 56 (56 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

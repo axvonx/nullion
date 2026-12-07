@@ -14,3 +14,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Time-sharing (suggested: leak) — Time-sharing is a general concept, not a named scheduling policy.
 - List scheduling (suggested: race) — List scheduling is compiler instruction scheduling, ruled out by scope.
 - Server hog (suggested: heisenbug) — Server hog is a concept about resource use, not a scheduling algorithm.
+
+## 2026-12-07
+
+- Idle (suggested: race) — Bare 'Idle' is a disambiguation term, not a named scheduling algorithm.
+- Cycle stealing (suggested: race) — Cycle stealing is a DMA/resource-sharing technique, not a scheduling algorithm.

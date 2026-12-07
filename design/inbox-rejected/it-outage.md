@@ -16,3 +16,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - World of Warcraft (suggested: race) — Game bug entry (corrupted blood); not an outage.
 - Xbox 360 (suggested: race) — Console hardware failures (red ring), not an outage.
 - MIM-104 Patriot (Dhahran, 1991) | software error of a MIM-104 Patriot (suggested: race) — Missile software error, not an IT service outage.
+
+## 2026-12-07
+
+- USS Yorktown | Smart ship USS Yorktown (suggested: race) — Ship software failure, a software-failure prompt rather than a service outage.

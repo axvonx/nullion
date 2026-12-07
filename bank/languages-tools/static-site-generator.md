@@ -55,6 +55,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Nikola | Nikola Python | Nikola SSG (auto)
 - Hyde (auto)
 - Ikiwiki (auto)
+- Farvardin (auto)
 
 ## Heisenbug
 - 20ful (auto)
@@ -381,14 +382,11 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Analog | AnalogJS (auto)
 - Blackhole (auto)
 - Cactus (auto)
+- Feinstaub (auto)
 
 ## Bit Flip
 - Pollen
 
 ## Inbox
-- Remix (suggested: npe)
-- TanStack Start (suggested: leak)
 - Umi | umijs (suggested: leak)
-- Farvardin (suggested: race)
-- Feinstaub (suggested: heisenbug)
 - Apache Doxia | Doxia (suggested: race)

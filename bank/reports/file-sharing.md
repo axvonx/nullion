@@ -183,6 +183,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/file-sharing.md: 18.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 20:24 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): YouTorrent (A BitTorrent search/web site rather than a network, protocol or client; evidence gives only the bare name, so not clearly a P2P program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (18): PeerCast, Tox, Academic Torrents, AnoNet, Avalanche, Bitflu, EXeem, Freehaven, GigaTribe, I2hub, JMule, OneSwarm, OurTunes, SHAREit, Spotnet, XMule, Zapya, Zona.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/file-sharing.md: 8.
+- Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## file-sharing
 _Name a file-sharing network or program_
 

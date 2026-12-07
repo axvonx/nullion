@@ -76,3 +76,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Sun Type 7 Japanese USB | sun_type7_jp_usb (suggested: heisenbug) — Sun keyboard model, out of scope
 - Sun Type 7 Unix USB (suggested: heisenbug) — Sun keyboard model, out of scope
 - Sun Type 7 USB (suggested: heisenbug) — Sun keyboard model, out of scope
+
+## 2026-12-07
+
+- 2-touch input (suggested: race) — Japanese input method description, not a named layout
+- 2-touch input [ ja ] (suggested: race) — Japanese input method description with language tag, not a layout name
+- US English Table for IBM Arabic 238_L (suggested: heisenbug) — Windows table identifier, not a layout name as people use it
+- ady (suggested: heisenbug) — Language code for Adyghe, not a layout name
+- DZS (suggested: heisenbug) — Language or locale code, not a layout name
+- Esperanto Colemak (suggested: heisenbug) — XKB variant identifier, not a layout name
+- Esperanto Dvorak (suggested: heisenbug) — XKB variant identifier, not a layout name
+- Esperanto QWERTY (suggested: race) — XKB variant identifier, not a layout name
+- thorn (suggested: heisenbug) — Name of a letter, not a layout
+- underdots (suggested: heisenbug) — Diacritic input variant name, not a layout
