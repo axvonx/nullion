@@ -28,7 +28,8 @@ queue current").
 3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
-   each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens). The worst are guesses a sensible reading
+   each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens), topped by 3 your playtest misread
+   (2026-12-07: malware family, Macintosh model, Intel microarchitecture; GitHub #6). The worst are guesses a sensible reading
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
