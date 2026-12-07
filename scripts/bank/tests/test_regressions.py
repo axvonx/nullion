@@ -2960,3 +2960,23 @@ class JudgeSplit(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "judge", fake):
             with self.assertRaises(MS.llm.LLMError):
                 MS.judge_split("p", "a", list("abcd"), pathlib.Path(d) / "log")
+
+
+class MissesRereadBeforeWrite(unittest.TestCase):
+    """2026-12-07: a 30-minute judge run wrote the file as read at its start; another run's Inbox edit meanwhile made
+    the write stale and every verdict was lost. The write step re-reads under the lock."""
+
+    def test_edit_during_judging_is_kept_and_verdicts_land(self):
+        with Sandbox() as sb:
+            v = [{"guess": "Zorbulon", "member": True, "unsure": False, "name": "Zorbulon", "tier": "race", "why": "t"}]
+
+            def judge_while_someone_edits(*a, **k):
+                BE.edit(sb.cid, lambda b: b.add_inbox(["Quux"], "race", [PV.record("https://e.org/q", "t")]))
+                return v
+            with mock.patch.object(MS, "judge", judge_while_someone_edits):
+                rep, n, _, _ = MS.triage(sb.cid, "p", [("Zorbulon", 1)], False, sb.root / "log",
+                                         evidence={"Zorbulon": [PV.record("https://e.org/z", "t")]})
+            inbox = sb.bank.read_text().split("## Inbox", 1)[1]
+        self.assertEqual(n, 1)
+        self.assertIn("Quux", inbox)
+        self.assertIn("Zorbulon", inbox)
