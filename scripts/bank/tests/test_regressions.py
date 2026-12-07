@@ -2519,7 +2519,7 @@ class FailureReport(unittest.TestCase):
 
     def test_a_failed_report_still_replaces_the_old_pipeline_section(self):
         with Sandbox() as sb:
-            (sb.root / "bank" / "reports").mkdir()
+            (sb.root / "bank" / "reports").mkdir(exist_ok=True)
             rp = sb.root / "bank" / "reports" / "thing.md"
             rp.write_text("# Scoring report\n\nscores\n\n## Pipeline report\n\nALL GATES PASS\n")
             run = P.Run("thing")
