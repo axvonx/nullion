@@ -87,8 +87,7 @@ LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
 PIPELINE_VERSION = 1
 
 STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "aliases", "recall", "links", "precision", "search", "report"]
-TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
-                 "Heisenbug", "Bit Flip"]
+TIER_HEADINGS = BE.TIERS
 MIN_PRECISION = 0.9
 MIN_ANSWERS = 40  # the roadmap's admission test: at least 40 answers
 MIN_LINK_SHARE = 0.4  # the local index finds about half of the articles; below this is a warning, not a stop

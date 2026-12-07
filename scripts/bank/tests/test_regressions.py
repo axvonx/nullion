@@ -888,6 +888,25 @@ class BuildDomains(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 BD.read_domains(p)
 
+class TierTable(unittest.TestCase):
+    """2026-12-07: seven pipeline scripts kept their own tier lists. bankedit reads the game's table instead."""
+
+    def test_the_game_table_drives_every_list(self):
+        self.assertEqual(BE.TIER_IDS, ["off-by-one", "womm", "npe", "leak", "race", "heisenbug", "bitflip"])
+        self.assertEqual(BE.OWNER, {"Bit Flip", "Works on my machine"})
+        self.assertNotIn("Bit Flip", BE.SUGGEST)
+        for name, path in [("pipeline_tt", "scripts/bank/pipeline.py"), ("samename_tt", "scripts/bank/samename.py")]:
+            mod = load(name, path)
+            self.assertEqual(getattr(mod, "TIER_HEADINGS", None) or mod.TIERS, BE.TIERS)
+
+    def test_missing_table_fails_loudly(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "tiers.ts"
+            p.write_text("export const TIER_IDS = ['x'] as const;\n")
+            with self.assertRaises(RuntimeError):
+                BE.read_tiers(p)
+
+
 class ScopeDraftTakesTheProposalVet(unittest.TestCase):
     """2026-12-05: the proposal vet (vet.py proposals) found guesses players sensibly type that a proposal would turn
     away (system-sound: BEL, POST beep, Tri-tone), but build.draft_scope saw only the prompt, so its rulings never

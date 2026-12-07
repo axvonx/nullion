@@ -23,8 +23,7 @@ sys.path.insert(0, str(HERE))  # python -I drops the script dir from sys.path
 import llm  # noqa: E402
 import bankedit  # noqa: E402  # pyright: ignore[reportMissingImports]
 
-TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
-                 "Heisenbug", "Bit Flip"]
+TIER_HEADINGS = bankedit.TIERS
 OUT = REPO / "bank" / "search"
 URL_RX = re.compile(r"https?:|www\.|://|\.(com|org|net|io)/", re.I)
 
