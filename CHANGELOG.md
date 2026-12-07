@@ -7,13 +7,14 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.13.0-alpha — 2026-12-06
+
 - **Shorter names match:** an answer can be typed without "method", "test", "rule", "problem" or "engine" on the end, like it already could without "algorithm" or the prompt's own noun ("rosenbrock" is the Rosenbrock method, shown corrected; Enter takes it). A category can add its own such nouns in its bank file (`strip:`).
 
 - **The reveal has foley:** the tier name's effect makes small sounds as it plays out: Off-by-one's letters tick into
   their cells, Works on my machine dings a checkmark arpeggio and sags, SIGSEGV stamps, the leak's drops plip, the race
   ticks out of step, Heisenbug's ghosts hum faintly, and Bit Flip's comet whooshes and strikes. Silent under reduced
   motion.
-
 - **Endless follows the stack:** prompts are no longer drawn evenly from the whole bank. Each stretch of the descent asks mostly its own topic (everyday computing at the surface, languages and tools through the runtime, OS internals through the kernel, hardware and security below the drivers; the others still mixed in) and the prompts get harder with depth: nothing above entry level 3 before the kernel. Below the drivers it asks hardware and security, with computing history and people (pioneers, vintage machines, consoles) as a topic of their own.
 - **Hints no longer give away deep answers:** the hint after two misses drops any example that would score above Null pointer exception ("Name an emulator" used to name UAE, a Heisenbug).
 
