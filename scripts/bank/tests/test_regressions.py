@@ -2861,7 +2861,19 @@ class VerdictKeys(unittest.TestCase):
         got = P.verdicts_by_name({"\\.aarp": v, "ricoh": v}, [".aarp", "ricoh"])
         self.assertEqual(sorted(got), [".aarp", "ricoh"])
 
+    def test_dropped_colon_counts_and_clashes_do_not(self):
+        v = {"member": True, "tier_ok": True, "why": "x"}
+        self.assertEqual(sorted(P.verdicts_by_name({"XWEM": v}, ["XWEM:"])), ["XWEM:"])
+        with self.assertRaises(ValueError):  # two names share the loose form: no guessing
+            P.verdicts_by_name({"C++": v, "C": v}, ["C", "C#"])
+
+    def test_reply_with_bad_escape_parses_whole(self):
+        import llm
+        got = llm.extract_json('{"\\.aarp": {"member": true, "tier_ok": true, "why": "x"}, "ricoh": 1}')
+        self.assertEqual(sorted(got), [".aarp", "ricoh"])
+        self.assertEqual(llm.extract_json('{"a": "line\\nnext \\"q\\""}'), {"a": 'line\nnext "q"'})
+
     def test_missing_still_fails(self):
         v = {"member": True, "tier_ok": True, "why": "x"}
         with self.assertRaises(ValueError):
-            P.verdicts_by_name({"aarp": v}, [".aarp"])
+            P.verdicts_by_name({"abarth": v}, [".aarp"])
