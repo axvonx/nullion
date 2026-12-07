@@ -1464,6 +1464,31 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(g2.current()!.buzzer?.accepted).toBe(true);
   });
 
+  it('True Endless counts its own hearts in quips and never saves over an Endless run\'s quip state', () => {
+    localStorage.clear();
+    document.body.innerHTML = '<div id="app"></div>';
+    const mount = document.getElementById('app')!;
+    const hud = new Hud(mount);
+    const scene = new FakeScene();
+    let now = 0;
+    hud.bind(scene as unknown as Scene, () => now);
+    const g = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'true-endless', seed: 5 });
+    hud.setGame(g, '2026-11-28');
+    const quips = mountDynamicQuips({ hud, game: () => g });
+    const step = (ms: number) => {
+      now += ms;
+      g.tick(now);
+      hud.update(now, scene.displayDepth, now);
+    };
+    g.start(now);
+    step(READ_MS + 1);
+    step(16);
+    step(g.answerMs + 10); // a timeout costs a heart
+    expect(quips.lastDecision()!.debug.telemetry.heartsBefore).toBe(3);
+    expect(quips.lastDecision()!.debug.telemetry.heartsAfter).toBe(2);
+    expect(Object.keys(localStorage).filter((k) => k.includes('quips.run'))).toEqual([]);
+  });
+
   it('stamps answerSec at submit (not after dive), resets scratchpad across idle timeouts, catches Backspace deleted-better, and records 0 hearts', () => {
     vi.useFakeTimers();
     try {

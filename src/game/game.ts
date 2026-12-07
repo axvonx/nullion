@@ -383,6 +383,12 @@ export class Game {
 
   /** The daily game's persistable state. Daily only: Endless is never saved. */
   /** A pooled run (Endless) is saved and restored like a day: its own save, keyed by mode and seed. */
+  /** Names this game's run: the day's puzzle for a day's prompts, the seed for a pooled run. Keys a run's drafts and
+   *  quip state. */
+  get runId(): string {
+    return `${this.mode}:${this.rules.promptSource === 'day' ? this.puzzle : this.seed}`;
+  }
+
   private get savable(): boolean {
     return this.rules.persistsDaily || this.rules.promptSource === 'pool';
   }

@@ -42,6 +42,12 @@ export interface HeartRules {
 export const ENDLESS_FRAME_CURVE = { top: 38, halfAt: 400 } as const;
 export const ENDLESS_HEART_REFILL_FRAMES = 1000;
 
+/**
+ * Exact Endless depth where the cursor reaches the center of the Landauer Limit Event Horizon circle
+ * (`landauer.ts`: `base + 56` = `bandTop + 386` ≈ `worldY(2500, 'endless') + 374`, at 6 px/frame).
+ */
+export const ENDLESS_SINGULARITY_DEPTH = ENDLESS_MAX_DEPTH + 62;
+
 const endlessFrom = (id: LayerId) => {
   const l = ENDLESS_LAYERS.find((x) => x.id === id);
   enforce(l, `ENDLESS_POOL: no Endless layer ${id}`);
@@ -144,6 +150,11 @@ export interface ModeRules {
   /** Free-scroll movement is on even outside scroll mode (the stack is a place to roam, not a descent). */
   readonly forcesScrollMode: boolean;
   readonly scroll: ScrollRules;
+  /** Which dynamic-quip lines and rules the mode plays (src/game/quip-engine.ts). */
+  readonly quips: 'daily' | 'endless';
+  /** Depth where the cursor reaches the centre of the Landauer Limit's event horizon and the Singularity Finale takes
+   *  over from the reveal (the dive camera stops there too); null: the mode has no finale. */
+  readonly singularityDepth: number | null;
 }
 
 const ENDLESS_SCROLL: ScrollRules = { capExtra: 60, snapGap: 220, wheelDivisor: 10, arrowStep: 12, pageStep: 80 };
@@ -184,6 +195,8 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     realmNav: false,
     forcesScrollMode: false,
     scroll: { capExtra: 4, snapGap: 24, wheelDivisor: 26, arrowStep: 2, pageStep: 12 },
+    quips: 'daily',
+    singularityDepth: null,
   },
   endless: {
     id: 'endless',
@@ -211,6 +224,8 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     realmNav: false,
     forcesScrollMode: false,
     scroll: ENDLESS_SCROLL,
+    quips: 'endless',
+    singularityDepth: ENDLESS_SINGULARITY_DEPTH,
   },
   'true-endless': {
     id: 'true-endless',
@@ -240,6 +255,8 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     realmNav: true,
     forcesScrollMode: true,
     scroll: { ...ENDLESS_SCROLL, capExtra: 30, snapGap: 24, wheelDivisor: 18 },
+    quips: 'endless',
+    singularityDepth: null, // its realms sit above the Landauer limit
   },
 };
 

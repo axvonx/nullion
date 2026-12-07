@@ -13,7 +13,6 @@ import {
   stepQuipEngine,
   TIER_RANK,
   type QuipDecision,
-  type QuipMode,
   type QuipRunState,
   type QuipTier,
   type SerializedQuipRunState,
@@ -35,8 +34,11 @@ const TOGGLE: Codec<boolean> = {
 };
 const toggleRecord = () => store.record('quips.enabled', TOGGLE);
 
+/** What the quip engine is told about hearts in a mode without them: always full, so it never reads a loss. */
+const NO_HEARTS = 3;
+
 function heartsOf(g: Game): number {
-  return g.mode === 'endless' ? g.hearts : 3;
+  return g.rules.hearts ? g.hearts : NO_HEARTS;
 }
 
 
@@ -65,11 +67,8 @@ const RUN_CODEC: Codec<PersistedQuipRun> = {
 };
 /** One saved quip run per mode that has one: `quips.run.daily` and `quips.run.endless`. */
 const runRecord = (mode: 'daily' | 'endless') => store.family('quips.run.*', RUN_CODEC).at(mode);
-const runRecordFor = (g: Game) => runRecord(g.mode === 'daily' ? 'daily' : 'endless');
-
-function runKeyFor(g: Game): string {
-  return `${g.mode}:${g.mode === 'daily' ? g.puzzle : g.seed}`;
-}
+/** The game's saved quip slot, or null for a mode whose runs are never resumed (True Endless): its quips start over. */
+const runRecordFor = (g: Game) => (g.rules.persistsDaily || g.rules.persistsRun ? runRecord(g.rules.quips) : null);
 
 function completedRoundsCount(g: Game): number {
   let n = 0;
@@ -141,7 +140,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const clearPersistedRun = (g?: Game) => {
-    if (g) runRecordFor(g).remove();
+    if (g) runRecordFor(g)?.remove();
     else {
       runRecord('daily').remove();
       runRecord('endless').remove();
@@ -149,9 +148,9 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const savePersistedRun = (g: Game) => {
-    runRecordFor(g).write({
+    runRecordFor(g)?.write({
       v: 2,
-      runKey: runKeyFor(g),
+      runKey: g.runId,
       state: serializeRunState(state),
       history: historyList,
       prevHearts,
@@ -161,8 +160,8 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const loadPersistedRun = (g: Game): boolean => {
-    const r = runRecordFor(g).read(); // an unreadable one is quarantined; the app's notice says so
-    if (r.kind !== 'ok' || r.value.runKey !== runKeyFor(g)) return false; // another day's or run's: not this one
+    const r = runRecordFor(g)?.read(); // an unreadable one is quarantined; the app's notice says so
+    if (r?.kind !== 'ok' || r.value.runKey !== g.runId) return false; // another day's or run's: not this one
     const saved = r.value;
     const completed = completedRoundsCount(g);
     // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.
@@ -186,13 +185,12 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
     if (!loadPersistedRun(g)) {
-      const mode: QuipMode = g.mode === 'daily' ? 'daily' : 'endless';
-      state = createRunState(mode, g.seed || g.puzzle);
+      state = createRunState(g.rules.quips, g.seed || g.puzzle);
       lastDec = null;
       historyList = [];
       const completed = completedRoundsCount(g);
       // If Round 0 already timed out before ensureRun ran, start from the run's initial hearts/depth so that loss is recorded.
-      prevHearts = completed <= 1 ? (g.mode === 'endless' ? (g.rules.hearts?.max ?? 3) : 3) : heartsOf(g);
+      prevHearts = completed <= 1 ? (g.rules.hearts ? g.rules.hearts.max : NO_HEARTS) : heartsOf(g);
       prevDepth = completed <= 1 ? 0 : g.depth;
       const best = loadBest(store, false); // quips say nothing about a bad best: the app's notice does
       prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
@@ -342,11 +340,12 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const heartsBefore = prevHearts;
 
     let crossedMilestone: 'ring-2' | 'uarch' | 'landauer' | null = null;
-    if (g.mode === 'endless') {
-      const fromIdx = layerIndexAt(prevDepth, 'endless');
-      const toIdx = layerIndexAt(g.depth, 'endless');
+    if (g.rules.quips === 'endless') {
+      // Milestone lines are Endless quips (Daily has its own Ring −2, which is no milestone).
+      const fromIdx = layerIndexAt(prevDepth, g.mode);
+      const toIdx = layerIndexAt(g.depth, g.mode);
       if (toIdx > fromIdx) {
-        const crossed = layersFor('endless').slice(fromIdx + 1, toIdx + 1);
+        const crossed = layersFor(g.mode).slice(fromIdx + 1, toIdx + 1);
         for (const l of crossed) {
           if (l.id === 'landauer') crossedMilestone = 'landauer';
           else if (l.id === 'uarch' && crossedMilestone !== 'landauer') crossedMilestone = 'uarch';
@@ -355,7 +354,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       }
     }
 
-    const passedPersonalBest = g.mode === 'endless' && prevBestDepth < Infinity && prevDepth <= prevBestDepth && g.depth > prevBestDepth;
+    const passedPersonalBest = g.rules.persistsRun && prevBestDepth < Infinity && prevDepth <= prevBestDepth && g.depth > prevBestDepth;
     const finalRank = TIER_RANK[kind];
     const buzzerSignificant = Boolean(
       r.locked?.corrected &&

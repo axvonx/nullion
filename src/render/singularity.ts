@@ -1,5 +1,5 @@
 import { clamp } from '../core/math';
-import { ENDLESS_LAYERS, ENDLESS_MAX_DEPTH, type LayerId } from '../core/layers';
+import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { TIER_INK, TIERS, type TierId } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { look, reducedMotion } from '../looks';
@@ -15,12 +15,6 @@ import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack
 import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
 import { worldArtTime } from './art-v4';
 import './singularity.css';
-
-/**
- * Exact Endless depth where the cursor reaches the center of the Landauer Limit Event Horizon circle
- * (`landauer.ts`: `base + 56` = `bandTop + 386` ≈ `worldY(2500, 'endless') + 374`, at 6 px/frame).
- */
-export const ENDLESS_SINGULARITY_DEPTH = ENDLESS_MAX_DEPTH + 62;
 
 /**
  * Start rendering the finale's score bed in the background (orbit look only), so the finale never waits on it. Call it

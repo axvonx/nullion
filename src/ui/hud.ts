@@ -38,7 +38,7 @@ import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { InvalidRecord, store, type Codec } from '../storage';
-import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore, SingularityFinale, type SingularityClip } from '../render/singularity';
+import { prepareSingularityScore, SingularityFinale, type SingularityClip } from '../render/singularity';
 
 /** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
 interface Draft {
@@ -620,7 +620,7 @@ ${REVEAL_HTML}`;
     if (!g || this.demo || this.scrollMode || g.phase.kind !== 'answering') return null;
     const r = g.rounds[g.phase.round];
     if (!r) return null;
-    return `${g.mode}:${g.mode === 'daily' ? g.puzzle : g.seed}:${g.phase.round}:${r.question.id}`;
+    return `${g.runId}:${g.phase.round}:${r.question.id}`;
   }
 
   private saveDraft() {
@@ -651,7 +651,7 @@ ${REVEAL_HTML}`;
     this.game = g;
     // A game that arrives already over (a reload of a finished day or run) shows its end card at once, no entrance.
     this.arrivedDone = g.phase.kind === 'done';
-    if (g.mode === 'endless') prepareSingularityScore();
+    if (g.rules.singularityDepth !== null) prepareSingularityScore();
     this.historyPage = 'latest';
     this.restoreDraft(g);
     // Match input disabled state to the incoming game's phase immediately so a restored buzzer draft isn't dropped on mode switch.
@@ -1083,7 +1083,8 @@ ${REVEAL_HTML}`;
         this.barkFx();
       }
       // In Endless, reaching the center of the Landauer Limit circle triggers the Singularity Finale instead of a normal reveal.
-      if (g.mode === 'endless' && g.depth >= ENDLESS_SINGULARITY_DEPTH && !this.scene?.diving && !this.singularityTriggered) {
+      const finaleAt = g.rules.singularityDepth;
+      if (finaleAt !== null && g.depth >= finaleAt && !this.scene?.diving && !this.singularityTriggered) {
         this.playSingularity(rowsOf(g), g.depth, g.puzzle);
       } else if (!this.singularityTriggered && !this.singularity.isActive && this.reveal.shownRound !== p.round && !this.scene?.diving) {
         // The round waits on the reveal's button. Open the reveal once the dive has landed (or at once for a timeout);
@@ -1356,7 +1357,8 @@ ${REVEAL_HTML}`;
         fb.textContent = res.corrected ? text('console.corrected', { name: res.entry.name }) : '';
         // The reveal opens from update() once the dive has landed (the round then waits on its button).
         // In Endless, cap the dive camera at the Landauer Event Horizon center so big final answers never overshoot it.
-        const diveTarget = g.mode === 'endless' ? Math.min(g.depth, ENDLESS_SINGULARITY_DEPTH) : g.depth;
+        const finaleAt = g.rules.singularityDepth;
+        const diveTarget = finaleAt === null ? g.depth : Math.min(g.depth, finaleAt);
         if (res.pushed > 0) scene.diveTo(diveTarget, t.id, res.pushed);
         else scene.react(t.id);
         return;

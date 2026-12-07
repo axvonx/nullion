@@ -1,9 +1,10 @@
 import { clamp } from '../core/math';
 import type { TierId } from '../core/tiers';
+import type { ModeRules } from '../core/modes';
 import { text, variants } from '../text';
 
 export type QuipTier = TierId | 'timeout';
-export type QuipMode = 'daily' | 'endless';
+export type QuipMode = ModeRules['quips'];
 export type QuipKind = 'neutral' | 'dim' | 'pair' | 'stakes' | 'milestone' | 'one-off';
 
 export const TIER_RANK: Record<QuipTier, number> = {
