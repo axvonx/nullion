@@ -2027,6 +2027,26 @@ RARE_IS_MEMBER = """Obscure is not a reason to reject. A real, named member of t
 member (out of scope, another kind of thing, a variant of another answer, a description, a fragment) or not real."""
 
 
+def verdicts_by_name(d, names: list[str]) -> dict[str, dict]:
+    """A reviewer's {answer: {member, tier_ok, why}} keyed by `names` exactly. A key may come back with a stray JSON
+    escape ("\\.aarp" for .aarp, 2026-12-07: top-level-domain, elf-section and executable-format failed every retry on
+    it): a key that matches a name once backslashes are removed counts as that name, when exactly one does."""
+    if not isinstance(d, dict):
+        raise ValueError("expected an object {answer: {member, tier_ok, why}}")
+    loose: dict[str, list[str]] = {}
+    for k in d:
+        loose.setdefault(k.replace("\\", "").strip(), []).append(k)
+    out = {}
+    for n in names:
+        k = n if n in d else (loose.get(n, [None])[0] if len(loose.get(n, [])) == 1 else None)
+        v = d.get(k) if k is not None else None
+        if not (isinstance(v, dict) and isinstance(v.get("member"), bool) and isinstance(v.get("tier_ok"), bool)
+                and isinstance(v.get("why"), str)):
+            raise ValueError(f"{n!r}: needs {{member: bool, tier_ok: bool, why: str}}")
+        out[n] = v
+    return out
+
+
 def review_answers(run: Run, sample: list[dict], log_name: str = "precision", model: str = "haiku",
                    found: dict[str, list[str]] | None = None) -> dict[str, dict]:
     """The evidence-aware precision reviewer over answers [{name, aliases, tier}]: {name: {member, tier_ok, why}}.
@@ -2040,14 +2060,7 @@ def review_answers(run: Run, sample: list[dict], log_name: str = "precision", mo
     names = [x["name"] for x in sample]
 
     def check(d):
-        if not isinstance(d, dict):
-            raise ValueError("expected an object {answer: {member, tier_ok, why}}")
-        for n in names:
-            v = d.get(n)
-            if not (isinstance(v, dict) and isinstance(v.get("member"), bool) and isinstance(v.get("tier_ok"), bool)
-                    and isinstance(v.get("why"), str)):
-                raise ValueError(f"{n!r}: needs {{member: bool, tier_ok: bool, why: str}}")
-        return {n: d[n] for n in names}
+        return verdicts_by_name(d, names)
 
     b = parse_bank(run.bank)
     rule = (PROMPTS / "filter.md").read_text()
@@ -2093,14 +2106,7 @@ def stage_precision(run: Run) -> None:
     names = [s["name"] for s in sample]
 
     def check(d):
-        if not isinstance(d, dict):
-            raise ValueError("expected an object {answer: {member, tier_ok, why}}")
-        for n in names:
-            v = d.get(n)
-            if not (isinstance(v, dict) and isinstance(v.get("member"), bool) and isinstance(v.get("tier_ok"), bool)
-                    and isinstance(v.get("why"), str)):
-                raise ValueError(f"{n!r}: needs {{member: bool, tier_ok: bool, why: str}}")
-        return {n: d[n] for n in names}
+        return verdicts_by_name(d, names)
 
     if not valid_file(verdict_path, check):
         write_json(verdict_path, review_answers(run, sample))
