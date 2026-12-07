@@ -325,8 +325,8 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
     order, and its notes; it may only gain aliases. It stays in its section and stays confirmed, and nothing joins or
     leaves the Bit Flip and Works on my machine sections, unless `owner=True` (an owner-asked edit: the repin, the
-    Works on my machine re-pick, a fresh draft's fill), which lets lines move INTO or OUT OF those two sections and
-    nothing more: a confirmed line elsewhere is still held to the rule. `approved`: confirmed answers (by name, never
+    Works on my machine re-pick, a fresh draft's fill), which lets lines move INTO or OUT OF those two sections, a
+    line leaving them dropping its note (only a pick shows one), and nothing more: a confirmed line elsewhere is still held to the rule. `approved`: confirmed answers (by name, never
     a pick) the owner ticked for exactly this edit (a merge sheet): those may be merged away or lose an alias.
     `released`: the pipeline's own preliminary picks of a draft being restarted (pipeline --restart), which may be
     deleted; only with owner=True and only lines in the Bit Flip or Works on my machine sections.
@@ -375,7 +375,14 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         if got is None:
             raise BankEditError(f"{path.name}: confirmed line {e.name!r} ({s}) is gone: scripts never move or delete one")
         s2, e2 = got
-        if e2.names[:len(was)] != was or e2.notes != e.notes:
+        # A pick's note is its reveal story (src/core/tiers.ts `pick`): an owner-asked edit that moves a pick out of
+        # the picks drops the note with it, and nothing else may.
+        demoted = owner and s in OWNER and s2 not in OWNER
+        notes = [x for x in e.notes if not NOTE.match(x)] if demoted else e.notes
+        if demoted and e2.notes != notes and e2.notes == e.notes:
+            raise BankEditError(f"{path.name}: pick {e.name!r} left {s} with its note: a note outside Bit Flip and "
+                                f"Works on my machine is never shown, so it goes with the pick")
+        if e2.names[:len(was)] != was or e2.notes != notes:
             raise BankEditError(f"{path.name}: confirmed line {e.name!r} changed beyond appended aliases "
                                 f"({e.names} -> {e2.names}; notes {e.notes} -> {e2.notes})")
         if (s2 != s or e2.auto) and not (owner and (s in OWNER or s2 in OWNER)):
@@ -385,6 +392,13 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         for s in OWNER:
             if [recased.get(e.name, e.name) for e in b.sections.get(s, [])] != [e.name for e in a.sections.get(s, [])]:
                 raise BankEditError(f"{path.name}: the owner's {s} picks changed (an owner-asked edit passes owner=True)")
+    # Only a pick shows its note in the game, so a note outside the picks is dead text: none may be added. Notes
+    # already outside the picks before this rule (2026-12-07) stay until the owner rules on them (REVIEW.md).
+    # Matched by the note's own text, so a rename or a re-tier carries an old one along.
+    had = {x for s, e in b.tiered() if s not in OWNER for x in e.notes if NOTE.match(x)}
+    stray = sorted(e.name for s, e in a.tiered() if s not in OWNER and any(NOTE.match(x) and x not in had for x in e.notes))
+    if stray:
+        raise BankEditError(f"{path.name}: a note outside Bit Flip and Works on my machine is never shown: {stray}")
     for s in OWNER:
         if any(e.auto for e in a.sections.get(s, [])):
             raise BankEditError(f"{path.name}: {s} is picked by a person: no (auto) line there")

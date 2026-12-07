@@ -453,6 +453,17 @@ class RepickWomm(unittest.TestCase):
             self.assertEqual(RW.apply(sb.bank, []), ["Plain"])  # dropped again: back to NPE as (auto)
             self.assertIn("## Null pointer exception\n- Plain (auto)", sb.bank.read_text())
 
+    def test_an_old_pick_leaves_without_its_note(self):  # 2026-12-07: ZGC kept its pick note in NPE
+        RW = load("repick_womm4", "scripts/bank/repick-womm.py")
+        with Sandbox() as sb:
+            t = sb.bank.read_text().replace("status: approved", "status: draft")
+            sb.bank.write_text(t)
+            RW.apply(sb.bank, ["Plain"])
+            sb.bank.write_text(sb.bank.read_text().replace("## Works on my machine\n- Plain\n", "## Works on my machine\n- Plain\n  note: the clever one\n"))
+            self.assertEqual(RW.apply(sb.bank, []), ["Plain"])
+            self.assertIn("## Null pointer exception\n- Plain (auto)\n", sb.bank.read_text())
+            self.assertNotIn("the clever one", sb.bank.read_text())
+
     def test_no_edit_keeps_the_named_ids(self):  # --no-edit took the --approved-over branch: 65 ids became 10 others
         RW = load("repick_womm3", "scripts/bank/repick-womm.py")
         seen = []
@@ -639,6 +650,23 @@ class BankEdit(unittest.TestCase):
             b.to_inbox("Echo-ish", EV)
         b.remove("Echo-ish")
         self.assertNotIn("## Heisenbug", b.render())  # a section the edits emptied is dropped
+
+    def test_a_note_lands_only_on_a_pick(self):
+        """2026-12-07: a re-pick moved old picks to NPE with their notes (ZGC), and the reveal showed the stale note
+        on an NPE. A note outside the picks is never shown, so check() refuses a new one; one there before stays."""
+        t = BANK.format(cid="thing")
+        p = pathlib.Path("thing.md")
+        with self.assertRaisesRegex(BE.BankEditError, "never shown"):
+            BE.check(t, t.replace("- Plain (auto)\n", "- Plain (auto)\n  note: a story\n", 1), p)
+        BE.check(t, t.replace("- Swift (auto)\n", "- Swift (auto)\n- Zed (auto)\n", 1), p)  # Echo-ish's old note stays
+        noted = t.replace("- Flip\n", "- Flip\n  note: why it flips\n", 1)
+        demote = noted.replace("## Bit Flip\n- Flip\n  note: why it flips\n", "## Bit Flip\n- Plain\n").replace(
+            "- Plain (auto)\n", "- Flip (auto)\n  note: why it flips\n", 1)
+        with self.assertRaisesRegex(BE.BankEditError, "never shown"):  # a demoted pick may not keep its note
+            BE.check(noted, demote, p, owner=True)
+        BE.check(noted, demote.replace("- Flip (auto)\n  note: why it flips\n", "- Flip (auto)\n"), p, owner=True)
+        with self.assertRaisesRegex(BE.BankEditError, "changed beyond"):  # without owner=True the note stays put
+            BE.check(noted, noted.replace("  note: why it flips\n", ""), p)
 
     def test_refuses_a_name_containing_the_alias_bar(self):
         """2026-12-05: vim-command harvested "CTRL-W |"; the loader threw on it, so every later category's final
