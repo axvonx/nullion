@@ -2029,16 +2029,22 @@ member (out of scope, another kind of thing, a variant of another answer, a desc
 
 def verdicts_by_name(d, names: list[str]) -> dict[str, dict]:
     """A reviewer's {answer: {member, tier_ok, why}} keyed by `names` exactly. A key may come back with a stray JSON
-    escape ("\\.aarp" for .aarp, 2026-12-07: top-level-domain, elf-section and executable-format failed every retry on
-    it): a key that matches a name once backslashes are removed counts as that name, when exactly one does."""
+    escape or without trailing punctuation ("\\.aarp" for .aarp, "XWEM" for "XWEM:", 2026-12-07: top-level-domain and
+    window-manager failed every retry): a key equal to a name on letters and digits alone counts as that name, when
+    exactly one key and one name share that form."""
     if not isinstance(d, dict):
         raise ValueError("expected an object {answer: {member, tier_ok, why}}")
+    def key(x: str) -> str:
+        return re.sub(r"[^0-9a-z]+", "", x.casefold())
+
     loose: dict[str, list[str]] = {}
     for k in d:
-        loose.setdefault(k.replace("\\", "").strip(), []).append(k)
+        loose.setdefault(key(k), []).append(k)
+    clash = {key(n) for n in names if sum(key(m) == key(n) for m in names) > 1}
     out = {}
     for n in names:
-        k = n if n in d else (loose.get(n, [None])[0] if len(loose.get(n, [])) == 1 else None)
+        hits = loose.get(key(n), [])
+        k = n if n in d else (hits[0] if len(hits) == 1 and key(n) not in clash else None)
         v = d.get(k) if k is not None else None
         if not (isinstance(v, dict) and isinstance(v.get("member"), bool) and isinstance(v.get("tier_ok"), bool)
                 and isinstance(v.get("why"), str)):

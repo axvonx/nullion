@@ -147,6 +147,9 @@ def run_group(cmd: list[str], *, stdin: str | None = None, cwd: pathlib.Path = R
 def extract_json(text: str) -> Any:
     """The first JSON object or array in a reply, tolerating code fences, log prefixes and trailing prose."""
     text = re.sub(r"```(?:json)?", "", text)
+    # A backslash before a character JSON does not escape ("\\.aarp", 2026-12-07) made the whole reply invalid, and
+    # the scan below then returned its first inner object instead: drop such backslashes first.
+    text = re.sub(r'(?<!\\)((?:\\\\)*)\\(?=[^"\\/bfnrtu])', r"\1", text)
     dec = json.JSONDecoder()
     for m in re.finditer(r"[\[{]", text):
         try:
