@@ -2353,3 +2353,131 @@ class MeasurementsHaveTheirOwnFolder(unittest.TestCase):
                 if ("runs" in line or "run.dir" in line) and any(n in line for n in self.NAMES):
                     hits.append(f"{f.relative_to(ROOT)}:{i}: {line.strip()[:100]}")
         self.assertEqual(hits, [])
+
+
+class MinerVerdicts(unittest.TestCase):
+    """2026-12-06: a filter pass and the escalate resolver returned only what they kept, so a dropped line left no
+    trace (Marching cubes skipped by both passes on computational-geometry-algorithm; 802.18 dropped silently by the
+    resolver on ieee-802-standard). Every input is now kept or dropped with a reason, exactly once, or the reply is
+    rejected (and retried once, then fails)."""
+
+    BATCH = "## source: Wikipedia Category:Things\nAlpha\nBravo method\nCharlie\nnavigation\nAbout this list\n"
+    LINES = [("x", "Bravo method"), ("x", "Charlie"), ("x", "navigation"), ("x", "About this list")]
+
+    def reply(self, **over):
+        d = {"thing": [{"name": "Bravo", "aliases": [], "judge": "race", "lines": [1]}],
+             "drop": {"noise": ["3-4"], "out-of-scope": [2]}}
+        return json.loads(json.dumps({**d, **over}))
+
+    def test_a_missing_line_fails(self):
+        with self.assertRaisesRegex(ValueError, r"neither kept nor dropped: 2"):
+            P.resolve_sources(self.reply(drop={"noise": ["3-4"]}), "thing", self.LINES)
+
+    def test_a_line_twice_fails(self):
+        with self.assertRaisesRegex(ValueError, r"dropped twice: 3"):
+            P.resolve_sources(self.reply(drop={"noise": ["3-4"], "out-of-scope": [2, 3]}), "thing", self.LINES)
+        with self.assertRaisesRegex(ValueError, r"both kept and dropped: 1"):
+            P.resolve_sources(self.reply(drop={"noise": ["1-4"]}), "thing", self.LINES)
+        with self.assertRaisesRegex(ValueError, r"outside lines 1..4"):
+            P.resolve_sources(self.reply(drop={"noise": ["3-5"], "out-of-scope": [2]}), "thing", self.LINES)
+
+    def test_a_line_naming_two_entries_may_be_cited_twice(self):
+        d = self.reply()
+        d["thing"].append({"name": "Bravo II", "aliases": [], "judge": "race", "lines": [1]})
+        cands, drop = P.resolve_sources(d, "thing", self.LINES)
+        self.assertEqual(drop, {"noise": [3, 4], "out-of-scope": [2]})
+        self.assertEqual(cands["thing"][0]["evidence"], "Bravo method (x)")
+        self.assertNotIn("lines", cands["thing"][0])
+
+    def test_the_retry_then_fail_path_catches_it(self):
+        log = []
+        with mock.patch.object(P.llm, "_once", lambda *a: log.append(1) or self.reply(drop={"noise": ["3-4"]})):
+            with self.assertRaisesRegex(P.llm.LLMError, "neither kept nor dropped"):
+                P.llm.call("haiku", "p", lambda o: P.resolve_sources(o, "thing", self.LINES))
+        self.assertEqual(len(log), 2)
+
+    def test_filter_writes_drops_with_reasons(self):
+        seen = {}
+
+        def fake_call(model, prompt, validate, out_path=None, log=None):
+            seen["prompt"] = prompt
+            return validate(self.reply())
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            mined = sb.root / "mined" / "thing"
+            mined.mkdir(parents=True)
+            (mined / "batch-00.txt").write_text(self.BATCH)
+            run = P.Run("thing")
+            self.assertIn("3 dropped", P.filter_task(run, mined / "batch-00.txt", "b"))
+            self.assertIn("1: Bravo method\n2: Charlie\n", (mined / "batch-00.in.txt").read_text())  # numbered input
+            drops = json.loads((mined / "batch-00.b-dropped.json").read_text())
+            self.assertEqual(drops, {"noise": ["navigation", "About this list"], "out-of-scope": ["Charlie"],
+                                     P.PRUNED_REASON: ["Alpha"]})  # Alpha is a tier key in the sandbox bank
+            self.assertEqual(json.loads((mined / "batch-00.b-candidates.json").read_text())["thing"][0]["evidence"],
+                             "Bravo method (Wikipedia Category:Things)")
+            self.assertEqual(P.filter_task(run, mined / "batch-00.txt", "b"), "batch-00.b: reused")
+            (mined / "batch-00.b-dropped.json").unlink()  # a pass with no drop file left no trace: it is redone
+            self.assertNotEqual(P.filter_task(run, mined / "batch-00.txt", "b"), "batch-00.b: reused")
+
+    def dispute(self, name):
+        return {"name": name, "a": {"name": name, "judge": "race"}, "b": None, "batch": "batch-00.txt"}
+
+    def escalate(self, reply: dict):
+        def fake_call(model, prompt, validate, out_path=None, log=None, also_out=()):
+            out_path.write_text(json.dumps(reply))
+            for f in also_out:
+                f.write_text("{}")
+            return validate(json.loads(json.dumps(reply)))
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            mined = sb.root / "mined" / "thing"
+            mined.mkdir(parents=True)
+            (mined / "disputed.json").write_text(json.dumps([self.dispute("802.1"), self.dispute("802.18")]))
+            run = P.Run("thing")
+            P.stage_escalate(run)
+            return {f: json.loads((mined / f).read_text()) for f in ("resolved-candidates.json", "resolved-dropped.json")}
+
+    def test_escalate_redoes_a_chunk_whose_disputes_changed(self):
+        """Review 2026-12-06: after a rerun from filter, chunk 00 held other disputes, and its old replies (numbered
+        1..2) still validated, so the old drop reasons were pinned on the new names."""
+        calls = []
+
+        def fake_call(model, prompt, validate, out_path=None, log=None, also_out=()):
+            calls.append(1)
+            reply = {"thing": [{"name": "802.1", "aliases": [], "judge": "race", "why": "w", "n": [1]}],
+                     "dropped": [{"n": 2, "why": "advisory group"}]}
+            out_path.write_text(json.dumps(reply))
+            for f in also_out:
+                f.write_text("{}")
+            return validate(json.loads(json.dumps(reply)))
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            mined = sb.root / "mined" / "thing"
+            mined.mkdir(parents=True)
+            (mined / "disputed.json").write_text(json.dumps([self.dispute("802.1"), self.dispute("802.18")]))
+            P.stage_escalate(P.Run("thing"))
+            P.stage_escalate(P.Run("thing"))  # same disputes: reused
+            self.assertEqual(len(calls), 1)
+            (mined / "disputed.json").write_text(json.dumps([self.dispute("802.3"), self.dispute("802.11")]))
+            P.stage_escalate(P.Run("thing"))  # other disputes, same count: decided afresh
+            self.assertEqual(len(calls), 2)
+
+    def test_quoted_line_numbers_count(self):
+        self.assertEqual(P.line_numbers(["541", 3, "5-6"], 600, "x"), [541, 3, 5, 6])
+        with self.assertRaises(ValueError):
+            P.line_numbers(["5a"], 600, "x")
+
+    def test_escalate_records_its_drops(self):
+        got = self.escalate({"thing": [{"name": "802.1", "aliases": [], "judge": "race", "why": "w", "n": [1]}],
+                             "dropped": [{"n": 2, "why": "advisory group, not a standard"}]})
+        self.assertEqual(got["resolved-candidates.json"], {"thing": [{"name": "802.1", "aliases": [], "judge": "race", "why": "w"}]})
+        self.assertEqual(got["resolved-dropped.json"], [{"name": "802.18", "why": "advisory group, not a standard",
+                                                         "batch": "batch-00.txt", "a": "race", "b": None}])
+
+    def test_escalate_rejects_a_silent_drop_or_a_double(self):
+        kept = [{"name": "802.1", "aliases": [], "judge": "race", "why": "w", "n": [1]}]
+        with self.assertRaisesRegex(ValueError, r"neither kept nor dropped: 2"):
+            self.escalate({"thing": kept, "dropped": []})
+        with self.assertRaisesRegex(ValueError, r"dropped twice: 2"):
+            self.escalate({"thing": kept, "dropped": [{"n": 2, "why": "a"}, {"n": 2, "why": "b"}]})
+        with self.assertRaisesRegex(ValueError, r"both kept and dropped: 1"):
+            self.escalate({"thing": kept, "dropped": [{"n": 1, "why": "a"}, {"n": 2, "why": "b"}]})
+        with self.assertRaisesRegex(ValueError, r"two kept entries: 1"):
+            self.escalate({"thing": kept + [{**kept[0], "name": "Other"}], "dropped": [{"n": 2, "why": "b"}]})
