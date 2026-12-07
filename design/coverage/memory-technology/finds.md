@@ -1,0 +1,787 @@
+# Universe routing finds: memory-technology (experiment, 2026-12-06)
+
+"Name a computer memory technology". 254582 universe articles scored by Jev; 817 at >= 1.0: 35 already played, 1 only in the Inbox, 781 not in the file at all. The missed-answer judge (Haiku, the scope spec binding) calls **240 of those 781 real answers the bank lacks** (and 7 more members the bank plays under another name).
+
+## Real answers the bank lacks
+
+- Core rope memory (race; Jev 1.99; Early form of read-only memory): A historical read-only memory used in the Apollo Guidance Computer.
+- DDR2 SDRAM (leak; Jev 1.99; Second generation of double-data-rate synchronous dynamic random-access memory): A named generation of DDR SDRAM used in PCs.
+- DDR3 SDRAM (leak; Jev 1.99; Third generation of double-data-rate synchronous dynamic random-access memory): A named generation of DDR SDRAM used in PCs.
+- Delay-line memory (race; Jev 1.99; Early type of computer memory): An early computer memory that stored data as acoustic or electrical pulses in a delay line.
+- RDRAM (leak; Jev 1.99; Type of synchronous dynamic random-access memory): Rambus DRAM, a named memory technology used in late-1990s PCs.
+- Selectron tube (heisenbug; Jev 1.99; Early and obsolete type of computer memory): An early vacuum-tube memory developed at Princeton for the IAS-era machines.
+- Twistor memory (heisenbug; Jev 1.99; Early type of computer memory): A Bell Labs magnetic wire memory technology from the 1960s.
+- XDR DRAM (leak; Jev 1.99; Type of random-access memory): Rambus's named extreme data rate DRAM technology.
+- Content-addressable memory (race; Jev 1.98; Type of computer memory): A named memory type searched by content rather than address, used in networking and caches.
+- GDDR5 SDRAM (leak; Jev 1.98; Type of high performance DRAM graphics card memory): A named graphics memory standard used in GPUs.
+- Millipede memory (heisenbug; Jev 1.98; Novel type of computer memory): An IBM research MEMS-based storage technology using thermomechanical probes.
+- NVDIMM (race; Jev 1.98; Type of random-access memory for computers): A named non-volatile DIMM memory module type.
+- Charge trap flash (race; Jev 1.97; Semiconductor memory technology): A named flash memory technology storing charge in a trap layer, used in 3D NAND.
+- Flying-spot store (heisenbug; Jev 1.97; Optical digital memory device): A historical CRT-based optical storage technology from the 1950s.
+- NvSRAM (heisenbug; Jev 1.97; Type of non-volatile random-access memory): A named non-volatile SRAM technology combining SRAM with EEPROM cells.
+- Plated-wire memory (race; Jev 1.97; Variant of magnetic-core computer memory): A historical magnetic memory using thin plated wires, used in 1960s computers.
+- Racetrack memory (race; Jev 1.97; Novel computer memory type): IBM's named magnetic domain-wall memory technology.
+- Thin-film memory (race; Jev 1.97; Early high speed computer memory): A 1960s magnetic memory technology using thin magnetic films.
+- Z-RAM (heisenbug; Jev 1.97; Obsolete type of novel computer memory based on DRAM): A named capacitorless DRAM technology from Innovative Silicon.
+- GDDR SDRAM (npe; Jev 1.96; Type of memory used on graphics cards): Graphics Double Data Rate SDRAM, a real DRAM standard used in graphics cards.
+- GDDR6 SDRAM (race; Jev 1.96; Type of synchronous graphics random-access memory): Sixth-generation GDDR standard from JEDEC, used in GPUs.
+- Dual-port RAM (leak; Jev 1.95; Type of random-access memory): Real RAM design allowing two simultaneous independent accesses, used in hardware and multiprocessor systems.
+- eDRAM (leak; Jev 1.95; Dynamic random-access memory included in a processor chip or package): Embedded DRAM, a real technology integrated onto the same die as a processor.
+- ECRAM (heisenbug; Jev 1.95; Novel type of computer memory): Electrochemical random-access memory, a real emerging memory device.
+- GDDR4 SDRAM (race; Jev 1.95; Type of graphics card memory): Fourth-generation GDDR standard used in graphics cards.
+- Programmable metallization cell (heisenbug; Jev 1.95; Non-volatile memory technology): Real resistive memory technology, also called conductive-bridging RAM.
+- QDR SRAM (race; Jev 1.95; Type of computer memory that transfers data using QDR): Real SRAM standard with separate read and write ports, used in networking hardware.
+- T-RAM (heisenbug; Jev 1.95; Novel type of computer memory): Thyristor-RAM, a real memory technology from Innovative Silicon.
+- XDR2 DRAM (race; Jev 1.95; Proposed type of dynamic random-access memory): Rambus second-generation XDR DRAM interface.
+- FCRAM (heisenbug; Jev 1.94; Specialty DRAM, faster than contemporary SDRAM): Fast Cycle RAM, a real low-latency DRAM developed by Fujitsu.
+- GDDR7 SDRAM (race; Jev 1.94; Type of graphics card memory): Seventh-generation GDDR standard, newer than GDDR6.
+- Storage tube (leak; Jev 1.94; CRTs designed for use as computer memory): Real class of early electronic memory, such as the Williams tube and Selectron.
+- GDDR3 SDRAM (race; Jev 1.93; Type of graphics card memory): Third-generation GDDR standard used in graphics cards.
+- NRAM (heisenbug; Jev 1.93; Novel computer memory type): Nantero's carbon-nanotube-based nonvolatile memory, known as Nano-RAM.
+- 1T-SRAM (heisenbug; Jev 1.92; Pseudo-static random-access memory technology introduced by MoSys Inc.): MoSys's single-transistor embedded SRAM-like memory.
+- MCDRAM (heisenbug; Jev 1.92; 3D-stacked DRAM): Multi-Channel DRAM, the high-bandwidth on-package memory in some Intel Xeon Phi chips.
+- RLDRAM (race; Jev 1.92; ): Reduced Latency DRAM, a real low-latency DRAM standard.
+- Scratchpad memory (race; Jev 1.91; High-speed internal memory for storage): Real small, fast on-chip memory managed by software.
+- Reflective memory (heisenbug; Jev 1.87; Type of computer memory): Real shared-memory network technology, such as VMIC's Reflective Memory.
+- Transformer read-only storage (TROS) (race; Jev 1.87; Type of read-only memory): A magnetic core-based read-only memory used in some 1960s mainframes, usually called TROS.
+- Computational RAM (heisenbug; Jev 1.86; Random-access memory with processing elements integrated on the same chip): A research memory architecture (Elliott, Snelgrove and Stumm, 1997) that combines DRAM storage with on-chip processing.
+- Polyfuse (race; Jev 1.86; One-time programmable memory component): A one-time-programmable fuse element that stores bits in PROM-type memory.
+- Fully Buffered DIMM (FB-DIMM) (leak; Jev 1.84; ): A server memory module standard that adds an advanced buffer chip to each DIMM.
+- 5D optical data storage (heisenbug; Jev 1.80; Computer memory type used for data preservation): A research technique that writes data in nanostructured glass using intensity, wavelength, and polarization, encoding in five dimensions.
+- VRAM (video RAM) (leak; Jev 1.80; Memory used to store the framebuffer in graphics cards): Video RAM is the dual-ported DRAM used for framebuffers, so this describes VRAM.
+- Holographic associative memory (heisenbug; Jev 1.79; Information storage system): A content-addressable memory concept that stores data as holographic interference patterns.
+- Holographic Data Storage System (HDSS) (heisenbug; Jev 1.78; ): Polaroid's 1990s holographic storage system for recording data in photopolymer.
+- Diode matrix ROM (race; Jev 1.76; 2-D grid of wires where data is represented by the presence or absence of diodes at nodes): A read-only memory built from a grid of diodes, where each diode encodes a bit.
+- Pipelined burst SRAM (race; Jev 1.76; ): A pipelined burst SRAM is a cache memory type used in 1990s systems, and this guess describes it.
+- Shift register (leak; Jev 1.76; Computer memory unit using cascaded flip-flops): Shift registers were used as serial memory, such as mercury delay line and bubble-style storage.
+- NCR CRAM (Card Random Access Memory) (heisenbug; Jev 1.74; Data storage device): NCR's 1960s magnetic-card random access memory system.
+- Dynamic Video Memory Technology (DVMT) (heisenbug; Jev 1.73; ): Intel's technology for allocating system memory dynamically to graphics.
+- SONOS (leak; Jev 1.73; Computer memory technology): A charge-trapping flash memory cell structure (Silicon-Oxide-Nitride-Oxide-Silicon).
+- FAMOS (leak; Jev 1.70; ): FAMOS (floating-gate avalanche-injection MOS) is a real EPROM memory technology; the 'Imc' prefix is extraneous.
+- Hybrid Memory Cube (leak; Jev 1.68; Random-access memory interface): HMC is a real named 3D-stacked DRAM technology from Micron and Samsung.
+- Intel Turbo Memory (race; Jev 1.67; ): A real Intel NAND flash cache product (Robson) for Windows PCs.
+- M-DISC (leak; Jev 1.66; Write-once optical disc technology): A real named archival optical storage medium from Millenniata.
+- Punched tape (npe; Jev 1.66; Data storage device): A real, widely known early computer data storage medium, also called paper tape.
+- Memory Stick (npe; Jev 1.64; Sony's removable flash memory card format, launched in July 1998): Sony's real named flash memory card format.
+- P2 (race; Jev 1.64; Memory card format): Panasonic's real P2 solid-state memory card format for professional video.
+- Exatron Stringy Floppy (race; Jev 1.63; Magnetic tape storage format): A real continuous-loop tape storage system for Exatron computers.
+- GeoRAM (race; Jev 1.63; ): A real RAM expansion for the Commodore 64 from Berkeley Softworks.
+- Transfluxor (heisenbug; Jev 1.62; Specialised type of magnetic core memory element): A real 1950s magnetic storage element used in early computer memories.
+- Trace cache (heisenbug; Jev 1.61; ): A real Intel Pentium 4 CPU cache structure for storing decoded micro-operations.
+- Intel 1103 (race; Jev 1.60; Early solid state memory): Intel's 1970 chip was the first commercially available DRAM.
+- MultiMediaCard (npe; Jev 1.59; Memory card format): MultiMediaCard (MMC) is a flash memory card standard.
+- Bit-patterned media (heisenbug; Jev 1.59; Potential hard disk technology): Bit-patterned media recording is a named hard-drive storage technology, usually called by its full name.
+- Expanded memory (leak; Jev 1.57; System of bank switching in DOS memory management): Expanded memory (EMS) is a named DOS-era memory specification.
+- IBM 2365 Processor Storage (heisenbug; Jev 1.57; Magnetic-core memory storage unit for IBM System/360 computers): The IBM 2365 was a real processor storage module for the System/370 Model 165.
+- Two-dimensional magnetic recording (heisenbug; Jev 1.57; Technology for storing data in hard disk drives): Two-dimensional magnetic recording (TDMR) is a named hard-drive recording technology.
+- Universal Flash Storage (leak; Jev 1.57; Flash storage specification): Universal Flash Storage (UFS) is a JEDEC flash storage standard.
+- Magnetic drum memory (leak; Jev 1.56; Data-storage devices): IBM used magnetic drum memory in early machines such as the IBM 650.
+- Holographic Versatile Disc (race; Jev 1.55; Novel optical disc based on holography): The Holographic Versatile Disc (HVD) is a named optical storage format.
+- SIPP memory (race; Jev 1.55; ): SIPP (Single In-line Pin Package) was a real early memory module format.
+- 9-track tape (npe; Jev 1.54; Magnetic tape format introduced by IBM in 1964): 9-track magnetic tape was a common mainframe data storage format.
+- CD-RW (npe; Jev 1.54; Optical disk technology): CD-RW is a rewritable optical disc format used for data storage.
+- Forward Versatile Disc (leak; Jev 1.53; Optical disc format intended as an alternative to HD DVD and Blu-ray): A Chinese high-definition optical disc format (FVD) used for data storage.
+- Geer tube (race; Jev 1.53; ): A 1950s electrostatic storage tube used as computer memory.
+- Miniature Card (leak; Jev 1.53; Memory card format): A flash memory card format (MiniCard) from the 1990s.
+- IBM 7340 Hypertape (heisenbug; Jev 1.52; Magnetic tape storage format): The IBM 7340 Hypertape drive, a tape storage unit.
+- Multi-level cell (npe; Jev 1.52; Memory cell capable of storing more than a single bit of information): A flash memory technique (MLC) storing multiple bits per cell.
+- xD-Picture Card (leak; Jev 1.52; Memory card format): A flash memory card format developed by Olympus and Fujifilm.
+- 3D optical data storage (race; Jev 1.51; Storage with three-dimensional resolution for information): A named optical storage technology that records data in three dimensions.
+- China Blue High-definition Disc (heisenbug; Jev 1.51; Optical disc format based on HD DVD): A Chinese high-definition optical disc format (CBHD).
+- DC100 (race; Jev 1.51; Magnetic tape storage format): A QIC-standard tape cartridge used for data backup.
+- IBM 2395 Processor Storage (heisenbug; Jev 1.51; ): An IBM processor storage (main memory) unit.
+- Optical disc (off-by-one; Jev 1.51; Flat, usually circular disc that encodes binary data): A named storage technology that reads and writes data with light.
+- SIMM (npe; Jev 1.51; Computer memory module): Single In-line Memory Module, a common memory module format.
+- Archival Disc (race; Jev 1.50; Optical disc designed by Sony and Panasonic meant for data archiving): A Sony and Panasonic optical archival disc format introduced in 2015.
+- Caleb UHD144 (heisenbug; Jev 1.49; High capacity floppy disk system): A high-capacity optical disc format sold under the Caleb name.
+- IBM 7-track tape (leak; Jev 1.49; Magnetic tape format introduced by IBM in 1952): Seven-track magnetic tape was a real IBM storage format used on early mainframes and tape drives.
+- Optical Disc Archive (race; Jev 1.49; Storage technology): Sony's Optical Disc Archive is a real optical cartridge storage system for long-term data.
+- XQD card (race; Jev 1.49; Memory card format): XQD is a real flash memory card format from Sony and Lexar used in some cameras.
+- IBM 727 (heisenbug; Jev 1.48; Early computer magnetic tape drive, 1953): The IBM 727 was a real magnetic tape drive unit used with IBM computers.
+- IBM 729 (heisenbug; Jev 1.47; Tape storer and reader): The IBM 729 was a real magnetic tape drive family used with IBM computers.
+- Touch memory (race; Jev 1.47; ): Dallas Semiconductor's Touch Memory (iButton) is a real contact-based memory device.
+- Atari Program Recorder (race; Jev 1.46; Magnetic-tape data storage device): The Atari Program Recorder was a real cassette-based storage device for Atari 8-bit computers.
+- Direct-view bistable storage tube (heisenbug; Jev 1.46; CRT technology): The DVBST was a real CRT-based storage tube technology, notably used by Tektronix.
+- AGP Inline Memory Module (heisenbug; Jev 1.45; ): The AGP Inline Memory Module (AIMM) was a real proposed graphics memory module format.
+- DNA digital data storage (leak; Jev 1.45; Process of encoding and decoding binary data to and from synthesized strands of DNA): Storing digital data in synthetic DNA is a real, named storage technology under active research.
+- Data8 (heisenbug; Jev 1.45; Magnetic tape storage format): Sony's Data8 was a real 8mm tape-based data storage format.
+- DataPlay (race; Jev 1.45; Obsolete optical disc-based storage medium): DataPlay was a real small optical disc format from the early 2000s.
+- Holographic data storage (leak; Jev 1.45; Data storage technology): Holographic data storage is a real optical storage technology that has been developed and demonstrated.
+- Quantum memory (race; Jev 1.45; Quantum-mechanical version of computer memory): Quantum memory is a recognized technology for storing quantum information in quantum computing research.
+- CD-R (npe; Jev 1.44; Recordable optical disc specification): CD-Recordable is a widely used write-once optical storage medium.
+- Shadow RAM (race; Jev 1.44; ): Shadow RAM is a named technique for copying ROM contents into RAM, though it is more a memory-mapping method than a storage medium.
+- Antifuse (race; Jev 1.43; Electrical device): Antifuse is a named one-time-programmable memory technology used in PROM and FPGA configuration storage.
+- Digital Data Storage (DDS) (leak; Jev 1.43; Computer data storage technology based on magnetic tape): DDS is a named DAT-based tape storage standard.
+- Punched card (npe; Jev 1.42; Paper-based recording medium): Punched cards were a historical data storage medium used with early computers.
+- Edge-notched card (race; Jev 1.41; Index card with notches to store data): Edge-notched cards were a historical punched-card-style data storage medium.
+- Linear Tape-Open (LTO) (leak; Jev 1.41; Magnetic tape data storage technology): LTO is a widely used magnetic tape storage technology.
+- PocketZip (race; Jev 1.41; Floppy disk storage system): Iomega's PC Card removable disk drive and media line, which stored data on small Zip-style disks.
+- CFexpress (leak; Jev 1.40; Memory card format): A flash memory card standard used in cameras and computers.
+- MiniDisc (npe; Jev 1.40; Magneto-optical storage medium, mainly for audio (1992–2013)): Sony's magneto-optical storage format for recordable discs.
+- UNIVAC FASTRAND (race; Jev 1.40; Magnetic drum mass storage system): UNIVAC's drum storage system used in early computers.
+- DVD-R (npe; Jev 1.39; Recordable optical disk technology): The DVD-R standard for write-once optical discs.
+- IBM 726 (heisenbug; Jev 1.38; ): IBM's early magnetic tape drive used with the IBM 701.
+- Microdrive (leak; Jev 1.38; One-inch hard disk format by IBM and Hitachi): Sinclair's tape-loop cartridge storage device for its home computers.
+- UltraRAM (race; Jev 1.37; Storage device technology): Quinas Technology's III-V semiconductor memory, in development since the late 2010s.
+- Digital Linear Tape (leak; Jev 1.36; Magnetic tape-based data storage technology): DEC's and later Quantum's magnetic tape storage format (DLT).
+- Heat-assisted magnetic recording (race; Jev 1.36; Magnetic storage technology): HAMR, a hard drive recording technology that uses laser heating to write data.
+- TurboCache (race; Jev 1.36; Technology by Nvidia): NVIDIA's technology for using system RAM as GPU video memory.
+- Volume hologram (race; Jev 1.36; ): Volume holographic storage, storing data in a three-dimensional photorefractive medium.
+- IBM cassette tape (leak; Jev 1.35; Storage mechanism for IBM PCs): IBM shipped cassette tape storage on systems such as the IBM 5100.
+- Scotophor (race; Jev 1.35; ): Scotophor was a light-based storage and display medium used in some early memory systems.
+- Ultra Density Optical (leak; Jev 1.35; Optical disc designed for the storage of digital video): UDO is a named optical disc storage format from 2008.
+- Universal Media Disc (npe; Jev 1.35; Optical disc medium for PlayStation Portable): UMD is the Sony optical media format used by the PlayStation Portable.
+- Commodore Datasette (npe; Jev 1.34; Dedicated magnetic tape data storage device): The Datasette was Commodore's cassette tape storage drive for its home computers.
+- Double-Density Compact Disc (leak; Jev 1.34; Type of disc): DDCD was a Philips and Sony optical data format from the 1990s.
+- IBM 728 (leak; Jev 1.34; Magnetic tape drive used on the SAGE AN/FSQ-7 computer): The IBM 728 was a magnetic tape drive unit from IBM's early computer era.
+- MD Data (leak; Jev 1.33; Type of magneto-optical medium): MD Data was Sony's data-storage variant of the MiniDisc format.
+- Professional Disc (leak; Jev 1.33; Proprietary optical disc format developed by Sony for storing digital video): Professional Disc is Sony's optical data disc format used in XDCAM media.
+- HP Kittyhawk (race; Jev 1.32; Hard disk drive introduced by Hewlett-Packard on June 9th, 1992): A 2003 HP 1.3-inch hard drive (microdrive) that stored data.
+- SxS (race; Jev 1.32; Memory card format): Sony's flash memory card format for professional video cameras.
+- Ultra HD Blu-ray (npe; Jev 1.32; Optical disc storage medium): A high-capacity optical disc format used to store data and video.
+- Advanced Intelligent Tape (leak; Jev 1.31; Discontinued magnetic tape data storage format): Sony's AIT magnetic tape format for data backup.
+- Enhanced Versatile Disc (heisenbug; Jev 1.31; Chinese optical disc format intended to replace DVD): A Chinese optical disc format used for storing video and data.
+- Lernmatrix (heisenbug; Jev 1.31; ): Karl Steinbuch's 1961 learning matrix, an associative memory design.
+- Phase-change Dual (heisenbug; Jev 1.31; Rewritable optical disc standard): A rewritable optical disc format from the late 1990s (PD).
+- Quarter-Inch Cartridge (leak; Jev 1.31; Magnetic tape data storage format): The QIC magnetic tape cartridge format for computer data backup.
+- SmartMedia (leak; Jev 1.31; Memory card format): Toshiba's flash memory card format used in digital cameras and devices.
+- Victim cache (race; Jev 1.31; ): A named CPU cache design (Jouppi) that holds lines evicted from a primary cache.
+- Sony HiFD (leak; Jev 1.30; High capacity floppy disk system): A Sony high-capacity removable floppy disk format from the early 2000s.
+- DECtape (npe; Jev 1.29; Magnetic tape data storage medium): A magnetic tape storage system from Digital Equipment Corporation used with PDP computers.
+- Disk pack (leak; Jev 1.29; Obsolete form of removable media): A removable stack of magnetic disks, such as the IBM 2314 disk pack.
+- Perst (heisenbug; Jev 1.29; ): An embedded object-storage database library from McObject.
+- TMS6100 (heisenbug; Jev 1.29; Read-only memory integrated circuit): A Texas Instruments ROM chip used for speech data in the Speak & Spell.
+- DVD-R DS (leak; Jev 1.28; DVD-R Double Sided): A double-sided recordable DVD format.
+- Iomega Ditto (race; Jev 1.28; Magnetic tape data storage system): Iomega's Ditto line of high-capacity tape drives for backup.
+- Floating-gate MOSFET (leak; Jev 1.28; Type of MOSFET where the gate is electrically isolated): The transistor technology underlying EPROM and flash memory.
+- DVD-R DL (leak; Jev 1.27; DVD Recordable Dual Layer): A dual-layer recordable DVD format.
+- NOMFET (heisenbug; Jev 1.27; Type of field-effect transistor): Nanoparticle organic memory field-effect transistor, a research memory device.
+- Versatile Multilayer Disc (race; Jev 1.27; Failed format intended to compete with Blu-ray and HD DVD): A multilayer optical storage disc format (VMD).
+- Commodore REU (leak; Jev 1.26; Memory expansion technology): RAM Expansion Unit for Commodore 64 and Amiga computers.
+- ST-506/ST-412 (race; Jev 1.26; Hard disk drive): Seagate hard disk interface and drive designations used for data storage.
+- Memistor (heisenbug; Jev 1.25; Electronic circuit element): Bernard Widrow's 1960 memory resistor device.
+- MiniDVD (race; Jev 1.25; 8-centimeter DVD disc): An 8 cm optical disc format used for data storage.
+- Bernoulli Box (leak; Jev 1.24; Removable floppy disk storage system): Iomega's removable floppy-style cartridge drive using the Bernoulli principle, a real storage product.
+- BD-R (leak; Jev 1.23; Blu-ray Disc media that can be written to using an optical disc recorder): BD-R is the recordable Blu-ray optical disc format used for storing data.
+- IBM 3480 (leak; Jev 1.23; Magnetic tape data storage format developed by IBM): IBM 3480 is the family of magnetic tape cartridge subsystems used for data storage.
+- IBM 3592 (race; Jev 1.23; Magnetic tape-based data storage format): IBM 3592 is the enterprise tape cartridge and drive family for data storage.
+- TU81 (heisenbug; Jev 1.23; ): The TU81 was a Digital Equipment Corporation magnetic tape drive.
+- ADR (race; Jev 1.22; Magnetic tape data storage format): Advanced Digital Recording (ADR) was a helical-scan tape data storage format.
+- Apple ProFile (leak; Jev 1.22; Hard disk drive): The Apple ProFile was an early 1980s hard disk drive for Apple computers.
+- Disk II (leak; Jev 1.22; Floppy disk drive for the Apple II computer): Apple's named floppy disk drive, a historical data storage product.
+- +D (race; Jev 1.21; Floppy disk): Plus D, a disk interface and drive system for the ZX Spectrum.
+- Content-addressable storage (race; Jev 1.21; Type of data storage mechanism): A named data storage method used in systems such as Venti and Git.
+- Game Pak (leak; Jev 1.21; Brand name for Nintendo ROM cartridges): Nintendo's named ROM cartridge format used to store game data.
+- Optical tape (race; Jev 1.21; Medium for optical storage): A real optical storage technology using tape media for archival data.
+- Smart Response Technology (race; Jev 1.21; Proprietary caching mechanism by Intel): Intel's named SSD caching technology that accelerates storage for hard drives.
+- Travan (leak; Jev 1.21; Magnetic tape cartridge design): A named magnetic tape cartridge format for data backup.
+- DIMM (npe; Jev 1.20; Computer memory module): Dual Inline Memory Module is a standard form factor for computer RAM.
+- DVD-RAM (leak; Jev 1.20; Variant of DVD designed with random access in mind): DVD-RAM is a rewritable optical disc format used for computer data storage.
+- Blu-ray (npe; Jev 1.19; Digital optical disc format): Blu-ray is an optical disc format widely used for high-capacity data storage.
+- HyperMemory (race; Jev 1.19; Brand by ATI): ATI/AMD HyperMemory is a named technology for using system RAM as graphics memory.
+- IBM 2361 Large Capacity Storage (heisenbug; Jev 1.19; Optional memory for larger IBM System/360 models): The IBM 2361 was a magnetic core storage unit for System/360 mainframes.
+- JEIDA memory card (race; Jev 1.19; Memory card format): The JEIDA standard defined early Japanese memory cards for storing data in portable devices.
+- RK05 (race; Jev 1.19; Disk drive for Digital Equipment Corporation minicomputers): The RK05 was a DEC removable disk pack used for storing data on PDP-11 systems.
+- Cromemco Bytesaver (heisenbug; Jev 1.18; ): A real 1970s S-100 EPROM memory board made by Cromemco.
+- DualDisc (leak; Jev 1.18; Double-sided optical disc): A real two-sided optical disc format from 2004 that stores data.
+- RL01/RL02 (race; Jev 1.18; Cartridge-based hard disk drive format): Real DEC removable disk drives used for data storage.
+- RUIM (race; Jev 1.18; ): A real CDMA removable identity card (RUIM) that stores subscriber data.
+- Sega Card (race; Jev 1.18; Memory cards used for game storage): A real Sega ROM cartridge format for the SG-1000 and Master System.
+- DVD+R DL (leak; Jev 1.17; DVD Recordable Dual Layer): A real dual-layer recordable DVD format.
+- HD DVD (npe; Jev 1.17; Obsolete optical disc format): A real high-definition optical disc format that competed with Blu-ray.
+- HuCard (race; Jev 1.17; ROM cartridge for the TurboGrafx-16): A real NEC PC Engine ROM cartridge format.
+- VMU (leak; Jev 1.17; Memory card for the Dreamcast): Sega Dreamcast Visual Memory Unit, a named removable storage card.
+- Zip drive (leak; Jev 1.17; Removable cartridge disk storage system): Iomega's named removable magnetic disk storage system.
+- zram (race; Jev 1.17; Linux module for compressed RAM): Linux kernel compressed-RAM block device, a named memory technology.
+- DVD+R DS (leak; Jev 1.16; DVD+R Dual Side): Double-sided write-once DVD format, a named optical storage standard.
+- DASH (heisenbug; Jev 1.16; Digital audio tape format): Digital tape format for storing digital audio data on a stationary-head tape machine.
+- DTF (Digital Tape Format) (heisenbug; Jev 1.16; ): Sony's named digital data tape format used for backup storage.
+- FATA (race; Jev 1.16; ): Fibre Attached Technology Adapted, a named enterprise hard disk drive class.
+- Perpendicular magnetic recording (leak; Jev 1.16; Magnetic disk drive recording technology): Named hard disk recording technology that stores bits perpendicular to the platter.
+- AgInSbTe (race; Jev 1.15; Phase-changing material): Phase-change recording alloy used in rewritable optical discs.
+- Content Addressable File Store (race; Jev 1.15; Computer storage device from 1982): CAFS was ICL's 1970s hardware search-and-storage technology for files.
+- Famicom Data Recorder (heisenbug; Jev 1.15; Data cassette recorder for the Family Computer): Nintendo's cassette-tape data storage add-on for the Famicom in Japan.
+- Artificial transmission line (heisenbug; Jev 1.14; ): A delay-line style storage approach used in early computer memory.
+- Fujitsu Eagle (race; Jev 1.14; Hard disk drive for 19-inch rack): Fujitsu's Eagle M2351 was a widely used 1980s disk drive family.
+- IBM 7330 (heisenbug; Jev 1.14; ): IBM 7330 was a 1960s magnetic tape unit.
+- LV-ROM (race; Jev 1.14; LaserDisc-based read-only memory format): Pioneer's LaserVision laserdisc-based read-only data format from the 1980s.
+- Mini CD (race; Jev 1.14; 8 centimeter diameter compact discs): An 8 cm optical disc format used to store data.
+- Shingled Magnetic Recording (SMR) (leak; Jev 1.14; High-density disk drive recording technology): A hard-disk recording technique that overlaps tracks to increase density.
+- Magneto-optical drive (leak; Jev 1.13; Computer drive that uses removable MO media): A rewritable disk technology combining magnetic and laser-optical storage.
+- Nintendo 64 Game Pak (race; Jev 1.13; Nintendo 64 storage medium): The ROM cartridge format that stored N64 game data.
+- GD-ROM (leak; Jev 1.12; Proprietary optical disc format used in the Dreamcast and other Sega systems): A proprietary optical disc format used to store data in the Sega Dreamcast console.
+- Quantum Fireball (race; Jev 1.12; 3.5-inch hard disk drive made by Quantum Corporation): A product line of hard disk drives from Quantum Corporation.
+- Super Density Disc (heisenbug; Jev 1.12; ): A 1990s optical disc format proposed by Toshiba and others as a DVD precursor.
+- HD NVD (heisenbug; Jev 1.10; ): A real but obscure Chinese high-definition optical disc format (New Versatile Disc).
+- Western Digital Raptor (leak; Jev 1.10; American high performance hard disk drives): A real, named line of high-performance hard disk drives from Western Digital.
+- Aperture card (race; Jev 1.09; Punch card in which a piece of microfilm is mounted): A real punched-card storage format with a microfilm frame for engineering records.
+- Blu-spec (race; Jev 1.09; Read-only optical disc for high-fidelity audio storage): Blu-spec is a Sony/Panasonic optical disc format for storing data on CDs and DVDs.
+- IBM 3590 (race; Jev 1.09; IBM series of tape drives and media): The IBM 3590 (Magstar) is a mainframe tape cartridge storage system.
+- Nintendo Game Card (leak; Jev 1.09; Game cartridge used on some Nintendo video game consoles): Nintendo's official name for its flash/ROM cartridge format used to store game data on consoles.
+- RAIM (race; Jev 1.09; Computer RAM design feature): IBM's RAIM (Redundant Array of Independent Memory) is a memory-protection scheme used in z196 and later mainframes.
+- Extended memory (npe; Jev 1.08; Section of computer memory in PC compatibles): Extended memory is the named PC memory scheme (XMS) for addressing RAM above 1 MB.
+- I-RAM (race; Jev 1.08; RAM disk as storage device): The I-RAM (Gigabyte) is a RAM-based storage device that presents itself as a hard drive.
+- Memtransistor (heisenbug; Jev 1.08; Experimental multi-terminal electronic component): A memtransistor is a research device combining memory and transistor functions, described in academic papers.
+- ULLtraDIMM (race; Jev 1.08; Solid state storage device): SanDisk's NAND flash SSD that plugs into a DIMM memory slot, from 2013.
+- Indus GT (heisenbug; Jev 1.07; Floppy disk drive): A 1980s floppy disk drive for Apple II computers from Indus Systems.
+- PocketStation (leak; Jev 1.07; PlayStation Memory Card and PDA by Sony): Sony's PlayStation memory card with a built-in mini-console that stores save data.
+- tmpfs (leak; Jev 1.07; Temporary file system on Unix-like systems): A Unix and Linux temporary filesystem that stores data in RAM and swap.
+- Commodore D9060 (race; Jev 1.06; Family of hard drives): A 1980s hard disk drive sold for Commodore PET/CBM systems, a real named storage device.
+- Shift register lookup table (heisenbug; Jev 1.06; ): The FPGA SRL technique stores data in lookup tables built from shift registers, a named Xilinx implementation.
+- SNES Game Pak (leak; Jev 1.06; Cartridges for the Super Nintendo Entertainment System): The SNES cartridge format that stores ROM data, a real named storage medium.
+- GST (race; Jev 1.05; Germanium-antimony-tellurium material): Germanium-antimony-tellurium is the phase-change alloy used in phase-change memory, commonly called GST.
+- IBM Magstar MP 3570 (race; Jev 1.05; Series of tape drives and data storage media formats by IBM): A named IBM magnetic tape cartridge drive used for computer data storage.
+- Quantum Bigfoot (leak; Jev 1.05; Series of hard disk drives produced by Quantum Corp): A named Quantum hard disk drive line used for computer data storage.
+- Analog feedback shift register (race; Jev 1.04; ): A historical analog memory technology built from shift registers.
+- Open-channel SSD (race; Jev 1.04; ): A flash SSD design that exposes physical flash to the host, standardised via LightNVM.
+- Cassette tape (npe; Jev 1.03; Magnetic audio tape recording format): Compact Cassette tape was widely used to store programs and data on home computers.
+- Distribution Media Format (race; Jev 1.03; Computer floppy disk format): Microsoft's extended 1.68 MB floppy format used for software distribution.
+- Videodisc (race; Jev 1.03; Random-access disc containing audio and analog video signals): Optical videodisc formats such as LaserDisc were used to store computer data.
+- Compact Cassette (npe; Jev 1.02; Form of physical media): Magnetic cassette tape was a common data storage medium for early home computers.
+- Burst buffer (heisenbug; Jev 1.01; Storage layer in high-performance computing): A named HPC storage layer that uses fast flash or NVRAM to absorb I/O bursts, though it is closer to a storage architecture than a memory technology.
+- Web Storage (leak; Jev 1.01; Client-side data storage in web browsers): The Web Storage API (localStorage and sessionStorage) is a named browser mechanism for storing data on the client computer.
+- Game Boy Game Pak (race; Jev 1.00; Video game cartridge): Nintendo's name for the Game Boy cartridge, a named medium storing ROM and save data.
+- IndexedDB (race; Jev 1.00; JavaScript application programming interface): IndexedDB is a named browser API for storing structured data on the client computer.
+- ROM cartridge (npe; Jev 1.00; Replaceable device used for the distribution and storage of video games): A named removable medium that stores program data in read-only memory, used in many consoles and computers.
+- Transcendent memory (race; Jev 1.00; Linux kernel feature): Transcendent memory (tmem) is a real Linux kernel and Xen mechanism that stores pages in memory pools, though it is obscure.
+
+## Found, but only in the Inbox (never played)
+
+- Memristor (Jev 1.40)
+
+## Rejected by the judge
+
+- Rod memory (Jev 1.98): Not confident it is a recognised named memory technology.
+- Registered memory (Jev 1.97): Refers to a buffering design attribute of memory modules, not a named storage technology.
+- Ferroelectric flash memory (Jev 1.96): Not a standard named technology; the established names are FeRAM and FeFET.
+- Mellon optical memory (Jev 1.95): Unsure whether this is a recognised named optical memory technology.
+- Regenerative capacitor memory (Jev 1.94): Unsure whether this is a recognised named technology rather than a description.
+- Semiconductor memory (Jev 1.93): Too broad a category to count as a named technology.
+- Dimond ring (Jev 1.87): Not a recognised memory technology.
+- FJG RAM (Jev 1.85): I can't identify a real memory technology by this name.
+- Fotron (Jev 1.83): I can't confirm it as a real memory technology.
+- SOLIDAC (Jev 1.82): I can't confirm it as a real memory technology.
+- DDR6 SDRAM (Jev 1.79): I can't confirm that a DDR6 standard exists.
+- Computron tube (Jev 1.77): I can't confirm it as a real memory technology.
+- Read-mostly memory (Jev 1.77): It's a generic category of memory, not a specific named technology.
+- Dwarsligger (Jev 1.76): It is a Dutch word for a railway sleeper, not a memory technology.
+- Conductive anodic filament (Jev 1.75): It is a PCB failure mechanism, not a memory technology.
+- DDR3L-RS (Jev 1.75): I can't confirm it as a real memory technology.
+- Foto-Mem (Jev 1.75): I can't confirm it as a real memory technology.
+- Sequential access memory (Jev 1.73): It is a generic category, not a specific named technology.
+- Cache (computing) (Jev 1.69): Cache is a general concept and memory level, not a single named technology.
+- Analog delay line (Jev 1.68): A generic category; the named instance is the mercury delay line, which this does not specify.
+- Bi-directional delay line (Jev 1.68): Not a recognised named memory technology.
+- Internal RAM (Jev 1.68): A generic description of on-chip memory, not a named technology.
+- Molecular memory (Jev 1.67): A generic research concept, not a specific named technology.
+- Carousel memory (Jev 1.66): Not a recognised named storage technology.
+- VRPM (Jev 1.65): Not a recognised computer memory technology.
+- Texture memory (Jev 1.64): A generic term for GPU memory holding textures, not a named technology.
+- Twystron (Jev 1.64): A microwave amplifier tube, not a memory technology.
+- Additron tube (Jev 1.63): A vacuum tube type, not a recognised memory technology.
+- Nonvolatile BIOS memory (Jev 1.62): A generic description, not a named technology.
+- SMLC (Jev 1.62): Not a recognised computer memory technology.
+- TX-2 Tape System (Jev 1.62): Not a recognised named memory technology.
+- AMBIT (Jev 1.61): Not a recognised computer memory technology.
+- ICPRAM (Jev 1.60): I can't confirm this as a named memory technology.
+- Magnetic storage (Jev 1.58): This is a general category, not a named technology.
+- Register file (Jev 1.58): This is a generic CPU component, not a named storage technology.
+- Chipkill (Jev 1.57): Chipkill is an error-correction scheme for memory, not a storage technology.
+- Para-Man (Jev 1.57): I don't recognise this as any real memory technology.
+- Tape relay (Jev 1.57): This isn't a recognised named memory technology.
+- Optical storage (Jev 1.56): This is a general category, not a named technology.
+- Sensistor (Jev 1.56): Sensistor is a sensor-type device, not a memory technology.
+- Holographic Versatile Card (Jev 1.55): I can't confirm this as an established named storage technology.
+- MAGSTEC (Jev 1.55): MAGSTEC is a conference, not a storage technology.
+- Nano Memory (Jev 1.55): I don't recognise this as an established named memory technology.
+- REPROM (Jev 1.55): I can't confirm this as a named memory technology.
+- ToFeT (Jev 1.55): I can't confirm this as a named memory technology.
+- Akoustolith (Jev 1.53): I can't confirm it as a named computer memory technology.
+- EBeam (Jev 1.53): It is a generic descriptor, not a single named technology.
+- Linear Flash (Jev 1.53): I can't confirm it as a named computer memory technology.
+- Herman ring (Jev 1.52): It is a distributed-algorithms topology, not a memory technology.
+- SAMPL (Jev 1.52): I can't confirm it as a named computer memory technology.
+- Filled cable (Jev 1.51): It is a cable type, not a memory technology.
+- Hicap (Jev 1.51): I can't confirm it as a named computer memory technology.
+- Tub file (Jev 1.51): It is not a known computer memory technology.
+- IN4S (Jev 1.50): I can't confirm it as a named computer memory technology.
+- 6264 (Jev 1.49): It is a chip part number (HM6264 SRAM), not a technology name.
+- ADMAR (Jev 1.49): I can't confirm it as a named computer memory technology.
+- MIR (computer) (Jev 1.49): MIR was a computer system, not a memory technology.
+- Paper data storage (Jev 1.49): This is a generic category, not a named technology; punched paper tape would be a specific instance.
+- ReFLEX (Jev 1.49): ReFLEX is a Motorola paging protocol, not a storage technology.
+- EDT (Univac) (Jev 1.48): Unable to confirm a named Univac storage technology by this name.
+- Glow plate (Jev 1.48): No known named computer memory technology goes by this name.
+- PC² (Jev 1.48): No known named computer memory technology uses this designation.
+- A-RAM (Jev 1.47): Unable to confirm a named memory technology by this name.
+- HD-Rosetta (Jev 1.47): Unable to confirm this as a named storage product; the Rosetta Disk is a different, known item.
+- Jake2 (Jev 1.47): Jake2 is a Java port of the Quake II engine, not a storage technology.
+- MVCML (Jev 1.46): Unable to identify this as a computer memory technology.
+- Permatemp (Jev 1.45): Unable to identify this as a computer memory technology.
+- SAM1 (Jev 1.45): No recognised memory technology by this name.
+- Stacked Volumetric Optical Disc (Jev 1.45): Not a established named technology I can confirm.
+- IBM 738 (Jev 1.44): Cannot confirm this as a memory or storage technology.
+- IODD (Jev 1.44): No recognised storage technology by this name.
+- PeSIT (Jev 1.44): A file transfer protocol, not a storage technology.
+- Digital cassettes (Jev 1.43): Generic phrase, not a specific named technology.
+- ESeL (Jev 1.43): No recognised memory technology by this name.
+- MARID (Jev 1.43): No recognised memory technology by this name.
+- Music Screeners (Jev 1.43): Not a computer storage technology.
+- TANGO (Jev 1.43): No recognised memory technology by this name.
+- UNITYPER (Jev 1.43): Not a recognised computer storage technology.
+- Bubbler cylinder (Jev 1.42): Not a recognised name; the real technology is magnetic bubble memory.
+- DCache (Jev 1.42): Refers to caching or distributed storage software, not a memory technology.
+- Read–write memory (Jev 1.42): Generic term describing a class of memory, not a named technology.
+- Astron Card (Jev 1.41): No recognised memory technology by this name.
+- CONFU (Jev 1.41): No recognised memory technology by this name.
+- Flip-flop (electronics) (Jev 1.41): A circuit element that stores a bit, not a named memory technology.
+- Mixtur (Jev 1.41): No recognised memory technology by this name.
+- Processor register (Jev 1.41): A generic CPU concept, not a named memory technology.
+- RAMiCS (Jev 1.41): Not a memory technology I can identify with confidence.
+- Write-only memory (engineering) (Jev 1.41): A joke term for memory that can be written but never read, not a real technology.
+- 1 33 honeycomb (Jev 1.40): Not a memory technology I can identify.
+- CEDAR-FOX (Jev 1.40): Not a memory technology I can identify.
+- EU-CyCLONe (Jev 1.40): Not a memory technology I can identify.
+- Hitachi eBworx (Jev 1.40): Not a memory technology I can identify.
+- Hybrid disc (Jev 1.40): A generic term, not a specific named technology.
+- KVN-49 (Jev 1.40): Not a memory technology I can identify.
+- Scalable Linear Recording (Jev 1.40): Not a memory technology I can identify.
+- Tikker (Jev 1.40): Not a memory technology I can identify.
+- Write once read many (Jev 1.40): A generic category of storage (WORM), not a named technology.
+- 1 52 honeycomb (Jev 1.39): Not a memory technology I can identify.
+- CER-20 (Jev 1.39): Not a memory technology I can identify.
+- EPLaR (Jev 1.39): Not a memory technology I can identify.
+- MK II FPA (Jev 1.39): Not a memory technology I can identify.
+- Parametron (Jev 1.39): A logic element used in early computers, not a memory technology.
+- TeLQAS (Jev 1.39): Not a memory technology I can identify.
+- DEC SED (Jev 1.38): Not a memory technology I can identify.
+- Magnetic Drum Digital Differential Analyzer (Jev 1.38): This is a 1950s computer, not a memory technology.
+- Old World ROM (Jev 1.38): Apple's name for an older firmware generation, not a storage technology.
+- Plasmatron (Jev 1.38): Unable to identify it as a computer memory technology.
+- Solid-state storage (Jev 1.38): A generic category, not a named technology.
+- Wang B-machine (Jev 1.38): Unable to identify it as a named memory technology.
+- Write Once Read Forever (Jev 1.38): A mangled expansion of WORM (Write Once Read Many).
+- BATM (Jev 1.37): Unable to identify it as a computer memory technology.
+- FeONIC (Jev 1.37): Unable to identify it as a computer memory technology.
+- MOAP (Jev 1.37): Unable to identify it as a computer memory technology.
+- Trancitor (Jev 1.37): Unable to identify it as a computer memory technology.
+- Ucell (Jev 1.37): Unable to identify it as a computer memory technology.
+- Boot ROM (Jev 1.36): A generic role for ROM used at startup, not a named technology.
+- Feolite (Jev 1.36): Unable to identify it as a computer memory technology.
+- IBM 1712 (Jev 1.36): Unable to identify it as a computer memory technology.
+- KSD-64 (Jev 1.36): Unable to identify it as a computer memory technology.
+- MiRNEST (Jev 1.36): Unable to identify it as a computer memory technology.
+- Siemens DCO (Jev 1.36): Unable to identify it as a computer memory technology.
+- Wire spring relay (Jev 1.36): A switching relay type, not a memory technology.
+- EOS memory (Jev 1.35): Unable to identify it as a computer memory technology.
+- Electronic quantum holography (Jev 1.35): It is an electron-imaging technique, not a data storage technology.
+- IpDTL (Jev 1.35): I cannot identify it as a memory or storage technology.
+- Ledex (Jev 1.35): Ledex is a maker of electromechanical components, not a known memory technology.
+- NaSHA (Jev 1.35): It is a hash function, not a storage technology.
+- EADAS (Jev 1.34): I cannot identify it as a memory or storage technology.
+- ECTF (Jev 1.34): I cannot identify it as a memory or storage technology.
+- Imzy (Jev 1.34): I cannot identify it as a memory or storage technology.
+- Literatronica (Jev 1.34): It appears to be a made-up or unrelated term, not a storage technology.
+- New World ROM (Jev 1.34): It is not a recognized named memory technology.
+- Relay (Jev 1.34): Relay is a generic switching component, not a named memory technology.
+- The Badger Drive (Jev 1.34): I cannot identify it as a real storage technology.
+- EDT (Digital) (Jev 1.33): EDT was a DEC text editor, not a memory technology.
+- Foradian (Jev 1.33): I cannot identify it as a memory or storage technology.
+- IBM STAIRS (Jev 1.33): STAIRS was IBM text-retrieval software, not a storage technology.
+- KOV-21 (Jev 1.33): I cannot identify it as a memory or storage technology.
+- MagCom (Jev 1.33): I cannot identify it as a memory or storage technology.
+- U-form (Jev 1.33): I can't identify it as a named computer memory technology.
+- AC3D (Jev 1.32): It is a 3D modelling program, not a storage technology.
+- EcoDisc (Jev 1.32): I can't identify it as a named storage technology.
+- Endless tape cartridge (Jev 1.32): It is a generic description, and I can't confirm a specific named technology.
+- IBM Chiphopper (Jev 1.32): I can't verify it as a real IBM storage technology.
+- Lambda diode (Jev 1.32): It is an electronic component, not a memory technology.
+- Mitsubishi Pedion (Jev 1.32): I can't identify it as a named memory technology.
+- ADSO (Jev 1.31): I can't identify it as a named storage technology.
+- E-novine (Jev 1.31): It is a Serbian news website, not a storage technology.
+- JetPAG (Jev 1.31): I can't identify it as a named storage technology.
+- Junctor (Jev 1.31): It is a telephone switching term, not a memory technology.
+- Pulse-cross (Jev 1.31): I can't identify it as a named memory technology.
+- QUED/M (Jev 1.31): It is a text-editing system, not a storage technology.
+- Solid set (Jev 1.31): I can't identify it as a named storage technology.
+- UIMID (Jev 1.31): I can't identify it as a named storage technology.
+- Amiga Chip RAM (Jev 1.30): A memory region on the Amiga rather than a distinct storage technology, so unsure.
+- AnIML (Jev 1.30): An XML data-exchange format for analytical chemistry, not a storage technology.
+- Aperture (computer memory) (Jev 1.30): A memory-mapping window concept, not a storage technology.
+- Fairchild 9440 (Jev 1.30): Unable to confirm it as a named memory product.
+- ITFET (Jev 1.30): Unable to confirm it as a named memory technology.
+- METAL MT (Jev 1.30): Unable to confirm it as a named storage technology.
+- Angel F (Jev 1.29): Unable to confirm it as a named storage technology.
+- Cache on a stick (Jev 1.29): A casual description, not a named technology.
+- HP Memory Spot chip (Jev 1.29): Unable to confirm it as a named memory product.
+- Holt graph (Jev 1.29): Not a storage technology; unable to confirm it as one.
+- STS relay (Jev 1.29): Unable to confirm it as a named storage technology.
+- P-rep (Jev 1.28): A blockchain delegate term, not a storage technology.
+- AV drive (Jev 1.27): A generic product-line label, not a named technology.
+- Bates's chip (Jev 1.27): Unable to confirm it as a named memory technology.
+- Distributed cache (Jev 1.27): A generic architecture concept, not a named technology.
+- IBM 709/90 9PAC (Jev 1.27): I can't confirm this as a named memory technology.
+- Tubular NDT (Jev 1.27): I can't confirm this as a named memory technology.
+- Flipover (Jev 1.26): Not a recognised memory technology.
+- GISSD (Jev 1.26): Not a recognised memory technology.
+- Hyper CD-ROM (Jev 1.26): I can't confirm this as a named storage technology.
+- IBM 1013 (Jev 1.26): I can't confirm this as a memory technology.
+- IBM IS1 (Jev 1.26): I can't confirm this as a memory technology.
+- Lucky Logic (Jev 1.26): Not a recognised memory technology.
+- Memory card (Jev 1.26): A generic category rather than a named technology.
+- SEVENDIP (Jev 1.26): Not a recognised memory technology.
+- Translight (Jev 1.26): Not a recognised memory technology.
+- A-buffer (Jev 1.25): A rendering algorithm, not a memory technology.
+- Control store (Jev 1.25): A generic architectural role rather than a named technology.
+- FIFO (electronic) (Jev 1.25): A generic data structure, not a named technology.
+- Haizol (Jev 1.25): Not a recognised memory technology.
+- Shared graphics memory (Jev 1.25): A generic concept, not a named technology.
+- Taptu (Jev 1.25): Not a recognised memory technology.
+- Ternac (Jev 1.25): Not a recognised memory technology.
+- VELCT (Jev 1.25): Not a recognised memory technology.
+- Mark sense (Jev 1.24): Mark sense is a data-entry technique for reading marked forms, not a data storage technology.
+- Memoware (Jev 1.24): Memoware is a term for documents and software for Palm handhelds, not a memory technology.
+- Room square (Jev 1.24): A Room square is a combinatorial design in mathematics, not a storage technology.
+- Uniformity tape (Jev 1.24): I cannot identify this as a real computer storage technology.
+- Argentaffin (Jev 1.23): Argentaffin is a biological term for cells that stain with silver salts, not computing.
+- CS23D (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Cord circuit (Jev 1.23): A cord circuit is a telephone switchboard component, not a memory technology.
+- Heilbronn set (Jev 1.23): The Heilbronn set is a geometry problem, not a storage technology.
+- LiViD (Jev 1.23): I cannot confidently identify this as a real computer storage technology.
+- MT3D (Jev 1.23): I cannot identify this as a real computer storage technology.
+- MultiLevel Recording (Jev 1.23): Multilevel recording is a generic technique rather than a named storage technology.
+- PROPT (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Spacistor (Jev 1.23): Spacistor was a semiconductor device, not a memory technology I can confirm.
+- Springloops (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Sup'R'Mod (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Theograph (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Tri-cell (Jev 1.23): I cannot identify this as a real computer storage technology.
+- Board solid-state drive (Jev 1.22): Generic description of a drive form factor, not a named technology.
+- CIFA (computer) (Jev 1.22): Not a recognised named memory or storage technology.
+- Distributed shared memory (Jev 1.22): A general architectural concept, not a named storage technology.
+- ISilo (Jev 1.22): A document/ebook reader app, not a storage technology.
+- Relay network (Jev 1.22): Generic networking term, not a memory technology.
+- STec (Jev 1.22): A company name, not a technology.
+- SURAN (Jev 1.22): Not a recognised storage technology.
+- Sidewire (Jev 1.22): Not a recognised storage technology.
+- Sultine (Jev 1.22): Not a recognised storage technology.
+- D-book (Jev 1.21): Not a recognised storage technology.
+- DCMO (Jev 1.21): Not a recognised storage technology.
+- DVD-D (Jev 1.21): Not a standard DVD format (standard names include DVD-R, DVD-RW, DVD-RAM).
+- Line Records (Jev 1.21): Not a recognised storage technology.
+- Magnetic spin vortex disc (Jev 1.21): Not a recognised storage technology.
+- OATS (Jev 1.21): Not a recognised storage technology.
+- Pulse (ALM) (Jev 1.21): Not a recognised storage technology.
+- Sonotope (Jev 1.21): Not a recognised storage technology.
+- Accent R (Jev 1.20): Not a recognised storage technology.
+- Atlantis PbeM (Jev 1.20): Atlantis is a play-by-email game, not a data storage technology.
+- IBM 6400 (Jev 1.20): Not a recognised IBM memory or storage technology.
+- IBM Current (Jev 1.20): Not a recognised named memory or storage technology.
+- Mag+ (Jev 1.20): Mag+ is a digital magazine publishing platform, not a storage technology.
+- MedSLT (Jev 1.20): MedSLT is a medical speech translation system, not a storage technology.
+- Nrrd (Jev 1.20): Nrrd is a raster data file format, not a memory technology.
+- VRAS (Jev 1.20): Not a recognised named memory or storage technology.
+- AQuoSA (Jev 1.19): AQuoSA is a real-time scheduling framework, not a storage technology.
+- Code-O-Graph (Jev 1.19): Not a recognised named memory or storage technology.
+- Data Storage Technology (Jev 1.19): A generic phrase, not a named technology.
+- IBM Director (Jev 1.19): IBM Director is systems management software, not a storage technology.
+- IZOSTAT (Jev 1.19): Not a recognised named memory or storage technology.
+- Kelly's ZnS (Jev 1.19): Not a recognised named memory or storage technology.
+- LS-R (Jev 1.19): Not a recognised named memory or storage technology.
+- Motorola Type II VOC (Jev 1.19): Not a recognised named memory or storage technology.
+- Okena (Jev 1.19): Not a recognised named memory or storage technology.
+- Organ-pipe scanner (Jev 1.19): Unable to confirm this as a named memory or storage technology.
+- UFMOD (Jev 1.19): Not a recognised named memory or storage technology.
+- UNISUR (Jev 1.19): Not a recognised computer storage technology.
+- Volatile memory (Jev 1.19): A general category of memory, not a named technology.
+- AIM+ (Jev 1.18): Not a recognised computer storage technology.
+- Blossom (functional) (Jev 1.18): Not a recognised computer storage technology.
+- DIMPL (Jev 1.18): Not a recognised computer storage technology.
+- Firstpex (Jev 1.18): Not a recognised computer storage technology.
+- Green card (IBM/360) (Jev 1.18): Not a confidently identified IBM/360 storage medium.
+- Lace card (Jev 1.18): A lace-making or Jacquard card, not a computer storage technology.
+- STart (Jev 1.18): Not a recognised computer storage technology.
+- Spaghetti wires (Jev 1.18): An informal description, not a named technology.
+- Fuzzy bit (Jev 1.17): A concept from fuzzy logic or quantum computing, not a named memory technology.
+- CodeBook (Jev 1.17): Not a recognised computer storage technology.
+- Data card (Jev 1.17): A generic term, not a named technology.
+- HDX4 (Jev 1.17): Not a recognised computer storage technology.
+- HP RTR (Jev 1.17): Not a confidently identified storage technology.
+- IBM 357 (Jev 1.17): Not a confidently identified storage technology.
+- Magazeta (Jev 1.17): Not a recognised computer storage technology.
+- Second Generation Multiplex (Jev 1.17): Not a recognised named memory technology.
+- StorageTek tape formats (Jev 1.17): A generic category of formats, not one named technology.
+- VCell (Jev 1.17): Known as a biology simulation environment, not a memory technology.
+- CALM M5 (Jev 1.16): Not a recognised memory technology.
+- CEA Cesta (Jev 1.16): A French laser/supercomputing facility, not a memory technology.
+- DBOMP (Jev 1.16): Not a recognised memory technology.
+- Jaman (Jev 1.16): Not a recognised memory technology.
+- RAYDAC (Jev 1.16): Raytheon's computer, not itself a memory technology.
+- RNA CoSSMos (Jev 1.16): Not a recognised memory technology.
+- Register spring (Jev 1.16): Not a recognised named memory technology.
+- UniDIMM (Jev 1.16): Not confidently recognised as a memory technology.
+- Wax jack (Jev 1.16): Not a recognised memory technology.
+- AbMAN (Jev 1.15): Not a recognised memory technology.
+- Aldiscon (Jev 1.15): Not a recognised memory technology.
+- Byteflight (Jev 1.15): An automotive communication bus, not a memory technology.
+- Cam-6 (Jev 1.15): Not a recognised memory technology.
+- Combs method (Jev 1.15): Not a known named data-storage technology.
+- DC-International (Jev 1.15): Unsure of this as a named memory or storage technology.
+- ELDIS (Jev 1.15): Not a known named storage technology.
+- Micropup (Jev 1.15): Not a known named storage technology.
+- Mixx (Jev 1.15): Not a known named storage technology.
+- PIND (Jev 1.15): Not a known named storage technology.
+- PSE-36 (Jev 1.15): Not a known named storage technology.
+- Pandesic (Jev 1.15): Not a known named storage technology.
+- Paxfire (Jev 1.15): Not a known named storage technology.
+- Project DReaM (Jev 1.15): Not a known named storage technology.
+- QuarkImmedia (Jev 1.15): Not a known named storage technology.
+- SYMPL (Jev 1.15): A programming language, not a storage technology.
+- Shared memory (Jev 1.15): A generic concept, not a named memory technology.
+- Xdime (Jev 1.15): Not a known named storage technology.
+- 2 22 honeycomb (Jev 1.14): Not a known named storage technology.
+- AC-2 (Jev 1.14): Not a known named storage technology.
+- BURS (Jev 1.14): Not a known named storage technology.
+- DG/L (Jev 1.14): Not a known named storage technology.
+- Flont (Jev 1.14): Not a known named storage technology.
+- GSI3D (Jev 1.14): Not a known named storage technology.
+- MECIPT (Jev 1.14): Not a recognised memory technology.
+- SMA* (Jev 1.14): A search algorithm, not a memory technology.
+- Three-way hybrid (Jev 1.14): Not a recognised memory technology.
+- X10 accelerated floppy drive (Jev 1.14): Not a recognised named technology.
+- Bi-twin chain (Jev 1.13): Not a recognised memory technology.
+- ExpressCache (Jev 1.13): Not a recognised memory technology I can confirm.
+- LongHaul (Jev 1.13): A CPU power-management technology, not memory storage.
+- Low power flip-flop (Jev 1.13): A generic circuit type, not a named memory technology.
+- Magsformiles (Jev 1.13): Not a recognised memory technology.
+- Mix & Genest (Jev 1.13): Not a recognised memory technology.
+- Nib-Lit (Jev 1.13): Not a recognised memory technology.
+- SEMCI (Jev 1.13): Not a recognised memory technology.
+- SPARUL (Jev 1.13): A SPARQL update language, not memory technology.
+- SUMIT (Jev 1.13): Not a recognised memory technology.
+- Silicon Disk System (Jev 1.13): Not a recognised memory technology I can confirm.
+- TOra (Jev 1.13): A database tool, not a memory technology.
+- Apple FileWare (Jev 1.12): Unsure whether this is a real storage product.
+- Aqion (Jev 1.12): Not a recognised memory technology.
+- Columbia MM (Jev 1.12): Not a recognised memory technology I can confirm.
+- D/CAS (Jev 1.12): Not a recognised memory technology.
+- DISCUS (Jev 1.12): No known memory or storage technology by this name; unsure, so not a member.
+- Hipp reversible disk signal (Jev 1.12): Not a recognised storage technology.
+- History of IBM magnetic disk drives (Jev 1.12): A topic or article title, not a named technology.
+- IMP-16 (Jev 1.12): A 16-bit microprocessor, not a memory technology.
+- ISqFt (Jev 1.12): Not a recognised storage technology.
+- LightSurf (Jev 1.12): A company name, not a storage technology.
+- MANOC (Jev 1.12): Not a recognised storage technology.
+- OEDN (Jev 1.12): Not a recognised storage technology.
+- Optical recording (Jev 1.12): A generic category, not a named technology.
+- ParisLike (Jev 1.12): Not a recognised storage technology.
+- ProDigi (Jev 1.12): Not a recognised storage technology.
+- Rainbow storage (Jev 1.12): Not a recognised named storage technology.
+- S1C6x (Jev 1.12): A microcontroller series, not a memory technology.
+- SLUC (Jev 1.12): Not a recognised storage technology.
+- ACeS (Jev 1.11): A satellite telephone service, not a storage technology.
+- Coreu (Jev 1.11): Not a recognised storage technology.
+- Do3D (Jev 1.11): Not a recognised storage technology; unsure.
+- Drop and insert (Jev 1.11): Not a storage technology.
+- IBM 3196 (Jev 1.11): An IBM terminal, not a memory technology.
+- MX-2900ZOOM (Jev 1.11): Not a recognised storage technology.
+- Maghound (Jev 1.11): Not a recognised storage technology.
+- Magnetic nanoring (Jev 1.11): A descriptive research concept, not a named technology; unsure.
+- Optical disc recording technologies (Jev 1.11): A category of technologies, not a single named technology.
+- PTQL (Jev 1.11): Not a known data storage technology.
+- SFOX (Jev 1.11): Not a known data storage technology.
+- TexRD (Jev 1.11): Not a known data storage technology.
+- UIMX (Jev 1.11): Known as a UI builder toolkit, not a storage technology.
+- 866A (Jev 1.10): Not a known data storage technology.
+- DipNote (Jev 1.10): Known as a messaging product, not a storage technology.
+- FireWave (Jev 1.10): Not a known data storage technology.
+- Floppy disk variants (Jev 1.10): A category of media, not a single named technology.
+- GENtle (Jev 1.10): Known as DNA sequence software, not a storage technology.
+- Hall circles (Jev 1.10): Not a known data storage technology.
+- IVUE (Jev 1.10): Not a known data storage technology.
+- K1839 (Jev 1.10): Not a known data storage technology.
+- KG-13 (Jev 1.10): Known as a cipher device, not a storage technology.
+- MECS (Jev 1.10): Not a known data storage technology.
+- SQuORE (Jev 1.10): Not a known data storage technology.
+- Serial Port Memory Technology (Jev 1.10): Unable to confirm it as a named, established memory technology.
+- TV Key (Jev 1.10): Not a known data storage technology.
+- The Dot and Line (Jev 1.10): Not a known data storage technology.
+- Thor-CD (Jev 1.10): Unable to confirm it as a named storage technology.
+- VIVmag (Jev 1.10): Not a known data storage technology.
+- VLYNQ (Jev 1.10): A chip interconnect bus, not a storage technology.
+- Channel memory (Jev 1.09): Not a recognised named memory technology.
+- English Electric Kingston (Jev 1.09): Not a recognised named memory technology.
+- Hardware register (Jev 1.09): A generic concept, not a named technology.
+- Helix SF (Jev 1.09): Not a recognised named memory technology.
+- IBM 416 (Jev 1.09): Not a recognised named memory technology.
+- Iskradata 1680 (Jev 1.09): Not a recognised named memory technology.
+- NEi Fusion (Jev 1.09): Not a recognised named memory technology.
+- ScerTF (Jev 1.09): Not a recognised named memory technology.
+- Tape cartridge (Jev 1.09): A generic category, not a named technology.
+- Teltron tube (Jev 1.09): A cathode-ray tube used for physics demonstrations, not memory.
+- Type 293 radar (Jev 1.09): A radar, not a memory technology.
+- Virtual Storage Personal Computing (Jev 1.09): Not a recognised named memory technology.
+- Wunderlich (vacuum tube) (Jev 1.09): Not a recognised named memory technology.
+- A-MAC (Jev 1.08): Not a recognised named memory technology.
+- Atdmt (Jev 1.08): Not a recognised named memory technology.
+- Dualex (Jev 1.08): Not a recognised named memory technology.
+- Hard Disk 20SC (Jev 1.08): Not a recognised named memory technology.
+- IVDR (Jev 1.08): Not a recognised named memory technology.
+- Namo Media (Jev 1.08): I can't identify a memory technology by this name.
+- Packed storage matrix (Jev 1.08): This is a generic description, not a named technology.
+- Planz (Jev 1.08): I can't identify a memory technology by this name.
+- Probiv (Jev 1.08): I can't identify a memory technology by this name.
+- Riplock (Jev 1.08): I can't identify a memory technology by this name.
+- SAtel (Jev 1.08): I can't identify a memory technology by this name.
+- SMARTech (Jev 1.08): I can't identify a memory technology by this name.
+- Soho Loop (Jev 1.08): I can't identify a memory technology by this name.
+- Super Audio CD (Jev 1.08): It is an audio disc format, not a storage technology used in computers.
+- Systrip (Jev 1.08): I can't identify a memory technology by this name.
+- Transcriptors (Jev 1.08): I'm unsure this is a named memory technology.
+- ArVid (Jev 1.07): I can't identify a memory technology by this name.
+- CER-202 (Jev 1.07): I can't identify a memory technology by this name.
+- History of the floppy disk (Jev 1.07): This is a topic, not a named technology.
+- Nintendo optical discs (Jev 1.07): This is a category of media, not a single named technology.
+- Pcmicro (Jev 1.07): I can't identify a memory technology by this name.
+- Pocket Disc (Jev 1.07): I can't identify a memory technology by this name.
+- Robomagellan (Jev 1.07): I can't identify a memory technology by this name.
+- Rod group (Jev 1.07): I'm unsure this is a named memory technology.
+- SM-4 (Jev 1.07): I can't identify a memory technology by this name.
+- CRAC-II (Jev 1.06): I can't identify a memory technology by this name.
+- DVD card (Jev 1.06): No recognised named storage technology by this name.
+- Dip reader (Jev 1.06): No recognised named storage technology by this name.
+- E-Material (Jev 1.06): No recognised named storage technology by this name.
+- ESMexpress (Jev 1.06): No recognised named storage technology by this name.
+- ETAP-3 (Jev 1.06): No recognised named storage technology by this name.
+- FETI-DP (Jev 1.06): A domain-decomposition numerical method, not a storage technology.
+- Joe-E (Jev 1.06): A secure subset of Java, not a memory or storage technology.
+- Kelly network (Jev 1.06): No recognised named storage technology by this name.
+- LYS-16 (Jev 1.06): No recognised named storage technology by this name.
+- Mandrel wrapping (Jev 1.06): A manufacturing or winding process term, not a named storage technology.
+- Mercury relay (Jev 1.06): A switching relay type; the memory technology is the Mercury delay line, which is not what was typed.
+- Motorola Type I (Jev 1.06): No recognised named storage technology by this name.
+- NS/Stick (Jev 1.06): No recognised named storage technology by this name.
+- Nexidia (Jev 1.06): A speech analytics product, not a storage technology.
+- Non-uniform memory access (Jev 1.06): A memory access architecture for multiprocessors rather than a technology that stores data.
+- SEAQ (Jev 1.06): A stock exchange quotation system, not a storage technology.
+- Seismic Micro-Technology (Jev 1.06): A company name, not a storage technology.
+- Bee Card (game cartridge) (Jev 1.05): Unable to verify a recognised named storage technology by this name.
+- CYPRIS (microchip) (Jev 1.05): No recognised named storage technology by this name.
+- Dialog K45 (Jev 1.05): No recognised named storage technology by this name.
+- HP SPaM (Jev 1.05): No recognised named storage technology by this name.
+- HP TopShot (Jev 1.05): Unsure whether this is a storage technology; it appears to be a camera or imaging product.
+- IBM 519 (Jev 1.05): The IBM 519 was a document-originating machine, not a memory technology.
+- IBM microfilm products (Jev 1.05): A vague product category rather than a named storage technology.
+- KHR-1 (Jev 1.05): A Kondo humanoid robot, not a memory technology.
+- Laning and Zierler system (Jev 1.05): An early algebraic compiler, not a memory technology.
+- MK 301 (Jev 1.05): No recognised memory technology by this name.
+- MODCA (Jev 1.05): Mixed Object Document Content Architecture, an IBM print data format.
+- Multiclet (Jev 1.05): A Russian processor company, not a memory technology.
+- Namogoo (Jev 1.05): An adware and browser-hijacking company, not a memory technology.
+- Parallel external memory (Jev 1.05): A generic algorithmic concept, not a named technology.
+- Quick Wertkarte (Jev 1.05): A German electronic purse card, not a memory technology.
+- Rotary storage (Jev 1.05): A generic category rather than a named technology.
+- SIS Card (Jev 1.05): Not a recognised computer memory technology.
+- Samsung P2 (Jev 1.05): Unsure what this is; not a recognised memory technology.
+- Targeting tower (Jev 1.05): Not a memory technology.
+- Video High Density (Jev 1.05): A consumer video disc format, not a computer memory technology.
+- YaDICs (Jev 1.05): No recognised memory technology by this name.
+- Bioz (Jev 1.04): Not a memory technology.
+- Capillary tube mat (Jev 1.04): Unsure whether this is a recognised memory technology.
+- Disk array (Jev 1.04): A generic term for a group of disks, not a named technology.
+- Disk storage (Jev 1.04): A generic category rather than a named technology.
+- Double-sided disk (Jev 1.04): A generic description of a disk format, not a named technology.
+- ESCM-CL (Jev 1.04): Not a recognised memory technology.
+- History of hard disk drives (Jev 1.04): A topic title, not a named technology.
+- IPTSCRAE (Jev 1.04): Not a recognised memory technology.
+- MAHRU & AHRA (Jev 1.04): Not a recognised memory technology.
+- MOS Technology 6532 (Jev 1.04): A RIOT I/O and timer chip whose RAM is incidental, not a memory technology.
+- MaxxBoxx (Jev 1.04): Not a recognised memory technology.
+- Pixel buffer (Jev 1.04): A generic concept, not a named technology.
+- Pulse transition detector (Jev 1.04): A generic circuit concept, not a named memory technology.
+- Resettable fuse (Jev 1.04): A circuit-protection device, not a memory technology.
+- TWICS (Jev 1.04): Not a recognised memory technology.
+- Trudoden (Jev 1.04): Not a recognised memory technology.
+- VALBOND (Jev 1.04): Not a recognised memory technology.
+- Aliv (Jev 1.03): Not a recognised memory technology.
+- FDMNES (Jev 1.03): An X-ray spectroscopy simulation code, not a memory technology.
+- IBM 2790 (Jev 1.03): An IBM data communications terminal system, not a memory technology.
+- IBM 7302 (Jev 1.03): Unsure whether this is a real storage device.
+- LANC (Jev 1.03): A camcorder control protocol, not a memory technology.
+- LOBSTER (Jev 1.03): Not a recognised memory technology.
+- MERODE (Jev 1.03): A software development method, not a memory technology.
+- Mahoney tables (Jev 1.03): Not a recognised memory technology.
+- Marconi Myriad (Jev 1.03): Unsure whether this is a real storage technology.
+- N-entity (Jev 1.03): No known memory technology by this name.
+- OLAC (Jev 1.03): No known memory technology by this name.
+- PHSCologram (Jev 1.03): Appears to be an invented or joke term.
+- Parametric transformer (Jev 1.03): A logic or amplifier element, not a named memory technology.
+- Place code (Jev 1.03): A neuroscience coding concept, not a computer memory technology.
+- REEM (Jev 1.03): No known memory technology by this name.
+- RH-32 (Jev 1.03): No known memory technology by this name.
+- SIM card (Jev 1.03): A subscriber identity module, not a computer memory technology.
+- Scratch tape (Jev 1.03): A generic term for temporary tape use, not a named technology.
+- Telcon (Jev 1.03): No known memory technology by this name.
+- Twicket (Jev 1.03): No known memory technology by this name.
+- ASSIST (computing) (Jev 1.02): Not a known memory technology; ASSIST is an assembler language.
+- Deskstar (Jev 1.02): An IBM hard drive product line, not a storage technology.
+- Easy8 (Jev 1.02): No known memory technology by this name.
+- Electromagnetic log (Jev 1.02): Not a named memory technology; it is a generic description.
+- FRIACO (Jev 1.02): No known memory technology by this name.
+- HyperCloud Memory (Jev 1.02): No known memory technology by this name.
+- MeTA1 (Jev 1.02): No known memory technology by this name.
+- NESPOT (Jev 1.02): No known memory technology by this name.
+- Nitronate (Jev 1.02): No known memory technology by this name.
+- Nuon (DVD technology) (Jev 1.02): A multimedia DVD player platform, not a data storage technology.
+- PORTIS/SPORTIS (Jev 1.02): No known memory technology by this name.
+- SDXF (Jev 1.02): No known memory technology by this name.
+- SIMCOS (Jev 1.02): I cannot identify a known computer memory technology by this name.
+- SONAPS (Jev 1.02): I cannot identify a known computer memory technology by this name.
+- Studie I (Jev 1.02): I cannot identify a known computer memory technology by this name.
+- Translation lookaside buffer (Jev 1.02): It is a cache for address translations, not a technology for storing data.
+- UNIVAC BP (Jev 1.02): I cannot identify a known computer memory technology by this name.
+- WDMA (computer) (Jev 1.02): I cannot identify a known computer memory technology by this name.
+- ARCOS-1 (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- Bacatec (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- CDVD (Jev 1.01): It is an abbreviation for CD/DVD or a PlayStation 2 controller, not a distinct named memory technology.
+- Compressed audio optical disc (Jev 1.01): I am unsure this is a documented named storage technology.
+- Dana TM4 (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- Digital Assembly (Jev 1.01): This is a generic phrase, not a named memory technology.
+- ED pfee (Jev 1.01): This is not a recognizable name for a memory technology.
+- ESilicon (Jev 1.01): This is a chip design company, not a memory technology.
+- HCentive (Jev 1.01): This is not a recognizable name for a memory technology.
+- IFPS (Jev 1.01): This is a financial planning system, not a memory technology.
+- MOS Technology 6551 (Jev 1.01): The 6551 is a serial interface chip, not a memory technology.
+- Mirographe (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- PLANC (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- Padua points (Jev 1.01): This is a numerical-analysis concept, not a memory technology.
+- PressWise (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- SUHA (computer science) (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- SiMERR (Jev 1.01): I cannot identify a known computer memory technology by this name.
+- Synaptic transistor (Jev 1.01): It is a generic device concept in neuromorphic research, not a named memory technology.
+- TVTEL (Jev 1.01): Not a known memory or storage technology.
+- VD 16 (Jev 1.01): VD16 is a German bibliographic catalogue of 16th-century printed works, not a storage technology.
+- YIG sphere (Jev 1.01): Yttrium iron garnet spheres are used in microwave and magnonic devices, not as a named memory technology.
+- ZADNA (Jev 1.01): Not a known memory or storage technology.
+- ZMax (Jev 1.01): Not a known memory or storage technology.
+- ZYPAD (Jev 1.01): Not a known memory or storage technology.
+- A-Mobile (Jev 1.00): Not a known memory or storage technology.
+- Bokode (Jev 1.00): Bokode is a camera-readable optical tag from MIT research, not a storage technology.
+- Combination plate (Jev 1.00): Not a recognised named memory technology.
+- Daguerreobase (Jev 1.00): Not a known storage technology; daguerreotype is an early photographic process.
+- ESER (Jev 1.00): Not a known memory or storage technology.
+- Frit compression (Jev 1.00): Frit compression is a glass and ceramic sealing process, not a memory technology.
+- Haar space (Jev 1.00): A mathematical term from approximation theory, not a storage technology.
+- IBM MTCS (Jev 1.00): No recognised IBM memory or storage technology by this name.
+- Inkl (Jev 1.00): Inkl is a news aggregation app, not a storage technology.
+- MDDL (Jev 1.00): Not a known memory or storage technology.
+- MOD Technology (Jev 1.00): No recognised named memory or storage technology by this name.
+- OOHDM (Jev 1.00): Object-Oriented Hypermedia Design Method, a web design methodology, not a storage technology.
+- PC532 (Jev 1.00): PC532 is an NXP NFC controller chip, not a memory technology.
+- Position circle (Jev 1.00): Not a recognised named memory technology.
+- Samyung ENC (Jev 1.00): Not a known memory or storage technology.
+- Second Generation Multiplex Plus (Jev 1.00): I can't identify this as a real named memory technology, so it's treated as unknown.
+- Sescoi (Jev 1.00): I can't identify this as a real named memory technology, so it's treated as unknown.
+- Shaped compact disc (Jev 1.00): I can't identify this as a real named memory technology, so it's treated as unknown.
+- VCDHD (Jev 1.00): I can't identify this as a real named memory technology, so it's treated as unknown.
+- VeriFlux (Jev 1.00): I can't identify this as a real named memory technology, so it's treated as unknown.

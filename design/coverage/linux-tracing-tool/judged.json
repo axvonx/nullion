@@ -1,0 +1,1500 @@
+{
+ "ftrace - Function Tracer [trace/ftrace.rst]": {
+  "guess": "ftrace - Function Tracer [trace/ftrace.rst]",
+  "member": true,
+  "name": "ftrace",
+  "tier": "off-by-one",
+  "why": "Kernel's built-in tracing framework, documented in trace/ftrace.rst."
+ },
+ "Using ftrace to hook to functions [trace/ftrace-uses.rst]": {
+  "guess": "Using ftrace to hook to functions [trace/ftrace-uses.rst]",
+  "member": true,
+  "name": "ftrace",
+  "tier": "off-by-one",
+  "why": "This is a usage guide for the ftrace facility, so it names ftrace."
+ },
+ "rtla-timerlat [tools/rtla/rtla-timerlat.rst]": {
+  "guess": "rtla-timerlat [tools/rtla/rtla-timerlat.rst]",
+  "member": true,
+  "name": "rtla timerlat",
+  "tier": "race",
+  "why": "The timerlat tracer as run through the rtla real-time analysis tool."
+ },
+ "Hardware Latency Detector [trace/hwlat_detector.rst]": {
+  "guess": "Hardware Latency Detector [trace/hwlat_detector.rst]",
+  "member": true,
+  "name": "hwlat",
+  "tier": "race",
+  "why": "The kernel's hwlat ftrace tracer for detecting hardware-induced latency."
+ },
+ "rtla-timerlat-top [tools/rtla/rtla-timerlat-top.rst]": {
+  "guess": "rtla-timerlat-top [tools/rtla/rtla-timerlat-top.rst]",
+  "member": true,
+  "name": "rtla timerlat-top",
+  "tier": "heisenbug",
+  "why": "A subcommand of rtla that displays timerlat traces in top-style output."
+ },
+ "Linux Trace Toolkit": {
+  "guess": "Linux Trace Toolkit",
+  "member": true,
+  "name": "Linux Trace Toolkit",
+  "tier": "race",
+  "why": "The historical LTT tracing toolkit, the predecessor of LTTng."
+ },
+ "rtla-timerlat-hist [tools/rtla/rtla-timerlat-hist.rst]": {
+  "guess": "rtla-timerlat-hist [tools/rtla/rtla-timerlat-hist.rst]",
+  "member": true,
+  "name": "rtla timerlat-hist",
+  "tier": "heisenbug",
+  "why": "A subcommand of rtla that produces histograms from timerlat traces."
+ },
+ "Kernel Probes (Kprobes) [trace/kprobes.rst]": {
+  "guess": "Kernel Probes (Kprobes) [trace/kprobes.rst]",
+  "member": true,
+  "name": "kprobes",
+  "tier": "npe",
+  "why": "The kernel's dynamic probe mechanism for tracing kernel functions."
+ },
+ "Eprobe - Event-based Probe Tracing [trace/eprobetrace.rst]": {
+  "guess": "Eprobe - Event-based Probe Tracing [trace/eprobetrace.rst]",
+  "member": true,
+  "name": "eprobes",
+  "tier": "race",
+  "why": "An ftrace probe type that attaches to existing trace events."
+ },
+ "rtla-osnoise-hist [tools/rtla/rtla-osnoise-hist.rst]": {
+  "guess": "rtla-osnoise-hist [tools/rtla/rtla-osnoise-hist.rst]",
+  "member": true,
+  "name": "rtla osnoise-hist",
+  "tier": "heisenbug",
+  "why": "A subcommand of rtla that produces histograms from osnoise traces."
+ },
+ "rtla-osnoise [tools/rtla/rtla-osnoise.rst]": {
+  "guess": "rtla-osnoise [tools/rtla/rtla-osnoise.rst]",
+  "member": true,
+  "name": "rtla osnoise",
+  "tier": "race",
+  "why": "The osnoise tracer as run through the rtla real-time analysis tool."
+ },
+ "In-kernel memory-mapped I/O tracing [trace/mmiotrace.rst]": {
+  "guess": "In-kernel memory-mapped I/O tracing [trace/mmiotrace.rst]",
+  "member": true,
+  "name": "mmiotrace",
+  "tier": "race",
+  "why": "The ftrace tracer that records memory-mapped I/O accesses."
+ },
+ "Uprobe-tracer: Uprobe-based Event Tracing [trace/uprobetracer.rst]": {
+  "guess": "Uprobe-tracer: Uprobe-based Event Tracing [trace/uprobetracer.rst]",
+  "member": true,
+  "name": "uprobes",
+  "tier": "leak",
+  "why": "The user-space counterpart of kprobes for tracing user-program functions."
+ },
+ "Fprobe - Function entry/exit probe [trace/fprobe.rst]": {
+  "guess": "Fprobe - Function entry/exit probe [trace/fprobe.rst]",
+  "member": true,
+  "name": "fprobe",
+  "tier": "heisenbug",
+  "why": "An ftrace-based probe for function entry and exit."
+ },
+ "rtla-osnoise-top [tools/rtla/rtla-osnoise-top.rst]": {
+  "guess": "rtla-osnoise-top [tools/rtla/rtla-osnoise-top.rst]",
+  "member": true,
+  "name": "rtla osnoise-top",
+  "tier": "heisenbug",
+  "why": "A subcommand of rtla that displays osnoise traces in top-style output."
+ },
+ "Ptrace": {
+  "guess": "Ptrace",
+  "member": true,
+  "name": "ptrace",
+  "tier": "npe",
+  "why": "The Linux system call that lets one process observe and trace another, used by strace and ltrace."
+ },
+ "usbmon [translations/zh_CN/usb/usbmon.rst]": {
+  "guess": "usbmon [translations/zh_CN/usb/usbmon.rst]",
+  "member": true,
+  "name": "usbmon",
+  "tier": "heisenbug",
+  "why": "The Linux kernel facility that records USB request traces."
+ },
+ "HiSilicon PCIe Tune and Trace device [trace/hisi-ptt.rst]": {
+  "guess": "HiSilicon PCIe Tune and Trace device [trace/hisi-ptt.rst]",
+  "member": true,
+  "name": "HiSilicon PCIe Tune and Trace (PTT)",
+  "tier": "heisenbug",
+  "why": "A hardware PCIe tracing device exposed on Linux."
+ },
+ "Intel(R) Trace Hub (TH) [trace/intel_th.rst]": {
+  "guess": "Intel(R) Trace Hub (TH) [trace/intel_th.rst]",
+  "member": true,
+  "name": "Intel Trace Hub",
+  "tier": "heisenbug",
+  "why": "Intel's hardware tracing subsystem exposed on Linux."
+ },
+ "usbmon [usb/usbmon.rst]": {
+  "guess": "usbmon [usb/usbmon.rst]",
+  "member": true,
+  "name": "usbmon",
+  "tier": "heisenbug",
+  "why": "The Linux kernel facility that records USB request traces."
+ },
+ "user_events: User-based Event Tracing [trace/user_events.rst]": {
+  "guess": "user_events: User-based Event Tracing [trace/user_events.rst]",
+  "member": true,
+  "name": "user_events",
+  "tier": "heisenbug",
+  "why": "A kernel facility letting user-space programs emit trace events."
+ },
+ "ProbeVue": {
+  "guess": "ProbeVue",
+  "member": false,
+  "name": "ProbeVue",
+  "tier": "",
+  "why": "IBM's dynamic tracing tool is for AIX, not Linux."
+ },
+ "LatencyTOP": {
+  "guess": "LatencyTOP",
+  "member": true,
+  "name": "LatencyTOP",
+  "tier": "race",
+  "why": "Intel's Linux tool that records kernel latency sources via kernel tracing."
+ },
+ "The trace performance monitoring and diagnostics aggregator(TPDA) [trace/coresight/coresight-tpda.rst]": {
+  "guess": "The trace performance monitoring and diagnostics aggregator(TPDA) [trace/coresight/coresight-tpda.rst]",
+  "member": true,
+  "name": "CoreSight TPDA",
+  "tier": "heisenbug",
+  "why": "A CoreSight hardware component that aggregates trace data on Linux."
+ },
+ "Coresight - HW Assisted Tracing on ARM [trace/coresight/coresight.rst]": {
+  "guess": "Coresight - HW Assisted Tracing on ARM [trace/coresight/coresight.rst]",
+  "member": true,
+  "name": "CoreSight",
+  "tier": "race",
+  "why": "ARM's hardware-assisted tracing framework, supported on Linux."
+ },
+ "IRQ-flags state tracing [core-api/irq/irqflags-tracing.rst]": {
+  "guess": "IRQ-flags state tracing [core-api/irq/irqflags-tracing.rst]",
+  "member": true,
+  "name": "IRQ-flags tracing",
+  "tier": "heisenbug",
+  "why": "A named kernel facility (CONFIG_TRACE_IRQFLAGS) that records IRQ enable/disable state transitions, closely tied to the irqsoff tracer."
+ },
+ "Dprobes": {
+  "guess": "Dprobes",
+  "member": true,
+  "name": "Dprobes",
+  "tier": "heisenbug",
+  "why": "IBM's historical Dynamic Probes facility for Linux kernel dynamic tracing."
+ },
+ "CoreSight - ARM Hardware Trace [trace/coresight/index.rst]": {
+  "guess": "CoreSight - ARM Hardware Trace [trace/coresight/index.rst]",
+  "member": true,
+  "name": "CoreSight",
+  "tier": "race",
+  "why": "ARM's hardware tracing architecture, exposed on Linux through the kernel's CoreSight subsystem."
+ },
+ "Kprobe-based Event Tracing [trace/kprobetrace.rst]": {
+  "guess": "Kprobe-based Event Tracing [trace/kprobetrace.rst]",
+  "member": true,
+  "name": "Kprobe-based event tracing",
+  "tier": "npe",
+  "why": "The kprobe events interface for recording kernel probe hits as trace events, documented in the kernel trace docs."
+ },
+ "Fprobe-based Event Tracing [trace/fprobetrace.rst]": {
+  "guess": "Fprobe-based Event Tracing [trace/fprobetrace.rst]",
+  "member": true,
+  "name": "Fprobe-based event tracing",
+  "tier": "race",
+  "why": "The fprobe events interface for function-entry/exit probe trace events in the Linux kernel."
+ },
+ "Trace Buffer Extension (TRBE). [trace/coresight/coresight-trbe.rst]": {
+  "guess": "Trace Buffer Extension (TRBE). [trace/coresight/coresight-trbe.rst]",
+  "member": true,
+  "name": "Trace Buffer Extension (TRBE)",
+  "tier": "heisenbug",
+  "why": "An Arm hardware trace buffer feature supported on Linux through the CoreSight trace driver."
+ },
+ "Mtrace": {
+  "guess": "Mtrace",
+  "member": true,
+  "name": "mtrace",
+  "tier": "leak",
+  "why": "glibc's mtrace() facility, which records malloc and free calls to a trace file for memory-leak analysis."
+ },
+ "The realtime Linux analysis tool [tools/rtla/index.rst]": {
+  "guess": "The realtime Linux analysis tool [tools/rtla/index.rst]",
+  "member": true,
+  "name": "rtla",
+  "tier": "race",
+  "why": "The kernel's real-time Linux analysis tool (rtla) for tracing latency sources, shipped in tools/rtla."
+ },
+ "Scheduler monitors [trace/rv/monitor_sched.rst]": {
+  "guess": "Scheduler monitors [trace/rv/monitor_sched.rst]",
+  "member": false,
+  "name": "Scheduler monitors",
+  "tier": "",
+  "why": "These are runtime verification monitors that check scheduler behaviour, not a named tracing tool or facility in scope."
+ },
+ "Inkl": {
+  "guess": "Inkl",
+  "member": false,
+  "name": "Inkl",
+  "tier": "",
+  "why": "No known Linux tracing tool, facility or tracer by this name."
+ },
+ "Systrace": {
+  "guess": "Systrace",
+  "member": true,
+  "name": "Systrace",
+  "tier": "race",
+  "why": "A named tracer (Android's systrace, built on ftrace, and earlier Provos's syscall tracer) that records execution traces on Linux."
+ },
+ "IRQ-flags状态追踪 [translations/zh_CN/core-api/irq/irqflags-tracing.rst]": {
+  "guess": "IRQ-flags状态追踪 [translations/zh_CN/core-api/irq/irqflags-tracing.rst]",
+  "member": true,
+  "name": "IRQ-flags tracing",
+  "tier": "heisenbug",
+  "why": "The Chinese translation of the kernel's IRQ-flags tracing facility, which records IRQ state transitions."
+ },
+ "HIstome": {
+  "guess": "HIstome",
+  "member": false,
+  "name": "HIstome",
+  "tier": "",
+  "why": "No known Linux tracing tool, facility or tracer by this name."
+ },
+ "Evntlive": {
+  "guess": "Evntlive",
+  "member": false,
+  "name": "Evntlive",
+  "tier": "",
+  "why": "No known Linux tracing tool, facility or tracer by this name."
+ },
+ "KCOV: 用于模糊测试的代码覆盖率 [translations/zh_CN/dev-tools/kcov.rst]": {
+  "guess": "KCOV: 用于模糊测试的代码覆盖率 [translations/zh_CN/dev-tools/kcov.rst]",
+  "member": true,
+  "name": "KCOV",
+  "tier": "heisenbug",
+  "why": "The kernel's KCOV facility records per-thread traces of executed code for fuzzing, documented in the kernel dev-tools docs."
+ },
+ "Real-time application monitors [trace/rv/monitor_rtapp.rst]": {
+  "guess": "Real-time application monitors [trace/rv/monitor_rtapp.rst]",
+  "member": false,
+  "name": "Real-time application monitors",
+  "tier": "",
+  "why": "These are runtime verification monitors for real-time apps, not a named tracing tool or facility in scope."
+ },
+ "Monitor stall [trace/rv/monitor_stall.rst]": {
+  "guess": "Monitor stall [trace/rv/monitor_stall.rst]",
+  "member": false,
+  "name": "Monitor stall",
+  "tier": "",
+  "why": "This is a runtime verification monitor, not a named tracing tool or facility in scope."
+ },
+ "Runtime Verification [trace/rv/index.rst]": {
+  "guess": "Runtime Verification [trace/rv/index.rst]",
+  "member": false,
+  "name": "Runtime Verification",
+  "tier": "",
+  "why": "A generic verification framework term rather than a named tracing tool, and outside the in-scope list."
+ },
+ "Performance monitor support [admin-guide/perf/index.rst]": {
+  "guess": "Performance monitor support [admin-guide/perf/index.rst]",
+  "member": false,
+  "name": "Performance monitor support",
+  "tier": "",
+  "why": "Hardware performance counter support that counts and samples rather than recording execution traces."
+ },
+ "Trace performance monitoring and diagnostics monitor(TPDM) [trace/coresight/coresight-tpdm.rst]": {
+  "guess": "Trace performance monitoring and diagnostics monitor(TPDM) [trace/coresight/coresight-tpdm.rst]",
+  "member": true,
+  "name": "Trace performance monitoring and diagnostics monitor (TPDM)",
+  "tier": "heisenbug",
+  "why": "A CoreSight hardware component that collects trace-side performance and diagnostic data on Linux."
+ },
+ "Kernel marker": {
+  "guess": "Kernel marker",
+  "member": true,
+  "name": "Kernel markers",
+  "tier": "heisenbug",
+  "why": "A historical Linux kernel tracing facility (Desnoyers's markers) that preceded tracepoints."
+ },
+ "The Linux Kernel Tracepoint API [core-api/tracepoint.rst]": {
+  "guess": "The Linux Kernel Tracepoint API [core-api/tracepoint.rst]",
+  "member": true,
+  "name": "Tracepoints",
+  "tier": "race",
+  "why": "The kernel's static tracepoint mechanism for recording trace events, documented in core-api."
+ },
+ "S390 Debug Feature [arch/s390/s390dbf.rst]": {
+  "guess": "S390 Debug Feature [arch/s390/s390dbf.rst]",
+  "member": true,
+  "name": "S390 Debug Feature",
+  "tier": "heisenbug",
+  "why": "The s390 kernel debug facility that records trace entries into named debug areas for later analysis."
+ },
+ "rtla-hwnoise [tools/rtla/rtla-hwnoise.rst]": {
+  "guess": "rtla-hwnoise [tools/rtla/rtla-hwnoise.rst]",
+  "member": true,
+  "name": "rtla hwnoise",
+  "tier": "heisenbug",
+  "why": "The hwnoise tool within the kernel's rtla suite, which traces hardware-caused latency noise."
+ },
+ "CoreSight - Perf [trace/coresight/coresight-perf.rst]": {
+  "guess": "CoreSight - Perf [trace/coresight/coresight-perf.rst]",
+  "member": true,
+  "name": "CoreSight perf",
+  "tier": "heisenbug",
+  "why": "The integration that routes CoreSight hardware trace into the Linux perf tool."
+ },
+ "Runtime Verification [trace/rv/runtime-verification.rst]": {
+  "guess": "Runtime Verification [trace/rv/runtime-verification.rst]",
+  "member": true,
+  "name": "Runtime Verification",
+  "tier": "heisenbug",
+  "why": "The kernel's rv facility checks kernel execution against automata driven by trace events, which fits the analysing-traces scope."
+ },
+ "page owner: 跟踪谁分配的每个页面 [translations/zh_CN/mm/page_owner.rst]": {
+  "guess": "page owner: 跟踪谁分配的每个页面 [translations/zh_CN/mm/page_owner.rst]",
+  "member": false,
+  "name": "page owner: 跟踪谁分配的每个页面 [translations/zh_CN/mm/page_owner.rst]",
+  "tier": "",
+  "why": "page_owner is a memory-debugging facility that records allocation backtraces, not an execution-trace tool in the scope."
+ },
+ "DAMON：数据访问监测和访问感知系统操作 [translations/zh_CN/admin-guide/mm/damon/index.rst]": {
+  "guess": "DAMON：数据访问监测和访问感知系统操作 [translations/zh_CN/admin-guide/mm/damon/index.rst]",
+  "member": false,
+  "name": "DAMON：数据访问监测和访问感知系统操作 [translations/zh_CN/admin-guide/mm/damon/index.rst]",
+  "tier": "",
+  "why": "DAMON is a memory access monitoring framework, not an execution-trace tool."
+ },
+ "rv-mon-sched [tools/rv/rv-mon-sched.rst]": {
+  "guess": "rv-mon-sched [tools/rv/rv-mon-sched.rst]",
+  "member": true,
+  "name": "rv-mon-sched",
+  "tier": "heisenbug",
+  "why": "A named monitor shipped with the Linux rv tool, which analyses kernel execution traces."
+ },
+ "rv-mon-stall [tools/rv/rv-mon-stall.rst]": {
+  "guess": "rv-mon-stall [tools/rv/rv-mon-stall.rst]",
+  "member": true,
+  "name": "rv-mon-stall",
+  "tier": "heisenbug",
+  "why": "A named monitor shipped with the Linux rv tool, which analyses kernel execution traces."
+ },
+ "DTL (Dispatch Trace Log) [arch/powerpc/vpa-dtl.rst]": {
+  "guess": "DTL (Dispatch Trace Log) [arch/powerpc/vpa-dtl.rst]",
+  "member": true,
+  "name": "DTL (Dispatch Trace Log)",
+  "tier": "heisenbug",
+  "why": "A kernel-readable trace log of PowerPC virtual processor dispatch events on Linux."
+ },
+ "Introduction [admin-guide/dynamic-debug-howto.rst]": {
+  "guess": "Introduction [admin-guide/dynamic-debug-howto.rst]",
+  "member": false,
+  "name": "Introduction [admin-guide/dynamic-debug-howto.rst]",
+  "tier": "",
+  "why": "A bare section heading; dynamic debug is a printk-based debugging facility, not a tracer."
+ },
+ "page owner: Tracking about who allocated each page [mm/page_owner.rst]": {
+  "guess": "page owner: Tracking about who allocated each page [mm/page_owner.rst]",
+  "member": false,
+  "name": "page owner: Tracking about who allocated each page [mm/page_owner.rst]",
+  "tier": "",
+  "why": "page_owner is a memory-debugging facility that records allocation backtraces, not an execution-trace tool in the scope."
+ },
+ "rv-mon [tools/rv/rv-mon.rst]": {
+  "guess": "rv-mon [tools/rv/rv-mon.rst]",
+  "member": true,
+  "name": "rv-mon",
+  "tier": "heisenbug",
+  "why": "The monitor front-end of the Linux rv tool, which analyses kernel execution traces."
+ },
+ "Runtime verification (rv) tool [tools/rv/index.rst]": {
+  "guess": "Runtime verification (rv) tool [tools/rv/index.rst]",
+  "member": true,
+  "name": "Runtime verification (rv) tool",
+  "tier": "heisenbug",
+  "why": "The kernel's rv tool, which checks kernel execution against automata driven by trace events."
+ },
+ "NinJo": {
+  "guess": "NinJo",
+  "member": false,
+  "name": "NinJo",
+  "tier": "",
+  "why": "NinJo is a weather visualisation system, not a Linux tracing tool."
+ },
+ "Deterministic Automata Instrumentation [trace/rv/da_monitor_instrumentation.rst]": {
+  "guess": "Deterministic Automata Instrumentation [trace/rv/da_monitor_instrumentation.rst]",
+  "member": false,
+  "name": "Deterministic Automata Instrumentation [trace/rv/da_monitor_instrumentation.rst]",
+  "tier": "",
+  "why": "A documentation section heading about rv instrumentation, not a named tool or facility."
+ },
+ "Runtime Verification [tools/rv/rv.rst]": {
+  "guess": "Runtime Verification [tools/rv/rv.rst]",
+  "member": true,
+  "name": "Runtime Verification",
+  "tier": "heisenbug",
+  "why": "The kernel's rv facility checks kernel execution against automata driven by trace events."
+ },
+ "Statistiche sui blocchi [translations/it_IT/locking/lockstat.rst]": {
+  "guess": "Statistiche sui blocchi [translations/it_IT/locking/lockstat.rst]",
+  "member": false,
+  "name": "Statistiche sui blocchi [translations/it_IT/locking/lockstat.rst]",
+  "tier": "",
+  "why": "lockstat counts lock contention statistics without recording an execution trace, so it is out."
+ },
+ "内核并发消毒剂(KCSAN) [translations/zh_CN/dev-tools/kcsan.rst]": {
+  "guess": "内核并发消毒剂(KCSAN) [translations/zh_CN/dev-tools/kcsan.rst]",
+  "member": false,
+  "name": "内核并发消毒剂(KCSAN) [translations/zh_CN/dev-tools/kcsan.rst]",
+  "tier": "",
+  "why": "KCSAN is a concurrency race detector (sanitizer), not a trace recording or analysis tool."
+ },
+ "DAMON:数据访问监视器 [translations/zh_CN/mm/damon/index.rst]": {
+  "guess": "DAMON:数据访问监视器 [translations/zh_CN/mm/damon/index.rst]",
+  "member": false,
+  "name": "DAMON:数据访问监视器 [translations/zh_CN/mm/damon/index.rst]",
+  "tier": "",
+  "why": "DAMON is a memory access monitoring framework, not an execution-trace tool."
+ },
+ "HTM (Hardware Trace Macro) [arch/powerpc/htm.rst]": {
+  "guess": "HTM (Hardware Trace Macro) [arch/powerpc/htm.rst]",
+  "member": true,
+  "name": "HTM (Hardware Trace Macro)",
+  "tier": "heisenbug",
+  "why": "A hardware trace facility exposed on Linux powerpc, which fits the hardware-tracing sub-kind."
+ },
+ "Using Coresight for Kernel panic and Watchdog reset [trace/coresight/panic.rst]": {
+  "guess": "Using Coresight for Kernel panic and Watchdog reset [trace/coresight/panic.rst]",
+  "member": true,
+  "name": "CoreSight",
+  "tier": "heisenbug",
+  "why": "The guess names the CoreSight hardware tracing facility, which is in scope."
+ },
+ "Validatore di sincronizzazione durante l'esecuzione [translations/it_IT/locking/lockdep-design.rst]": {
+  "guess": "Validatore di sincronizzazione durante l'esecuzione [translations/it_IT/locking/lockdep-design.rst]",
+  "member": false,
+  "name": "Validatore di sincronizzazione durante l'esecuzione [translations/it_IT/locking/lockdep-design.rst]",
+  "tier": "",
+  "why": "This is Italian for lockdep, a locking correctness validator, not a trace tool."
+ },
+ "ACPICA Trace Facility [firmware-guide/acpi/method-tracing.rst]": {
+  "guess": "ACPICA Trace Facility [firmware-guide/acpi/method-tracing.rst]",
+  "member": true,
+  "name": "ACPICA Trace Facility",
+  "tier": "heisenbug",
+  "why": "A named tracing facility that records execution of ACPI AML methods on Linux."
+ },
+ "Pexec": {
+  "guess": "Pexec",
+  "member": false,
+  "name": "Pexec",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Ptrace [arch/powerpc/ptrace.rst]": {
+  "guess": "Ptrace [arch/powerpc/ptrace.rst]",
+  "member": true,
+  "name": "ptrace",
+  "tier": "npe",
+  "why": "The Linux process-tracing mechanism used by strace and ltrace to record execution."
+ },
+ "Using Propeller with the Linux kernel [dev-tools/propeller.rst]": {
+  "guess": "Using Propeller with the Linux kernel [dev-tools/propeller.rst]",
+  "member": false,
+  "name": "Using Propeller with the Linux kernel [dev-tools/propeller.rst]",
+  "tier": "",
+  "why": "Propeller is a profile-guided optimisation workflow, not a tracing tool."
+ },
+ "Blackfire Profiler": {
+  "guess": "Blackfire Profiler",
+  "member": false,
+  "name": "Blackfire Profiler",
+  "tier": "",
+  "why": "A commercial application profiler, not a Linux-specific tracing tool in the scope."
+ },
+ "rv-mon-wwnr [tools/rv/rv-mon-wwnr.rst]": {
+  "guess": "rv-mon-wwnr [tools/rv/rv-mon-wwnr.rst]",
+  "member": true,
+  "name": "rv-mon-wwnr",
+  "tier": "heisenbug",
+  "why": "A named monitor shipped with the Linux rv tool, which analyses kernel execution traces."
+ },
+ "Aber (software)": {
+  "guess": "Aber (software)",
+  "member": false,
+  "name": "Aber (software)",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "EButterfly": {
+  "guess": "EButterfly",
+  "member": false,
+  "name": "EButterfly",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Mirographe": {
+  "guess": "Mirographe",
+  "member": false,
+  "name": "Mirographe",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "STart": {
+  "guess": "STart",
+  "member": false,
+  "name": "STart",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "UltraSoc - HW Assisted Tracing on SoC [trace/coresight/ultrasoc-smb.rst]": {
+  "guess": "UltraSoc - HW Assisted Tracing on SoC [trace/coresight/ultrasoc-smb.rst]",
+  "member": true,
+  "name": "UltraSoc",
+  "tier": "race",
+  "why": "UltraSoc is a hardware tracing IP whose SMB buffer driver is documented in the kernel's CoreSight tracing docs."
+ },
+ "pstore block oops/panic logger [admin-guide/pstore-blk.rst]": {
+  "guess": "pstore block oops/panic logger [admin-guide/pstore-blk.rst]",
+  "member": false,
+  "name": "pstore block oops/panic logger [admin-guide/pstore-blk.rst]",
+  "tier": "",
+  "why": "It logs oops and panic records for crash analysis, which is logging rather than execution tracing."
+ },
+ "DynamoRIO": {
+  "guess": "DynamoRIO",
+  "member": true,
+  "name": "DynamoRIO",
+  "tier": "race",
+  "why": "DynamoRIO is a dynamic binary instrumentation framework whose drcachesim tool records user-space execution traces."
+ },
+ "Lnfs": {
+  "guess": "Lnfs",
+  "member": false,
+  "name": "Lnfs",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "rv-mon-wip [tools/rv/rv-mon-wip.rst]": {
+  "guess": "rv-mon-wip [tools/rv/rv-mon-wip.rst]",
+  "member": false,
+  "name": "rv-mon-wip [tools/rv/rv-mon-wip.rst]",
+  "tier": "",
+  "why": "It is a runtime verification monitor, not a documented trace recorder or viewer, so membership is unclear."
+ },
+ "Using the Linux Kernel Tracepoints [trace/tracepoints.rst]": {
+  "guess": "Using the Linux Kernel Tracepoints [trace/tracepoints.rst]",
+  "member": true,
+  "name": "Tracepoints",
+  "tier": "leak",
+  "why": "Kernel tracepoints are a named probe and event mechanism for recording kernel execution traces."
+ },
+ "relay interface (formerly relayfs) [filesystems/relay.rst]": {
+  "guess": "relay interface (formerly relayfs) [filesystems/relay.rst]",
+  "member": false,
+  "name": "relay interface (formerly relayfs) [filesystems/relay.rst]",
+  "tier": "",
+  "why": "Its documented purpose is generic kernel-to-user data transfer, not specifically trace recording."
+ },
+ "AArch64 Linux 中扩展的活动监控单元 [translations/zh_CN/arch/arm64/amu.rst]": {
+  "guess": "AArch64 Linux 中扩展的活动监控单元 [translations/zh_CN/arch/arm64/amu.rst]",
+  "member": false,
+  "name": "AArch64 Linux 中扩展的活动监控单元 [translations/zh_CN/arch/arm64/amu.rst]",
+  "tier": "",
+  "why": "The Activity Monitors Unit is a hardware performance counter facility, not a trace tool."
+ },
+ "AArch64 Linux 中擴展的活動監控單元 [translations/zh_TW/arch/arm64/amu.rst]": {
+  "guess": "AArch64 Linux 中擴展的活動監控單元 [translations/zh_TW/arch/arm64/amu.rst]",
+  "member": false,
+  "name": "AArch64 Linux 中擴展的活動監控單元 [translations/zh_TW/arch/arm64/amu.rst]",
+  "tier": "",
+  "why": "The Activity Monitors Unit is a hardware performance counter facility, not a trace tool."
+ },
+ "KCOV: code coverage for fuzzing [dev-tools/kcov.rst]": {
+  "guess": "KCOV: code coverage for fuzzing [dev-tools/kcov.rst]",
+  "member": false,
+  "name": "KCOV: code coverage for fuzzing [dev-tools/kcov.rst]",
+  "tier": "",
+  "why": "It is a coverage collector for fuzzing rather than a documented execution-trace tool."
+ },
+ "Subsystem Trace Points: kmem [trace/events-kmem.rst]": {
+  "guess": "Subsystem Trace Points: kmem [trace/events-kmem.rst]",
+  "member": true,
+  "name": "kmem trace events",
+  "tier": "heisenbug",
+  "why": "The kmem subsystem trace points are named kernel trace events, a listed probe and event mechanism."
+ },
+ "Lock Statistics [locking/lockstat.rst]": {
+  "guess": "Lock Statistics [locking/lockstat.rst]",
+  "member": false,
+  "name": "Lock Statistics [locking/lockstat.rst]",
+  "tier": "",
+  "why": "It gathers lock contention statistics and counts rather than recording execution traces."
+ },
+ "MiRGator": {
+  "guess": "MiRGator",
+  "member": false,
+  "name": "MiRGator",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Systrip": {
+  "guess": "Systrip",
+  "member": false,
+  "name": "Systrip",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Theograph": {
+  "guess": "Theograph",
+  "member": false,
+  "name": "Theograph",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Synopsys DesignWare Cores (DWC) PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/dwc_pcie_pmu.rst]": {
+  "guess": "Synopsys DesignWare Cores (DWC) PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/dwc_pcie_pmu.rst]",
+  "member": false,
+  "name": "Synopsys DesignWare Cores (DWC) PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/dwc_pcie_pmu.rst]",
+  "tier": "",
+  "why": "It is a hardware performance counter unit, not a trace tool."
+ },
+ "CoNTub": {
+  "guess": "CoNTub",
+  "member": false,
+  "name": "CoNTub",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Expensive Tape Recorder": {
+  "guess": "Expensive Tape Recorder",
+  "member": false,
+  "name": "Expensive Tape Recorder",
+  "tier": "",
+  "why": "This is a joke answer, not a named tool."
+ },
+ "Fluxblog": {
+  "guess": "Fluxblog",
+  "member": false,
+  "name": "Fluxblog",
+  "tier": "",
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Coresight CPU Debug Module [trace/coresight/coresight-cpu-debug.rst]": {
+  "guess": "Coresight CPU Debug Module [trace/coresight/coresight-cpu-debug.rst]",
+  "member": true,
+  "name": "CoreSight CPU Debug Module",
+  "tier": "heisenbug",
+  "why": "It is a CoreSight hardware debug component documented in the kernel's tracing docs, which covers hardware tracing on Linux."
+ },
+ "Function tree": {
+  "guess": "Function tree",
+  "member": false,
+  "name": "Function tree",
+  "tier": "",
+  "why": "It is not a named ftrace tracer; function_graph is the tree-shaped output."
+ },
+ "SView": {
+  "guess": "SView",
+  "member": false,
+  "name": "SView",
+  "tier": "",
+  "why": "It is the Slurm cluster GUI, not a Linux execution-tracing tool."
+ },
+ "Coresight Dummy Trace Module [trace/coresight/coresight-dummy.rst]": {
+  "guess": "Coresight Dummy Trace Module [trace/coresight/coresight-dummy.rst]",
+  "member": true,
+  "name": "CoreSight Dummy Trace Module",
+  "tier": "heisenbug",
+  "why": "It is a named kernel driver in the CoreSight hardware-trace framework documented under trace/coresight."
+ },
+ "The Kernel Test Anything Protocol (KTAP), version 1 [dev-tools/ktap.rst]": {
+  "guess": "The Kernel Test Anything Protocol (KTAP), version 1 [dev-tools/ktap.rst]",
+  "member": false,
+  "name": "The Kernel Test Anything Protocol (KTAP), version 1 [dev-tools/ktap.rst]",
+  "tier": "",
+  "why": "It is a kernel test-output format, not a tracing tool."
+ },
+ "DAMON: Data Access MONitoring and Access-aware System Operations [admin-guide/mm/damon/index.rst]": {
+  "guess": "DAMON: Data Access MONitoring and Access-aware System Operations [admin-guide/mm/damon/index.rst]",
+  "member": false,
+  "name": "DAMON: Data Access MONitoring and Access-aware System Operations [admin-guide/mm/damon/index.rst]",
+  "tier": "",
+  "why": "It monitors memory access patterns rather than recording execution traces."
+ },
+ "Deadline monitors [trace/rv/monitor_deadline.rst]": {
+  "guess": "Deadline monitors [trace/rv/monitor_deadline.rst]",
+  "member": false,
+  "name": "Deadline monitors [trace/rv/monitor_deadline.rst]",
+  "tier": "",
+  "why": "It is a generic runtime-verification monitor category, not a named tracing tool."
+ },
+ "ETMv4 sysfs linux driver programming reference. [trace/coresight/coresight-etm4x-reference.rst]": {
+  "guess": "ETMv4 sysfs linux driver programming reference. [trace/coresight/coresight-etm4x-reference.rst]",
+  "member": true,
+  "name": "ETMv4",
+  "tier": "heisenbug",
+  "why": "ETMv4 is the Embedded Trace Macrocell hardware tracer exposed on Linux through CoreSight."
+ },
+ "调度器debugfs [translations/zh_CN/scheduler/sched-debug.rst]": {
+  "guess": "调度器debugfs [translations/zh_CN/scheduler/sched-debug.rst]",
+  "member": false,
+  "name": "调度器debugfs [translations/zh_CN/scheduler/sched-debug.rst]",
+  "tier": "",
+  "why": "It is a scheduler state debug interface, not a named tracing tool."
+ },
+ "Xnee": {
+  "guess": "Xnee",
+  "member": false,
+  "name": "Xnee",
+  "tier": "",
+  "why": "It records and replays X11 input events, not kernel or user-space execution traces."
+ },
+ "Qunb": {
+  "guess": "Qunb",
+  "member": false,
+  "name": "Qunb",
+  "tier": "",
+  "why": "No such Linux tracing tool exists."
+ },
+ "Retspan": {
+  "guess": "Retspan",
+  "member": false,
+  "name": "Retspan",
+  "tier": "",
+  "why": "No such Linux tracing tool exists."
+ },
+ "Shotty (software)": {
+  "guess": "Shotty (software)",
+  "member": false,
+  "name": "Shotty (software)",
+  "tier": "",
+  "why": "No such Linux tracing tool is known."
+ },
+ "Studierfenster": {
+  "guess": "Studierfenster",
+  "member": false,
+  "name": "Studierfenster",
+  "tier": "",
+  "why": "It is a university video platform, not a tracing tool."
+ },
+ "監測數據訪問 [translations/zh_TW/admin-guide/mm/damon/index.rst]": {
+  "guess": "監測數據訪問 [translations/zh_TW/admin-guide/mm/damon/index.rst]",
+  "member": false,
+  "name": "監測數據訪問 [translations/zh_TW/admin-guide/mm/damon/index.rst]",
+  "tier": "",
+  "why": "It is a translation of the DAMON memory access monitoring doc, which is not a tracer."
+ },
+ "Understand (software)": {
+  "guess": "Understand (software)",
+  "member": false,
+  "name": "Understand (software)",
+  "tier": "",
+  "why": "It is a static code analysis IDE, not a tracing tool."
+ },
+ "Kernel Memory Leak Detector [dev-tools/kmemleak.rst]": {
+  "guess": "Kernel Memory Leak Detector [dev-tools/kmemleak.rst]",
+  "member": false,
+  "name": "Kernel Memory Leak Detector [dev-tools/kmemleak.rst]",
+  "tier": "",
+  "why": "kmemleak scans memory for unreferenced allocations and does not record execution traces."
+ },
+ "StarFive StarLink Performance Monitor Unit (PMU) [admin-guide/perf/starfive_starlink_pmu.rst]": {
+  "guess": "StarFive StarLink Performance Monitor Unit (PMU) [admin-guide/perf/starfive_starlink_pmu.rst]",
+  "member": false,
+  "name": "StarFive StarLink Performance Monitor Unit (PMU) [admin-guide/perf/starfive_starlink_pmu.rst]",
+  "tier": "",
+  "why": "It is a hardware counter unit for counting events, not tracing."
+ },
+ "Subsystem Trace Points: power [trace/events-power.rst]": {
+  "guess": "Subsystem Trace Points: power [trace/events-power.rst]",
+  "member": true,
+  "name": "power trace events",
+  "tier": "heisenbug",
+  "why": "It is the named set of kernel tracepoints for the power subsystem."
+ },
+ "TENET (network)": {
+  "guess": "TENET (network)",
+  "member": false,
+  "name": "TENET (network)",
+  "tier": "",
+  "why": "It is a network-related term, not a Linux execution tracer."
+ },
+ "Vflo": {
+  "guess": "Vflo",
+  "member": false,
+  "name": "Vflo",
+  "tier": "",
+  "why": "No such Linux tracing tool is known."
+ },
+ "As (Unix)": {
+  "guess": "As (Unix)",
+  "member": false,
+  "name": "As (Unix)",
+  "tier": "",
+  "why": "It is the assembler, not a tracing tool."
+ },
+ "Himetop": {
+  "guess": "Himetop",
+  "member": false,
+  "name": "Himetop",
+  "tier": "",
+  "why": "No such Linux tracing tool exists."
+ },
+ "LiViD": {
+  "guess": "LiViD",
+  "member": false,
+  "name": "LiViD",
+  "tier": "",
+  "why": "No such Linux tracing tool is known."
+ },
+ "BPF drgn tools [bpf/drgn.rst]": {
+  "guess": "BPF drgn tools [bpf/drgn.rst]",
+  "member": false,
+  "name": "BPF drgn tools [bpf/drgn.rst]",
+  "tier": "",
+  "why": "drgn is a programmable debugger, which is out of scope."
+ },
+ "dm-log-writes [admin-guide/device-mapper/log-writes.rst]": {
+  "guess": "dm-log-writes [admin-guide/device-mapper/log-writes.rst]",
+  "member": false,
+  "name": "dm-log-writes [admin-guide/device-mapper/log-writes.rst]",
+  "tier": "",
+  "why": "It logs block writes for replay testing, not execution traces."
+ },
+ "Sequence of events recorder": {
+  "guess": "Sequence of events recorder",
+  "member": false,
+  "name": "Sequence of events recorder",
+  "tier": "",
+  "why": "It is a generic description, not a named tracing tool."
+ },
+ "YaDICs": {
+  "guess": "YaDICs",
+  "member": false,
+  "name": "YaDICs",
+  "tier": "",
+  "why": "I can't identify a real Linux tracing tool by this name."
+ },
+ "CoreSight System Configuration Manager [trace/coresight/coresight-config.rst]": {
+  "guess": "CoreSight System Configuration Manager [trace/coresight/coresight-config.rst]",
+  "member": true,
+  "name": "CoreSight System Configuration Manager",
+  "tier": "heisenbug",
+  "why": "It is the kernel facility that configures CoreSight hardware tracing on Linux, which is in scope."
+ },
+ "LISE++": {
+  "guess": "LISE++",
+  "member": false,
+  "name": "LISE++",
+  "tier": "",
+  "why": "It is nuclear physics beam-optics software, not a tracer."
+ },
+ "Ramoops oops/panic logger [admin-guide/ramoops.rst]": {
+  "guess": "Ramoops oops/panic logger [admin-guide/ramoops.rst]",
+  "member": false,
+  "name": "Ramoops oops/panic logger",
+  "tier": "",
+  "why": "It logs oops and panic messages to persistent RAM, which is logging rather than execution tracing."
+ },
+ "Runtime locking correctness validator [locking/lockdep-design.rst]": {
+  "guess": "Runtime locking correctness validator [locking/lockdep-design.rst]",
+  "member": false,
+  "name": "Runtime locking correctness validator",
+  "tier": "",
+  "why": "Lockdep validates lock-ordering correctness and does not record execution traces."
+ },
+ "RETALT": {
+  "guess": "RETALT",
+  "member": false,
+  "name": "RETALT",
+  "tier": "",
+  "why": "I can't identify a real Linux tracing tool by this name."
+ },
+ "Marvell Odyssey PEM Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-pem-pmu.rst]": {
+  "guess": "Marvell Odyssey PEM Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-pem-pmu.rst]",
+  "member": false,
+  "name": "Marvell Odyssey PEM Performance Monitoring Unit (PMU UNCORE)",
+  "tier": "",
+  "why": "It is a hardware performance counter unit that counts events without recording traces."
+ },
+ "使用printk记录消息 [translations/zh_CN/core-api/printk-basics.rst]": {
+  "guess": "使用printk记录消息 [translations/zh_CN/core-api/printk-basics.rst]",
+  "member": false,
+  "name": "使用printk记录消息",
+  "tier": "",
+  "why": "It is a translated guide to kernel printk logging, which is logging rather than tracing."
+ },
+ "Pr (Unix)": {
+  "guess": "Pr (Unix)",
+  "member": false,
+  "name": "Pr (Unix)",
+  "tier": "",
+  "why": "pr is a text pagination utility, not a tracer."
+ },
+ "Subsystem Trace Points: PCI [trace/events-pci.rst]": {
+  "guess": "Subsystem Trace Points: PCI [trace/events-pci.rst]",
+  "member": true,
+  "name": "Subsystem Trace Points: PCI",
+  "tier": "heisenbug",
+  "why": "These are the kernel's PCI trace events, which fall under the in-scope trace events mechanism."
+ },
+ "DAMON: Data Access MONitoring and Access-aware System Operations [mm/damon/index.rst]": {
+  "guess": "DAMON: Data Access MONitoring and Access-aware System Operations [mm/damon/index.rst]",
+  "member": false,
+  "name": "DAMON: Data Access MONitoring and Access-aware System Operations",
+  "tier": "",
+  "why": "It samples memory access patterns for monitoring and does not record execution traces."
+ },
+ "HiSilicon PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pcie-pmu.rst]": {
+  "guess": "HiSilicon PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pcie-pmu.rst]",
+  "member": false,
+  "name": "HiSilicon PCIe Performance Monitoring Unit (PMU)",
+  "tier": "",
+  "why": "It is a hardware counter unit that counts events without recording traces."
+ },
+ "Landlock Trace Events [trace/events-landlock.rst]": {
+  "guess": "Landlock Trace Events [trace/events-landlock.rst]",
+  "member": true,
+  "name": "Landlock Trace Events",
+  "tier": "heisenbug",
+  "why": "These are the kernel trace events for the Landlock LSM, which fall under the in-scope trace events mechanism."
+ },
+ "Scheduler Statistics [scheduler/sched-stats.rst]": {
+  "guess": "Scheduler Statistics [scheduler/sched-stats.rst]",
+  "member": false,
+  "name": "Scheduler Statistics",
+  "tier": "",
+  "why": "These are scheduler counters exposed via /proc, which are statistics rather than execution traces."
+ },
+ "Decimo": {
+  "guess": "Decimo",
+  "member": false,
+  "name": "Decimo",
+  "tier": "",
+  "why": "I can't identify a real Linux tracing tool by this name."
+ },
+ "BPF Documentation [bpf/index.rst]": {
+  "guess": "BPF Documentation [bpf/index.rst]",
+  "member": false,
+  "name": "BPF Documentation",
+  "tier": "",
+  "why": "It is a documentation index for BPF rather than a named tool or facility."
+ },
+ "Linux Socket Filtering aka Berkeley Packet Filter (BPF) [networking/filter.rst]": {
+  "guess": "Linux Socket Filtering aka Berkeley Packet Filter (BPF) [networking/filter.rst]",
+  "member": false,
+  "name": "Linux Socket Filtering aka Berkeley Packet Filter (BPF)",
+  "tier": "",
+  "why": "Classic BPF is a packet-filtering mechanism for sockets, not an execution tracer."
+ },
+ "rv-list [tools/rv/rv-list.rst]": {
+  "guess": "rv-list [tools/rv/rv-list.rst]",
+  "member": false,
+  "name": "rv-list",
+  "tier": "",
+  "why": "It is a listing of runtime-verification monitors, and rv's purpose is verification rather than trace recording."
+ },
+ "Another System Definition Facility": {
+  "guess": "Another System Definition Facility",
+  "member": false,
+  "name": "Another System Definition Facility",
+  "tier": "",
+  "why": "It is a Common Lisp build tool, not a tracer."
+ },
+ "GENtle": {
+  "guess": "GENtle",
+  "member": false,
+  "name": "GENtle",
+  "tier": "",
+  "why": "It is genetic engineering software, not a tracer."
+ },
+ "Qstack": {
+  "guess": "Qstack",
+  "member": false,
+  "name": "Qstack",
+  "tier": "",
+  "why": "I can't identify a real Linux tracing tool by this name."
+ },
+ "File system Monitoring with fanotify [admin-guide/filesystem-monitoring.rst]": {
+  "guess": "File system Monitoring with fanotify [admin-guide/filesystem-monitoring.rst]",
+  "member": false,
+  "name": "File system Monitoring with fanotify",
+  "tier": "",
+  "why": "fanotify delivers file-access notifications and does not record execution traces."
+ },
+ "入门指南 [translations/zh_CN/admin-guide/mm/damon/start.rst]": {
+  "guess": "入门指南 [translations/zh_CN/admin-guide/mm/damon/start.rst]",
+  "member": false,
+  "name": "入门指南",
+  "tier": "",
+  "why": "It is a translated getting-started guide for DAMON, not a tool."
+ },
+ "Elie Track": {
+  "guess": "Elie Track",
+  "member": false,
+  "name": "Elie Track",
+  "tier": "",
+  "why": "I can't identify a real Linux tracing tool by this name."
+ },
+ "Pin (computer program)": {
+  "guess": "Pin (computer program)",
+  "member": true,
+  "name": "Pin",
+  "tier": "race",
+  "why": "Intel Pin is a dynamic binary instrumentation framework widely used to trace user-space programs on Linux."
+ },
+ "REPLAY (software)": {
+  "guess": "REPLAY (software)",
+  "member": false,
+  "name": "REPLAY (software)",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name; the guess is too generic to identify one."
+ },
+ "Reptile (software)": {
+  "guess": "Reptile (software)",
+  "member": false,
+  "name": "Reptile (software)",
+  "tier": null,
+  "why": "Reptile is a Linux rootkit, not a tracing tool."
+ },
+ "PSI——压力阻塞信息 [translations/zh_CN/accounting/psi.rst]": {
+  "guess": "PSI——压力阻塞信息 [translations/zh_CN/accounting/psi.rst]",
+  "member": false,
+  "name": "PSI——压力阻塞信息 [translations/zh_CN/accounting/psi.rst]",
+  "tier": null,
+  "why": "Pressure Stall Information is a resource-pressure accounting metric, not an execution trace tool."
+ },
+ "Runtime Verification Monitor Synthesis [trace/rv/monitor_synthesis.rst]": {
+  "guess": "Runtime Verification Monitor Synthesis [trace/rv/monitor_synthesis.rst]",
+  "member": false,
+  "name": "Runtime Verification Monitor Synthesis [trace/rv/monitor_synthesis.rst]",
+  "tier": null,
+  "why": "This is a documentation section title about monitor synthesis, not a named tool or facility."
+ },
+ "Tracing Remotes [trace/remotes.rst]": {
+  "guess": "Tracing Remotes [trace/remotes.rst]",
+  "member": true,
+  "name": "Tracing Remotes",
+  "tier": "race",
+  "why": "Tracing remotes is a named kernel tracing facility documented under trace/, letting ftrace buffers be read from remote sources."
+ },
+ "Using UFS [admin-guide/ufs.rst]": {
+  "guess": "Using UFS [admin-guide/ufs.rst]",
+  "member": false,
+  "name": "Using UFS [admin-guide/ufs.rst]",
+  "tier": null,
+  "why": "UFS here means Universal Flash Storage, which has nothing to do with tracing."
+ },
+ "Blokely": {
+  "guess": "Blokely",
+  "member": false,
+  "name": "Blokely",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Installwatch": {
+  "guess": "Installwatch",
+  "member": true,
+  "name": "Installwatch",
+  "tier": "heisenbug",
+  "why": "Installwatch is a real Unix tool that logs the file operations of a running process, a narrow form of syscall tracing."
+ },
+ "VTune": {
+  "guess": "VTune",
+  "member": false,
+  "name": "VTune",
+  "tier": null,
+  "why": "Intel VTune is mainly a sampling profiler, which the scope excludes."
+ },
+ "Amlogic SoC DDR Bandwidth Performance Monitoring Unit (PMU) [admin-guide/perf/meson-ddr-pmu.rst]": {
+  "guess": "Amlogic SoC DDR Bandwidth Performance Monitoring Unit (PMU) [admin-guide/perf/meson-ddr-pmu.rst]",
+  "member": false,
+  "name": "Amlogic SoC DDR Bandwidth Performance Monitoring Unit (PMU) [admin-guide/perf/meson-ddr-pmu.rst]",
+  "tier": null,
+  "why": "This is a hardware performance counter unit, not an execution tracer."
+ },
+ "Freescale i.MX8 DDR Performance Monitoring Unit (PMU) [admin-guide/perf/imx-ddr.rst]": {
+  "guess": "Freescale i.MX8 DDR Performance Monitoring Unit (PMU) [admin-guide/perf/imx-ddr.rst]",
+  "member": false,
+  "name": "Freescale i.MX8 DDR Performance Monitoring Unit (PMU) [admin-guide/perf/imx-ddr.rst]",
+  "tier": null,
+  "why": "This is a hardware performance counter unit, not an execution tracer."
+ },
+ "Arm DDT": {
+  "guess": "Arm DDT",
+  "member": false,
+  "name": "Arm DDT",
+  "tier": null,
+  "why": "Arm DDT is a parallel debugger, and debuggers are excluded."
+ },
+ "Desti": {
+  "guess": "Desti",
+  "member": false,
+  "name": "Desti",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Furl": {
+  "guess": "Furl",
+  "member": false,
+  "name": "Furl",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Green Kenue": {
+  "guess": "Green Kenue",
+  "member": false,
+  "name": "Green Kenue",
+  "tier": null,
+  "why": "Kenue is a hydrodynamics modelling package, not a tracing tool."
+ },
+ "Ttyrec": {
+  "guess": "Ttyrec",
+  "member": false,
+  "name": "Ttyrec",
+  "tier": null,
+  "why": "Ttyrec records terminal I/O sessions, not kernel or program execution traces."
+ },
+ "CoreSight Embedded Cross Trigger (CTI & CTM). [trace/coresight/coresight-ect.rst]": {
+  "guess": "CoreSight Embedded Cross Trigger (CTI & CTM). [trace/coresight/coresight-ect.rst]",
+  "member": true,
+  "name": "CoreSight Embedded Cross Trigger (CTI & CTM)",
+  "tier": "heisenbug",
+  "why": "The CTI and CTM are named components of ARM CoreSight hardware tracing, which Linux exposes."
+ },
+ "Introduction [driver-api/issei/issei.rst]": {
+  "guess": "Introduction [driver-api/issei/issei.rst]",
+  "member": false,
+  "name": "Introduction",
+  "tier": null,
+  "why": "This is a section heading from the ISSEI driver docs, which covers a management-engine interface, not tracing."
+ },
+ "OpenFlint": {
+  "guess": "OpenFlint",
+  "member": false,
+  "name": "OpenFlint",
+  "tier": null,
+  "why": "OpenFlint is a cross-device casting framework, not a tracing tool."
+ },
+ "Scalasca": {
+  "guess": "Scalasca",
+  "member": true,
+  "name": "Scalasca",
+  "tier": "race",
+  "why": "Scalasca is a real trace-analysis toolset for parallel programs that runs on Linux clusters."
+ },
+ "THIRRA": {
+  "guess": "THIRRA",
+  "member": false,
+  "name": "THIRRA",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Linux Kernel GPIO based sloppy logic analyzer [dev-tools/gpio-sloppy-logic-analyzer.rst]": {
+  "guess": "Linux Kernel GPIO based sloppy logic analyzer [dev-tools/gpio-sloppy-logic-analyzer.rst]",
+  "member": false,
+  "name": "Linux Kernel GPIO based sloppy logic analyzer [dev-tools/gpio-sloppy-logic-analyzer.rst]",
+  "tier": null,
+  "why": "This samples GPIO pin signals as a logic analyzer, not as execution traces."
+ },
+ "Marvell Odyssey LLC-TAD Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-tad-pmu.rst]": {
+  "guess": "Marvell Odyssey LLC-TAD Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-tad-pmu.rst]",
+  "member": false,
+  "name": "Marvell Odyssey LLC-TAD Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-tad-pmu.rst]",
+  "tier": null,
+  "why": "This is a hardware performance counter unit, not an execution tracer."
+ },
+ "Tracepoints in ALSA [sound/designs/tracepoints.rst]": {
+  "guess": "Tracepoints in ALSA [sound/designs/tracepoints.rst]",
+  "member": true,
+  "name": "Tracepoints in ALSA",
+  "tier": "heisenbug",
+  "why": "ALSA's tracepoints are kernel trace events, a named probe mechanism in the scope."
+ },
+ "Hoodie (software)": {
+  "guess": "Hoodie (software)",
+  "member": false,
+  "name": "Hoodie (software)",
+  "tier": null,
+  "why": "Hoodie is a backend framework, not a Linux tracing tool."
+ },
+ "LIBstick": {
+  "guess": "LIBstick",
+  "member": false,
+  "name": "LIBstick",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Okena": {
+  "guess": "Okena",
+  "member": false,
+  "name": "Okena",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Probiv": {
+  "guess": "Probiv",
+  "member": false,
+  "name": "Probiv",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Treering": {
+  "guess": "Treering",
+  "member": false,
+  "name": "Treering",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "CXL Performance Monitoring Unit (CPMU) [admin-guide/perf/cxl.rst]": {
+  "guess": "CXL Performance Monitoring Unit (CPMU) [admin-guide/perf/cxl.rst]",
+  "member": false,
+  "name": "CXL Performance Monitoring Unit (CPMU)",
+  "tier": null,
+  "why": "A hardware event counter unit that counts events rather than recording execution traces."
+ },
+ "Kernel Concurrency Sanitizer (KCSAN) [dev-tools/kcsan.rst]": {
+  "guess": "Kernel Concurrency Sanitizer (KCSAN) [dev-tools/kcsan.rst]",
+  "member": false,
+  "name": "Kernel Concurrency Sanitizer (KCSAN)",
+  "tier": null,
+  "why": "A data-race detector, not a tool whose documented purpose is recording or analysing execution traces."
+ },
+ "NVIDIA Tegra241 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra241-pmu.rst]": {
+  "guess": "NVIDIA Tegra241 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra241-pmu.rst]",
+  "member": false,
+  "name": "NVIDIA Tegra241 SoC Uncore Performance Monitoring Unit (PMU)",
+  "tier": null,
+  "why": "A hardware counter unit that counts events rather than recording execution traces."
+ },
+ "Qualcomm Datacenter Technologies L3 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l3_pmu.rst]": {
+  "guess": "Qualcomm Datacenter Technologies L3 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l3_pmu.rst]",
+  "member": false,
+  "name": "Qualcomm Datacenter Technologies L3 Cache Performance Monitoring Unit (PMU)",
+  "tier": null,
+  "why": "A hardware counter unit that counts events rather than recording execution traces."
+ },
+ "Using physical DMA provided by OHCI-1394 FireWire controllers for debugging [core-api/debugging-via-ohci1394.rst]": {
+  "guess": "Using physical DMA provided by OHCI-1394 FireWire controllers for debugging [core-api/debugging-via-ohci1394.rst]",
+  "member": false,
+  "name": "Using physical DMA provided by OHCI-1394 FireWire controllers for debugging",
+  "tier": null,
+  "why": "A debugging technique over FireWire hardware, not a named tracing tool."
+ },
+ "Dynamic Debugging Technique": {
+  "guess": "Dynamic Debugging Technique",
+  "member": false,
+  "name": "Dynamic Debugging Technique",
+  "tier": null,
+  "why": "Kernel dynamic debug enables printk-style debug logging, which is logging rather than execution tracing."
+ },
+ "HCentive": {
+  "guess": "HCentive",
+  "member": false,
+  "name": "HCentive",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Her-Age": {
+  "guess": "Her-Age",
+  "member": false,
+  "name": "Her-Age",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Mocolo": {
+  "guess": "Mocolo",
+  "member": false,
+  "name": "Mocolo",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Performance Co-Pilot": {
+  "guess": "Performance Co-Pilot",
+  "member": false,
+  "name": "Performance Co-Pilot",
+  "tier": null,
+  "why": "A system metrics monitoring framework, not an execution tracing tool."
+ },
+ "HiSilicon SoC uncore Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pmu.rst]": {
+  "guess": "HiSilicon SoC uncore Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pmu.rst]",
+  "member": false,
+  "name": "HiSilicon SoC uncore Performance Monitoring Unit (PMU)",
+  "tier": null,
+  "why": "A hardware counter unit that counts events rather than recording execution traces."
+ },
+ "Scheduler debugfs [scheduler/sched-debug.rst]": {
+  "guess": "Scheduler debugfs [scheduler/sched-debug.rst]",
+  "member": false,
+  "name": "Scheduler debugfs",
+  "tier": null,
+  "why": "A debugfs interface exposing scheduler statistics, not a tracing tool."
+ },
+ "ETrice": {
+  "guess": "ETrice",
+  "member": false,
+  "name": "ETrice",
+  "tier": null,
+  "why": "A UML-RT modelling tool, not a Linux tracing tool."
+ },
+ "FaTMAN": {
+  "guess": "FaTMAN",
+  "member": false,
+  "name": "FaTMAN",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Hop (software)": {
+  "guess": "Hop (software)",
+  "member": false,
+  "name": "Hop (software)",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Jiro (software)": {
+  "guess": "Jiro (software)",
+  "member": false,
+  "name": "Jiro (software)",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "Kar2ouche": {
+  "guess": "Kar2ouche",
+  "member": false,
+  "name": "Kar2ouche",
+  "tier": null,
+  "why": "No known Linux tracing tool by this name."
+ },
+ "SM EVM": {
+  "guess": "SM EVM",
+  "member": false,
+  "name": "SM EVM",
+  "tier": null,
+  "why": "EVM is a file integrity mechanism, not a tracing tool."
+ },
+ "Arm Network-on Chip Interconnect PMU [admin-guide/perf/arm-ni.rst]": {
+  "guess": "Arm Network-on Chip Interconnect PMU [admin-guide/perf/arm-ni.rst]",
+  "member": false,
+  "name": "Arm Network-on Chip Interconnect PMU",
+  "tier": null,
+  "why": "A hardware counter unit that counts events rather than recording execution traces."
+ },
+ "Function Tracer Design [trace/ftrace-design.rst]": {
+  "guess": "Function Tracer Design [trace/ftrace-design.rst]",
+  "member": false,
+  "name": "Function Tracer Design",
+  "tier": null,
+  "why": "A design document about ftrace, not a named tool."
+ },
+ "Qualcomm Technologies Level-2 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l2_pmu.rst]": {
+  "guess": "Qualcomm Technologies Level-2 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l2_pmu.rst]",
+  "member": false,
+  "name": "Qualcomm Technologies Level-2 Cache Performance Monitoring Unit (PMU)",
+  "tier": null,
+  "why": "A hardware counter unit that counts events rather than recording execution traces."
+ },
+ "Simple [dev-tools/lkmm/docs/simple.rst]": {
+  "guess": "Simple [dev-tools/lkmm/docs/simple.rst]",
+  "member": false,
+  "name": "Simple [dev-tools/lkmm/docs/simple.rst]",
+  "tier": "",
+  "why": "It is a kernel memory-model documentation file, not a tracing tool."
+ },
+ "CRYSTAL (software)": {
+  "guess": "CRYSTAL (software)",
+  "member": false,
+  "name": "CRYSTAL (software)",
+  "tier": "",
+  "why": "It names a computational chemistry package, not a tracing tool."
+ },
+ "Isyvmon": {
+  "guess": "Isyvmon",
+  "member": false,
+  "name": "Isyvmon",
+  "tier": "",
+  "why": "I cannot identify it as any real Linux tracing tool."
+ },
+ "McBBS": {
+  "guess": "McBBS",
+  "member": false,
+  "name": "McBBS",
+  "tier": "",
+  "why": "It is not a known Linux tracing tool."
+ },
+ "Ket (software)": {
+  "guess": "Ket (software)",
+  "member": false,
+  "name": "Ket (software)",
+  "tier": "",
+  "why": "Ket is a quantum programming language, not a tracing tool."
+ },
+ "SPRING": {
+  "guess": "SPRING",
+  "member": false,
+  "name": "SPRING",
+  "tier": "",
+  "why": "It is not a known Linux tracing tool."
+ },
+ "TWICS": {
+  "guess": "TWICS",
+  "member": false,
+  "name": "TWICS",
+  "tier": "",
+  "why": "It is not a known Linux tracing tool."
+ },
+ "Trace tree": {
+  "guess": "Trace tree",
+  "member": false,
+  "name": "Trace tree",
+  "tier": "",
+  "why": "It is a generic data-structure concept, not a named tracing tool."
+ },
+ "Ampere SoC Performance Monitoring Unit (PMU) [admin-guide/perf/ampere_cspmu.rst]": {
+  "guess": "Ampere SoC Performance Monitoring Unit (PMU) [admin-guide/perf/ampere_cspmu.rst]",
+  "member": false,
+  "name": "Ampere SoC Performance Monitoring Unit (PMU) [admin-guide/perf/ampere_cspmu.rst]",
+  "tier": "",
+  "why": "It is a hardware counter unit for perf that counts events without recording a trace."
+ },
+ "BPF Iterators [bpf/bpf_iterators.rst]": {
+  "guess": "BPF Iterators [bpf/bpf_iterators.rst]",
+  "member": false,
+  "name": "BPF Iterators [bpf/bpf_iterators.rst]",
+  "tier": "",
+  "why": "It is a BPF facility for walking kernel objects, not for recording execution traces."
+ },
+ "Lockdep-RCU Splat [RCU/lockdep-splat.rst]": {
+  "guess": "Lockdep-RCU Splat [RCU/lockdep-splat.rst]",
+  "member": false,
+  "name": "Lockdep-RCU Splat [RCU/lockdep-splat.rst]",
+  "tier": "",
+  "why": "A lockdep splat is a warning report, not a named tracing tool."
+ },
+ "Marvell Odyssey DDR PMU Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-ddr-pmu.rst]": {
+  "guess": "Marvell Odyssey DDR PMU Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-ddr-pmu.rst]",
+  "member": false,
+  "name": "Marvell Odyssey DDR PMU Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-ddr-pmu.rst]",
+  "tier": "",
+  "why": "It is a hardware counter unit that counts events without recording an execution trace."
+ },
+ "NVIDIA Tegra410 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra410-pmu.rst]": {
+  "guess": "NVIDIA Tegra410 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra410-pmu.rst]",
+  "member": false,
+  "name": "NVIDIA Tegra410 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra410-pmu.rst]",
+  "tier": "",
+  "why": "It is a hardware counter unit that counts events without recording an execution trace."
+ },
+ "入門指南 [translations/zh_TW/admin-guide/mm/damon/start.rst]": {
+  "guess": "入門指南 [translations/zh_TW/admin-guide/mm/damon/start.rst]",
+  "member": false,
+  "name": "入門指南 [translations/zh_TW/admin-guide/mm/damon/start.rst]",
+  "tier": "",
+  "why": "It is a translated documentation heading meaning 'getting started guide', not a tool."
+ }
+}

@@ -1,0 +1,218 @@
+# Universe routing finds: linux-tracing-tool (experiment, 2026-12-06)
+
+"Name a Linux tracing tool". 258644 universe articles scored by Jev; 238 at >= 1.0: 16 already played, 8 only in the Inbox, 214 not in the file at all. The missed-answer judge (Haiku, the scope spec binding) calls **54 of those 214 real answers the bank lacks** (and 16 more members the bank plays under another name).
+
+## Real answers the bank lacks
+
+- rtla timerlat-top (heisenbug; Jev 1.85; Linux kernel documentation, tools/rtla): A subcommand of rtla that displays timerlat traces in top-style output.
+- Linux Trace Toolkit (race; Jev 1.85; ): The historical LTT tracing toolkit, the predecessor of LTTng.
+- rtla timerlat (race; Jev 1.84; Linux kernel documentation, tools/rtla): The timerlat tracer as run through the rtla real-time analysis tool.
+- rtla timerlat-hist (heisenbug; Jev 1.84; Linux kernel documentation, tools/rtla): A subcommand of rtla that produces histograms from timerlat traces.
+- rtla osnoise-hist (heisenbug; Jev 1.80; Linux kernel documentation, tools/rtla): A subcommand of rtla that produces histograms from osnoise traces.
+- rtla osnoise-top (heisenbug; Jev 1.79; Linux kernel documentation, tools/rtla): A subcommand of rtla that displays osnoise traces in top-style output.
+- rtla osnoise (race; Jev 1.78; Linux kernel documentation, tools/rtla): The osnoise tracer as run through the rtla real-time analysis tool.
+- ptrace (npe; Jev 1.74; Analysis tool in Unix-like systems): The Linux system call that lets one process observe and trace another, used by strace and ltrace.
+- usbmon (heisenbug; Jev 1.73; Linux kernel documentation, translations/zh_CN/usb): The Linux kernel facility that records USB request traces.
+- HiSilicon PCIe Tune and Trace (PTT) (heisenbug; Jev 1.72; Linux kernel documentation, trace): A hardware PCIe tracing device exposed on Linux.
+- LatencyTOP (race; Jev 1.69; Linux application): Intel's Linux tool that records kernel latency sources via kernel tracing.
+- CoreSight TPDA (heisenbug; Jev 1.68; Linux kernel documentation, trace/coresight): A CoreSight hardware component that aggregates trace data on Linux.
+- usbmon (heisenbug; Jev 1.66; Linux kernel documentation, usb): The Linux kernel facility that records USB request traces.
+- Dprobes (heisenbug; Jev 1.64; Linux kernel analysis framework): IBM's historical Dynamic Probes facility for Linux kernel dynamic tracing.
+- Kprobe-based event tracing (npe; Jev 1.63; Linux kernel documentation, trace): The kprobe events interface for recording kernel probe hits as trace events, documented in the kernel trace docs.
+- Fprobe-based event tracing (race; Jev 1.60; Linux kernel documentation, trace): The fprobe events interface for function-entry/exit probe trace events in the Linux kernel.
+- IRQ-flags tracing (heisenbug; Jev 1.59; Linux kernel documentation, core-api/irq): A named kernel facility (CONFIG_TRACE_IRQFLAGS) that records IRQ enable/disable state transitions, closely tied to the irqsoff tracer.
+- mtrace (leak; Jev 1.59; ): glibc's mtrace() facility, which records malloc and free calls to a trace file for memory-leak analysis.
+- Systrace (race; Jev 1.57; Computer security utility): A named tracer (Android's systrace, built on ftrace, and earlier Provos's syscall tracer) that records execution traces on Linux.
+- Trace Buffer Extension (TRBE) (heisenbug; Jev 1.56; Linux kernel documentation, trace/coresight): An Arm hardware trace buffer feature supported on Linux through the CoreSight trace driver.
+- IRQ-flags tracing (heisenbug; Jev 1.54; Linux kernel documentation, translations/zh_CN/core-api/irq): The Chinese translation of the kernel's IRQ-flags tracing facility, which records IRQ state transitions.
+- Runtime Verification (heisenbug; Jev 1.53; Linux kernel documentation, trace/rv): The kernel's rv facility checks kernel execution against automata driven by trace events, which fits the analysing-traces scope.
+- Trace performance monitoring and diagnostics monitor (TPDM) (heisenbug; Jev 1.52; Linux kernel documentation, trace/coresight): A CoreSight hardware component that collects trace-side performance and diagnostic data on Linux.
+- Kernel markers (heisenbug; Jev 1.48; ): A historical Linux kernel tracing facility (Desnoyers's markers) that preceded tracepoints.
+- CoreSight perf (heisenbug; Jev 1.45; Linux kernel documentation, trace/coresight): The integration that routes CoreSight hardware trace into the Linux perf tool.
+- S390 Debug Feature (heisenbug; Jev 1.44; Linux kernel documentation, arch/s390): The s390 kernel debug facility that records trace entries into named debug areas for later analysis.
+- rtla hwnoise (heisenbug; Jev 1.44; Linux kernel documentation, tools/rtla): The hwnoise tool within the kernel's rtla suite, which traces hardware-caused latency noise.
+- KCOV (heisenbug; Jev 1.43; Linux kernel documentation, translations/zh_CN/dev-tools): The kernel's KCOV facility records per-thread traces of executed code for fuzzing, documented in the kernel dev-tools docs.
+- rv-mon-sched (heisenbug; Jev 1.41; Linux kernel documentation, tools/rv): A named monitor shipped with the Linux rv tool, which analyses kernel execution traces.
+- rv-mon-stall (heisenbug; Jev 1.41; Linux kernel documentation, tools/rv): A named monitor shipped with the Linux rv tool, which analyses kernel execution traces.
+- DTL (Dispatch Trace Log) (heisenbug; Jev 1.40; Linux kernel documentation, arch/powerpc): A kernel-readable trace log of PowerPC virtual processor dispatch events on Linux.
+- rv-mon (heisenbug; Jev 1.39; Linux kernel documentation, tools/rv): The monitor front-end of the Linux rv tool, which analyses kernel execution traces.
+- Runtime verification (rv) tool (heisenbug; Jev 1.38; Linux kernel documentation, tools/rv): The kernel's rv tool, which checks kernel execution against automata driven by trace events.
+- Runtime Verification (heisenbug; Jev 1.37; Linux kernel documentation, tools/rv): The kernel's rv facility checks kernel execution against automata driven by trace events.
+- HTM (Hardware Trace Macro) (heisenbug; Jev 1.36; Linux kernel documentation, arch/powerpc): A hardware trace facility exposed on Linux powerpc, which fits the hardware-tracing sub-kind.
+- ACPICA Trace Facility (heisenbug; Jev 1.35; Linux kernel documentation, firmware-guide/acpi): A named tracing facility that records execution of ACPI AML methods on Linux.
+- ptrace (npe; Jev 1.34; Linux kernel documentation, arch/powerpc): The Linux process-tracing mechanism used by strace and ltrace to record execution.
+- rv-mon-wwnr (heisenbug; Jev 1.33; Linux kernel documentation, tools/rv): A named monitor shipped with the Linux rv tool, which analyses kernel execution traces.
+- UltraSoc (race; Jev 1.32; Linux kernel documentation, trace/coresight): UltraSoc is a hardware tracing IP whose SMB buffer driver is documented in the kernel's CoreSight tracing docs.
+- DynamoRIO (race; Jev 1.32; Software framework): DynamoRIO is a dynamic binary instrumentation framework whose drcachesim tool records user-space execution traces.
+- kmem trace events (heisenbug; Jev 1.29; Linux kernel documentation, trace): The kmem subsystem trace points are named kernel trace events, a listed probe and event mechanism.
+- CoreSight CPU Debug Module (heisenbug; Jev 1.25; Linux kernel documentation, trace/coresight): It is a CoreSight hardware debug component documented in the kernel's tracing docs, which covers hardware tracing on Linux.
+- CoreSight Dummy Trace Module (heisenbug; Jev 1.24; Linux kernel documentation, trace/coresight): It is a named kernel driver in the CoreSight hardware-trace framework documented under trace/coresight.
+- ETMv4 (heisenbug; Jev 1.22; Linux kernel documentation, trace/coresight): ETMv4 is the Embedded Trace Macrocell hardware tracer exposed on Linux through CoreSight.
+- power trace events (heisenbug; Jev 1.19; Linux kernel documentation, trace): It is the named set of kernel tracepoints for the power subsystem.
+- CoreSight System Configuration Manager (heisenbug; Jev 1.16; Linux kernel documentation, trace/coresight): It is the kernel facility that configures CoreSight hardware tracing on Linux, which is in scope.
+- Subsystem Trace Points: PCI (heisenbug; Jev 1.12; Linux kernel documentation, trace): These are the kernel's PCI trace events, which fall under the in-scope trace events mechanism.
+- Landlock Trace Events (heisenbug; Jev 1.11; Linux kernel documentation, trace): These are the kernel trace events for the Landlock LSM, which fall under the in-scope trace events mechanism.
+- Pin (race; Jev 1.09; ): Intel Pin is a dynamic binary instrumentation framework widely used to trace user-space programs on Linux.
+- Tracing Remotes (race; Jev 1.08; Linux kernel documentation, trace): Tracing remotes is a named kernel tracing facility documented under trace/, letting ftrace buffers be read from remote sources.
+- Installwatch (heisenbug; Jev 1.08; ): Installwatch is a real Unix tool that logs the file operations of a running process, a narrow form of syscall tracing.
+- CoreSight Embedded Cross Trigger (CTI & CTM) (heisenbug; Jev 1.06; Linux kernel documentation, trace/coresight): The CTI and CTM are named components of ARM CoreSight hardware tracing, which Linux exposes.
+- Scalasca (race; Jev 1.06; Performance profiling software): Scalasca is a real trace-analysis toolset for parallel programs that runs on Linux clusters.
+- Tracepoints in ALSA (heisenbug; Jev 1.05; Linux kernel documentation, sound/designs): ALSA's tracepoints are kernel trace events, a named probe mechanism in the scope.
+
+## Found, but only in the Inbox (never played)
+
+- System Trace Module [trace/stm.rst] (Jev 1.69)
+- Monitor wwnr [trace/rv/monitor_wwnr.rst] (Jev 1.53)
+- Event Tracing [trace/events.rst] (Jev 1.52)
+- Monitor wip [trace/rv/monitor_wip.rst] (Jev 1.43)
+- Event Histograms [trace/histogram.rst] (Jev 1.38)
+- MSR Trace Events [trace/events-msr.rst] (Jev 1.27)
+- MIPI SyS-T over STP [trace/sys-t.rst] (Jev 1.24)
+- NMI Trace Events [trace/events-nmi.rst] (Jev 1.04)
+
+## Rejected by the judge
+
+- ProbeVue (Jev 1.71): IBM's dynamic tracing tool is for AIX, not Linux.
+- Inkl (Jev 1.57): No known Linux tracing tool, facility or tracer by this name.
+- HIstome (Jev 1.54): No known Linux tracing tool, facility or tracer by this name.
+- Performance monitor support [admin-guide/perf/index.rst] (Jev 1.53): Hardware performance counter support that counts and samples rather than recording execution traces.
+- Real-time application monitors [trace/rv/monitor_rtapp.rst] (Jev 1.53): These are runtime verification monitors for real-time apps, not a named tracing tool or facility in scope.
+- Scheduler monitors [trace/rv/monitor_sched.rst] (Jev 1.53): These are runtime verification monitors that check scheduler behaviour, not a named tracing tool or facility in scope.
+- Evntlive (Jev 1.53): No known Linux tracing tool, facility or tracer by this name.
+- Runtime Verification [trace/rv/index.rst] (Jev 1.52): A generic verification framework term rather than a named tracing tool, and outside the in-scope list.
+- Monitor stall [trace/rv/monitor_stall.rst] (Jev 1.50): This is a runtime verification monitor, not a named tracing tool or facility in scope.
+- page owner: 跟踪谁分配的每个页面 [translations/zh_CN/mm/page_owner.rst] (Jev 1.43): page_owner is a memory-debugging facility that records allocation backtraces, not an execution-trace tool in the scope.
+- DAMON：数据访问监测和访问感知系统操作 [translations/zh_CN/admin-guide/mm/damon/index.rst] (Jev 1.42): DAMON is a memory access monitoring framework, not an execution-trace tool.
+- Introduction [admin-guide/dynamic-debug-howto.rst] (Jev 1.40): A bare section heading; dynamic debug is a printk-based debugging facility, not a tracer.
+- page owner: Tracking about who allocated each page [mm/page_owner.rst] (Jev 1.40): page_owner is a memory-debugging facility that records allocation backtraces, not an execution-trace tool in the scope.
+- NinJo (Jev 1.38): NinJo is a weather visualisation system, not a Linux tracing tool.
+- Deterministic Automata Instrumentation [trace/rv/da_monitor_instrumentation.rst] (Jev 1.37): A documentation section heading about rv instrumentation, not a named tool or facility.
+- Statistiche sui blocchi [translations/it_IT/locking/lockstat.rst] (Jev 1.37): lockstat counts lock contention statistics without recording an execution trace, so it is out.
+- 内核并发消毒剂(KCSAN) [translations/zh_CN/dev-tools/kcsan.rst] (Jev 1.37): KCSAN is a concurrency race detector (sanitizer), not a trace recording or analysis tool.
+- DAMON:数据访问监视器 [translations/zh_CN/mm/damon/index.rst] (Jev 1.36): DAMON is a memory access monitoring framework, not an execution-trace tool.
+- Validatore di sincronizzazione durante l'esecuzione [translations/it_IT/locking/lockdep-design.rst] (Jev 1.36): This is Italian for lockdep, a locking correctness validator, not a trace tool.
+- Pexec (Jev 1.35): No known Linux tracing tool by this name.
+- Using Propeller with the Linux kernel [dev-tools/propeller.rst] (Jev 1.34): Propeller is a profile-guided optimisation workflow, not a tracing tool.
+- Blackfire Profiler (Jev 1.34): A commercial application profiler, not a Linux-specific tracing tool in the scope.
+- Aber (software) (Jev 1.33): No known Linux tracing tool by this name.
+- EButterfly (Jev 1.33): No known Linux tracing tool by this name.
+- Mirographe (Jev 1.33): No known Linux tracing tool by this name.
+- STart (Jev 1.33): No known Linux tracing tool by this name.
+- pstore block oops/panic logger [admin-guide/pstore-blk.rst] (Jev 1.32): It logs oops and panic records for crash analysis, which is logging rather than execution tracing.
+- Lnfs (Jev 1.32): No known Linux tracing tool by this name.
+- rv-mon-wip [tools/rv/rv-mon-wip.rst] (Jev 1.31): It is a runtime verification monitor, not a documented trace recorder or viewer, so membership is unclear.
+- relay interface (formerly relayfs) [filesystems/relay.rst] (Jev 1.30): Its documented purpose is generic kernel-to-user data transfer, not specifically trace recording.
+- AArch64 Linux 中扩展的活动监控单元 [translations/zh_CN/arch/arm64/amu.rst] (Jev 1.29): The Activity Monitors Unit is a hardware performance counter facility, not a trace tool.
+- AArch64 Linux 中擴展的活動監控單元 [translations/zh_TW/arch/arm64/amu.rst] (Jev 1.29): The Activity Monitors Unit is a hardware performance counter facility, not a trace tool.
+- KCOV: code coverage for fuzzing [dev-tools/kcov.rst] (Jev 1.29): It is a coverage collector for fuzzing rather than a documented execution-trace tool.
+- Lock Statistics [locking/lockstat.rst] (Jev 1.28): It gathers lock contention statistics and counts rather than recording execution traces.
+- MiRGator (Jev 1.28): No known Linux tracing tool by this name.
+- Systrip (Jev 1.28): No known Linux tracing tool by this name.
+- Theograph (Jev 1.28): No known Linux tracing tool by this name.
+- Synopsys DesignWare Cores (DWC) PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/dwc_pcie_pmu.rst] (Jev 1.27): It is a hardware performance counter unit, not a trace tool.
+- CoNTub (Jev 1.27): No known Linux tracing tool by this name.
+- Expensive Tape Recorder (Jev 1.27): This is a joke answer, not a named tool.
+- Fluxblog (Jev 1.27): No known Linux tracing tool by this name.
+- Function tree (Jev 1.25): It is not a named ftrace tracer; function_graph is the tree-shaped output.
+- SView (Jev 1.25): It is the Slurm cluster GUI, not a Linux execution-tracing tool.
+- The Kernel Test Anything Protocol (KTAP), version 1 [dev-tools/ktap.rst] (Jev 1.24): It is a kernel test-output format, not a tracing tool.
+- DAMON: Data Access MONitoring and Access-aware System Operations [admin-guide/mm/damon/index.rst] (Jev 1.22): It monitors memory access patterns rather than recording execution traces.
+- Deadline monitors [trace/rv/monitor_deadline.rst] (Jev 1.22): It is a generic runtime-verification monitor category, not a named tracing tool.
+- 调度器debugfs [translations/zh_CN/scheduler/sched-debug.rst] (Jev 1.22): It is a scheduler state debug interface, not a named tracing tool.
+- Xnee (Jev 1.22): It records and replays X11 input events, not kernel or user-space execution traces.
+- Qunb (Jev 1.21): No such Linux tracing tool exists.
+- Retspan (Jev 1.21): No such Linux tracing tool exists.
+- Shotty (software) (Jev 1.21): No such Linux tracing tool is known.
+- Studierfenster (Jev 1.21): It is a university video platform, not a tracing tool.
+- 監測數據訪問 [translations/zh_TW/admin-guide/mm/damon/index.rst] (Jev 1.20): It is a translation of the DAMON memory access monitoring doc, which is not a tracer.
+- Understand (software) (Jev 1.20): It is a static code analysis IDE, not a tracing tool.
+- Kernel Memory Leak Detector [dev-tools/kmemleak.rst] (Jev 1.19): kmemleak scans memory for unreferenced allocations and does not record execution traces.
+- StarFive StarLink Performance Monitor Unit (PMU) [admin-guide/perf/starfive_starlink_pmu.rst] (Jev 1.19): It is a hardware counter unit for counting events, not tracing.
+- TENET (network) (Jev 1.19): It is a network-related term, not a Linux execution tracer.
+- Vflo (Jev 1.19): No such Linux tracing tool is known.
+- As (Unix) (Jev 1.18): It is the assembler, not a tracing tool.
+- Himetop (Jev 1.18): No such Linux tracing tool exists.
+- LiViD (Jev 1.18): No such Linux tracing tool is known.
+- BPF drgn tools [bpf/drgn.rst] (Jev 1.17): drgn is a programmable debugger, which is out of scope.
+- dm-log-writes [admin-guide/device-mapper/log-writes.rst] (Jev 1.17): It logs block writes for replay testing, not execution traces.
+- Sequence of events recorder (Jev 1.17): It is a generic description, not a named tracing tool.
+- YaDICs (Jev 1.17): I can't identify a real Linux tracing tool by this name.
+- LISE++ (Jev 1.16): It is nuclear physics beam-optics software, not a tracer.
+- Ramoops oops/panic logger [admin-guide/ramoops.rst] (Jev 1.15): It logs oops and panic messages to persistent RAM, which is logging rather than execution tracing.
+- Runtime locking correctness validator [locking/lockdep-design.rst] (Jev 1.15): Lockdep validates lock-ordering correctness and does not record execution traces.
+- RETALT (Jev 1.15): I can't identify a real Linux tracing tool by this name.
+- Marvell Odyssey PEM Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-pem-pmu.rst] (Jev 1.14): It is a hardware performance counter unit that counts events without recording traces.
+- 使用printk记录消息 [translations/zh_CN/core-api/printk-basics.rst] (Jev 1.14): It is a translated guide to kernel printk logging, which is logging rather than tracing.
+- Pr (Unix) (Jev 1.14): pr is a text pagination utility, not a tracer.
+- DAMON: Data Access MONitoring and Access-aware System Operations [mm/damon/index.rst] (Jev 1.11): It samples memory access patterns for monitoring and does not record execution traces.
+- HiSilicon PCIe Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pcie-pmu.rst] (Jev 1.11): It is a hardware counter unit that counts events without recording traces.
+- Scheduler Statistics [scheduler/sched-stats.rst] (Jev 1.11): These are scheduler counters exposed via /proc, which are statistics rather than execution traces.
+- Decimo (Jev 1.11): I can't identify a real Linux tracing tool by this name.
+- BPF Documentation [bpf/index.rst] (Jev 1.10): It is a documentation index for BPF rather than a named tool or facility.
+- Linux Socket Filtering aka Berkeley Packet Filter (BPF) [networking/filter.rst] (Jev 1.10): Classic BPF is a packet-filtering mechanism for sockets, not an execution tracer.
+- rv-list [tools/rv/rv-list.rst] (Jev 1.10): It is a listing of runtime-verification monitors, and rv's purpose is verification rather than trace recording.
+- Another System Definition Facility (Jev 1.10): It is a Common Lisp build tool, not a tracer.
+- GENtle (Jev 1.10): It is genetic engineering software, not a tracer.
+- Qstack (Jev 1.10): I can't identify a real Linux tracing tool by this name.
+- File system Monitoring with fanotify [admin-guide/filesystem-monitoring.rst] (Jev 1.09): fanotify delivers file-access notifications and does not record execution traces.
+- 入门指南 [translations/zh_CN/admin-guide/mm/damon/start.rst] (Jev 1.09): It is a translated getting-started guide for DAMON, not a tool.
+- Elie Track (Jev 1.09): I can't identify a real Linux tracing tool by this name.
+- REPLAY (software) (Jev 1.09): No known Linux tracing tool by this name; the guess is too generic to identify one.
+- Reptile (software) (Jev 1.09): Reptile is a Linux rootkit, not a tracing tool.
+- PSI——压力阻塞信息 [translations/zh_CN/accounting/psi.rst] (Jev 1.08): Pressure Stall Information is a resource-pressure accounting metric, not an execution trace tool.
+- Runtime Verification Monitor Synthesis [trace/rv/monitor_synthesis.rst] (Jev 1.08): This is a documentation section title about monitor synthesis, not a named tool or facility.
+- Using UFS [admin-guide/ufs.rst] (Jev 1.08): UFS here means Universal Flash Storage, which has nothing to do with tracing.
+- Blokely (Jev 1.08): No known Linux tracing tool by this name.
+- VTune (Jev 1.08): Intel VTune is mainly a sampling profiler, which the scope excludes.
+- Amlogic SoC DDR Bandwidth Performance Monitoring Unit (PMU) [admin-guide/perf/meson-ddr-pmu.rst] (Jev 1.07): This is a hardware performance counter unit, not an execution tracer.
+- Freescale i.MX8 DDR Performance Monitoring Unit (PMU) [admin-guide/perf/imx-ddr.rst] (Jev 1.07): This is a hardware performance counter unit, not an execution tracer.
+- Arm DDT (Jev 1.07): Arm DDT is a parallel debugger, and debuggers are excluded.
+- Desti (Jev 1.07): No known Linux tracing tool by this name.
+- Furl (Jev 1.07): No known Linux tracing tool by this name.
+- Green Kenue (Jev 1.07): Kenue is a hydrodynamics modelling package, not a tracing tool.
+- Ttyrec (Jev 1.07): Ttyrec records terminal I/O sessions, not kernel or program execution traces.
+- Introduction [driver-api/issei/issei.rst] (Jev 1.06): This is a section heading from the ISSEI driver docs, which covers a management-engine interface, not tracing.
+- OpenFlint (Jev 1.06): OpenFlint is a cross-device casting framework, not a tracing tool.
+- THIRRA (Jev 1.06): No known Linux tracing tool by this name.
+- Linux Kernel GPIO based sloppy logic analyzer [dev-tools/gpio-sloppy-logic-analyzer.rst] (Jev 1.05): This samples GPIO pin signals as a logic analyzer, not as execution traces.
+- Marvell Odyssey LLC-TAD Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-tad-pmu.rst] (Jev 1.05): This is a hardware performance counter unit, not an execution tracer.
+- Hoodie (software) (Jev 1.05): Hoodie is a backend framework, not a Linux tracing tool.
+- LIBstick (Jev 1.05): No known Linux tracing tool by this name.
+- Okena (Jev 1.05): No known Linux tracing tool by this name.
+- Probiv (Jev 1.05): No known Linux tracing tool by this name.
+- Treering (Jev 1.05): No known Linux tracing tool by this name.
+- CXL Performance Monitoring Unit (CPMU) [admin-guide/perf/cxl.rst] (Jev 1.04): A hardware event counter unit that counts events rather than recording execution traces.
+- Kernel Concurrency Sanitizer (KCSAN) [dev-tools/kcsan.rst] (Jev 1.04): A data-race detector, not a tool whose documented purpose is recording or analysing execution traces.
+- NVIDIA Tegra241 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra241-pmu.rst] (Jev 1.04): A hardware counter unit that counts events rather than recording execution traces.
+- Qualcomm Datacenter Technologies L3 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l3_pmu.rst] (Jev 1.04): A hardware counter unit that counts events rather than recording execution traces.
+- Using physical DMA provided by OHCI-1394 FireWire controllers for debugging [core-api/debugging-via-ohci1394.rst] (Jev 1.04): A debugging technique over FireWire hardware, not a named tracing tool.
+- Dynamic Debugging Technique (Jev 1.04): Kernel dynamic debug enables printk-style debug logging, which is logging rather than execution tracing.
+- HCentive (Jev 1.04): No known Linux tracing tool by this name.
+- Her-Age (Jev 1.04): No known Linux tracing tool by this name.
+- Mocolo (Jev 1.04): No known Linux tracing tool by this name.
+- Performance Co-Pilot (Jev 1.04): A system metrics monitoring framework, not an execution tracing tool.
+- HiSilicon SoC uncore Performance Monitoring Unit (PMU) [admin-guide/perf/hisi-pmu.rst] (Jev 1.03): A hardware counter unit that counts events rather than recording execution traces.
+- Scheduler debugfs [scheduler/sched-debug.rst] (Jev 1.03): A debugfs interface exposing scheduler statistics, not a tracing tool.
+- ETrice (Jev 1.03): A UML-RT modelling tool, not a Linux tracing tool.
+- FaTMAN (Jev 1.03): No known Linux tracing tool by this name.
+- Hop (software) (Jev 1.03): No known Linux tracing tool by this name.
+- Jiro (software) (Jev 1.03): No known Linux tracing tool by this name.
+- Kar2ouche (Jev 1.03): No known Linux tracing tool by this name.
+- SM EVM (Jev 1.03): EVM is a file integrity mechanism, not a tracing tool.
+- Arm Network-on Chip Interconnect PMU [admin-guide/perf/arm-ni.rst] (Jev 1.02): A hardware counter unit that counts events rather than recording execution traces.
+- Function Tracer Design [trace/ftrace-design.rst] (Jev 1.02): A design document about ftrace, not a named tool.
+- Qualcomm Technologies Level-2 Cache Performance Monitoring Unit (PMU) [admin-guide/perf/qcom_l2_pmu.rst] (Jev 1.02): A hardware counter unit that counts events rather than recording execution traces.
+- Simple [dev-tools/lkmm/docs/simple.rst] (Jev 1.02): It is a kernel memory-model documentation file, not a tracing tool.
+- CRYSTAL (software) (Jev 1.02): It names a computational chemistry package, not a tracing tool.
+- Isyvmon (Jev 1.02): I cannot identify it as any real Linux tracing tool.
+- McBBS (Jev 1.02): It is not a known Linux tracing tool.
+- Ket (software) (Jev 1.01): Ket is a quantum programming language, not a tracing tool.
+- SPRING (Jev 1.01): It is not a known Linux tracing tool.
+- TWICS (Jev 1.01): It is not a known Linux tracing tool.
+- Trace tree (Jev 1.01): It is a generic data-structure concept, not a named tracing tool.
+- Ampere SoC Performance Monitoring Unit (PMU) [admin-guide/perf/ampere_cspmu.rst] (Jev 1.00): It is a hardware counter unit for perf that counts events without recording a trace.
+- BPF Iterators [bpf/bpf_iterators.rst] (Jev 1.00): It is a BPF facility for walking kernel objects, not for recording execution traces.
+- Lockdep-RCU Splat [RCU/lockdep-splat.rst] (Jev 1.00): A lockdep splat is a warning report, not a named tracing tool.
+- Marvell Odyssey DDR PMU Performance Monitoring Unit (PMU UNCORE) [admin-guide/perf/mrvl-odyssey-ddr-pmu.rst] (Jev 1.00): It is a hardware counter unit that counts events without recording an execution trace.
+- NVIDIA Tegra410 SoC Uncore Performance Monitoring Unit (PMU) [admin-guide/perf/nvidia-tegra410-pmu.rst] (Jev 1.00): It is a hardware counter unit that counts events without recording an execution trace.
+- 入門指南 [translations/zh_TW/admin-guide/mm/damon/start.rst] (Jev 1.00): It is a translated documentation heading meaning 'getting started guide', not a tool.

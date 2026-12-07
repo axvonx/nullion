@@ -125,3 +125,66 @@ or the cheaper decision model, is the first thing to cost.
 - How krillion/Sporcle-style games build answer lists: nothing public beyond what `krillion-internals.md`
   already has.
 - Whether DBpedia's Linked Hypernyms types are fresh enough to reuse directly, rather than re-extracting.
+
+## 5. Experiments (2026-12-06)
+
+Scripts in `scripts/research/coverage/`; no bank file was written.
+
+### Universe-then-route, piloted on memory-technology and linux-tracing-tool
+
+- **Universe** (`universe.py`): articles reached going down from `discover.py`'s `COMPUTING_ROOTS`. 255k articles
+  within 4 category levels; drift starts at level 5 (*Electron*, *Cooper pair* via *Spintronics*), so depth 4 is the
+  cut. Memristor sits at level 3, ftrace at 1. Short descriptions for 228k of them from the `page_props` dump
+  (`shortdesc.py`). Plus the kernel's own documentation, one entry per `.rst` page title (`kernel-docs.py`, 4,062).
+- **Routing** (`label.py`): one Jev score question per (article, category) with the scope line and short
+  description. Calibration on memory-technology: 32 of 36 bank answers in the universe scored >= 1.0; 1 of 600
+  random articles did. ~10 minutes per category for 255k articles.
+- **Judging** (`finds.py`): Jev's hits that the file doesn't hold go through the pipeline's own missed-answer judge
+  (`misses.judge`, Haiku, scope spec binding). Reports: `design/coverage/<id>/finds.md`.
+
+| | memory-technology (46 answers) | linux-tracing-tool (206 answers) |
+|---|---|---|
+| Jev hits (>= 1.0) | 817 | 238 (97 Wikipedia + 141 kernel docs) |
+| already played / Inbox only | 35 / 1 (memristor) | 16 / 8 |
+| not in the file | 781 | 214 |
+| judged real answers | 247 (7 under another name) | 70 (16 under another name) |
+| Haiku tokens | 74k in, 110k out (32 calls) | 45k in, 51k out (11 calls) |
+
+**Done-when met:** memristor scored 1.4 (found; already in the Inbox); mmiotrace's doc page ("In-kernel
+memory-mapped I/O tracing") scored 1.76 and the judge named it mmiotrace.
+
+**What it found (read by hand, top 130 of memory-technology):** distinct, well-known technologies the bank lacks
+(DDR2, DDR3, RDRAM, XDR DRAM, delay-line memory, Selectron tube, racetrack memory, content-addressable memory,
+eDRAM, NRAM, Z-RAM, T-RAM, scratchpad memory, NVDIMM, charge trap flash, Intel 1103). Also, roughly 15 alias-level
+duplicates the name check misses (Core rope memory / core rope, Twistor memory / twistor, GDDR5 SDRAM / GDDR's
+alias). And a large group of storage media and products (IBM 727 tape drive, xD-Picture Card, CD-R, M-DISC) that the
+Accepts line ("a named technology used to store data in a computer") admits but the prompt's reading may not: a
+scope question, not a judging one. Tracing: LTT, LatencyTOP, Dprobes, usbmon, KCOV, the kernel's rv, kernel markers,
+DynamoRIO, Pin; plus noise from the kernel docs (each CoreSight component, per-subsystem trace events,
+`translations/zh_CN` duplicates).
+
+**Full-bank cost (inferred from the pilot):** per-category routing is 255k Jev questions a category: 222 categories
+≈ 57M questions (≈ $190 at Jev's input price, ~80 tokens each) and ~37 h at the pilot's rate, plus the judge. The
+cheaper shape is the literature's: type each article once (an open label, ~100 articles a Haiku call ≈ 2.5k calls),
+then route types to prompts; untested.
+
+### Unseen-answer estimators: negative
+
+`unseen.py`: Chao2 and Jack1 per approved category, the captures being each harvest source section and each probe
+writer except Sonnet; validated on Sonnet's held-out well-known gaps (193 categories) and the Opus authority finds
+(22 categories). Report: `design/recall/unseen.md`.
+
+- Chao2 vs held-out gaps ρ = −0.19; Jack1 ρ = +0.05; vs authority finds Jack1 ρ = +0.43 but bank size alone gives
+  +0.39. **The estimators predict nothing beyond category size.**
+- Why (inferred): 88% of members (median) are found by exactly one capture, because our sources are partitions
+  (each covers one sub-kind), not independent samples of the same population. Species estimators need overlapping
+  random samples. The KnowSum shape (one writer sampled repeatedly on the same prompt) would fit the assumption;
+  untested.
+
+### Authority gate dry run
+
+`authority-gate.py` → `design/authority/gate-dry-run.md`. Of 222 approved: 9 registered in `authorities.json`,
+172 with a discovered page naming >= half the head, 41 weak (best page names < half: bug 15%, rust-crate 7%,
+linux-kernel-config-option 12%, proof-system 11%), 0 with nothing found. Caveat from the pilot: memory-technology
+passes (Wikipedia's *Computer memory* names 97% of its head) yet lacked 200+ real answers, so a passing authority
+says the head is covered, not the tail.

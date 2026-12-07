@@ -1,0 +1,5469 @@
+{
+ "Synchronous dynamic random-access memory": {
+  "guess": "Synchronous dynamic random-access memory",
+  "member": true,
+  "name": "SDRAM",
+  "tier": "npe",
+  "why": "Synchronous DRAM is a standard, widely used memory technology."
+ },
+ "Core rope memory": {
+  "guess": "Core rope memory",
+  "member": true,
+  "name": "Core rope memory",
+  "tier": "race",
+  "why": "A historical read-only memory used in the Apollo Guidance Computer."
+ },
+ "DDR2 SDRAM": {
+  "guess": "DDR2 SDRAM",
+  "member": true,
+  "name": "DDR2 SDRAM",
+  "tier": "leak",
+  "why": "A named generation of DDR SDRAM used in PCs."
+ },
+ "DDR3 SDRAM": {
+  "guess": "DDR3 SDRAM",
+  "member": true,
+  "name": "DDR3 SDRAM",
+  "tier": "leak",
+  "why": "A named generation of DDR SDRAM used in PCs."
+ },
+ "Delay-line memory": {
+  "guess": "Delay-line memory",
+  "member": true,
+  "name": "Delay-line memory",
+  "tier": "race",
+  "why": "An early computer memory that stored data as acoustic or electrical pulses in a delay line."
+ },
+ "RDRAM": {
+  "guess": "RDRAM",
+  "member": true,
+  "name": "RDRAM",
+  "tier": "leak",
+  "why": "Rambus DRAM, a named memory technology used in late-1990s PCs."
+ },
+ "Resistive random-access memory": {
+  "guess": "Resistive random-access memory",
+  "member": true,
+  "name": "RRAM",
+  "tier": "race",
+  "why": "A named non-volatile memory technology based on resistance switching."
+ },
+ "Selectron tube": {
+  "guess": "Selectron tube",
+  "member": true,
+  "name": "Selectron tube",
+  "tier": "heisenbug",
+  "why": "An early vacuum-tube memory developed at Princeton for the IAS-era machines."
+ },
+ "Twistor memory": {
+  "guess": "Twistor memory",
+  "member": true,
+  "name": "Twistor memory",
+  "tier": "heisenbug",
+  "why": "A Bell Labs magnetic wire memory technology from the 1960s."
+ },
+ "XDR DRAM": {
+  "guess": "XDR DRAM",
+  "member": true,
+  "name": "XDR DRAM",
+  "tier": "leak",
+  "why": "Rambus's named extreme data rate DRAM technology."
+ },
+ "Content-addressable memory": {
+  "guess": "Content-addressable memory",
+  "member": true,
+  "name": "Content-addressable memory",
+  "tier": "race",
+  "why": "A named memory type searched by content rather than address, used in networking and caches."
+ },
+ "GDDR5 SDRAM": {
+  "guess": "GDDR5 SDRAM",
+  "member": true,
+  "name": "GDDR5 SDRAM",
+  "tier": "leak",
+  "why": "A named graphics memory standard used in GPUs."
+ },
+ "Millipede memory": {
+  "guess": "Millipede memory",
+  "member": true,
+  "name": "Millipede memory",
+  "tier": "heisenbug",
+  "why": "An IBM research MEMS-based storage technology using thermomechanical probes."
+ },
+ "NVDIMM": {
+  "guess": "NVDIMM",
+  "member": true,
+  "name": "NVDIMM",
+  "tier": "race",
+  "why": "A named non-volatile DIMM memory module type."
+ },
+ "Rod memory": {
+  "guess": "Rod memory",
+  "member": false,
+  "name": "Rod memory",
+  "tier": "",
+  "why": "Not confident it is a recognised named memory technology."
+ },
+ "Charge trap flash": {
+  "guess": "Charge trap flash",
+  "member": true,
+  "name": "Charge trap flash",
+  "tier": "race",
+  "why": "A named flash memory technology storing charge in a trap layer, used in 3D NAND."
+ },
+ "Flying-spot store": {
+  "guess": "Flying-spot store",
+  "member": true,
+  "name": "Flying-spot store",
+  "tier": "heisenbug",
+  "why": "A historical CRT-based optical storage technology from the 1950s."
+ },
+ "NvSRAM": {
+  "guess": "NvSRAM",
+  "member": true,
+  "name": "NvSRAM",
+  "tier": "heisenbug",
+  "why": "A named non-volatile SRAM technology combining SRAM with EEPROM cells."
+ },
+ "Plated-wire memory": {
+  "guess": "Plated-wire memory",
+  "member": true,
+  "name": "Plated-wire memory",
+  "tier": "race",
+  "why": "A historical magnetic memory using thin plated wires, used in 1960s computers."
+ },
+ "Racetrack memory": {
+  "guess": "Racetrack memory",
+  "member": true,
+  "name": "Racetrack memory",
+  "tier": "race",
+  "why": "IBM's named magnetic domain-wall memory technology."
+ },
+ "Registered memory": {
+  "guess": "Registered memory",
+  "member": false,
+  "name": "Registered memory",
+  "tier": "",
+  "why": "Refers to a buffering design attribute of memory modules, not a named storage technology."
+ },
+ "Thin-film memory": {
+  "guess": "Thin-film memory",
+  "member": true,
+  "name": "Thin-film memory",
+  "tier": "race",
+  "why": "A 1960s magnetic memory technology using thin magnetic films."
+ },
+ "Video random-access memory": {
+  "guess": "Video random-access memory",
+  "member": true,
+  "name": "VRAM",
+  "tier": "leak",
+  "why": "A named dual-ported DRAM technology used for graphics frame buffers."
+ },
+ "Z-RAM": {
+  "guess": "Z-RAM",
+  "member": true,
+  "name": "Z-RAM",
+  "tier": "heisenbug",
+  "why": "A named capacitorless DRAM technology from Innovative Silicon."
+ },
+ "Ferroelectric flash memory": {
+  "guess": "Ferroelectric flash memory",
+  "member": false,
+  "name": "Ferroelectric flash memory",
+  "tier": "",
+  "why": "Not a standard named technology; the established names are FeRAM and FeFET."
+ },
+ "GDDR SDRAM": {
+  "guess": "GDDR SDRAM",
+  "member": true,
+  "name": "GDDR SDRAM",
+  "tier": "npe",
+  "why": "Graphics Double Data Rate SDRAM, a real DRAM standard used in graphics cards."
+ },
+ "GDDR6 SDRAM": {
+  "guess": "GDDR6 SDRAM",
+  "member": true,
+  "name": "GDDR6 SDRAM",
+  "tier": "race",
+  "why": "Sixth-generation GDDR standard from JEDEC, used in GPUs."
+ },
+ "Non-volatile random-access memory": {
+  "guess": "Non-volatile random-access memory",
+  "member": true,
+  "name": "NVRAM",
+  "tier": "npe",
+  "why": "Established umbrella term for RAM that retains data without power, with many real implementations."
+ },
+ "Dual-ported RAM": {
+  "guess": "Dual-ported RAM",
+  "member": true,
+  "name": "Dual-port RAM",
+  "tier": "leak",
+  "why": "Real RAM design allowing two simultaneous independent accesses, used in hardware and multiprocessor systems."
+ },
+ "EDRAM": {
+  "guess": "EDRAM",
+  "member": true,
+  "name": "eDRAM",
+  "tier": "leak",
+  "why": "Embedded DRAM, a real technology integrated onto the same die as a processor."
+ },
+ "Electrochemical RAM": {
+  "guess": "Electrochemical RAM",
+  "member": true,
+  "name": "ECRAM",
+  "tier": "heisenbug",
+  "why": "Electrochemical random-access memory, a real emerging memory device."
+ },
+ "GDDR4 SDRAM": {
+  "guess": "GDDR4 SDRAM",
+  "member": true,
+  "name": "GDDR4 SDRAM",
+  "tier": "race",
+  "why": "Fourth-generation GDDR standard used in graphics cards."
+ },
+ "Mellon optical memory": {
+  "guess": "Mellon optical memory",
+  "member": false,
+  "name": "Mellon optical memory",
+  "tier": "",
+  "why": "Unsure whether this is a recognised named optical memory technology."
+ },
+ "Programmable metallization cell": {
+  "guess": "Programmable metallization cell",
+  "member": true,
+  "name": "Programmable metallization cell",
+  "tier": "heisenbug",
+  "why": "Real resistive memory technology, also called conductive-bridging RAM."
+ },
+ "Quad data rate SRAM": {
+  "guess": "Quad data rate SRAM",
+  "member": true,
+  "name": "QDR SRAM",
+  "tier": "race",
+  "why": "Real SRAM standard with separate read and write ports, used in networking hardware."
+ },
+ "T-RAM": {
+  "guess": "T-RAM",
+  "member": true,
+  "name": "T-RAM",
+  "tier": "heisenbug",
+  "why": "Thyristor-RAM, a real memory technology from Innovative Silicon."
+ },
+ "XDR2 DRAM": {
+  "guess": "XDR2 DRAM",
+  "member": true,
+  "name": "XDR2 DRAM",
+  "tier": "race",
+  "why": "Rambus second-generation XDR DRAM interface."
+ },
+ "Fast Cycle DRAM": {
+  "guess": "Fast Cycle DRAM",
+  "member": true,
+  "name": "FCRAM",
+  "tier": "heisenbug",
+  "why": "Fast Cycle RAM, a real low-latency DRAM developed by Fujitsu."
+ },
+ "GDDR7 SDRAM": {
+  "guess": "GDDR7 SDRAM",
+  "member": true,
+  "name": "GDDR7 SDRAM",
+  "tier": "race",
+  "why": "Seventh-generation GDDR standard, newer than GDDR6."
+ },
+ "Regenerative capacitor memory": {
+  "guess": "Regenerative capacitor memory",
+  "member": false,
+  "name": "Regenerative capacitor memory",
+  "tier": "",
+  "why": "Unsure whether this is a recognised named technology rather than a description."
+ },
+ "Storage tube": {
+  "guess": "Storage tube",
+  "member": true,
+  "name": "Storage tube",
+  "tier": "leak",
+  "why": "Real class of early electronic memory, such as the Williams tube and Selectron."
+ },
+ "GDDR3 SDRAM": {
+  "guess": "GDDR3 SDRAM",
+  "member": true,
+  "name": "GDDR3 SDRAM",
+  "tier": "race",
+  "why": "Third-generation GDDR standard used in graphics cards."
+ },
+ "Nano-RAM": {
+  "guess": "Nano-RAM",
+  "member": true,
+  "name": "NRAM",
+  "tier": "heisenbug",
+  "why": "Nantero's carbon-nanotube-based nonvolatile memory, known as Nano-RAM."
+ },
+ "Semiconductor memory": {
+  "guess": "Semiconductor memory",
+  "member": false,
+  "name": "Semiconductor memory",
+  "tier": "",
+  "why": "Too broad a category to count as a named technology."
+ },
+ "1T-SRAM": {
+  "guess": "1T-SRAM",
+  "member": true,
+  "name": "1T-SRAM",
+  "tier": "heisenbug",
+  "why": "MoSys's single-transistor embedded SRAM-like memory."
+ },
+ "MCDRAM": {
+  "guess": "MCDRAM",
+  "member": true,
+  "name": "MCDRAM",
+  "tier": "heisenbug",
+  "why": "Multi-Channel DRAM, the high-bandwidth on-package memory in some Intel Xeon Phi chips."
+ },
+ "RLDRAM": {
+  "guess": "RLDRAM",
+  "member": true,
+  "name": "RLDRAM",
+  "tier": "race",
+  "why": "Reduced Latency DRAM, a real low-latency DRAM standard."
+ },
+ "Scratchpad memory": {
+  "guess": "Scratchpad memory",
+  "member": true,
+  "name": "Scratchpad memory",
+  "tier": "race",
+  "why": "Real small, fast on-chip memory managed by software."
+ },
+ "Dimond ring": {
+  "guess": "Dimond ring",
+  "member": false,
+  "name": "Dimond ring",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Reflective memory": {
+  "guess": "Reflective memory",
+  "member": true,
+  "name": "Reflective memory",
+  "tier": "heisenbug",
+  "why": "Real shared-memory network technology, such as VMIC's Reflective Memory."
+ },
+ "Transformer read-only storage": {
+  "guess": "Transformer read-only storage",
+  "member": true,
+  "name": "Transformer read-only storage (TROS)",
+  "tier": "race",
+  "why": "A magnetic core-based read-only memory used in some 1960s mainframes, usually called TROS."
+ },
+ "Computational RAM": {
+  "guess": "Computational RAM",
+  "member": true,
+  "name": "Computational RAM",
+  "tier": "heisenbug",
+  "why": "A research memory architecture (Elliott, Snelgrove and Stumm, 1997) that combines DRAM storage with on-chip processing."
+ },
+ "Polyfuse (PROM)": {
+  "guess": "Polyfuse (PROM)",
+  "member": true,
+  "name": "Polyfuse",
+  "tier": "race",
+  "why": "A one-time-programmable fuse element that stores bits in PROM-type memory."
+ },
+ "FJG RAM": {
+  "guess": "FJG RAM",
+  "member": false,
+  "name": "FJG RAM",
+  "tier": "",
+  "why": "I can't identify a real memory technology by this name."
+ },
+ "Fully Buffered DIMM": {
+  "guess": "Fully Buffered DIMM",
+  "member": true,
+  "name": "Fully Buffered DIMM (FB-DIMM)",
+  "tier": "leak",
+  "why": "A server memory module standard that adds an advanced buffer chip to each DIMM."
+ },
+ "Fotron": {
+  "guess": "Fotron",
+  "member": false,
+  "name": "Fotron",
+  "tier": "",
+  "why": "I can't confirm it as a real memory technology."
+ },
+ "SOLIDAC": {
+  "guess": "SOLIDAC",
+  "member": false,
+  "name": "SOLIDAC",
+  "tier": "",
+  "why": "I can't confirm it as a real memory technology."
+ },
+ "5D optical data storage": {
+  "guess": "5D optical data storage",
+  "member": true,
+  "name": "5D optical data storage",
+  "tier": "heisenbug",
+  "why": "A research technique that writes data in nanostructured glass using intensity, wavelength, and polarization, encoding in five dimensions."
+ },
+ "Dual-ported video RAM": {
+  "guess": "Dual-ported video RAM",
+  "member": true,
+  "name": "VRAM (video RAM)",
+  "tier": "leak",
+  "why": "Video RAM is the dual-ported DRAM used for framebuffers, so this describes VRAM."
+ },
+ "DDR6 SDRAM": {
+  "guess": "DDR6 SDRAM",
+  "member": false,
+  "name": "DDR6 SDRAM",
+  "tier": "",
+  "why": "I can't confirm that a DDR6 standard exists."
+ },
+ "Holographic associative memory": {
+  "guess": "Holographic associative memory",
+  "member": true,
+  "name": "Holographic associative memory",
+  "tier": "heisenbug",
+  "why": "A content-addressable memory concept that stores data as holographic interference patterns."
+ },
+ "Holographic Data Storage System": {
+  "guess": "Holographic Data Storage System",
+  "member": true,
+  "name": "Holographic Data Storage System (HDSS)",
+  "tier": "heisenbug",
+  "why": "Polaroid's 1990s holographic storage system for recording data in photopolymer."
+ },
+ "Computron tube": {
+  "guess": "Computron tube",
+  "member": false,
+  "name": "Computron tube",
+  "tier": "",
+  "why": "I can't confirm it as a real memory technology."
+ },
+ "Read-mostly memory": {
+  "guess": "Read-mostly memory",
+  "member": false,
+  "name": "Read-mostly memory",
+  "tier": "",
+  "why": "It's a generic category of memory, not a specific named technology."
+ },
+ "Diode matrix": {
+  "guess": "Diode matrix",
+  "member": true,
+  "name": "Diode matrix ROM",
+  "tier": "race",
+  "why": "A read-only memory built from a grid of diodes, where each diode encodes a bit."
+ },
+ "Dwarsligger": {
+  "guess": "Dwarsligger",
+  "member": false,
+  "name": "Dwarsligger",
+  "tier": "",
+  "why": "It is a Dutch word for a railway sleeper, not a memory technology."
+ },
+ "Pipeline burst cache": {
+  "guess": "Pipeline burst cache",
+  "member": true,
+  "name": "Pipelined burst SRAM",
+  "tier": "race",
+  "why": "A pipelined burst SRAM is a cache memory type used in 1990s systems, and this guess describes it."
+ },
+ "Shift register": {
+  "guess": "Shift register",
+  "member": true,
+  "name": "Shift register",
+  "tier": "leak",
+  "why": "Shift registers were used as serial memory, such as mercury delay line and bubble-style storage."
+ },
+ "Conductive anodic filament": {
+  "guess": "Conductive anodic filament",
+  "member": false,
+  "name": "Conductive anodic filament",
+  "tier": "",
+  "why": "It is a PCB failure mechanism, not a memory technology."
+ },
+ "DDR3L-RS": {
+  "guess": "DDR3L-RS",
+  "member": false,
+  "name": "DDR3L-RS",
+  "tier": "",
+  "why": "I can't confirm it as a real memory technology."
+ },
+ "Foto-Mem": {
+  "guess": "Foto-Mem",
+  "member": false,
+  "name": "Foto-Mem",
+  "tier": "",
+  "why": "I can't confirm it as a real memory technology."
+ },
+ "NCR CRAM": {
+  "guess": "NCR CRAM",
+  "member": true,
+  "name": "NCR CRAM (Card Random Access Memory)",
+  "tier": "heisenbug",
+  "why": "NCR's 1960s magnetic-card random access memory system."
+ },
+ "Dynamic video memory technology": {
+  "guess": "Dynamic video memory technology",
+  "member": true,
+  "name": "Dynamic Video Memory Technology (DVMT)",
+  "tier": "heisenbug",
+  "why": "Intel's technology for allocating system memory dynamically to graphics."
+ },
+ "SONOS": {
+  "guess": "SONOS",
+  "member": true,
+  "name": "SONOS",
+  "tier": "leak",
+  "why": "A charge-trapping flash memory cell structure (Silicon-Oxide-Nitride-Oxide-Silicon)."
+ },
+ "Sequential access memory": {
+  "guess": "Sequential access memory",
+  "member": false,
+  "name": "Sequential access memory",
+  "tier": "",
+  "why": "It is a generic category, not a specific named technology."
+ },
+ "Imc FAMOS": {
+  "guess": "Imc FAMOS",
+  "member": true,
+  "name": "FAMOS",
+  "tier": "leak",
+  "why": "FAMOS (floating-gate avalanche-injection MOS) is a real EPROM memory technology; the 'Imc' prefix is extraneous."
+ },
+ "Cache (computing)": {
+  "guess": "Cache (computing)",
+  "member": false,
+  "name": "Cache (computing)",
+  "tier": null,
+  "why": "Cache is a general concept and memory level, not a single named technology."
+ },
+ "Analog delay line": {
+  "guess": "Analog delay line",
+  "member": false,
+  "name": "Analog delay line",
+  "tier": null,
+  "why": "A generic category; the named instance is the mercury delay line, which this does not specify."
+ },
+ "Bi-directional delay line": {
+  "guess": "Bi-directional delay line",
+  "member": false,
+  "name": "Bi-directional delay line",
+  "tier": null,
+  "why": "Not a recognised named memory technology."
+ },
+ "Hybrid Memory Cube": {
+  "guess": "Hybrid Memory Cube",
+  "member": true,
+  "name": "Hybrid Memory Cube",
+  "tier": "leak",
+  "why": "HMC is a real named 3D-stacked DRAM technology from Micron and Samsung."
+ },
+ "Internal RAM": {
+  "guess": "Internal RAM",
+  "member": false,
+  "name": "Internal RAM",
+  "tier": null,
+  "why": "A generic description of on-chip memory, not a named technology."
+ },
+ "Intel Turbo Memory": {
+  "guess": "Intel Turbo Memory",
+  "member": true,
+  "name": "Intel Turbo Memory",
+  "tier": "race",
+  "why": "A real Intel NAND flash cache product (Robson) for Windows PCs."
+ },
+ "Molecular memory": {
+  "guess": "Molecular memory",
+  "member": false,
+  "name": "Molecular memory",
+  "tier": null,
+  "why": "A generic research concept, not a specific named technology."
+ },
+ "Carousel memory": {
+  "guess": "Carousel memory",
+  "member": false,
+  "name": "Carousel memory",
+  "tier": null,
+  "why": "Not a recognised named storage technology."
+ },
+ "M-DISC": {
+  "guess": "M-DISC",
+  "member": true,
+  "name": "M-DISC",
+  "tier": "leak",
+  "why": "A real named archival optical storage medium from Millenniata."
+ },
+ "Punched tape": {
+  "guess": "Punched tape",
+  "member": true,
+  "name": "Punched tape",
+  "tier": "npe",
+  "why": "A real, widely known early computer data storage medium, also called paper tape."
+ },
+ "VRPM": {
+  "guess": "VRPM",
+  "member": false,
+  "name": "VRPM",
+  "tier": null,
+  "why": "Not a recognised computer memory technology."
+ },
+ "Memory Stick": {
+  "guess": "Memory Stick",
+  "member": true,
+  "name": "Memory Stick",
+  "tier": "npe",
+  "why": "Sony's real named flash memory card format."
+ },
+ "P2 (storage media)": {
+  "guess": "P2 (storage media)",
+  "member": true,
+  "name": "P2",
+  "tier": "race",
+  "why": "Panasonic's real P2 solid-state memory card format for professional video."
+ },
+ "Texture memory": {
+  "guess": "Texture memory",
+  "member": false,
+  "name": "Texture memory",
+  "tier": null,
+  "why": "A generic term for GPU memory holding textures, not a named technology."
+ },
+ "Twystron": {
+  "guess": "Twystron",
+  "member": false,
+  "name": "Twystron",
+  "tier": null,
+  "why": "A microwave amplifier tube, not a memory technology."
+ },
+ "Additron tube": {
+  "guess": "Additron tube",
+  "member": false,
+  "name": "Additron tube",
+  "tier": null,
+  "why": "A vacuum tube type, not a recognised memory technology."
+ },
+ "Exatron Stringy Floppy": {
+  "guess": "Exatron Stringy Floppy",
+  "member": true,
+  "name": "Exatron Stringy Floppy",
+  "tier": "race",
+  "why": "A real continuous-loop tape storage system for Exatron computers."
+ },
+ "GeoRAM": {
+  "guess": "GeoRAM",
+  "member": true,
+  "name": "GeoRAM",
+  "tier": "race",
+  "why": "A real RAM expansion for the Commodore 64 from Berkeley Softworks."
+ },
+ "Nonvolatile BIOS memory": {
+  "guess": "Nonvolatile BIOS memory",
+  "member": false,
+  "name": "Nonvolatile BIOS memory",
+  "tier": null,
+  "why": "A generic description, not a named technology."
+ },
+ "SMLC": {
+  "guess": "SMLC",
+  "member": false,
+  "name": "SMLC",
+  "tier": null,
+  "why": "Not a recognised computer memory technology."
+ },
+ "TX-2 Tape System": {
+  "guess": "TX-2 Tape System",
+  "member": false,
+  "name": "TX-2 Tape System",
+  "tier": null,
+  "why": "Not a recognised named memory technology."
+ },
+ "Transfluxor": {
+  "guess": "Transfluxor",
+  "member": true,
+  "name": "Transfluxor",
+  "tier": "heisenbug",
+  "why": "A real 1950s magnetic storage element used in early computer memories."
+ },
+ "AMBIT": {
+  "guess": "AMBIT",
+  "member": false,
+  "name": "AMBIT",
+  "tier": null,
+  "why": "Not a recognised computer memory technology."
+ },
+ "Trace cache": {
+  "guess": "Trace cache",
+  "member": true,
+  "name": "Trace cache",
+  "tier": "heisenbug",
+  "why": "A real Intel Pentium 4 CPU cache structure for storing decoded micro-operations."
+ },
+ "ICPRAM": {
+  "guess": "ICPRAM",
+  "member": false,
+  "name": "ICPRAM",
+  "tier": null,
+  "why": "I can't confirm this as a named memory technology."
+ },
+ "Intel 1103": {
+  "guess": "Intel 1103",
+  "member": true,
+  "name": "Intel 1103",
+  "tier": "race",
+  "why": "Intel's 1970 chip was the first commercially available DRAM."
+ },
+ "MultiMediaCard": {
+  "guess": "MultiMediaCard",
+  "member": true,
+  "name": "MultiMediaCard",
+  "tier": "npe",
+  "why": "MultiMediaCard (MMC) is a flash memory card standard."
+ },
+ "Patterned media": {
+  "guess": "Patterned media",
+  "member": true,
+  "name": "Bit-patterned media",
+  "tier": "heisenbug",
+  "why": "Bit-patterned media recording is a named hard-drive storage technology, usually called by its full name."
+ },
+ "Magnetic storage": {
+  "guess": "Magnetic storage",
+  "member": false,
+  "name": "Magnetic storage",
+  "tier": null,
+  "why": "This is a general category, not a named technology."
+ },
+ "Register file": {
+  "guess": "Register file",
+  "member": false,
+  "name": "Register file",
+  "tier": null,
+  "why": "This is a generic CPU component, not a named storage technology."
+ },
+ "Chipkill": {
+  "guess": "Chipkill",
+  "member": false,
+  "name": "Chipkill",
+  "tier": null,
+  "why": "Chipkill is an error-correction scheme for memory, not a storage technology."
+ },
+ "Expanded memory": {
+  "guess": "Expanded memory",
+  "member": true,
+  "name": "Expanded memory",
+  "tier": "leak",
+  "why": "Expanded memory (EMS) is a named DOS-era memory specification."
+ },
+ "IBM 2365 Processor Storage": {
+  "guess": "IBM 2365 Processor Storage",
+  "member": true,
+  "name": "IBM 2365 Processor Storage",
+  "tier": "heisenbug",
+  "why": "The IBM 2365 was a real processor storage module for the System/370 Model 165."
+ },
+ "Para-Man": {
+  "guess": "Para-Man",
+  "member": false,
+  "name": "Para-Man",
+  "tier": null,
+  "why": "I don't recognise this as any real memory technology."
+ },
+ "Tape relay": {
+  "guess": "Tape relay",
+  "member": false,
+  "name": "Tape relay",
+  "tier": null,
+  "why": "This isn't a recognised named memory technology."
+ },
+ "Two-dimensional magnetic recording": {
+  "guess": "Two-dimensional magnetic recording",
+  "member": true,
+  "name": "Two-dimensional magnetic recording",
+  "tier": "heisenbug",
+  "why": "Two-dimensional magnetic recording (TDMR) is a named hard-drive recording technology."
+ },
+ "Universal Flash Storage": {
+  "guess": "Universal Flash Storage",
+  "member": true,
+  "name": "Universal Flash Storage",
+  "tier": "leak",
+  "why": "Universal Flash Storage (UFS) is a JEDEC flash storage standard."
+ },
+ "IBM drum storage": {
+  "guess": "IBM drum storage",
+  "member": true,
+  "name": "Magnetic drum memory",
+  "tier": "leak",
+  "why": "IBM used magnetic drum memory in early machines such as the IBM 650."
+ },
+ "Optical storage": {
+  "guess": "Optical storage",
+  "member": false,
+  "name": "Optical storage",
+  "tier": null,
+  "why": "This is a general category, not a named technology."
+ },
+ "Sensistor": {
+  "guess": "Sensistor",
+  "member": false,
+  "name": "Sensistor",
+  "tier": null,
+  "why": "Sensistor is a sensor-type device, not a memory technology."
+ },
+ "Holographic Versatile Card": {
+  "guess": "Holographic Versatile Card",
+  "member": false,
+  "name": "Holographic Versatile Card",
+  "tier": null,
+  "why": "I can't confirm this as an established named storage technology."
+ },
+ "Holographic Versatile Disc": {
+  "guess": "Holographic Versatile Disc",
+  "member": true,
+  "name": "Holographic Versatile Disc",
+  "tier": "race",
+  "why": "The Holographic Versatile Disc (HVD) is a named optical storage format."
+ },
+ "MAGSTEC": {
+  "guess": "MAGSTEC",
+  "member": false,
+  "name": "MAGSTEC",
+  "tier": null,
+  "why": "MAGSTEC is a conference, not a storage technology."
+ },
+ "Nano Memory": {
+  "guess": "Nano Memory",
+  "member": false,
+  "name": "Nano Memory",
+  "tier": null,
+  "why": "I don't recognise this as an established named memory technology."
+ },
+ "REPROM": {
+  "guess": "REPROM",
+  "member": false,
+  "name": "REPROM",
+  "tier": null,
+  "why": "I can't confirm this as a named memory technology."
+ },
+ "SIPP memory": {
+  "guess": "SIPP memory",
+  "member": true,
+  "name": "SIPP memory",
+  "tier": "race",
+  "why": "SIPP (Single In-line Pin Package) was a real early memory module format."
+ },
+ "ToFeT": {
+  "guess": "ToFeT",
+  "member": false,
+  "name": "ToFeT",
+  "tier": null,
+  "why": "I can't confirm this as a named memory technology."
+ },
+ "9-track tape": {
+  "guess": "9-track tape",
+  "member": true,
+  "name": "9-track tape",
+  "tier": "npe",
+  "why": "9-track magnetic tape was a common mainframe data storage format."
+ },
+ "CD-RW": {
+  "guess": "CD-RW",
+  "member": true,
+  "name": "CD-RW",
+  "tier": "npe",
+  "why": "CD-RW is a rewritable optical disc format used for data storage."
+ },
+ "Akoustolith": {
+  "guess": "Akoustolith",
+  "member": false,
+  "name": "Akoustolith",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "EBeam": {
+  "guess": "EBeam",
+  "member": false,
+  "name": "EBeam",
+  "tier": "",
+  "why": "It is a generic descriptor, not a single named technology."
+ },
+ "Forward Versatile Disc": {
+  "guess": "Forward Versatile Disc",
+  "member": true,
+  "name": "Forward Versatile Disc",
+  "tier": "leak",
+  "why": "A Chinese high-definition optical disc format (FVD) used for data storage."
+ },
+ "Geer tube": {
+  "guess": "Geer tube",
+  "member": true,
+  "name": "Geer tube",
+  "tier": "race",
+  "why": "A 1950s electrostatic storage tube used as computer memory."
+ },
+ "Linear Flash": {
+  "guess": "Linear Flash",
+  "member": false,
+  "name": "Linear Flash",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "Miniature Card": {
+  "guess": "Miniature Card",
+  "member": true,
+  "name": "Miniature Card",
+  "tier": "leak",
+  "why": "A flash memory card format (MiniCard) from the 1990s."
+ },
+ "Herman ring": {
+  "guess": "Herman ring",
+  "member": false,
+  "name": "Herman ring",
+  "tier": "",
+  "why": "It is a distributed-algorithms topology, not a memory technology."
+ },
+ "IBM 7340": {
+  "guess": "IBM 7340",
+  "member": true,
+  "name": "IBM 7340 Hypertape",
+  "tier": "heisenbug",
+  "why": "The IBM 7340 Hypertape drive, a tape storage unit."
+ },
+ "Multi-level cell": {
+  "guess": "Multi-level cell",
+  "member": true,
+  "name": "Multi-level cell",
+  "tier": "npe",
+  "why": "A flash memory technique (MLC) storing multiple bits per cell."
+ },
+ "SAMPL": {
+  "guess": "SAMPL",
+  "member": false,
+  "name": "SAMPL",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "XD-Picture Card": {
+  "guess": "XD-Picture Card",
+  "member": true,
+  "name": "xD-Picture Card",
+  "tier": "leak",
+  "why": "A flash memory card format developed by Olympus and Fujifilm."
+ },
+ "3D optical data storage": {
+  "guess": "3D optical data storage",
+  "member": true,
+  "name": "3D optical data storage",
+  "tier": "race",
+  "why": "A named optical storage technology that records data in three dimensions."
+ },
+ "China Blue High-definition Disc": {
+  "guess": "China Blue High-definition Disc",
+  "member": true,
+  "name": "China Blue High-definition Disc",
+  "tier": "heisenbug",
+  "why": "A Chinese high-definition optical disc format (CBHD)."
+ },
+ "DC100": {
+  "guess": "DC100",
+  "member": true,
+  "name": "DC100",
+  "tier": "race",
+  "why": "A QIC-standard tape cartridge used for data backup."
+ },
+ "Filled cable": {
+  "guess": "Filled cable",
+  "member": false,
+  "name": "Filled cable",
+  "tier": "",
+  "why": "It is a cable type, not a memory technology."
+ },
+ "Hicap": {
+  "guess": "Hicap",
+  "member": false,
+  "name": "Hicap",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "IBM 2395 Processor Storage": {
+  "guess": "IBM 2395 Processor Storage",
+  "member": true,
+  "name": "IBM 2395 Processor Storage",
+  "tier": "heisenbug",
+  "why": "An IBM processor storage (main memory) unit."
+ },
+ "Optical disc": {
+  "guess": "Optical disc",
+  "member": true,
+  "name": "Optical disc",
+  "tier": "off-by-one",
+  "why": "A named storage technology that reads and writes data with light."
+ },
+ "SIMM": {
+  "guess": "SIMM",
+  "member": true,
+  "name": "SIMM",
+  "tier": "npe",
+  "why": "Single In-line Memory Module, a common memory module format."
+ },
+ "Tub file": {
+  "guess": "Tub file",
+  "member": false,
+  "name": "Tub file",
+  "tier": "",
+  "why": "It is not a known computer memory technology."
+ },
+ "Archival Disc": {
+  "guess": "Archival Disc",
+  "member": true,
+  "name": "Archival Disc",
+  "tier": "race",
+  "why": "A Sony and Panasonic optical archival disc format introduced in 2015."
+ },
+ "IN4S": {
+  "guess": "IN4S",
+  "member": false,
+  "name": "IN4S",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "6264": {
+  "guess": "6264",
+  "member": false,
+  "name": "6264",
+  "tier": "",
+  "why": "It is a chip part number (HM6264 SRAM), not a technology name."
+ },
+ "ADMAR": {
+  "guess": "ADMAR",
+  "member": false,
+  "name": "ADMAR",
+  "tier": "",
+  "why": "I can't confirm it as a named computer memory technology."
+ },
+ "Caleb UHD144": {
+  "guess": "Caleb UHD144",
+  "member": true,
+  "name": "Caleb UHD144",
+  "tier": "heisenbug",
+  "why": "A high-capacity optical disc format sold under the Caleb name."
+ },
+ "IBM 7-track": {
+  "guess": "IBM 7-track",
+  "member": true,
+  "name": "IBM 7-track tape",
+  "tier": "leak",
+  "why": "Seven-track magnetic tape was a real IBM storage format used on early mainframes and tape drives."
+ },
+ "MIR (computer)": {
+  "guess": "MIR (computer)",
+  "member": false,
+  "name": "MIR (computer)",
+  "tier": null,
+  "why": "MIR was a computer system, not a memory technology."
+ },
+ "Optical Disc Archive": {
+  "guess": "Optical Disc Archive",
+  "member": true,
+  "name": "Optical Disc Archive",
+  "tier": "race",
+  "why": "Sony's Optical Disc Archive is a real optical cartridge storage system for long-term data."
+ },
+ "Paper data storage": {
+  "guess": "Paper data storage",
+  "member": false,
+  "name": "Paper data storage",
+  "tier": null,
+  "why": "This is a generic category, not a named technology; punched paper tape would be a specific instance."
+ },
+ "ReFLEX": {
+  "guess": "ReFLEX",
+  "member": false,
+  "name": "ReFLEX",
+  "tier": null,
+  "why": "ReFLEX is a Motorola paging protocol, not a storage technology."
+ },
+ "XQD card": {
+  "guess": "XQD card",
+  "member": true,
+  "name": "XQD card",
+  "tier": "race",
+  "why": "XQD is a real flash memory card format from Sony and Lexar used in some cameras."
+ },
+ "EDT (Univac)": {
+  "guess": "EDT (Univac)",
+  "member": false,
+  "name": "EDT (Univac)",
+  "tier": null,
+  "why": "Unable to confirm a named Univac storage technology by this name."
+ },
+ "Glow plate": {
+  "guess": "Glow plate",
+  "member": false,
+  "name": "Glow plate",
+  "tier": null,
+  "why": "No known named computer memory technology goes by this name."
+ },
+ "IBM 727": {
+  "guess": "IBM 727",
+  "member": true,
+  "name": "IBM 727",
+  "tier": "heisenbug",
+  "why": "The IBM 727 was a real magnetic tape drive unit used with IBM computers."
+ },
+ "PC²": {
+  "guess": "PC²",
+  "member": false,
+  "name": "PC²",
+  "tier": null,
+  "why": "No known named computer memory technology uses this designation."
+ },
+ "A-RAM": {
+  "guess": "A-RAM",
+  "member": false,
+  "name": "A-RAM",
+  "tier": null,
+  "why": "Unable to confirm a named memory technology by this name."
+ },
+ "HD-Rosetta": {
+  "guess": "HD-Rosetta",
+  "member": false,
+  "name": "HD-Rosetta",
+  "tier": null,
+  "why": "Unable to confirm this as a named storage product; the Rosetta Disk is a different, known item."
+ },
+ "IBM 729": {
+  "guess": "IBM 729",
+  "member": true,
+  "name": "IBM 729",
+  "tier": "heisenbug",
+  "why": "The IBM 729 was a real magnetic tape drive family used with IBM computers."
+ },
+ "Jake2": {
+  "guess": "Jake2",
+  "member": false,
+  "name": "Jake2",
+  "tier": null,
+  "why": "Jake2 is a Java port of the Quake II engine, not a storage technology."
+ },
+ "Touch memory": {
+  "guess": "Touch memory",
+  "member": true,
+  "name": "Touch memory",
+  "tier": "race",
+  "why": "Dallas Semiconductor's Touch Memory (iButton) is a real contact-based memory device."
+ },
+ "Atari Program Recorder": {
+  "guess": "Atari Program Recorder",
+  "member": true,
+  "name": "Atari Program Recorder",
+  "tier": "race",
+  "why": "The Atari Program Recorder was a real cassette-based storage device for Atari 8-bit computers."
+ },
+ "Direct-view bistable storage tube": {
+  "guess": "Direct-view bistable storage tube",
+  "member": true,
+  "name": "Direct-view bistable storage tube",
+  "tier": "heisenbug",
+  "why": "The DVBST was a real CRT-based storage tube technology, notably used by Tektronix."
+ },
+ "MVCML": {
+  "guess": "MVCML",
+  "member": false,
+  "name": "MVCML",
+  "tier": null,
+  "why": "Unable to identify this as a computer memory technology."
+ },
+ "AGP Inline Memory Module": {
+  "guess": "AGP Inline Memory Module",
+  "member": true,
+  "name": "AGP Inline Memory Module",
+  "tier": "heisenbug",
+  "why": "The AGP Inline Memory Module (AIMM) was a real proposed graphics memory module format."
+ },
+ "DNA digital data storage": {
+  "guess": "DNA digital data storage",
+  "member": true,
+  "name": "DNA digital data storage",
+  "tier": "leak",
+  "why": "Storing digital data in synthetic DNA is a real, named storage technology under active research."
+ },
+ "Data8": {
+  "guess": "Data8",
+  "member": true,
+  "name": "Data8",
+  "tier": "heisenbug",
+  "why": "Sony's Data8 was a real 8mm tape-based data storage format."
+ },
+ "DataPlay": {
+  "guess": "DataPlay",
+  "member": true,
+  "name": "DataPlay",
+  "tier": "race",
+  "why": "DataPlay was a real small optical disc format from the early 2000s."
+ },
+ "Holographic data storage": {
+  "guess": "Holographic data storage",
+  "member": true,
+  "name": "Holographic data storage",
+  "tier": "leak",
+  "why": "Holographic data storage is a real optical storage technology that has been developed and demonstrated."
+ },
+ "Permatemp": {
+  "guess": "Permatemp",
+  "member": false,
+  "name": "Permatemp",
+  "tier": null,
+  "why": "Unable to identify this as a computer memory technology."
+ },
+ "Quantum memory": {
+  "guess": "Quantum memory",
+  "member": true,
+  "name": "Quantum memory",
+  "tier": "race",
+  "why": "Quantum memory is a recognized technology for storing quantum information in quantum computing research."
+ },
+ "SAM1": {
+  "guess": "SAM1",
+  "member": false,
+  "name": "SAM1",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "Stacked Volumetric Optical Disc": {
+  "guess": "Stacked Volumetric Optical Disc",
+  "member": false,
+  "name": "Stacked Volumetric Optical Disc",
+  "tier": "",
+  "why": "Not a established named technology I can confirm."
+ },
+ "CD-R": {
+  "guess": "CD-R",
+  "member": true,
+  "name": "CD-R",
+  "tier": "npe",
+  "why": "CD-Recordable is a widely used write-once optical storage medium."
+ },
+ "IBM 738": {
+  "guess": "IBM 738",
+  "member": false,
+  "name": "IBM 738",
+  "tier": "",
+  "why": "Cannot confirm this as a memory or storage technology."
+ },
+ "IODD": {
+  "guess": "IODD",
+  "member": false,
+  "name": "IODD",
+  "tier": "",
+  "why": "No recognised storage technology by this name."
+ },
+ "PeSIT": {
+  "guess": "PeSIT",
+  "member": false,
+  "name": "PeSIT",
+  "tier": "",
+  "why": "A file transfer protocol, not a storage technology."
+ },
+ "Shadow RAM (Acorn)": {
+  "guess": "Shadow RAM (Acorn)",
+  "member": true,
+  "name": "Shadow RAM",
+  "tier": "race",
+  "why": "Shadow RAM is a named technique for copying ROM contents into RAM, though it is more a memory-mapping method than a storage medium."
+ },
+ "Antifuse": {
+  "guess": "Antifuse",
+  "member": true,
+  "name": "Antifuse",
+  "tier": "race",
+  "why": "Antifuse is a named one-time-programmable memory technology used in PROM and FPGA configuration storage."
+ },
+ "Digital Data Storage": {
+  "guess": "Digital Data Storage",
+  "member": true,
+  "name": "Digital Data Storage (DDS)",
+  "tier": "leak",
+  "why": "DDS is a named DAT-based tape storage standard."
+ },
+ "Digital cassettes": {
+  "guess": "Digital cassettes",
+  "member": false,
+  "name": "Digital cassettes",
+  "tier": "",
+  "why": "Generic phrase, not a specific named technology."
+ },
+ "ESeL": {
+  "guess": "ESeL",
+  "member": false,
+  "name": "ESeL",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "MARID": {
+  "guess": "MARID",
+  "member": false,
+  "name": "MARID",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "Music Screeners": {
+  "guess": "Music Screeners",
+  "member": false,
+  "name": "Music Screeners",
+  "tier": "",
+  "why": "Not a computer storage technology."
+ },
+ "TANGO": {
+  "guess": "TANGO",
+  "member": false,
+  "name": "TANGO",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "UNITYPER": {
+  "guess": "UNITYPER",
+  "member": false,
+  "name": "UNITYPER",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Bubbler cylinder": {
+  "guess": "Bubbler cylinder",
+  "member": false,
+  "name": "Bubbler cylinder",
+  "tier": "",
+  "why": "Not a recognised name; the real technology is magnetic bubble memory."
+ },
+ "DCache": {
+  "guess": "DCache",
+  "member": false,
+  "name": "DCache",
+  "tier": "",
+  "why": "Refers to caching or distributed storage software, not a memory technology."
+ },
+ "Punched card": {
+  "guess": "Punched card",
+  "member": true,
+  "name": "Punched card",
+  "tier": "npe",
+  "why": "Punched cards were a historical data storage medium used with early computers."
+ },
+ "Read–write memory": {
+  "guess": "Read–write memory",
+  "member": false,
+  "name": "Read–write memory",
+  "tier": "",
+  "why": "Generic term describing a class of memory, not a named technology."
+ },
+ "Astron Card": {
+  "guess": "Astron Card",
+  "member": false,
+  "name": "Astron Card",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "CONFU": {
+  "guess": "CONFU",
+  "member": false,
+  "name": "CONFU",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "Edge-notched card": {
+  "guess": "Edge-notched card",
+  "member": true,
+  "name": "Edge-notched card",
+  "tier": "race",
+  "why": "Edge-notched cards were a historical punched-card-style data storage medium."
+ },
+ "Flip-flop (electronics)": {
+  "guess": "Flip-flop (electronics)",
+  "member": false,
+  "name": "Flip-flop (electronics)",
+  "tier": "",
+  "why": "A circuit element that stores a bit, not a named memory technology."
+ },
+ "Linear Tape-Open": {
+  "guess": "Linear Tape-Open",
+  "member": true,
+  "name": "Linear Tape-Open (LTO)",
+  "tier": "leak",
+  "why": "LTO is a widely used magnetic tape storage technology."
+ },
+ "Mixtur": {
+  "guess": "Mixtur",
+  "member": false,
+  "name": "Mixtur",
+  "tier": "",
+  "why": "No recognised memory technology by this name."
+ },
+ "PocketZip": {
+  "guess": "PocketZip",
+  "member": true,
+  "name": "PocketZip",
+  "tier": "race",
+  "why": "Iomega's PC Card removable disk drive and media line, which stored data on small Zip-style disks."
+ },
+ "Processor register": {
+  "guess": "Processor register",
+  "member": false,
+  "name": "Processor register",
+  "tier": "",
+  "why": "A generic CPU concept, not a named memory technology."
+ },
+ "RAMiCS": {
+  "guess": "RAMiCS",
+  "member": false,
+  "name": "RAMiCS",
+  "tier": "",
+  "why": "Not a memory technology I can identify with confidence."
+ },
+ "Write-only memory (engineering)": {
+  "guess": "Write-only memory (engineering)",
+  "member": false,
+  "name": "Write-only memory (engineering)",
+  "tier": "",
+  "why": "A joke term for memory that can be written but never read, not a real technology."
+ },
+ "1 33 honeycomb": {
+  "guess": "1 33 honeycomb",
+  "member": false,
+  "name": "1 33 honeycomb",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "CEDAR-FOX": {
+  "guess": "CEDAR-FOX",
+  "member": false,
+  "name": "CEDAR-FOX",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "CFexpress": {
+  "guess": "CFexpress",
+  "member": true,
+  "name": "CFexpress",
+  "tier": "leak",
+  "why": "A flash memory card standard used in cameras and computers."
+ },
+ "EU-CyCLONe": {
+  "guess": "EU-CyCLONe",
+  "member": false,
+  "name": "EU-CyCLONe",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "Hitachi eBworx": {
+  "guess": "Hitachi eBworx",
+  "member": false,
+  "name": "Hitachi eBworx",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "Hybrid disc": {
+  "guess": "Hybrid disc",
+  "member": false,
+  "name": "Hybrid disc",
+  "tier": "",
+  "why": "A generic term, not a specific named technology."
+ },
+ "KVN-49": {
+  "guess": "KVN-49",
+  "member": false,
+  "name": "KVN-49",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "MiniDisc": {
+  "guess": "MiniDisc",
+  "member": true,
+  "name": "MiniDisc",
+  "tier": "npe",
+  "why": "Sony's magneto-optical storage format for recordable discs."
+ },
+ "Scalable Linear Recording": {
+  "guess": "Scalable Linear Recording",
+  "member": false,
+  "name": "Scalable Linear Recording",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "Tikker": {
+  "guess": "Tikker",
+  "member": false,
+  "name": "Tikker",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "UNIVAC FASTRAND": {
+  "guess": "UNIVAC FASTRAND",
+  "member": true,
+  "name": "UNIVAC FASTRAND",
+  "tier": "race",
+  "why": "UNIVAC's drum storage system used in early computers."
+ },
+ "Write once read many": {
+  "guess": "Write once read many",
+  "member": false,
+  "name": "Write once read many",
+  "tier": "",
+  "why": "A generic category of storage (WORM), not a named technology."
+ },
+ "1 52 honeycomb": {
+  "guess": "1 52 honeycomb",
+  "member": false,
+  "name": "1 52 honeycomb",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "CER-20": {
+  "guess": "CER-20",
+  "member": false,
+  "name": "CER-20",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "DVD recordable": {
+  "guess": "DVD recordable",
+  "member": true,
+  "name": "DVD-R",
+  "tier": "npe",
+  "why": "The DVD-R standard for write-once optical discs."
+ },
+ "EPLaR": {
+  "guess": "EPLaR",
+  "member": false,
+  "name": "EPLaR",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "MK II FPA": {
+  "guess": "MK II FPA",
+  "member": false,
+  "name": "MK II FPA",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "Parametron": {
+  "guess": "Parametron",
+  "member": false,
+  "name": "Parametron",
+  "tier": "",
+  "why": "A logic element used in early computers, not a memory technology."
+ },
+ "TeLQAS": {
+  "guess": "TeLQAS",
+  "member": false,
+  "name": "TeLQAS",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "DEC SED": {
+  "guess": "DEC SED",
+  "member": false,
+  "name": "DEC SED",
+  "tier": "",
+  "why": "Not a memory technology I can identify."
+ },
+ "IBM 726": {
+  "guess": "IBM 726",
+  "member": true,
+  "name": "IBM 726",
+  "tier": "heisenbug",
+  "why": "IBM's early magnetic tape drive used with the IBM 701."
+ },
+ "Magnetic Drum Digital Differential Analyzer": {
+  "guess": "Magnetic Drum Digital Differential Analyzer",
+  "member": false,
+  "name": "Magnetic Drum Digital Differential Analyzer",
+  "tier": "",
+  "why": "This is a 1950s computer, not a memory technology."
+ },
+ "Microdrive": {
+  "guess": "Microdrive",
+  "member": true,
+  "name": "Microdrive",
+  "tier": "leak",
+  "why": "Sinclair's tape-loop cartridge storage device for its home computers."
+ },
+ "Old World ROM": {
+  "guess": "Old World ROM",
+  "member": false,
+  "name": "Old World ROM",
+  "tier": "",
+  "why": "Apple's name for an older firmware generation, not a storage technology."
+ },
+ "Plasmatron": {
+  "guess": "Plasmatron",
+  "member": false,
+  "name": "Plasmatron",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Solid-state storage": {
+  "guess": "Solid-state storage",
+  "member": false,
+  "name": "Solid-state storage",
+  "tier": "",
+  "why": "A generic category, not a named technology."
+ },
+ "Wang B-machine": {
+  "guess": "Wang B-machine",
+  "member": false,
+  "name": "Wang B-machine",
+  "tier": "",
+  "why": "Unable to identify it as a named memory technology."
+ },
+ "Write Once Read Forever": {
+  "guess": "Write Once Read Forever",
+  "member": false,
+  "name": "Write Once Read Forever",
+  "tier": "",
+  "why": "A mangled expansion of WORM (Write Once Read Many)."
+ },
+ "BATM": {
+  "guess": "BATM",
+  "member": false,
+  "name": "BATM",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "FeONIC": {
+  "guess": "FeONIC",
+  "member": false,
+  "name": "FeONIC",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "MOAP": {
+  "guess": "MOAP",
+  "member": false,
+  "name": "MOAP",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Trancitor": {
+  "guess": "Trancitor",
+  "member": false,
+  "name": "Trancitor",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Ucell": {
+  "guess": "Ucell",
+  "member": false,
+  "name": "Ucell",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "UltraRAM": {
+  "guess": "UltraRAM",
+  "member": true,
+  "name": "UltraRAM",
+  "tier": "race",
+  "why": "Quinas Technology's III-V semiconductor memory, in development since the late 2010s."
+ },
+ "Boot ROM": {
+  "guess": "Boot ROM",
+  "member": false,
+  "name": "Boot ROM",
+  "tier": "",
+  "why": "A generic role for ROM used at startup, not a named technology."
+ },
+ "Digital Linear Tape": {
+  "guess": "Digital Linear Tape",
+  "member": true,
+  "name": "Digital Linear Tape",
+  "tier": "leak",
+  "why": "DEC's and later Quantum's magnetic tape storage format (DLT)."
+ },
+ "Feolite": {
+  "guess": "Feolite",
+  "member": false,
+  "name": "Feolite",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Heat-assisted magnetic recording": {
+  "guess": "Heat-assisted magnetic recording",
+  "member": true,
+  "name": "Heat-assisted magnetic recording",
+  "tier": "race",
+  "why": "HAMR, a hard drive recording technology that uses laser heating to write data."
+ },
+ "IBM 1712": {
+  "guess": "IBM 1712",
+  "member": false,
+  "name": "IBM 1712",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "KSD-64": {
+  "guess": "KSD-64",
+  "member": false,
+  "name": "KSD-64",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "MiRNEST": {
+  "guess": "MiRNEST",
+  "member": false,
+  "name": "MiRNEST",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Siemens DCO": {
+  "guess": "Siemens DCO",
+  "member": false,
+  "name": "Siemens DCO",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "TurboCache": {
+  "guess": "TurboCache",
+  "member": true,
+  "name": "TurboCache",
+  "tier": "race",
+  "why": "NVIDIA's technology for using system RAM as GPU video memory."
+ },
+ "Volume hologram": {
+  "guess": "Volume hologram",
+  "member": true,
+  "name": "Volume hologram",
+  "tier": "race",
+  "why": "Volume holographic storage, storing data in a three-dimensional photorefractive medium."
+ },
+ "Wire spring relay": {
+  "guess": "Wire spring relay",
+  "member": false,
+  "name": "Wire spring relay",
+  "tier": "",
+  "why": "A switching relay type, not a memory technology."
+ },
+ "EOS memory": {
+  "guess": "EOS memory",
+  "member": false,
+  "name": "EOS memory",
+  "tier": "",
+  "why": "Unable to identify it as a computer memory technology."
+ },
+ "Electronic quantum holography": {
+  "guess": "Electronic quantum holography",
+  "member": false,
+  "name": "Electronic quantum holography",
+  "tier": "",
+  "why": "It is an electron-imaging technique, not a data storage technology."
+ },
+ "IBM cassette tape": {
+  "guess": "IBM cassette tape",
+  "member": true,
+  "name": "IBM cassette tape",
+  "tier": "leak",
+  "why": "IBM shipped cassette tape storage on systems such as the IBM 5100."
+ },
+ "IpDTL": {
+  "guess": "IpDTL",
+  "member": false,
+  "name": "IpDTL",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "Ledex": {
+  "guess": "Ledex",
+  "member": false,
+  "name": "Ledex",
+  "tier": "",
+  "why": "Ledex is a maker of electromechanical components, not a known memory technology."
+ },
+ "NaSHA": {
+  "guess": "NaSHA",
+  "member": false,
+  "name": "NaSHA",
+  "tier": "",
+  "why": "It is a hash function, not a storage technology."
+ },
+ "Scotophor": {
+  "guess": "Scotophor",
+  "member": true,
+  "name": "Scotophor",
+  "tier": "race",
+  "why": "Scotophor was a light-based storage and display medium used in some early memory systems."
+ },
+ "Ultra Density Optical": {
+  "guess": "Ultra Density Optical",
+  "member": true,
+  "name": "Ultra Density Optical",
+  "tier": "leak",
+  "why": "UDO is a named optical disc storage format from 2008."
+ },
+ "Universal Media Disc": {
+  "guess": "Universal Media Disc",
+  "member": true,
+  "name": "Universal Media Disc",
+  "tier": "npe",
+  "why": "UMD is the Sony optical media format used by the PlayStation Portable."
+ },
+ "Commodore Datasette": {
+  "guess": "Commodore Datasette",
+  "member": true,
+  "name": "Commodore Datasette",
+  "tier": "npe",
+  "why": "The Datasette was Commodore's cassette tape storage drive for its home computers."
+ },
+ "Double-density compact disc": {
+  "guess": "Double-density compact disc",
+  "member": true,
+  "name": "Double-Density Compact Disc",
+  "tier": "leak",
+  "why": "DDCD was a Philips and Sony optical data format from the 1990s."
+ },
+ "EADAS": {
+  "guess": "EADAS",
+  "member": false,
+  "name": "EADAS",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "ECTF": {
+  "guess": "ECTF",
+  "member": false,
+  "name": "ECTF",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "IBM 728": {
+  "guess": "IBM 728",
+  "member": true,
+  "name": "IBM 728",
+  "tier": "leak",
+  "why": "The IBM 728 was a magnetic tape drive unit from IBM's early computer era."
+ },
+ "Imzy": {
+  "guess": "Imzy",
+  "member": false,
+  "name": "Imzy",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "Literatronica": {
+  "guess": "Literatronica",
+  "member": false,
+  "name": "Literatronica",
+  "tier": "",
+  "why": "It appears to be a made-up or unrelated term, not a storage technology."
+ },
+ "New World ROM": {
+  "guess": "New World ROM",
+  "member": false,
+  "name": "New World ROM",
+  "tier": "",
+  "why": "It is not a recognized named memory technology."
+ },
+ "Relay": {
+  "guess": "Relay",
+  "member": false,
+  "name": "Relay",
+  "tier": "",
+  "why": "Relay is a generic switching component, not a named memory technology."
+ },
+ "The Badger Drive": {
+  "guess": "The Badger Drive",
+  "member": false,
+  "name": "The Badger Drive",
+  "tier": "",
+  "why": "I cannot identify it as a real storage technology."
+ },
+ "EDT (Digital)": {
+  "guess": "EDT (Digital)",
+  "member": false,
+  "name": "EDT (Digital)",
+  "tier": "",
+  "why": "EDT was a DEC text editor, not a memory technology."
+ },
+ "Foradian": {
+  "guess": "Foradian",
+  "member": false,
+  "name": "Foradian",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "IBM STAIRS": {
+  "guess": "IBM STAIRS",
+  "member": false,
+  "name": "IBM STAIRS",
+  "tier": "",
+  "why": "STAIRS was IBM text-retrieval software, not a storage technology."
+ },
+ "KOV-21": {
+  "guess": "KOV-21",
+  "member": false,
+  "name": "KOV-21",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "MD Data": {
+  "guess": "MD Data",
+  "member": true,
+  "name": "MD Data",
+  "tier": "leak",
+  "why": "MD Data was Sony's data-storage variant of the MiniDisc format."
+ },
+ "MagCom": {
+  "guess": "MagCom",
+  "member": false,
+  "name": "MagCom",
+  "tier": "",
+  "why": "I cannot identify it as a memory or storage technology."
+ },
+ "Professional Disc": {
+  "guess": "Professional Disc",
+  "member": true,
+  "name": "Professional Disc",
+  "tier": "leak",
+  "why": "Professional Disc is Sony's optical data disc format used in XDCAM media."
+ },
+ "U-form": {
+  "guess": "U-form",
+  "member": false,
+  "name": "U-form",
+  "tier": null,
+  "why": "I can't identify it as a named computer memory technology."
+ },
+ "AC3D": {
+  "guess": "AC3D",
+  "member": false,
+  "name": "AC3D",
+  "tier": null,
+  "why": "It is a 3D modelling program, not a storage technology."
+ },
+ "EcoDisc": {
+  "guess": "EcoDisc",
+  "member": false,
+  "name": "EcoDisc",
+  "tier": null,
+  "why": "I can't identify it as a named storage technology."
+ },
+ "Endless tape cartridge": {
+  "guess": "Endless tape cartridge",
+  "member": false,
+  "name": "Endless tape cartridge",
+  "tier": null,
+  "why": "It is a generic description, and I can't confirm a specific named technology."
+ },
+ "HP Kittyhawk": {
+  "guess": "HP Kittyhawk",
+  "member": true,
+  "name": "HP Kittyhawk",
+  "tier": "race",
+  "why": "A 2003 HP 1.3-inch hard drive (microdrive) that stored data."
+ },
+ "IBM Chiphopper": {
+  "guess": "IBM Chiphopper",
+  "member": false,
+  "name": "IBM Chiphopper",
+  "tier": null,
+  "why": "I can't verify it as a real IBM storage technology."
+ },
+ "Lambda diode": {
+  "guess": "Lambda diode",
+  "member": false,
+  "name": "Lambda diode",
+  "tier": null,
+  "why": "It is an electronic component, not a memory technology."
+ },
+ "Mitsubishi Pedion": {
+  "guess": "Mitsubishi Pedion",
+  "member": false,
+  "name": "Mitsubishi Pedion",
+  "tier": null,
+  "why": "I can't identify it as a named memory technology."
+ },
+ "SxS": {
+  "guess": "SxS",
+  "member": true,
+  "name": "SxS",
+  "tier": "race",
+  "why": "Sony's flash memory card format for professional video cameras."
+ },
+ "Ultra HD Blu-ray": {
+  "guess": "Ultra HD Blu-ray",
+  "member": true,
+  "name": "Ultra HD Blu-ray",
+  "tier": "npe",
+  "why": "A high-capacity optical disc format used to store data and video."
+ },
+ "ADSO": {
+  "guess": "ADSO",
+  "member": false,
+  "name": "ADSO",
+  "tier": null,
+  "why": "I can't identify it as a named storage technology."
+ },
+ "Advanced Intelligent Tape": {
+  "guess": "Advanced Intelligent Tape",
+  "member": true,
+  "name": "Advanced Intelligent Tape",
+  "tier": "leak",
+  "why": "Sony's AIT magnetic tape format for data backup."
+ },
+ "Beam deflection tube": {
+  "guess": "Beam deflection tube",
+  "member": true,
+  "name": "Williams tube",
+  "tier": "race",
+  "why": "Another name for the Williams tube, an early CRT-based computer memory."
+ },
+ "E-novine": {
+  "guess": "E-novine",
+  "member": false,
+  "name": "E-novine",
+  "tier": null,
+  "why": "It is a Serbian news website, not a storage technology."
+ },
+ "Enhanced Versatile Disc": {
+  "guess": "Enhanced Versatile Disc",
+  "member": true,
+  "name": "Enhanced Versatile Disc",
+  "tier": "heisenbug",
+  "why": "A Chinese optical disc format used for storing video and data."
+ },
+ "JetPAG": {
+  "guess": "JetPAG",
+  "member": false,
+  "name": "JetPAG",
+  "tier": null,
+  "why": "I can't identify it as a named storage technology."
+ },
+ "Junctor": {
+  "guess": "Junctor",
+  "member": false,
+  "name": "Junctor",
+  "tier": null,
+  "why": "It is a telephone switching term, not a memory technology."
+ },
+ "Lernmatrix": {
+  "guess": "Lernmatrix",
+  "member": true,
+  "name": "Lernmatrix",
+  "tier": "heisenbug",
+  "why": "Karl Steinbuch's 1961 learning matrix, an associative memory design."
+ },
+ "Phase-change Dual": {
+  "guess": "Phase-change Dual",
+  "member": true,
+  "name": "Phase-change Dual",
+  "tier": "heisenbug",
+  "why": "A rewritable optical disc format from the late 1990s (PD)."
+ },
+ "Pulse-cross": {
+  "guess": "Pulse-cross",
+  "member": false,
+  "name": "Pulse-cross",
+  "tier": null,
+  "why": "I can't identify it as a named memory technology."
+ },
+ "QUED/M": {
+  "guess": "QUED/M",
+  "member": false,
+  "name": "QUED/M",
+  "tier": null,
+  "why": "It is a text-editing system, not a storage technology."
+ },
+ "Quarter-inch cartridge": {
+  "guess": "Quarter-inch cartridge",
+  "member": true,
+  "name": "Quarter-Inch Cartridge",
+  "tier": "leak",
+  "why": "The QIC magnetic tape cartridge format for computer data backup."
+ },
+ "SmartMedia": {
+  "guess": "SmartMedia",
+  "member": true,
+  "name": "SmartMedia",
+  "tier": "leak",
+  "why": "Toshiba's flash memory card format used in digital cameras and devices."
+ },
+ "Solid set": {
+  "guess": "Solid set",
+  "member": false,
+  "name": "Solid set",
+  "tier": null,
+  "why": "I can't identify it as a named storage technology."
+ },
+ "UIMID": {
+  "guess": "UIMID",
+  "member": false,
+  "name": "UIMID",
+  "tier": null,
+  "why": "I can't identify it as a named storage technology."
+ },
+ "Victim cache": {
+  "guess": "Victim cache",
+  "member": true,
+  "name": "Victim cache",
+  "tier": "race",
+  "why": "A named CPU cache design (Jouppi) that holds lines evicted from a primary cache."
+ },
+ "Amiga Chip RAM": {
+  "guess": "Amiga Chip RAM",
+  "member": false,
+  "name": "Amiga Chip RAM",
+  "tier": "",
+  "why": "A memory region on the Amiga rather than a distinct storage technology, so unsure."
+ },
+ "AnIML": {
+  "guess": "AnIML",
+  "member": false,
+  "name": "AnIML",
+  "tier": "",
+  "why": "An XML data-exchange format for analytical chemistry, not a storage technology."
+ },
+ "Aperture (computer memory)": {
+  "guess": "Aperture (computer memory)",
+  "member": false,
+  "name": "Aperture (computer memory)",
+  "tier": "",
+  "why": "A memory-mapping window concept, not a storage technology."
+ },
+ "Fairchild 9440": {
+  "guess": "Fairchild 9440",
+  "member": false,
+  "name": "Fairchild 9440",
+  "tier": "",
+  "why": "Unable to confirm it as a named memory product."
+ },
+ "ITFET": {
+  "guess": "ITFET",
+  "member": false,
+  "name": "ITFET",
+  "tier": "",
+  "why": "Unable to confirm it as a named memory technology."
+ },
+ "METAL MT": {
+  "guess": "METAL MT",
+  "member": false,
+  "name": "METAL MT",
+  "tier": "",
+  "why": "Unable to confirm it as a named storage technology."
+ },
+ "Sony HiFD": {
+  "guess": "Sony HiFD",
+  "member": true,
+  "name": "Sony HiFD",
+  "tier": "leak",
+  "why": "A Sony high-capacity removable floppy disk format from the early 2000s."
+ },
+ "Angel F": {
+  "guess": "Angel F",
+  "member": false,
+  "name": "Angel F",
+  "tier": "",
+  "why": "Unable to confirm it as a named storage technology."
+ },
+ "Cache on a stick": {
+  "guess": "Cache on a stick",
+  "member": false,
+  "name": "Cache on a stick",
+  "tier": "",
+  "why": "A casual description, not a named technology."
+ },
+ "DECtape": {
+  "guess": "DECtape",
+  "member": true,
+  "name": "DECtape",
+  "tier": "npe",
+  "why": "A magnetic tape storage system from Digital Equipment Corporation used with PDP computers."
+ },
+ "Disk pack": {
+  "guess": "Disk pack",
+  "member": true,
+  "name": "Disk pack",
+  "tier": "leak",
+  "why": "A removable stack of magnetic disks, such as the IBM 2314 disk pack."
+ },
+ "HP Memory Spot chip": {
+  "guess": "HP Memory Spot chip",
+  "member": false,
+  "name": "HP Memory Spot chip",
+  "tier": "",
+  "why": "Unable to confirm it as a named memory product."
+ },
+ "Holt graph": {
+  "guess": "Holt graph",
+  "member": false,
+  "name": "Holt graph",
+  "tier": "",
+  "why": "Not a storage technology; unable to confirm it as one."
+ },
+ "Perst": {
+  "guess": "Perst",
+  "member": true,
+  "name": "Perst",
+  "tier": "heisenbug",
+  "why": "An embedded object-storage database library from McObject."
+ },
+ "STS relay": {
+  "guess": "STS relay",
+  "member": false,
+  "name": "STS relay",
+  "tier": "",
+  "why": "Unable to confirm it as a named storage technology."
+ },
+ "TMS6100": {
+  "guess": "TMS6100",
+  "member": true,
+  "name": "TMS6100",
+  "tier": "heisenbug",
+  "why": "A Texas Instruments ROM chip used for speech data in the Speak & Spell."
+ },
+ "DVD-R DS": {
+  "guess": "DVD-R DS",
+  "member": true,
+  "name": "DVD-R DS",
+  "tier": "leak",
+  "why": "A double-sided recordable DVD format."
+ },
+ "Ditto (drive)": {
+  "guess": "Ditto (drive)",
+  "member": true,
+  "name": "Iomega Ditto",
+  "tier": "race",
+  "why": "Iomega's Ditto line of high-capacity tape drives for backup."
+ },
+ "Floating-gate MOSFET": {
+  "guess": "Floating-gate MOSFET",
+  "member": true,
+  "name": "Floating-gate MOSFET",
+  "tier": "leak",
+  "why": "The transistor technology underlying EPROM and flash memory."
+ },
+ "P-rep": {
+  "guess": "P-rep",
+  "member": false,
+  "name": "P-rep",
+  "tier": "",
+  "why": "A blockchain delegate term, not a storage technology."
+ },
+ "AV drive": {
+  "guess": "AV drive",
+  "member": false,
+  "name": "AV drive",
+  "tier": "",
+  "why": "A generic product-line label, not a named technology."
+ },
+ "Bates's chip": {
+  "guess": "Bates's chip",
+  "member": false,
+  "name": "Bates's chip",
+  "tier": "",
+  "why": "Unable to confirm it as a named memory technology."
+ },
+ "DVD-R DL": {
+  "guess": "DVD-R DL",
+  "member": true,
+  "name": "DVD-R DL",
+  "tier": "leak",
+  "why": "A dual-layer recordable DVD format."
+ },
+ "Distributed cache": {
+  "guess": "Distributed cache",
+  "member": false,
+  "name": "Distributed cache",
+  "tier": "",
+  "why": "A generic architecture concept, not a named technology."
+ },
+ "IBM 709/90 9PAC": {
+  "guess": "IBM 709/90 9PAC",
+  "member": false,
+  "name": "IBM 709/90 9PAC",
+  "tier": null,
+  "why": "I can't confirm this as a named memory technology."
+ },
+ "NOMFET": {
+  "guess": "NOMFET",
+  "member": true,
+  "name": "NOMFET",
+  "tier": "heisenbug",
+  "why": "Nanoparticle organic memory field-effect transistor, a research memory device."
+ },
+ "Tubular NDT": {
+  "guess": "Tubular NDT",
+  "member": false,
+  "name": "Tubular NDT",
+  "tier": null,
+  "why": "I can't confirm this as a named memory technology."
+ },
+ "Versatile Multilayer Disc": {
+  "guess": "Versatile Multilayer Disc",
+  "member": true,
+  "name": "Versatile Multilayer Disc",
+  "tier": "race",
+  "why": "A multilayer optical storage disc format (VMD)."
+ },
+ "Commodore REU": {
+  "guess": "Commodore REU",
+  "member": true,
+  "name": "Commodore REU",
+  "tier": "leak",
+  "why": "RAM Expansion Unit for Commodore 64 and Amiga computers."
+ },
+ "Flipover": {
+  "guess": "Flipover",
+  "member": false,
+  "name": "Flipover",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "GISSD": {
+  "guess": "GISSD",
+  "member": false,
+  "name": "GISSD",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "Hyper CD-ROM": {
+  "guess": "Hyper CD-ROM",
+  "member": false,
+  "name": "Hyper CD-ROM",
+  "tier": null,
+  "why": "I can't confirm this as a named storage technology."
+ },
+ "IBM 1013": {
+  "guess": "IBM 1013",
+  "member": false,
+  "name": "IBM 1013",
+  "tier": null,
+  "why": "I can't confirm this as a memory technology."
+ },
+ "IBM IS1": {
+  "guess": "IBM IS1",
+  "member": false,
+  "name": "IBM IS1",
+  "tier": null,
+  "why": "I can't confirm this as a memory technology."
+ },
+ "Lucky Logic": {
+  "guess": "Lucky Logic",
+  "member": false,
+  "name": "Lucky Logic",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "Memory card": {
+  "guess": "Memory card",
+  "member": false,
+  "name": "Memory card",
+  "tier": null,
+  "why": "A generic category rather than a named technology."
+ },
+ "SEVENDIP": {
+  "guess": "SEVENDIP",
+  "member": false,
+  "name": "SEVENDIP",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "ST-506/ST-412": {
+  "guess": "ST-506/ST-412",
+  "member": true,
+  "name": "ST-506/ST-412",
+  "tier": "race",
+  "why": "Seagate hard disk interface and drive designations used for data storage."
+ },
+ "Translight": {
+  "guess": "Translight",
+  "member": false,
+  "name": "Translight",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "A-buffer": {
+  "guess": "A-buffer",
+  "member": false,
+  "name": "A-buffer",
+  "tier": null,
+  "why": "A rendering algorithm, not a memory technology."
+ },
+ "Control store": {
+  "guess": "Control store",
+  "member": false,
+  "name": "Control store",
+  "tier": null,
+  "why": "A generic architectural role rather than a named technology."
+ },
+ "FIFO (electronic)": {
+  "guess": "FIFO (electronic)",
+  "member": false,
+  "name": "FIFO (electronic)",
+  "tier": null,
+  "why": "A generic data structure, not a named technology."
+ },
+ "Haizol": {
+  "guess": "Haizol",
+  "member": false,
+  "name": "Haizol",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "Memistor": {
+  "guess": "Memistor",
+  "member": true,
+  "name": "Memistor",
+  "tier": "heisenbug",
+  "why": "Bernard Widrow's 1960 memory resistor device."
+ },
+ "MiniDVD": {
+  "guess": "MiniDVD",
+  "member": true,
+  "name": "MiniDVD",
+  "tier": "race",
+  "why": "An 8 cm optical disc format used for data storage."
+ },
+ "Shared graphics memory": {
+  "guess": "Shared graphics memory",
+  "member": false,
+  "name": "Shared graphics memory",
+  "tier": null,
+  "why": "A generic concept, not a named technology."
+ },
+ "Taptu": {
+  "guess": "Taptu",
+  "member": false,
+  "name": "Taptu",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "Ternac": {
+  "guess": "Ternac",
+  "member": false,
+  "name": "Ternac",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "VELCT": {
+  "guess": "VELCT",
+  "member": false,
+  "name": "VELCT",
+  "tier": null,
+  "why": "Not a recognised memory technology."
+ },
+ "Bernoulli Box": {
+  "guess": "Bernoulli Box",
+  "member": true,
+  "name": "Bernoulli Box",
+  "tier": "leak",
+  "why": "Iomega's removable floppy-style cartridge drive using the Bernoulli principle, a real storage product."
+ },
+ "Mark sense": {
+  "guess": "Mark sense",
+  "member": false,
+  "name": "Mark sense",
+  "tier": "",
+  "why": "Mark sense is a data-entry technique for reading marked forms, not a data storage technology."
+ },
+ "Memoware": {
+  "guess": "Memoware",
+  "member": false,
+  "name": "Memoware",
+  "tier": "",
+  "why": "Memoware is a term for documents and software for Palm handhelds, not a memory technology."
+ },
+ "Room square": {
+  "guess": "Room square",
+  "member": false,
+  "name": "Room square",
+  "tier": "",
+  "why": "A Room square is a combinatorial design in mathematics, not a storage technology."
+ },
+ "Uniformity tape": {
+  "guess": "Uniformity tape",
+  "member": false,
+  "name": "Uniformity tape",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Argentaffin": {
+  "guess": "Argentaffin",
+  "member": false,
+  "name": "Argentaffin",
+  "tier": "",
+  "why": "Argentaffin is a biological term for cells that stain with silver salts, not computing."
+ },
+ "Blu-ray Disc recordable": {
+  "guess": "Blu-ray Disc recordable",
+  "member": true,
+  "name": "BD-R",
+  "tier": "leak",
+  "why": "BD-R is the recordable Blu-ray optical disc format used for storing data."
+ },
+ "CS23D": {
+  "guess": "CS23D",
+  "member": false,
+  "name": "CS23D",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Cord circuit": {
+  "guess": "Cord circuit",
+  "member": false,
+  "name": "Cord circuit",
+  "tier": "",
+  "why": "A cord circuit is a telephone switchboard component, not a memory technology."
+ },
+ "Heilbronn set": {
+  "guess": "Heilbronn set",
+  "member": false,
+  "name": "Heilbronn set",
+  "tier": "",
+  "why": "The Heilbronn set is a geometry problem, not a storage technology."
+ },
+ "IBM 3480 family": {
+  "guess": "IBM 3480 family",
+  "member": true,
+  "name": "IBM 3480",
+  "tier": "leak",
+  "why": "IBM 3480 is the family of magnetic tape cartridge subsystems used for data storage."
+ },
+ "IBM 3592": {
+  "guess": "IBM 3592",
+  "member": true,
+  "name": "IBM 3592",
+  "tier": "race",
+  "why": "IBM 3592 is the enterprise tape cartridge and drive family for data storage."
+ },
+ "LiViD": {
+  "guess": "LiViD",
+  "member": false,
+  "name": "LiViD",
+  "tier": "",
+  "why": "I cannot confidently identify this as a real computer storage technology."
+ },
+ "MT3D": {
+  "guess": "MT3D",
+  "member": false,
+  "name": "MT3D",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Magnetic-tape data storage": {
+  "guess": "Magnetic-tape data storage",
+  "member": true,
+  "name": "Magnetic tape",
+  "tier": "off-by-one",
+  "why": "Magnetic tape is a widely known technology for storing data on a magnetic medium."
+ },
+ "MultiLevel Recording": {
+  "guess": "MultiLevel Recording",
+  "member": false,
+  "name": "MultiLevel Recording",
+  "tier": "",
+  "why": "Multilevel recording is a generic technique rather than a named storage technology."
+ },
+ "PROPT": {
+  "guess": "PROPT",
+  "member": false,
+  "name": "PROPT",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Spacistor": {
+  "guess": "Spacistor",
+  "member": false,
+  "name": "Spacistor",
+  "tier": "",
+  "why": "Spacistor was a semiconductor device, not a memory technology I can confirm."
+ },
+ "Springloops": {
+  "guess": "Springloops",
+  "member": false,
+  "name": "Springloops",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Sup'R'Mod": {
+  "guess": "Sup'R'Mod",
+  "member": false,
+  "name": "Sup'R'Mod",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "TU81": {
+  "guess": "TU81",
+  "member": true,
+  "name": "TU81",
+  "tier": "heisenbug",
+  "why": "The TU81 was a Digital Equipment Corporation magnetic tape drive."
+ },
+ "Theograph": {
+  "guess": "Theograph",
+  "member": false,
+  "name": "Theograph",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Tri-cell": {
+  "guess": "Tri-cell",
+  "member": false,
+  "name": "Tri-cell",
+  "tier": "",
+  "why": "I cannot identify this as a real computer storage technology."
+ },
+ "Advanced Digital Recording": {
+  "guess": "Advanced Digital Recording",
+  "member": true,
+  "name": "ADR",
+  "tier": "race",
+  "why": "Advanced Digital Recording (ADR) was a helical-scan tape data storage format."
+ },
+ "Apple ProFile": {
+  "guess": "Apple ProFile",
+  "member": true,
+  "name": "Apple ProFile",
+  "tier": "leak",
+  "why": "The Apple ProFile was an early 1980s hard disk drive for Apple computers."
+ },
+ "Board solid-state drive": {
+  "guess": "Board solid-state drive",
+  "member": false,
+  "name": "Board solid-state drive",
+  "tier": "",
+  "why": "Generic description of a drive form factor, not a named technology."
+ },
+ "CIFA (computer)": {
+  "guess": "CIFA (computer)",
+  "member": false,
+  "name": "CIFA (computer)",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Disk II": {
+  "guess": "Disk II",
+  "member": true,
+  "name": "Disk II",
+  "tier": "leak",
+  "why": "Apple's named floppy disk drive, a historical data storage product."
+ },
+ "Distributed shared memory": {
+  "guess": "Distributed shared memory",
+  "member": false,
+  "name": "Distributed shared memory",
+  "tier": "",
+  "why": "A general architectural concept, not a named storage technology."
+ },
+ "ISilo": {
+  "guess": "ISilo",
+  "member": false,
+  "name": "ISilo",
+  "tier": "",
+  "why": "A document/ebook reader app, not a storage technology."
+ },
+ "Relay network": {
+  "guess": "Relay network",
+  "member": false,
+  "name": "Relay network",
+  "tier": "",
+  "why": "Generic networking term, not a memory technology."
+ },
+ "STec": {
+  "guess": "STec",
+  "member": false,
+  "name": "STec",
+  "tier": "",
+  "why": "A company name, not a technology."
+ },
+ "SURAN": {
+  "guess": "SURAN",
+  "member": false,
+  "name": "SURAN",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Sidewire": {
+  "guess": "Sidewire",
+  "member": false,
+  "name": "Sidewire",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Sultine": {
+  "guess": "Sultine",
+  "member": false,
+  "name": "Sultine",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "+D": {
+  "guess": "+D",
+  "member": true,
+  "name": "+D",
+  "tier": "race",
+  "why": "Plus D, a disk interface and drive system for the ZX Spectrum."
+ },
+ "Content-addressable storage": {
+  "guess": "Content-addressable storage",
+  "member": true,
+  "name": "Content-addressable storage",
+  "tier": "race",
+  "why": "A named data storage method used in systems such as Venti and Git."
+ },
+ "D-book": {
+  "guess": "D-book",
+  "member": false,
+  "name": "D-book",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "DCMO": {
+  "guess": "DCMO",
+  "member": false,
+  "name": "DCMO",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "DVD-D": {
+  "guess": "DVD-D",
+  "member": false,
+  "name": "DVD-D",
+  "tier": "",
+  "why": "Not a standard DVD format (standard names include DVD-R, DVD-RW, DVD-RAM)."
+ },
+ "Game Pak": {
+  "guess": "Game Pak",
+  "member": true,
+  "name": "Game Pak",
+  "tier": "leak",
+  "why": "Nintendo's named ROM cartridge format used to store game data."
+ },
+ "Line Records": {
+  "guess": "Line Records",
+  "member": false,
+  "name": "Line Records",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Magnetic spin vortex disc": {
+  "guess": "Magnetic spin vortex disc",
+  "member": false,
+  "name": "Magnetic spin vortex disc",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "OATS": {
+  "guess": "OATS",
+  "member": false,
+  "name": "OATS",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Optical tape": {
+  "guess": "Optical tape",
+  "member": true,
+  "name": "Optical tape",
+  "tier": "race",
+  "why": "A real optical storage technology using tape media for archival data."
+ },
+ "Pulse (ALM)": {
+  "guess": "Pulse (ALM)",
+  "member": false,
+  "name": "Pulse (ALM)",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Smart Response Technology": {
+  "guess": "Smart Response Technology",
+  "member": true,
+  "name": "Smart Response Technology",
+  "tier": "race",
+  "why": "Intel's named SSD caching technology that accelerates storage for hard drives."
+ },
+ "Sonotope": {
+  "guess": "Sonotope",
+  "member": false,
+  "name": "Sonotope",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Travan": {
+  "guess": "Travan",
+  "member": true,
+  "name": "Travan",
+  "tier": "leak",
+  "why": "A named magnetic tape cartridge format for data backup."
+ },
+ "Accent R": {
+  "guess": "Accent R",
+  "member": false,
+  "name": "Accent R",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Atlantis PbeM": {
+  "guess": "Atlantis PbeM",
+  "member": false,
+  "name": "Atlantis PbeM",
+  "tier": "",
+  "why": "Atlantis is a play-by-email game, not a data storage technology."
+ },
+ "DIMM": {
+  "guess": "DIMM",
+  "member": true,
+  "name": "DIMM",
+  "tier": "npe",
+  "why": "Dual Inline Memory Module is a standard form factor for computer RAM."
+ },
+ "DVD-RAM": {
+  "guess": "DVD-RAM",
+  "member": true,
+  "name": "DVD-RAM",
+  "tier": "leak",
+  "why": "DVD-RAM is a rewritable optical disc format used for computer data storage."
+ },
+ "IBM 6400": {
+  "guess": "IBM 6400",
+  "member": false,
+  "name": "IBM 6400",
+  "tier": "",
+  "why": "Not a recognised IBM memory or storage technology."
+ },
+ "IBM Current": {
+  "guess": "IBM Current",
+  "member": false,
+  "name": "IBM Current",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Mag+": {
+  "guess": "Mag+",
+  "member": false,
+  "name": "Mag+",
+  "tier": "",
+  "why": "Mag+ is a digital magazine publishing platform, not a storage technology."
+ },
+ "MedSLT": {
+  "guess": "MedSLT",
+  "member": false,
+  "name": "MedSLT",
+  "tier": "",
+  "why": "MedSLT is a medical speech translation system, not a storage technology."
+ },
+ "Nrrd": {
+  "guess": "Nrrd",
+  "member": false,
+  "name": "Nrrd",
+  "tier": "",
+  "why": "Nrrd is a raster data file format, not a memory technology."
+ },
+ "VRAS": {
+  "guess": "VRAS",
+  "member": false,
+  "name": "VRAS",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "AQuoSA": {
+  "guess": "AQuoSA",
+  "member": false,
+  "name": "AQuoSA",
+  "tier": "",
+  "why": "AQuoSA is a real-time scheduling framework, not a storage technology."
+ },
+ "Blu-ray": {
+  "guess": "Blu-ray",
+  "member": true,
+  "name": "Blu-ray",
+  "tier": "npe",
+  "why": "Blu-ray is an optical disc format widely used for high-capacity data storage."
+ },
+ "Code-O-Graph": {
+  "guess": "Code-O-Graph",
+  "member": false,
+  "name": "Code-O-Graph",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Data Storage Technology": {
+  "guess": "Data Storage Technology",
+  "member": false,
+  "name": "Data Storage Technology",
+  "tier": "",
+  "why": "A generic phrase, not a named technology."
+ },
+ "HyperMemory": {
+  "guess": "HyperMemory",
+  "member": true,
+  "name": "HyperMemory",
+  "tier": "race",
+  "why": "ATI/AMD HyperMemory is a named technology for using system RAM as graphics memory."
+ },
+ "IBM 2361 Large Capacity Storage": {
+  "guess": "IBM 2361 Large Capacity Storage",
+  "member": true,
+  "name": "IBM 2361 Large Capacity Storage",
+  "tier": "heisenbug",
+  "why": "The IBM 2361 was a magnetic core storage unit for System/360 mainframes."
+ },
+ "IBM Director": {
+  "guess": "IBM Director",
+  "member": false,
+  "name": "IBM Director",
+  "tier": "",
+  "why": "IBM Director is systems management software, not a storage technology."
+ },
+ "IZOSTAT": {
+  "guess": "IZOSTAT",
+  "member": false,
+  "name": "IZOSTAT",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "JEIDA memory card": {
+  "guess": "JEIDA memory card",
+  "member": true,
+  "name": "JEIDA memory card",
+  "tier": "race",
+  "why": "The JEIDA standard defined early Japanese memory cards for storing data in portable devices."
+ },
+ "Kelly's ZnS": {
+  "guess": "Kelly's ZnS",
+  "member": false,
+  "name": "Kelly's ZnS",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "LS-R": {
+  "guess": "LS-R",
+  "member": false,
+  "name": "LS-R",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Motorola Type II VOC": {
+  "guess": "Motorola Type II VOC",
+  "member": false,
+  "name": "Motorola Type II VOC",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Okena": {
+  "guess": "Okena",
+  "member": false,
+  "name": "Okena",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "Organ-pipe scanner": {
+  "guess": "Organ-pipe scanner",
+  "member": false,
+  "name": "Organ-pipe scanner",
+  "tier": "",
+  "why": "Unable to confirm this as a named memory or storage technology."
+ },
+ "RK05": {
+  "guess": "RK05",
+  "member": true,
+  "name": "RK05",
+  "tier": "race",
+  "why": "The RK05 was a DEC removable disk pack used for storing data on PDP-11 systems."
+ },
+ "UFMOD": {
+  "guess": "UFMOD",
+  "member": false,
+  "name": "UFMOD",
+  "tier": "",
+  "why": "Not a recognised named memory or storage technology."
+ },
+ "UNISUR": {
+  "guess": "UNISUR",
+  "member": false,
+  "name": "UNISUR",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Volatile memory": {
+  "guess": "Volatile memory",
+  "member": false,
+  "name": "Volatile memory",
+  "tier": "",
+  "why": "A general category of memory, not a named technology."
+ },
+ "AIM+": {
+  "guess": "AIM+",
+  "member": false,
+  "name": "AIM+",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Blossom (functional)": {
+  "guess": "Blossom (functional)",
+  "member": false,
+  "name": "Blossom (functional)",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Cromemco Bytesaver": {
+  "guess": "Cromemco Bytesaver",
+  "member": true,
+  "name": "Cromemco Bytesaver",
+  "tier": "heisenbug",
+  "why": "A real 1970s S-100 EPROM memory board made by Cromemco."
+ },
+ "DIMPL": {
+  "guess": "DIMPL",
+  "member": false,
+  "name": "DIMPL",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "DualDisc": {
+  "guess": "DualDisc",
+  "member": true,
+  "name": "DualDisc",
+  "tier": "leak",
+  "why": "A real two-sided optical disc format from 2004 that stores data."
+ },
+ "Firstpex": {
+  "guess": "Firstpex",
+  "member": false,
+  "name": "Firstpex",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Green card (IBM/360)": {
+  "guess": "Green card (IBM/360)",
+  "member": false,
+  "name": "Green card (IBM/360)",
+  "tier": "",
+  "why": "Not a confidently identified IBM/360 storage medium."
+ },
+ "Lace card": {
+  "guess": "Lace card",
+  "member": false,
+  "name": "Lace card",
+  "tier": "",
+  "why": "A lace-making or Jacquard card, not a computer storage technology."
+ },
+ "RL01/RL02": {
+  "guess": "RL01/RL02",
+  "member": true,
+  "name": "RL01/RL02",
+  "tier": "race",
+  "why": "Real DEC removable disk drives used for data storage."
+ },
+ "Removable User Identity Module": {
+  "guess": "Removable User Identity Module",
+  "member": true,
+  "name": "RUIM",
+  "tier": "race",
+  "why": "A real CDMA removable identity card (RUIM) that stores subscriber data."
+ },
+ "STart": {
+  "guess": "STart",
+  "member": false,
+  "name": "STart",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Sega Card": {
+  "guess": "Sega Card",
+  "member": true,
+  "name": "Sega Card",
+  "tier": "race",
+  "why": "A real Sega ROM cartridge format for the SG-1000 and Master System."
+ },
+ "Spaghetti wires": {
+  "guess": "Spaghetti wires",
+  "member": false,
+  "name": "Spaghetti wires",
+  "tier": "",
+  "why": "An informal description, not a named technology."
+ },
+ "Fuzzy bit": {
+  "guess": "Fuzzy bit",
+  "member": false,
+  "name": "Fuzzy bit",
+  "tier": "",
+  "why": "A concept from fuzzy logic or quantum computing, not a named memory technology."
+ },
+ "CodeBook": {
+  "guess": "CodeBook",
+  "member": false,
+  "name": "CodeBook",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "DVD+R DL": {
+  "guess": "DVD+R DL",
+  "member": true,
+  "name": "DVD+R DL",
+  "tier": "leak",
+  "why": "A real dual-layer recordable DVD format."
+ },
+ "Data card": {
+  "guess": "Data card",
+  "member": false,
+  "name": "Data card",
+  "tier": "",
+  "why": "A generic term, not a named technology."
+ },
+ "HD DVD": {
+  "guess": "HD DVD",
+  "member": true,
+  "name": "HD DVD",
+  "tier": "npe",
+  "why": "A real high-definition optical disc format that competed with Blu-ray."
+ },
+ "HDX4": {
+  "guess": "HDX4",
+  "member": false,
+  "name": "HDX4",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "HP RTR": {
+  "guess": "HP RTR",
+  "member": false,
+  "name": "HP RTR",
+  "tier": "",
+  "why": "Not a confidently identified storage technology."
+ },
+ "HuCard": {
+  "guess": "HuCard",
+  "member": true,
+  "name": "HuCard",
+  "tier": "race",
+  "why": "A real NEC PC Engine ROM cartridge format."
+ },
+ "IBM 357": {
+  "guess": "IBM 357",
+  "member": false,
+  "name": "IBM 357",
+  "tier": "",
+  "why": "Not a confidently identified storage technology."
+ },
+ "Magazeta": {
+  "guess": "Magazeta",
+  "member": false,
+  "name": "Magazeta",
+  "tier": "",
+  "why": "Not a recognised computer storage technology."
+ },
+ "Second Generation Multiplex": {
+  "guess": "Second Generation Multiplex",
+  "member": false,
+  "name": "Second Generation Multiplex",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "StorageTek tape formats": {
+  "guess": "StorageTek tape formats",
+  "member": false,
+  "name": "StorageTek tape formats",
+  "tier": "",
+  "why": "A generic category of formats, not one named technology."
+ },
+ "VCell": {
+  "guess": "VCell",
+  "member": false,
+  "name": "VCell",
+  "tier": "",
+  "why": "Known as a biology simulation environment, not a memory technology."
+ },
+ "VMU": {
+  "guess": "VMU",
+  "member": true,
+  "name": "VMU",
+  "tier": "leak",
+  "why": "Sega Dreamcast Visual Memory Unit, a named removable storage card."
+ },
+ "Zip drive": {
+  "guess": "Zip drive",
+  "member": true,
+  "name": "Zip drive",
+  "tier": "leak",
+  "why": "Iomega's named removable magnetic disk storage system."
+ },
+ "Zram": {
+  "guess": "Zram",
+  "member": true,
+  "name": "zram",
+  "tier": "race",
+  "why": "Linux kernel compressed-RAM block device, a named memory technology."
+ },
+ "CALM M5": {
+  "guess": "CALM M5",
+  "member": false,
+  "name": "CALM M5",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "CEA Cesta": {
+  "guess": "CEA Cesta",
+  "member": false,
+  "name": "CEA Cesta",
+  "tier": "",
+  "why": "A French laser/supercomputing facility, not a memory technology."
+ },
+ "DBOMP": {
+  "guess": "DBOMP",
+  "member": false,
+  "name": "DBOMP",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "DVD+R DS": {
+  "guess": "DVD+R DS",
+  "member": true,
+  "name": "DVD+R DS",
+  "tier": "leak",
+  "why": "Double-sided write-once DVD format, a named optical storage standard."
+ },
+ "Digital Audio Stationary Head": {
+  "guess": "Digital Audio Stationary Head",
+  "member": true,
+  "name": "DASH",
+  "tier": "heisenbug",
+  "why": "Digital tape format for storing digital audio data on a stationary-head tape machine."
+ },
+ "Digital Tape Format": {
+  "guess": "Digital Tape Format",
+  "member": true,
+  "name": "DTF (Digital Tape Format)",
+  "tier": "heisenbug",
+  "why": "Sony's named digital data tape format used for backup storage."
+ },
+ "FATA (hard disk drive)": {
+  "guess": "FATA (hard disk drive)",
+  "member": true,
+  "name": "FATA",
+  "tier": "race",
+  "why": "Fibre Attached Technology Adapted, a named enterprise hard disk drive class."
+ },
+ "Jaman": {
+  "guess": "Jaman",
+  "member": false,
+  "name": "Jaman",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Perpendicular recording": {
+  "guess": "Perpendicular recording",
+  "member": true,
+  "name": "Perpendicular magnetic recording",
+  "tier": "leak",
+  "why": "Named hard disk recording technology that stores bits perpendicular to the platter."
+ },
+ "RAYDAC": {
+  "guess": "RAYDAC",
+  "member": false,
+  "name": "RAYDAC",
+  "tier": "",
+  "why": "Raytheon's computer, not itself a memory technology."
+ },
+ "RNA CoSSMos": {
+  "guess": "RNA CoSSMos",
+  "member": false,
+  "name": "RNA CoSSMos",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Register spring": {
+  "guess": "Register spring",
+  "member": false,
+  "name": "Register spring",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "UniDIMM": {
+  "guess": "UniDIMM",
+  "member": false,
+  "name": "UniDIMM",
+  "tier": "",
+  "why": "Not confidently recognised as a memory technology."
+ },
+ "Wax jack": {
+  "guess": "Wax jack",
+  "member": false,
+  "name": "Wax jack",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "AbMAN": {
+  "guess": "AbMAN",
+  "member": false,
+  "name": "AbMAN",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "AgInSbTe": {
+  "guess": "AgInSbTe",
+  "member": true,
+  "name": "AgInSbTe",
+  "tier": "race",
+  "why": "Phase-change recording alloy used in rewritable optical discs."
+ },
+ "Aldiscon": {
+  "guess": "Aldiscon",
+  "member": false,
+  "name": "Aldiscon",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Byteflight": {
+  "guess": "Byteflight",
+  "member": false,
+  "name": "Byteflight",
+  "tier": "",
+  "why": "An automotive communication bus, not a memory technology."
+ },
+ "Cam-6": {
+  "guess": "Cam-6",
+  "member": false,
+  "name": "Cam-6",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Combs method": {
+  "guess": "Combs method",
+  "member": false,
+  "name": "Combs method",
+  "tier": "",
+  "why": "Not a known named data-storage technology."
+ },
+ "Content Addressable File Store": {
+  "guess": "Content Addressable File Store",
+  "member": true,
+  "name": "Content Addressable File Store",
+  "tier": "race",
+  "why": "CAFS was ICL's 1970s hardware search-and-storage technology for files."
+ },
+ "DC-International": {
+  "guess": "DC-International",
+  "member": false,
+  "name": "DC-International",
+  "tier": "",
+  "why": "Unsure of this as a named memory or storage technology."
+ },
+ "ELDIS": {
+  "guess": "ELDIS",
+  "member": false,
+  "name": "ELDIS",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Famicom Data Recorder": {
+  "guess": "Famicom Data Recorder",
+  "member": true,
+  "name": "Famicom Data Recorder",
+  "tier": "heisenbug",
+  "why": "Nintendo's cassette-tape data storage add-on for the Famicom in Japan."
+ },
+ "Micropup": {
+  "guess": "Micropup",
+  "member": false,
+  "name": "Micropup",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Mixx": {
+  "guess": "Mixx",
+  "member": false,
+  "name": "Mixx",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "PIND": {
+  "guess": "PIND",
+  "member": false,
+  "name": "PIND",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "PSE-36": {
+  "guess": "PSE-36",
+  "member": false,
+  "name": "PSE-36",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Pandesic": {
+  "guess": "Pandesic",
+  "member": false,
+  "name": "Pandesic",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Paxfire": {
+  "guess": "Paxfire",
+  "member": false,
+  "name": "Paxfire",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Project DReaM": {
+  "guess": "Project DReaM",
+  "member": false,
+  "name": "Project DReaM",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "QuarkImmedia": {
+  "guess": "QuarkImmedia",
+  "member": false,
+  "name": "QuarkImmedia",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "SYMPL": {
+  "guess": "SYMPL",
+  "member": false,
+  "name": "SYMPL",
+  "tier": "",
+  "why": "A programming language, not a storage technology."
+ },
+ "Shared memory": {
+  "guess": "Shared memory",
+  "member": false,
+  "name": "Shared memory",
+  "tier": "",
+  "why": "A generic concept, not a named memory technology."
+ },
+ "Xdime": {
+  "guess": "Xdime",
+  "member": false,
+  "name": "Xdime",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "2 22 honeycomb": {
+  "guess": "2 22 honeycomb",
+  "member": false,
+  "name": "2 22 honeycomb",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "AC-2": {
+  "guess": "AC-2",
+  "member": false,
+  "name": "AC-2",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Artificial transmission line": {
+  "guess": "Artificial transmission line",
+  "member": true,
+  "name": "Artificial transmission line",
+  "tier": "heisenbug",
+  "why": "A delay-line style storage approach used in early computer memory."
+ },
+ "BURS": {
+  "guess": "BURS",
+  "member": false,
+  "name": "BURS",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "DG/L": {
+  "guess": "DG/L",
+  "member": false,
+  "name": "DG/L",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Flont": {
+  "guess": "Flont",
+  "member": false,
+  "name": "Flont",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "Fujitsu Eagle": {
+  "guess": "Fujitsu Eagle",
+  "member": true,
+  "name": "Fujitsu Eagle",
+  "tier": "race",
+  "why": "Fujitsu's Eagle M2351 was a widely used 1980s disk drive family."
+ },
+ "GSI3D": {
+  "guess": "GSI3D",
+  "member": false,
+  "name": "GSI3D",
+  "tier": "",
+  "why": "Not a known named storage technology."
+ },
+ "IBM 7330": {
+  "guess": "IBM 7330",
+  "member": true,
+  "name": "IBM 7330",
+  "tier": "heisenbug",
+  "why": "IBM 7330 was a 1960s magnetic tape unit."
+ },
+ "LV-ROM": {
+  "guess": "LV-ROM",
+  "member": true,
+  "name": "LV-ROM",
+  "tier": "race",
+  "why": "Pioneer's LaserVision laserdisc-based read-only data format from the 1980s."
+ },
+ "MECIPT": {
+  "guess": "MECIPT",
+  "member": false,
+  "name": "MECIPT",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Mini CD": {
+  "guess": "Mini CD",
+  "member": true,
+  "name": "Mini CD",
+  "tier": "race",
+  "why": "An 8 cm optical disc format used to store data."
+ },
+ "SMA*": {
+  "guess": "SMA*",
+  "member": false,
+  "name": "SMA*",
+  "tier": "",
+  "why": "A search algorithm, not a memory technology."
+ },
+ "Shingled magnetic recording": {
+  "guess": "Shingled magnetic recording",
+  "member": true,
+  "name": "Shingled Magnetic Recording (SMR)",
+  "tier": "leak",
+  "why": "A hard-disk recording technique that overlaps tracks to increase density."
+ },
+ "Three-way hybrid": {
+  "guess": "Three-way hybrid",
+  "member": false,
+  "name": "Three-way hybrid",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "X10 accelerated floppy drive": {
+  "guess": "X10 accelerated floppy drive",
+  "member": false,
+  "name": "X10 accelerated floppy drive",
+  "tier": "",
+  "why": "Not a recognised named technology."
+ },
+ "Bi-twin chain": {
+  "guess": "Bi-twin chain",
+  "member": false,
+  "name": "Bi-twin chain",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "ExpressCache": {
+  "guess": "ExpressCache",
+  "member": false,
+  "name": "ExpressCache",
+  "tier": "",
+  "why": "Not a recognised memory technology I can confirm."
+ },
+ "LongHaul": {
+  "guess": "LongHaul",
+  "member": false,
+  "name": "LongHaul",
+  "tier": "",
+  "why": "A CPU power-management technology, not memory storage."
+ },
+ "Low power flip-flop": {
+  "guess": "Low power flip-flop",
+  "member": false,
+  "name": "Low power flip-flop",
+  "tier": "",
+  "why": "A generic circuit type, not a named memory technology."
+ },
+ "Magneto-optical drive": {
+  "guess": "Magneto-optical drive",
+  "member": true,
+  "name": "Magneto-optical drive",
+  "tier": "leak",
+  "why": "A rewritable disk technology combining magnetic and laser-optical storage."
+ },
+ "Magsformiles": {
+  "guess": "Magsformiles",
+  "member": false,
+  "name": "Magsformiles",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Mix & Genest": {
+  "guess": "Mix & Genest",
+  "member": false,
+  "name": "Mix & Genest",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Nib-Lit": {
+  "guess": "Nib-Lit",
+  "member": false,
+  "name": "Nib-Lit",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Nintendo 64 Game Pak": {
+  "guess": "Nintendo 64 Game Pak",
+  "member": true,
+  "name": "Nintendo 64 Game Pak",
+  "tier": "race",
+  "why": "The ROM cartridge format that stored N64 game data."
+ },
+ "SEMCI": {
+  "guess": "SEMCI",
+  "member": false,
+  "name": "SEMCI",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "SPARUL": {
+  "guess": "SPARUL",
+  "member": false,
+  "name": "SPARUL",
+  "tier": "",
+  "why": "A SPARQL update language, not memory technology."
+ },
+ "SUMIT": {
+  "guess": "SUMIT",
+  "member": false,
+  "name": "SUMIT",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Silicon Disk System": {
+  "guess": "Silicon Disk System",
+  "member": false,
+  "name": "Silicon Disk System",
+  "tier": "",
+  "why": "Not a recognised memory technology I can confirm."
+ },
+ "TOra": {
+  "guess": "TOra",
+  "member": false,
+  "name": "TOra",
+  "tier": "",
+  "why": "A database tool, not a memory technology."
+ },
+ "Apple FileWare": {
+  "guess": "Apple FileWare",
+  "member": false,
+  "name": "Apple FileWare",
+  "tier": "",
+  "why": "Unsure whether this is a real storage product."
+ },
+ "Aqion": {
+  "guess": "Aqion",
+  "member": false,
+  "name": "Aqion",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "Columbia MM": {
+  "guess": "Columbia MM",
+  "member": false,
+  "name": "Columbia MM",
+  "tier": "",
+  "why": "Not a recognised memory technology I can confirm."
+ },
+ "D/CAS": {
+  "guess": "D/CAS",
+  "member": false,
+  "name": "D/CAS",
+  "tier": "",
+  "why": "Not a recognised memory technology."
+ },
+ "DISCUS": {
+  "guess": "DISCUS",
+  "member": false,
+  "name": "DISCUS",
+  "tier": "",
+  "why": "No known memory or storage technology by this name; unsure, so not a member."
+ },
+ "GD-ROM": {
+  "guess": "GD-ROM",
+  "member": true,
+  "name": "GD-ROM",
+  "tier": "leak",
+  "why": "A proprietary optical disc format used to store data in the Sega Dreamcast console."
+ },
+ "Hipp reversible disk signal": {
+  "guess": "Hipp reversible disk signal",
+  "member": false,
+  "name": "Hipp reversible disk signal",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "History of IBM magnetic disk drives": {
+  "guess": "History of IBM magnetic disk drives",
+  "member": false,
+  "name": "History of IBM magnetic disk drives",
+  "tier": "",
+  "why": "A topic or article title, not a named technology."
+ },
+ "IMP-16": {
+  "guess": "IMP-16",
+  "member": false,
+  "name": "IMP-16",
+  "tier": "",
+  "why": "A 16-bit microprocessor, not a memory technology."
+ },
+ "ISqFt": {
+  "guess": "ISqFt",
+  "member": false,
+  "name": "ISqFt",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "LightSurf": {
+  "guess": "LightSurf",
+  "member": false,
+  "name": "LightSurf",
+  "tier": "",
+  "why": "A company name, not a storage technology."
+ },
+ "MANOC": {
+  "guess": "MANOC",
+  "member": false,
+  "name": "MANOC",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "OEDN": {
+  "guess": "OEDN",
+  "member": false,
+  "name": "OEDN",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Optical recording": {
+  "guess": "Optical recording",
+  "member": false,
+  "name": "Optical recording",
+  "tier": "",
+  "why": "A generic category, not a named technology."
+ },
+ "ParisLike": {
+  "guess": "ParisLike",
+  "member": false,
+  "name": "ParisLike",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "ProDigi": {
+  "guess": "ProDigi",
+  "member": false,
+  "name": "ProDigi",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Quantum Fireball": {
+  "guess": "Quantum Fireball",
+  "member": true,
+  "name": "Quantum Fireball",
+  "tier": "race",
+  "why": "A product line of hard disk drives from Quantum Corporation."
+ },
+ "Rainbow storage": {
+  "guess": "Rainbow storage",
+  "member": false,
+  "name": "Rainbow storage",
+  "tier": "",
+  "why": "Not a recognised named storage technology."
+ },
+ "S1C6x": {
+  "guess": "S1C6x",
+  "member": false,
+  "name": "S1C6x",
+  "tier": "",
+  "why": "A microcontroller series, not a memory technology."
+ },
+ "SLUC": {
+  "guess": "SLUC",
+  "member": false,
+  "name": "SLUC",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Super Density Disc": {
+  "guess": "Super Density Disc",
+  "member": true,
+  "name": "Super Density Disc",
+  "tier": "heisenbug",
+  "why": "A 1990s optical disc format proposed by Toshiba and others as a DVD precursor."
+ },
+ "ACeS": {
+  "guess": "ACeS",
+  "member": false,
+  "name": "ACeS",
+  "tier": "",
+  "why": "A satellite telephone service, not a storage technology."
+ },
+ "Coreu": {
+  "guess": "Coreu",
+  "member": false,
+  "name": "Coreu",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Do3D": {
+  "guess": "Do3D",
+  "member": false,
+  "name": "Do3D",
+  "tier": "",
+  "why": "Not a recognised storage technology; unsure."
+ },
+ "Drop and insert": {
+  "guess": "Drop and insert",
+  "member": false,
+  "name": "Drop and insert",
+  "tier": "",
+  "why": "Not a storage technology."
+ },
+ "IBM 3196": {
+  "guess": "IBM 3196",
+  "member": false,
+  "name": "IBM 3196",
+  "tier": "",
+  "why": "An IBM terminal, not a memory technology."
+ },
+ "MX-2900ZOOM": {
+  "guess": "MX-2900ZOOM",
+  "member": false,
+  "name": "MX-2900ZOOM",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Maghound": {
+  "guess": "Maghound",
+  "member": false,
+  "name": "Maghound",
+  "tier": "",
+  "why": "Not a recognised storage technology."
+ },
+ "Magnetic nanoring": {
+  "guess": "Magnetic nanoring",
+  "member": false,
+  "name": "Magnetic nanoring",
+  "tier": "",
+  "why": "A descriptive research concept, not a named technology; unsure."
+ },
+ "Optical disc recording technologies": {
+  "guess": "Optical disc recording technologies",
+  "member": false,
+  "name": "Optical disc recording technologies",
+  "tier": "",
+  "why": "A category of technologies, not a single named technology."
+ },
+ "PTQL": {
+  "guess": "PTQL",
+  "member": false,
+  "name": "PTQL",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "SFOX": {
+  "guess": "SFOX",
+  "member": false,
+  "name": "SFOX",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "TexRD": {
+  "guess": "TexRD",
+  "member": false,
+  "name": "TexRD",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "UIMX": {
+  "guess": "UIMX",
+  "member": false,
+  "name": "UIMX",
+  "tier": "",
+  "why": "Known as a UI builder toolkit, not a storage technology."
+ },
+ "866A": {
+  "guess": "866A",
+  "member": false,
+  "name": "866A",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "DipNote": {
+  "guess": "DipNote",
+  "member": false,
+  "name": "DipNote",
+  "tier": "",
+  "why": "Known as a messaging product, not a storage technology."
+ },
+ "FireWave": {
+  "guess": "FireWave",
+  "member": false,
+  "name": "FireWave",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "Floppy disk variants": {
+  "guess": "Floppy disk variants",
+  "member": false,
+  "name": "Floppy disk variants",
+  "tier": "",
+  "why": "A category of media, not a single named technology."
+ },
+ "GENtle": {
+  "guess": "GENtle",
+  "member": false,
+  "name": "GENtle",
+  "tier": "",
+  "why": "Known as DNA sequence software, not a storage technology."
+ },
+ "HD NVD": {
+  "guess": "HD NVD",
+  "member": true,
+  "name": "HD NVD",
+  "tier": "heisenbug",
+  "why": "A real but obscure Chinese high-definition optical disc format (New Versatile Disc)."
+ },
+ "Hall circles": {
+  "guess": "Hall circles",
+  "member": false,
+  "name": "Hall circles",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "IVUE": {
+  "guess": "IVUE",
+  "member": false,
+  "name": "IVUE",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "K1839": {
+  "guess": "K1839",
+  "member": false,
+  "name": "K1839",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "KG-13": {
+  "guess": "KG-13",
+  "member": false,
+  "name": "KG-13",
+  "tier": "",
+  "why": "Known as a cipher device, not a storage technology."
+ },
+ "MECS": {
+  "guess": "MECS",
+  "member": false,
+  "name": "MECS",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "SQuORE": {
+  "guess": "SQuORE",
+  "member": false,
+  "name": "SQuORE",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "Serial Port Memory Technology": {
+  "guess": "Serial Port Memory Technology",
+  "member": false,
+  "name": "Serial Port Memory Technology",
+  "tier": "",
+  "why": "Unable to confirm it as a named, established memory technology."
+ },
+ "TV Key": {
+  "guess": "TV Key",
+  "member": false,
+  "name": "TV Key",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "The Dot and Line": {
+  "guess": "The Dot and Line",
+  "member": false,
+  "name": "The Dot and Line",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "Thor-CD": {
+  "guess": "Thor-CD",
+  "member": false,
+  "name": "Thor-CD",
+  "tier": "",
+  "why": "Unable to confirm it as a named storage technology."
+ },
+ "VIVmag": {
+  "guess": "VIVmag",
+  "member": false,
+  "name": "VIVmag",
+  "tier": "",
+  "why": "Not a known data storage technology."
+ },
+ "VLYNQ": {
+  "guess": "VLYNQ",
+  "member": false,
+  "name": "VLYNQ",
+  "tier": "",
+  "why": "A chip interconnect bus, not a storage technology."
+ },
+ "Western Digital Raptor": {
+  "guess": "Western Digital Raptor",
+  "member": true,
+  "name": "Western Digital Raptor",
+  "tier": "leak",
+  "why": "A real, named line of high-performance hard disk drives from Western Digital."
+ },
+ "Aperture card": {
+  "guess": "Aperture card",
+  "member": true,
+  "name": "Aperture card",
+  "tier": "race",
+  "why": "A real punched-card storage format with a microfilm frame for engineering records."
+ },
+ "Blu-spec": {
+  "guess": "Blu-spec",
+  "member": true,
+  "name": "Blu-spec",
+  "tier": "race",
+  "why": "Blu-spec is a Sony/Panasonic optical disc format for storing data on CDs and DVDs."
+ },
+ "Channel memory": {
+  "guess": "Channel memory",
+  "member": false,
+  "name": "Channel memory",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "English Electric Kingston": {
+  "guess": "English Electric Kingston",
+  "member": false,
+  "name": "English Electric Kingston",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Hardware register": {
+  "guess": "Hardware register",
+  "member": false,
+  "name": "Hardware register",
+  "tier": "",
+  "why": "A generic concept, not a named technology."
+ },
+ "Helix SF": {
+  "guess": "Helix SF",
+  "member": false,
+  "name": "Helix SF",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "IBM 3590": {
+  "guess": "IBM 3590",
+  "member": true,
+  "name": "IBM 3590",
+  "tier": "race",
+  "why": "The IBM 3590 (Magstar) is a mainframe tape cartridge storage system."
+ },
+ "IBM 416": {
+  "guess": "IBM 416",
+  "member": false,
+  "name": "IBM 416",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Iskradata 1680": {
+  "guess": "Iskradata 1680",
+  "member": false,
+  "name": "Iskradata 1680",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "NEi Fusion": {
+  "guess": "NEi Fusion",
+  "member": false,
+  "name": "NEi Fusion",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Nintendo Game Card": {
+  "guess": "Nintendo Game Card",
+  "member": true,
+  "name": "Nintendo Game Card",
+  "tier": "leak",
+  "why": "Nintendo's official name for its flash/ROM cartridge format used to store game data on consoles."
+ },
+ "Redundant array of independent memory": {
+  "guess": "Redundant array of independent memory",
+  "member": true,
+  "name": "RAIM",
+  "tier": "race",
+  "why": "IBM's RAIM (Redundant Array of Independent Memory) is a memory-protection scheme used in z196 and later mainframes."
+ },
+ "ScerTF": {
+  "guess": "ScerTF",
+  "member": false,
+  "name": "ScerTF",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Tape cartridge": {
+  "guess": "Tape cartridge",
+  "member": false,
+  "name": "Tape cartridge",
+  "tier": "",
+  "why": "A generic category, not a named technology."
+ },
+ "Teltron tube": {
+  "guess": "Teltron tube",
+  "member": false,
+  "name": "Teltron tube",
+  "tier": "",
+  "why": "A cathode-ray tube used for physics demonstrations, not memory."
+ },
+ "Type 293 radar": {
+  "guess": "Type 293 radar",
+  "member": false,
+  "name": "Type 293 radar",
+  "tier": "",
+  "why": "A radar, not a memory technology."
+ },
+ "Virtual Storage Personal Computing": {
+  "guess": "Virtual Storage Personal Computing",
+  "member": false,
+  "name": "Virtual Storage Personal Computing",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Wunderlich (vacuum tube)": {
+  "guess": "Wunderlich (vacuum tube)",
+  "member": false,
+  "name": "Wunderlich (vacuum tube)",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "A-MAC": {
+  "guess": "A-MAC",
+  "member": false,
+  "name": "A-MAC",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Atdmt": {
+  "guess": "Atdmt",
+  "member": false,
+  "name": "Atdmt",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Dualex": {
+  "guess": "Dualex",
+  "member": false,
+  "name": "Dualex",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Extended memory": {
+  "guess": "Extended memory",
+  "member": true,
+  "name": "Extended memory",
+  "tier": "npe",
+  "why": "Extended memory is the named PC memory scheme (XMS) for addressing RAM above 1 MB."
+ },
+ "Hard Disk 20SC": {
+  "guess": "Hard Disk 20SC",
+  "member": false,
+  "name": "Hard Disk 20SC",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "I-RAM": {
+  "guess": "I-RAM",
+  "member": true,
+  "name": "I-RAM",
+  "tier": "race",
+  "why": "The I-RAM (Gigabyte) is a RAM-based storage device that presents itself as a hard drive."
+ },
+ "IVDR": {
+  "guess": "IVDR",
+  "member": false,
+  "name": "IVDR",
+  "tier": "",
+  "why": "Not a recognised named memory technology."
+ },
+ "Memtransistor": {
+  "guess": "Memtransistor",
+  "member": true,
+  "name": "Memtransistor",
+  "tier": "heisenbug",
+  "why": "A memtransistor is a research device combining memory and transistor functions, described in academic papers."
+ },
+ "Namo Media": {
+  "guess": "Namo Media",
+  "member": false,
+  "name": "Namo Media",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Packed storage matrix": {
+  "guess": "Packed storage matrix",
+  "member": false,
+  "name": "Packed storage matrix",
+  "tier": "womm",
+  "why": "This is a generic description, not a named technology."
+ },
+ "Planz": {
+  "guess": "Planz",
+  "member": false,
+  "name": "Planz",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Probiv": {
+  "guess": "Probiv",
+  "member": false,
+  "name": "Probiv",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Riplock": {
+  "guess": "Riplock",
+  "member": false,
+  "name": "Riplock",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "SAtel": {
+  "guess": "SAtel",
+  "member": false,
+  "name": "SAtel",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "SMARTech": {
+  "guess": "SMARTech",
+  "member": false,
+  "name": "SMARTech",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Soho Loop": {
+  "guess": "Soho Loop",
+  "member": false,
+  "name": "Soho Loop",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Super Audio CD": {
+  "guess": "Super Audio CD",
+  "member": false,
+  "name": "Super Audio CD",
+  "tier": "womm",
+  "why": "It is an audio disc format, not a storage technology used in computers."
+ },
+ "Systrip": {
+  "guess": "Systrip",
+  "member": false,
+  "name": "Systrip",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Transcriptors": {
+  "guess": "Transcriptors",
+  "member": false,
+  "name": "Transcriptors",
+  "tier": "womm",
+  "why": "I'm unsure this is a named memory technology."
+ },
+ "ULLtraDIMM": {
+  "guess": "ULLtraDIMM",
+  "member": true,
+  "name": "ULLtraDIMM",
+  "tier": "race",
+  "why": "SanDisk's NAND flash SSD that plugs into a DIMM memory slot, from 2013."
+ },
+ "ArVid": {
+  "guess": "ArVid",
+  "member": false,
+  "name": "ArVid",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "CER-202": {
+  "guess": "CER-202",
+  "member": false,
+  "name": "CER-202",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "History of the floppy disk": {
+  "guess": "History of the floppy disk",
+  "member": false,
+  "name": "History of the floppy disk",
+  "tier": "womm",
+  "why": "This is a topic, not a named technology."
+ },
+ "Indus GT": {
+  "guess": "Indus GT",
+  "member": true,
+  "name": "Indus GT",
+  "tier": "heisenbug",
+  "why": "A 1980s floppy disk drive for Apple II computers from Indus Systems."
+ },
+ "Nintendo optical discs": {
+  "guess": "Nintendo optical discs",
+  "member": false,
+  "name": "Nintendo optical discs",
+  "tier": "womm",
+  "why": "This is a category of media, not a single named technology."
+ },
+ "Pcmicro": {
+  "guess": "Pcmicro",
+  "member": false,
+  "name": "Pcmicro",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Pocket Disc": {
+  "guess": "Pocket Disc",
+  "member": false,
+  "name": "Pocket Disc",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "PocketStation": {
+  "guess": "PocketStation",
+  "member": true,
+  "name": "PocketStation",
+  "tier": "leak",
+  "why": "Sony's PlayStation memory card with a built-in mini-console that stores save data."
+ },
+ "Robomagellan": {
+  "guess": "Robomagellan",
+  "member": false,
+  "name": "Robomagellan",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Rod group": {
+  "guess": "Rod group",
+  "member": false,
+  "name": "Rod group",
+  "tier": "womm",
+  "why": "I'm unsure this is a named memory technology."
+ },
+ "SM-4": {
+  "guess": "SM-4",
+  "member": false,
+  "name": "SM-4",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Tmpfs": {
+  "guess": "Tmpfs",
+  "member": true,
+  "name": "tmpfs",
+  "tier": "leak",
+  "why": "A Unix and Linux temporary filesystem that stores data in RAM and swap."
+ },
+ "CRAC-II": {
+  "guess": "CRAC-II",
+  "member": false,
+  "name": "CRAC-II",
+  "tier": "womm",
+  "why": "I can't identify a memory technology by this name."
+ },
+ "Commodore D9060": {
+  "guess": "Commodore D9060",
+  "member": true,
+  "name": "Commodore D9060",
+  "tier": "race",
+  "why": "A 1980s hard disk drive sold for Commodore PET/CBM systems, a real named storage device."
+ },
+ "DVD card": {
+  "guess": "DVD card",
+  "member": false,
+  "name": "DVD card",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "Dip reader": {
+  "guess": "Dip reader",
+  "member": false,
+  "name": "Dip reader",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "E-Material": {
+  "guess": "E-Material",
+  "member": false,
+  "name": "E-Material",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "ESMexpress": {
+  "guess": "ESMexpress",
+  "member": false,
+  "name": "ESMexpress",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "ETAP-3": {
+  "guess": "ETAP-3",
+  "member": false,
+  "name": "ETAP-3",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "FETI-DP": {
+  "guess": "FETI-DP",
+  "member": false,
+  "name": "FETI-DP",
+  "tier": "off-by-one",
+  "why": "A domain-decomposition numerical method, not a storage technology."
+ },
+ "Joe-E": {
+  "guess": "Joe-E",
+  "member": false,
+  "name": "Joe-E",
+  "tier": "off-by-one",
+  "why": "A secure subset of Java, not a memory or storage technology."
+ },
+ "Kelly network": {
+  "guess": "Kelly network",
+  "member": false,
+  "name": "Kelly network",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "LYS-16": {
+  "guess": "LYS-16",
+  "member": false,
+  "name": "LYS-16",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "Mandrel wrapping": {
+  "guess": "Mandrel wrapping",
+  "member": false,
+  "name": "Mandrel wrapping",
+  "tier": "off-by-one",
+  "why": "A manufacturing or winding process term, not a named storage technology."
+ },
+ "Mercury relay": {
+  "guess": "Mercury relay",
+  "member": false,
+  "name": "Mercury relay",
+  "tier": "off-by-one",
+  "why": "A switching relay type; the memory technology is the Mercury delay line, which is not what was typed."
+ },
+ "Motorola Type I": {
+  "guess": "Motorola Type I",
+  "member": false,
+  "name": "Motorola Type I",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "NS/Stick": {
+  "guess": "NS/Stick",
+  "member": false,
+  "name": "NS/Stick",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "Nexidia": {
+  "guess": "Nexidia",
+  "member": false,
+  "name": "Nexidia",
+  "tier": "off-by-one",
+  "why": "A speech analytics product, not a storage technology."
+ },
+ "Non-uniform memory access": {
+  "guess": "Non-uniform memory access",
+  "member": false,
+  "name": "Non-uniform memory access",
+  "tier": "off-by-one",
+  "why": "A memory access architecture for multiprocessors rather than a technology that stores data."
+ },
+ "SEAQ": {
+  "guess": "SEAQ",
+  "member": false,
+  "name": "SEAQ",
+  "tier": "off-by-one",
+  "why": "A stock exchange quotation system, not a storage technology."
+ },
+ "Seismic Micro-Technology": {
+  "guess": "Seismic Micro-Technology",
+  "member": false,
+  "name": "Seismic Micro-Technology",
+  "tier": "off-by-one",
+  "why": "A company name, not a storage technology."
+ },
+ "Shift register lookup table": {
+  "guess": "Shift register lookup table",
+  "member": true,
+  "name": "Shift register lookup table",
+  "tier": "heisenbug",
+  "why": "The FPGA SRL technique stores data in lookup tables built from shift registers, a named Xilinx implementation."
+ },
+ "Super Nintendo Entertainment System Game Pak": {
+  "guess": "Super Nintendo Entertainment System Game Pak",
+  "member": true,
+  "name": "SNES Game Pak",
+  "tier": "leak",
+  "why": "The SNES cartridge format that stores ROM data, a real named storage medium."
+ },
+ "Bee Card (game cartridge)": {
+  "guess": "Bee Card (game cartridge)",
+  "member": false,
+  "name": "Bee Card (game cartridge)",
+  "tier": "off-by-one",
+  "why": "Unable to verify a recognised named storage technology by this name."
+ },
+ "CYPRIS (microchip)": {
+  "guess": "CYPRIS (microchip)",
+  "member": false,
+  "name": "CYPRIS (microchip)",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "Dialog K45": {
+  "guess": "Dialog K45",
+  "member": false,
+  "name": "Dialog K45",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "GeSbTe": {
+  "guess": "GeSbTe",
+  "member": true,
+  "name": "GST",
+  "tier": "race",
+  "why": "Germanium-antimony-tellurium is the phase-change alloy used in phase-change memory, commonly called GST."
+ },
+ "HP SPaM": {
+  "guess": "HP SPaM",
+  "member": false,
+  "name": "HP SPaM",
+  "tier": "off-by-one",
+  "why": "No recognised named storage technology by this name."
+ },
+ "HP TopShot": {
+  "guess": "HP TopShot",
+  "member": false,
+  "name": "HP TopShot",
+  "tier": "womm",
+  "why": "Unsure whether this is a storage technology; it appears to be a camera or imaging product."
+ },
+ "IBM 519": {
+  "guess": "IBM 519",
+  "member": false,
+  "name": "IBM 519",
+  "tier": "womm",
+  "why": "The IBM 519 was a document-originating machine, not a memory technology."
+ },
+ "IBM Magstar MP 3570": {
+  "guess": "IBM Magstar MP 3570",
+  "member": true,
+  "name": "IBM Magstar MP 3570",
+  "tier": "race",
+  "why": "A named IBM magnetic tape cartridge drive used for computer data storage."
+ },
+ "IBM microfilm products": {
+  "guess": "IBM microfilm products",
+  "member": false,
+  "name": "IBM microfilm products",
+  "tier": "womm",
+  "why": "A vague product category rather than a named storage technology."
+ },
+ "KHR-1": {
+  "guess": "KHR-1",
+  "member": false,
+  "name": "KHR-1",
+  "tier": "womm",
+  "why": "A Kondo humanoid robot, not a memory technology."
+ },
+ "Laning and Zierler system": {
+  "guess": "Laning and Zierler system",
+  "member": false,
+  "name": "Laning and Zierler system",
+  "tier": "womm",
+  "why": "An early algebraic compiler, not a memory technology."
+ },
+ "MK 301": {
+  "guess": "MK 301",
+  "member": false,
+  "name": "MK 301",
+  "tier": "womm",
+  "why": "No recognised memory technology by this name."
+ },
+ "MODCA": {
+  "guess": "MODCA",
+  "member": false,
+  "name": "MODCA",
+  "tier": "womm",
+  "why": "Mixed Object Document Content Architecture, an IBM print data format."
+ },
+ "Multiclet": {
+  "guess": "Multiclet",
+  "member": false,
+  "name": "Multiclet",
+  "tier": "womm",
+  "why": "A Russian processor company, not a memory technology."
+ },
+ "Namogoo": {
+  "guess": "Namogoo",
+  "member": false,
+  "name": "Namogoo",
+  "tier": "womm",
+  "why": "An adware and browser-hijacking company, not a memory technology."
+ },
+ "Parallel external memory": {
+  "guess": "Parallel external memory",
+  "member": false,
+  "name": "Parallel external memory",
+  "tier": "womm",
+  "why": "A generic algorithmic concept, not a named technology."
+ },
+ "Quantum Bigfoot": {
+  "guess": "Quantum Bigfoot",
+  "member": true,
+  "name": "Quantum Bigfoot",
+  "tier": "leak",
+  "why": "A named Quantum hard disk drive line used for computer data storage."
+ },
+ "Quick Wertkarte": {
+  "guess": "Quick Wertkarte",
+  "member": false,
+  "name": "Quick Wertkarte",
+  "tier": "womm",
+  "why": "A German electronic purse card, not a memory technology."
+ },
+ "Rotary storage": {
+  "guess": "Rotary storage",
+  "member": false,
+  "name": "Rotary storage",
+  "tier": "womm",
+  "why": "A generic category rather than a named technology."
+ },
+ "SIS Card": {
+  "guess": "SIS Card",
+  "member": false,
+  "name": "SIS Card",
+  "tier": "womm",
+  "why": "Not a recognised computer memory technology."
+ },
+ "Samsung P2": {
+  "guess": "Samsung P2",
+  "member": false,
+  "name": "Samsung P2",
+  "tier": "womm",
+  "why": "Unsure what this is; not a recognised memory technology."
+ },
+ "Targeting tower": {
+  "guess": "Targeting tower",
+  "member": false,
+  "name": "Targeting tower",
+  "tier": "womm",
+  "why": "Not a memory technology."
+ },
+ "Video High Density": {
+  "guess": "Video High Density",
+  "member": false,
+  "name": "Video High Density",
+  "tier": "womm",
+  "why": "A consumer video disc format, not a computer memory technology."
+ },
+ "YaDICs": {
+  "guess": "YaDICs",
+  "member": false,
+  "name": "YaDICs",
+  "tier": "womm",
+  "why": "No recognised memory technology by this name."
+ },
+ "Analog feedback shift register": {
+  "guess": "Analog feedback shift register",
+  "member": true,
+  "name": "Analog feedback shift register",
+  "tier": "race",
+  "why": "A historical analog memory technology built from shift registers."
+ },
+ "Bioz": {
+  "guess": "Bioz",
+  "member": false,
+  "name": "Bioz",
+  "tier": "womm",
+  "why": "Not a memory technology."
+ },
+ "Capillary tube mat": {
+  "guess": "Capillary tube mat",
+  "member": false,
+  "name": "Capillary tube mat",
+  "tier": "womm",
+  "why": "Unsure whether this is a recognised memory technology."
+ },
+ "Disk array": {
+  "guess": "Disk array",
+  "member": false,
+  "name": "Disk array",
+  "tier": "womm",
+  "why": "A generic term for a group of disks, not a named technology."
+ },
+ "Disk storage": {
+  "guess": "Disk storage",
+  "member": false,
+  "name": "Disk storage",
+  "tier": "womm",
+  "why": "A generic category rather than a named technology."
+ },
+ "Double-sided disk": {
+  "guess": "Double-sided disk",
+  "member": false,
+  "name": "Double-sided disk",
+  "tier": "womm",
+  "why": "A generic description of a disk format, not a named technology."
+ },
+ "ESCM-CL": {
+  "guess": "ESCM-CL",
+  "member": false,
+  "name": "ESCM-CL",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Flash drive": {
+  "guess": "Flash drive",
+  "member": true,
+  "name": "USB flash drive",
+  "tier": "npe",
+  "why": "A common storage device built on NAND flash memory."
+ },
+ "History of hard disk drives": {
+  "guess": "History of hard disk drives",
+  "member": false,
+  "name": "History of hard disk drives",
+  "tier": "womm",
+  "why": "A topic title, not a named technology."
+ },
+ "IPTSCRAE": {
+  "guess": "IPTSCRAE",
+  "member": false,
+  "name": "IPTSCRAE",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "MAHRU & AHRA": {
+  "guess": "MAHRU & AHRA",
+  "member": false,
+  "name": "MAHRU & AHRA",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "MOS Technology 6532": {
+  "guess": "MOS Technology 6532",
+  "member": false,
+  "name": "MOS Technology 6532",
+  "tier": "womm",
+  "why": "A RIOT I/O and timer chip whose RAM is incidental, not a memory technology."
+ },
+ "MaxxBoxx": {
+  "guess": "MaxxBoxx",
+  "member": false,
+  "name": "MaxxBoxx",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Open-channel SSD": {
+  "guess": "Open-channel SSD",
+  "member": true,
+  "name": "Open-channel SSD",
+  "tier": "race",
+  "why": "A flash SSD design that exposes physical flash to the host, standardised via LightNVM."
+ },
+ "Pixel buffer": {
+  "guess": "Pixel buffer",
+  "member": false,
+  "name": "Pixel buffer",
+  "tier": "womm",
+  "why": "A generic concept, not a named technology."
+ },
+ "Pulse transition detector": {
+  "guess": "Pulse transition detector",
+  "member": false,
+  "name": "Pulse transition detector",
+  "tier": "womm",
+  "why": "A generic circuit concept, not a named memory technology."
+ },
+ "Resettable fuse": {
+  "guess": "Resettable fuse",
+  "member": false,
+  "name": "Resettable fuse",
+  "tier": "womm",
+  "why": "A circuit-protection device, not a memory technology."
+ },
+ "TWICS": {
+  "guess": "TWICS",
+  "member": false,
+  "name": "TWICS",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Trudoden": {
+  "guess": "Trudoden",
+  "member": false,
+  "name": "Trudoden",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "VALBOND": {
+  "guess": "VALBOND",
+  "member": false,
+  "name": "VALBOND",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Aliv": {
+  "guess": "Aliv",
+  "member": false,
+  "name": "Aliv",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Cassette tape": {
+  "guess": "Cassette tape",
+  "member": true,
+  "name": "Cassette tape",
+  "tier": "npe",
+  "why": "Compact Cassette tape was widely used to store programs and data on home computers."
+ },
+ "Distribution Media Format": {
+  "guess": "Distribution Media Format",
+  "member": true,
+  "name": "Distribution Media Format",
+  "tier": "race",
+  "why": "Microsoft's extended 1.68 MB floppy format used for software distribution."
+ },
+ "FDMNES": {
+  "guess": "FDMNES",
+  "member": false,
+  "name": "FDMNES",
+  "tier": "womm",
+  "why": "An X-ray spectroscopy simulation code, not a memory technology."
+ },
+ "IBM 2790": {
+  "guess": "IBM 2790",
+  "member": false,
+  "name": "IBM 2790",
+  "tier": "womm",
+  "why": "An IBM data communications terminal system, not a memory technology."
+ },
+ "IBM 7302": {
+  "guess": "IBM 7302",
+  "member": false,
+  "name": "IBM 7302",
+  "tier": "womm",
+  "why": "Unsure whether this is a real storage device."
+ },
+ "LANC": {
+  "guess": "LANC",
+  "member": false,
+  "name": "LANC",
+  "tier": "womm",
+  "why": "A camcorder control protocol, not a memory technology."
+ },
+ "LOBSTER": {
+  "guess": "LOBSTER",
+  "member": false,
+  "name": "LOBSTER",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "MERODE": {
+  "guess": "MERODE",
+  "member": false,
+  "name": "MERODE",
+  "tier": "womm",
+  "why": "A software development method, not a memory technology."
+ },
+ "Mahoney tables": {
+  "guess": "Mahoney tables",
+  "member": false,
+  "name": "Mahoney tables",
+  "tier": "womm",
+  "why": "Not a recognised memory technology."
+ },
+ "Marconi Myriad": {
+  "guess": "Marconi Myriad",
+  "member": false,
+  "name": "Marconi Myriad",
+  "tier": "womm",
+  "why": "Unsure whether this is a real storage technology."
+ },
+ "N-entity": {
+  "guess": "N-entity",
+  "member": false,
+  "name": "N-entity",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "OLAC": {
+  "guess": "OLAC",
+  "member": false,
+  "name": "OLAC",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "PHSCologram": {
+  "guess": "PHSCologram",
+  "member": false,
+  "name": "PHSCologram",
+  "tier": "",
+  "why": "Appears to be an invented or joke term."
+ },
+ "Parametric transformer": {
+  "guess": "Parametric transformer",
+  "member": false,
+  "name": "Parametric transformer",
+  "tier": "",
+  "why": "A logic or amplifier element, not a named memory technology."
+ },
+ "Place code": {
+  "guess": "Place code",
+  "member": false,
+  "name": "Place code",
+  "tier": "",
+  "why": "A neuroscience coding concept, not a computer memory technology."
+ },
+ "REEM": {
+  "guess": "REEM",
+  "member": false,
+  "name": "REEM",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "RH-32": {
+  "guess": "RH-32",
+  "member": false,
+  "name": "RH-32",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "SIM card": {
+  "guess": "SIM card",
+  "member": false,
+  "name": "SIM card",
+  "tier": "",
+  "why": "A subscriber identity module, not a computer memory technology."
+ },
+ "Scratch tape": {
+  "guess": "Scratch tape",
+  "member": false,
+  "name": "Scratch tape",
+  "tier": "",
+  "why": "A generic term for temporary tape use, not a named technology."
+ },
+ "Telcon": {
+  "guess": "Telcon",
+  "member": false,
+  "name": "Telcon",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "Twicket": {
+  "guess": "Twicket",
+  "member": false,
+  "name": "Twicket",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "Videodisc": {
+  "guess": "Videodisc",
+  "member": true,
+  "name": "Videodisc",
+  "tier": "race",
+  "why": "Optical videodisc formats such as LaserDisc were used to store computer data."
+ },
+ "ASSIST (computing)": {
+  "guess": "ASSIST (computing)",
+  "member": false,
+  "name": "ASSIST (computing)",
+  "tier": "",
+  "why": "Not a known memory technology; ASSIST is an assembler language."
+ },
+ "Cassette (format)": {
+  "guess": "Cassette (format)",
+  "member": true,
+  "name": "Compact Cassette",
+  "tier": "npe",
+  "why": "Magnetic cassette tape was a common data storage medium for early home computers."
+ },
+ "Deskstar": {
+  "guess": "Deskstar",
+  "member": false,
+  "name": "Deskstar",
+  "tier": "",
+  "why": "An IBM hard drive product line, not a storage technology."
+ },
+ "Easy8": {
+  "guess": "Easy8",
+  "member": false,
+  "name": "Easy8",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "Electromagnetic log": {
+  "guess": "Electromagnetic log",
+  "member": false,
+  "name": "Electromagnetic log",
+  "tier": "",
+  "why": "Not a named memory technology; it is a generic description."
+ },
+ "FRIACO": {
+  "guess": "FRIACO",
+  "member": false,
+  "name": "FRIACO",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "HyperCloud Memory": {
+  "guess": "HyperCloud Memory",
+  "member": false,
+  "name": "HyperCloud Memory",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "MeTA1": {
+  "guess": "MeTA1",
+  "member": false,
+  "name": "MeTA1",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "NESPOT": {
+  "guess": "NESPOT",
+  "member": false,
+  "name": "NESPOT",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "Nitronate": {
+  "guess": "Nitronate",
+  "member": false,
+  "name": "Nitronate",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "Nuon (DVD technology)": {
+  "guess": "Nuon (DVD technology)",
+  "member": false,
+  "name": "Nuon (DVD technology)",
+  "tier": "",
+  "why": "A multimedia DVD player platform, not a data storage technology."
+ },
+ "PORTIS/SPORTIS": {
+  "guess": "PORTIS/SPORTIS",
+  "member": false,
+  "name": "PORTIS/SPORTIS",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "SDXF": {
+  "guess": "SDXF",
+  "member": false,
+  "name": "SDXF",
+  "tier": "",
+  "why": "No known memory technology by this name."
+ },
+ "SIMCOS": {
+  "guess": "SIMCOS",
+  "member": false,
+  "name": "SIMCOS",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "SONAPS": {
+  "guess": "SONAPS",
+  "member": false,
+  "name": "SONAPS",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Studie I": {
+  "guess": "Studie I",
+  "member": false,
+  "name": "Studie I",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Translation lookaside buffer": {
+  "guess": "Translation lookaside buffer",
+  "member": false,
+  "name": "Translation lookaside buffer",
+  "tier": null,
+  "why": "It is a cache for address translations, not a technology for storing data."
+ },
+ "UNIVAC BP": {
+  "guess": "UNIVAC BP",
+  "member": false,
+  "name": "UNIVAC BP",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "WDMA (computer)": {
+  "guess": "WDMA (computer)",
+  "member": false,
+  "name": "WDMA (computer)",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "ARCOS-1": {
+  "guess": "ARCOS-1",
+  "member": false,
+  "name": "ARCOS-1",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Bacatec": {
+  "guess": "Bacatec",
+  "member": false,
+  "name": "Bacatec",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Burst buffer": {
+  "guess": "Burst buffer",
+  "member": true,
+  "name": "Burst buffer",
+  "tier": "heisenbug",
+  "why": "A named HPC storage layer that uses fast flash or NVRAM to absorb I/O bursts, though it is closer to a storage architecture than a memory technology."
+ },
+ "CDVD": {
+  "guess": "CDVD",
+  "member": false,
+  "name": "CDVD",
+  "tier": null,
+  "why": "It is an abbreviation for CD/DVD or a PlayStation 2 controller, not a distinct named memory technology."
+ },
+ "Compressed audio optical disc": {
+  "guess": "Compressed audio optical disc",
+  "member": false,
+  "name": "Compressed audio optical disc",
+  "tier": null,
+  "why": "I am unsure this is a documented named storage technology."
+ },
+ "Dana TM4": {
+  "guess": "Dana TM4",
+  "member": false,
+  "name": "Dana TM4",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Digital Assembly": {
+  "guess": "Digital Assembly",
+  "member": false,
+  "name": "Digital Assembly",
+  "tier": null,
+  "why": "This is a generic phrase, not a named memory technology."
+ },
+ "ED pfee": {
+  "guess": "ED pfee",
+  "member": false,
+  "name": "ED pfee",
+  "tier": null,
+  "why": "This is not a recognizable name for a memory technology."
+ },
+ "ESilicon": {
+  "guess": "ESilicon",
+  "member": false,
+  "name": "ESilicon",
+  "tier": null,
+  "why": "This is a chip design company, not a memory technology."
+ },
+ "HCentive": {
+  "guess": "HCentive",
+  "member": false,
+  "name": "HCentive",
+  "tier": null,
+  "why": "This is not a recognizable name for a memory technology."
+ },
+ "IFPS": {
+  "guess": "IFPS",
+  "member": false,
+  "name": "IFPS",
+  "tier": null,
+  "why": "This is a financial planning system, not a memory technology."
+ },
+ "MOS Technology 6551": {
+  "guess": "MOS Technology 6551",
+  "member": false,
+  "name": "MOS Technology 6551",
+  "tier": null,
+  "why": "The 6551 is a serial interface chip, not a memory technology."
+ },
+ "Mirographe": {
+  "guess": "Mirographe",
+  "member": false,
+  "name": "Mirographe",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "PLANC": {
+  "guess": "PLANC",
+  "member": false,
+  "name": "PLANC",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Padua points": {
+  "guess": "Padua points",
+  "member": false,
+  "name": "Padua points",
+  "tier": null,
+  "why": "This is a numerical-analysis concept, not a memory technology."
+ },
+ "PressWise": {
+  "guess": "PressWise",
+  "member": false,
+  "name": "PressWise",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "SUHA (computer science)": {
+  "guess": "SUHA (computer science)",
+  "member": false,
+  "name": "SUHA (computer science)",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "SiMERR": {
+  "guess": "SiMERR",
+  "member": false,
+  "name": "SiMERR",
+  "tier": null,
+  "why": "I cannot identify a known computer memory technology by this name."
+ },
+ "Synaptic transistor": {
+  "guess": "Synaptic transistor",
+  "member": false,
+  "name": "Synaptic transistor",
+  "tier": null,
+  "why": "It is a generic device concept in neuromorphic research, not a named memory technology."
+ },
+ "TVTEL": {
+  "guess": "TVTEL",
+  "member": false,
+  "name": "TVTEL",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "VD 16": {
+  "guess": "VD 16",
+  "member": false,
+  "name": "VD 16",
+  "tier": null,
+  "why": "VD16 is a German bibliographic catalogue of 16th-century printed works, not a storage technology."
+ },
+ "Web storage": {
+  "guess": "Web storage",
+  "member": true,
+  "name": "Web Storage",
+  "tier": "leak",
+  "why": "The Web Storage API (localStorage and sessionStorage) is a named browser mechanism for storing data on the client computer."
+ },
+ "YIG sphere": {
+  "guess": "YIG sphere",
+  "member": false,
+  "name": "YIG sphere",
+  "tier": null,
+  "why": "Yttrium iron garnet spheres are used in microwave and magnonic devices, not as a named memory technology."
+ },
+ "ZADNA": {
+  "guess": "ZADNA",
+  "member": false,
+  "name": "ZADNA",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "ZMax": {
+  "guess": "ZMax",
+  "member": false,
+  "name": "ZMax",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "ZYPAD": {
+  "guess": "ZYPAD",
+  "member": false,
+  "name": "ZYPAD",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "A-Mobile": {
+  "guess": "A-Mobile",
+  "member": false,
+  "name": "A-Mobile",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "Bokode": {
+  "guess": "Bokode",
+  "member": false,
+  "name": "Bokode",
+  "tier": null,
+  "why": "Bokode is a camera-readable optical tag from MIT research, not a storage technology."
+ },
+ "Combination plate": {
+  "guess": "Combination plate",
+  "member": false,
+  "name": "Combination plate",
+  "tier": null,
+  "why": "Not a recognised named memory technology."
+ },
+ "Daguerreobase": {
+  "guess": "Daguerreobase",
+  "member": false,
+  "name": "Daguerreobase",
+  "tier": null,
+  "why": "Not a known storage technology; daguerreotype is an early photographic process."
+ },
+ "ESER": {
+  "guess": "ESER",
+  "member": false,
+  "name": "ESER",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "Frit compression": {
+  "guess": "Frit compression",
+  "member": false,
+  "name": "Frit compression",
+  "tier": null,
+  "why": "Frit compression is a glass and ceramic sealing process, not a memory technology."
+ },
+ "Game Boy Game Pak": {
+  "guess": "Game Boy Game Pak",
+  "member": true,
+  "name": "Game Boy Game Pak",
+  "tier": "race",
+  "why": "Nintendo's name for the Game Boy cartridge, a named medium storing ROM and save data."
+ },
+ "Haar space": {
+  "guess": "Haar space",
+  "member": false,
+  "name": "Haar space",
+  "tier": null,
+  "why": "A mathematical term from approximation theory, not a storage technology."
+ },
+ "IBM MTCS": {
+  "guess": "IBM MTCS",
+  "member": false,
+  "name": "IBM MTCS",
+  "tier": null,
+  "why": "No recognised IBM memory or storage technology by this name."
+ },
+ "IndexedDB": {
+  "guess": "IndexedDB",
+  "member": true,
+  "name": "IndexedDB",
+  "tier": "race",
+  "why": "IndexedDB is a named browser API for storing structured data on the client computer."
+ },
+ "Inkl": {
+  "guess": "Inkl",
+  "member": false,
+  "name": "Inkl",
+  "tier": null,
+  "why": "Inkl is a news aggregation app, not a storage technology."
+ },
+ "MDDL": {
+  "guess": "MDDL",
+  "member": false,
+  "name": "MDDL",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "MOD Technology": {
+  "guess": "MOD Technology",
+  "member": false,
+  "name": "MOD Technology",
+  "tier": null,
+  "why": "No recognised named memory or storage technology by this name."
+ },
+ "OOHDM": {
+  "guess": "OOHDM",
+  "member": false,
+  "name": "OOHDM",
+  "tier": null,
+  "why": "Object-Oriented Hypermedia Design Method, a web design methodology, not a storage technology."
+ },
+ "PC532": {
+  "guess": "PC532",
+  "member": false,
+  "name": "PC532",
+  "tier": null,
+  "why": "PC532 is an NXP NFC controller chip, not a memory technology."
+ },
+ "Position circle": {
+  "guess": "Position circle",
+  "member": false,
+  "name": "Position circle",
+  "tier": null,
+  "why": "Not a recognised named memory technology."
+ },
+ "ROM cartridge": {
+  "guess": "ROM cartridge",
+  "member": true,
+  "name": "ROM cartridge",
+  "tier": "npe",
+  "why": "A named removable medium that stores program data in read-only memory, used in many consoles and computers."
+ },
+ "Samyung ENC": {
+  "guess": "Samyung ENC",
+  "member": false,
+  "name": "Samyung ENC",
+  "tier": null,
+  "why": "Not a known memory or storage technology."
+ },
+ "Second Generation Multiplex Plus": {
+  "guess": "Second Generation Multiplex Plus",
+  "member": false,
+  "name": "Second Generation Multiplex Plus",
+  "tier": "",
+  "why": "I can't identify this as a real named memory technology, so it's treated as unknown."
+ },
+ "Sescoi": {
+  "guess": "Sescoi",
+  "member": false,
+  "name": "Sescoi",
+  "tier": "",
+  "why": "I can't identify this as a real named memory technology, so it's treated as unknown."
+ },
+ "Shaped compact disc": {
+  "guess": "Shaped compact disc",
+  "member": false,
+  "name": "Shaped compact disc",
+  "tier": "",
+  "why": "I can't identify this as a real named memory technology, so it's treated as unknown."
+ },
+ "Transcendent memory": {
+  "guess": "Transcendent memory",
+  "member": true,
+  "name": "Transcendent memory",
+  "tier": "race",
+  "why": "Transcendent memory (tmem) is a real Linux kernel and Xen mechanism that stores pages in memory pools, though it is obscure."
+ },
+ "VCDHD": {
+  "guess": "VCDHD",
+  "member": false,
+  "name": "VCDHD",
+  "tier": "",
+  "why": "I can't identify this as a real named memory technology, so it's treated as unknown."
+ },
+ "VeriFlux": {
+  "guess": "VeriFlux",
+  "member": false,
+  "name": "VeriFlux",
+  "tier": "",
+  "why": "I can't identify this as a real named memory technology, so it's treated as unknown."
+ }
+}
