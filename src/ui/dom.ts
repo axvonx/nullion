@@ -7,9 +7,15 @@ export const $ = <T extends HTMLElement>(root: ParentNode, sel: string): T => {
   return el;
 };
 
-/** The `[data-el]` elements under `root`, by name. */
-export function elementsOf(root: ParentNode): Record<string, HTMLElement> {
-  return Object.fromEntries([...root.querySelectorAll<HTMLElement>('[data-el]')].map((e) => [e.dataset.el!, e]));
+/** The named `[data-el]` elements under `root`. Each must be there exactly once: a missing or doubled one is a bug. */
+export function elementsOf<N extends string>(root: ParentNode, names: readonly N[]): Readonly<Record<N, HTMLElement>> {
+  return Object.fromEntries(
+    names.map((n) => {
+      const found = root.querySelectorAll<HTMLElement>(`[data-el="${n}"]`);
+      if (found.length !== 1) throw new Error(`elementsOf: ${found.length} elements named ${n}, expected 1`);
+      return [n, found[0]!];
+    }),
+  ) as Record<N, HTMLElement>;
 }
 
 /** Restart a one-shot CSS animation class on an element. */

@@ -187,8 +187,33 @@ function whiteOutFrom(el: HTMLElement) {
  * KERNEL PANIC headline and a capped glyph row (`ModeRules`). It owns the card's DOM; the HUD builds and shows it
  * with `show`, ticks `updateNextDay` and `reset`s it for a new game.
  */
+/** The end card's `[data-el]` elements, under its `result` root. */
+const CARD_ELS = [
+  'backtraceHeading',
+  'copy',
+  'endlessBack',
+  'endlessBest',
+  'endlessBtn',
+  'eodBody',
+  'eodHide',
+  'eodShow',
+  'eodStack',
+  'headline',
+  'manualEndBadge',
+  'manualEndBtn',
+  'manualEndSub',
+  'nextDay',
+  'puzzleNo',
+  'record',
+  'resultLinks',
+  'stats',
+  'trueEndlessBtn',
+  'trueEndlessNote',
+  'wordmark',
+] as const;
+
 export class EndCard {
-  private readonly els: Record<string, HTMLElement>;
+  private readonly els: Readonly<Record<(typeof CARD_ELS)[number] | 'result', HTMLElement>>;
   private shownNow = false;
   private shareText = '';
   /** Records the finished day and returns the lifetime stats; undefined when this game does not count (Endless, debug). */
@@ -205,33 +230,33 @@ export class EndCard {
     el: HTMLElement,
     private readonly host: EndCardHost,
   ) {
-    this.els = { result: el, ...elementsOf(el) };
-    this.els.nextDay!.textContent = text('end-card.next.waiting');
+    this.els = { result: el, ...elementsOf(el, CARD_ELS) };
+    this.els.nextDay.textContent = text('end-card.next.waiting');
     // The word "nullion" is always the title's pixel face; the puzzle number joins it in build().
     for (const w of el.querySelectorAll<HTMLElement>('[data-wm]')) w.replaceChildren(wordmarkCanvas(w.dataset.wm!, w.classList.contains('build-wm') ? 1 : 3));
-    this.els.manualEndBtn!.prepend(manualBookIcon(22));
-    this.els.manualEndBtn!.addEventListener('click', () => host.openManual());
+    this.els.manualEndBtn.prepend(manualBookIcon(22));
+    this.els.manualEndBtn.addEventListener('click', () => host.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
       const found = manualStore.foundCount();
-      setSqText(this.els.manualEndSub!, found > 0 ? text('end-card.manual.found', { found }) : text('end-card.manual.none'));
-      this.els.manualEndBadge!.textContent = `${unread} NEW`;
-      this.els.manualEndBadge!.hidden = unread === 0;
-      this.els.manualEndBtn!.classList.toggle('has-unread', unread > 0);
+      setSqText(this.els.manualEndSub, found > 0 ? text('end-card.manual.found', { found }) : text('end-card.manual.none'));
+      this.els.manualEndBadge.textContent = `${unread} NEW`;
+      this.els.manualEndBadge.hidden = unread === 0;
+      this.els.manualEndBtn.classList.toggle('has-unread', unread > 0);
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);
-    this.els.eodHide!.addEventListener('click', () => this.stow(true));
-    this.els.eodShow!.addEventListener('click', () => this.stow(false));
-    popPixels(this.els.endlessBtn!);
-    this.els.copy!.addEventListener('click', () => {
+    this.els.eodHide.addEventListener('click', () => this.stow(true));
+    this.els.eodShow.addEventListener('click', () => this.stow(false));
+    popPixels(this.els.endlessBtn);
+    this.els.copy.addEventListener('click', () => {
       // Native share where it exists, the clipboard otherwise. No way to do either is an expected condition: say so.
       void deliverShare(this.shareText, navigator).then((res) => {
         if (res === 'cancelled') return;
-        this.els.copy!.textContent = res === 'copied' ? text('end-card.share.copied') : res === 'shared' ? text('end-card.share.shared') : text('end-card.share.failed');
+        this.els.copy.textContent = res === 'copied' ? text('end-card.share.copied') : res === 'shared' ? text('end-card.share.shared') : text('end-card.share.failed');
         if (res === 'failed') return;
         window.setTimeout(() => {
-          if (this.els.copy) this.els.copy.textContent = shareLabel();
+          this.els.copy.textContent = shareLabel();
         }, 2000);
       });
     });
@@ -250,12 +275,12 @@ export class EndCard {
     enforce(this.shownNow, 'end card: stow while the card is not shown');
     if (on === this.stowed) return;
     clearTimeout(this.foldTimer);
-    const card = this.els.result!;
+    const card = this.els.result;
     const settle = () => {
       card.classList.remove('folding');
       card.classList.add('stowed');
-      this.els.eodShow!.hidden = false;
-      this.els.eodShow!.focus({ preventScroll: true });
+      this.els.eodShow.hidden = false;
+      this.els.eodShow.focus({ preventScroll: true });
     };
     this.stowed = on;
     if (on) {
@@ -267,17 +292,17 @@ export class EndCard {
       return;
     }
     card.classList.remove('folding', 'stowed');
-    this.els.eodShow!.hidden = true;
-    if (!reducedMotion()) replay(this.els.eodBody!, 'back');
-    this.els.eodHide!.focus({ preventScroll: true });
+    this.els.eodShow.hidden = true;
+    if (!reducedMotion()) replay(this.els.eodBody, 'back');
+    this.els.eodHide.focus({ preventScroll: true });
   }
 
   /** Back to the open card, at once (a new card or game). */
   private unstow() {
     clearTimeout(this.foldTimer);
     this.stowed = false;
-    this.els.result!.classList.remove('folding', 'stowed');
-    this.els.eodShow!.hidden = true;
+    this.els.result.classList.remove('folding', 'stowed');
+    this.els.eodShow.hidden = true;
   }
 
   /** The card has been built and shown for the current game. */
@@ -290,21 +315,21 @@ export class EndCard {
     this.statsSource = statsSource;
     this.liveDaily = g.rules.persistsDaily && g.puzzle === puzzleNumber(new Date(this.host.clock()));
     this.nextDaySig = '';
-    this.els.nextDay!.textContent = text('end-card.next.waiting');
+    this.els.nextDay.textContent = text('end-card.next.waiting');
     this.hide();
-    this.els.copy!.textContent = shareLabel();
+    this.els.copy.textContent = shareLabel();
   }
 
   /** Put the card away (a new game, or a rail demo taking over the console). */
   hide() {
     this.cancelFlight?.();
     this.cancelFlight = undefined;
-    this.els.eodStack?.classList.remove('is-flying');
+    this.els.eodStack.classList.remove('is-flying');
     this.unstow();
     this.shownNow = false;
-    this.els.result!.classList.remove('is-tutorial', 'is-bottom');
-    this.els.result!.hidden = true;
-    this.els.result!.closest('.console')?.classList.remove('has-result', 'has-tutorial-result');
+    this.els.result.classList.remove('is-tutorial', 'is-bottom');
+    this.els.result.hidden = true;
+    this.els.result.closest('.console')?.classList.remove('has-result', 'has-tutorial-result');
   }
 
   /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
@@ -318,18 +343,18 @@ export class EndCard {
     const bottom = Boolean(opts?.bottom);
     this.shownNow = true;
     this.unstow();
-    this.els.result!.classList.toggle('is-tutorial', tutorial);
-    this.els.result!.classList.toggle('is-bottom', bottom);
+    this.els.result.classList.toggle('is-tutorial', tutorial);
+    this.els.result.classList.toggle('is-bottom', bottom);
     this.build(rows, depth, puzzle, opts);
     if (!tutorial) this.buildEndless(bottom);
-    this.els.result!.hidden = false;
-    const consoleEl = this.els.result!.closest('.console');
+    this.els.result.hidden = false;
+    const consoleEl = this.els.result.closest('.console');
     consoleEl?.classList.add('has-result');
     consoleEl?.classList.toggle('has-tutorial-result', tutorial);
     // `still`: rendered in place (a reload of a finished game), no settle-in.
-    if (!opts?.still) replay(this.els.result!, 'settle-in');
-    else this.els.result!.classList.remove('settle-in');
-    if (!tutorial) this.els.copy!.focus({ preventScroll: true });
+    if (!opts?.still) replay(this.els.result, 'settle-in');
+    else this.els.result.classList.remove('settle-in');
+    if (!tutorial) this.els.copy.focus({ preventScroll: true });
   }
 
   /**
@@ -345,10 +370,10 @@ export class EndCard {
       enforce(rect, `end card: no right-hand block for ${b.layer.id} to fly from`);
       flights.push({ layer: b.layer, from: rect, to: b.el });
     }
-    const ol = this.els.eodStack!;
+    const ol = this.els.eodStack;
     ol.classList.add('is-flying');
     const stopLabel = depthFrom
-      ? flyLabel(depthFrom, this.els.headline!, depthLabel ?? this.els.headline!.textContent ?? '', { reduced, delayMs: 220 })
+      ? flyLabel(depthFrom, this.els.headline, depthLabel ?? this.els.headline.textContent ?? '', { reduced, delayMs: 220 })
       : () => {};
     const stopBadges = flyBadges(flights, {
       reduced,
@@ -376,7 +401,7 @@ export class EndCard {
     puzzle: number,
     opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
   ) {
-    const ol = this.els.record!;
+    const ol = this.els.record;
     const answerSet = opts?.answerSet ?? this.host.game()?.set;
     ol.replaceChildren();
     let d = 0;
@@ -458,8 +483,8 @@ export class EndCard {
     const layerName = layerAt(stackDepth, mode).name;
     const rules = rulesFor(mode);
     const glyphs = glyphLine(rows.map((r) => (r.kind === 'answer' ? r.tier : null)), rules.shareGlyphs);
-    this.els.backtraceHeading!.textContent = rules.backtraceHeading();
-    this.els.record!.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
+    this.els.backtraceHeading.textContent = rules.backtraceHeading();
+    this.els.record.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
     const bottom = Boolean(opts?.bottom);
     // A run ended from the menu says so instead of KERNEL PANIC.
     const aborted = !opts?.tutorial && !bottom && this.host.game()?.aborted === true;
@@ -475,7 +500,7 @@ export class EndCard {
       this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
     }
     setLineWithStackFrames(
-      this.els.headline!,
+      this.els.headline,
       bottom
         ? text('end-card.summary.bottom', { frames: framesLabel(depth) })
         : aborted
@@ -491,8 +516,8 @@ export class EndCard {
     });
     this.buildReached(stackDepth, mode);
     if (opts?.tutorial) {
-      this.els.stats!.hidden = true;
-      this.els.stats!.replaceChildren();
+      this.els.stats.hidden = true;
+      this.els.stats.replaceChildren();
     } else {
       this.buildStats();
     }
@@ -510,12 +535,12 @@ export class EndCard {
     ideaLink.target = '_blank';
     ideaLink.rel = 'noopener noreferrer';
     ideaLink.textContent = text('end-card.link.suggest');
-    this.els.resultLinks!.replaceChildren(missLink, sqSep(), ideaLink);
+    this.els.resultLinks.replaceChildren(missLink, sqSep(), ideaLink);
   }
 
   /** The stack as it stood on the right-hand side at the end of the day: the same badges, top-down, the deepest one lit. */
   private buildReached(depth: number, mode: Parameters<typeof layerIndexAt>[1]) {
-    const ol = this.els.eodStack!;
+    const ol = this.els.eodStack;
     const stack = layersFor(mode ?? 'daily');
     const last = layerIndexAt(Math.max(0, depth), mode);
     this.reachedBadges = [];
@@ -544,11 +569,11 @@ export class EndCard {
 
   /** The Endless line under Share: enter/resume on a finished day, the best and the way back on a finished run. */
   private buildEndless(bottom = false) {
-    const btn = this.els.endlessBtn! as HTMLButtonElement;
-    const back = this.els.endlessBack! as HTMLButtonElement;
-    const bestEl = this.els.endlessBest!;
-    const teBtn = this.els.trueEndlessBtn! as HTMLButtonElement;
-    const teNote = this.els.trueEndlessNote!;
+    const btn = this.els.endlessBtn as HTMLButtonElement;
+    const back = this.els.endlessBack as HTMLButtonElement;
+    const bestEl = this.els.endlessBest;
+    const teBtn = this.els.trueEndlessBtn as HTMLButtonElement;
+    const teNote = this.els.trueEndlessNote;
     btn.hidden = true;
     back.hidden = true;
     bestEl.hidden = true;
@@ -602,7 +627,7 @@ export class EndCard {
   }
 
   private setBottomWordmark() {
-    const wm = this.els.wordmark!;
+    const wm = this.els.wordmark;
     const line1 = wordmarkCanvas("YOU'VE REACHED", 2);
     const line2 = wordmarkCanvas('THE BOTTOM', 2);
     line1.classList.add('wm-bottom-line');
@@ -612,21 +637,21 @@ export class EndCard {
   }
 
   private restoreDefaultWordmark() {
-    const wm = this.els.wordmark!;
-    if (wm.contains(this.els.puzzleNo!)) return;
+    const wm = this.els.wordmark;
+    if (wm.contains(this.els.puzzleNo)) return;
     const word = document.createElement('span');
     word.className = 'wm-word';
     word.dataset.wm = 'nullion';
     word.replaceChildren(wordmarkCanvas('nullion', 3));
-    wm.replaceChildren(word, ' ', this.els.puzzleNo!);
+    wm.replaceChildren(word, ' ', this.els.puzzleNo);
   }
 
   /** The chip ("#7", "ENDLESS") is set in the same pixel face as "nullion". */
   private setPuzzleNo(chip: string) {
-    const el = this.els.puzzleNo!;
+    const el = this.els.puzzleNo;
     el.dataset.chip = chip;
     el.replaceChildren(wordmarkCanvas(chip, 3));
-    this.els.wordmark!.setAttribute('aria-label', `nullion ${chip}`);
+    this.els.wordmark.setAttribute('aria-label', `nullion ${chip}`);
   }
 
   /** The row's small link-out icon: a web search for what the question means in computing. */
@@ -941,7 +966,7 @@ export class EndCard {
 
   /** "Your stats" on the end card. Hidden when this game doesn't count or storage is unavailable. */
   private buildStats() {
-    const box = this.els.stats!;
+    const box = this.els.stats;
     const out = this.statsSource?.();
     if (!out || out.kind === 'none') {
       box.hidden = true;
@@ -1013,7 +1038,7 @@ export class EndCard {
   /** The end card's footer: a live countdown to the next puzzle, then a reload prompt once local midnight passes. */
   updateNextDay(wall: number) {
     if (!this.liveDaily) return;
-    const el = this.els.nextDay!;
+    const el = this.els.nextDay;
     const now = new Date(wall);
     if (puzzleNumber(now) !== this.host.game()!.puzzle) {
       if (this.nextDaySig === 'new') return;

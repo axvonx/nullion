@@ -124,10 +124,48 @@ export function pixelRamSvg(alive: boolean): SVGSVGElement {
   return svg;
 }
 
+/** The HUD's `[data-el]` elements, checked when it mounts (src/ui/dom.ts elementsOf). */
+const HUD_ELS = [
+  'bar',
+  'barLeft',
+  'barRight',
+  'caret',
+  'console',
+  'feedback',
+  'form',
+  'hearts',
+  'helpBtn',
+  'hudBook',
+  'hudBookBadge',
+  'notice',
+  'noticeClose',
+  'noticeText',
+  'piHint',
+  'piSources',
+  'plain',
+  'promptInfo',
+  'scrollHint',
+  'secs',
+  'slots',
+  'srcBook',
+  'teNav',
+  'titleHead',
+  'titleHowBtn',
+  'titleHowNote',
+  'titleRules',
+  'titleScreen',
+  'titleStart',
+  'titleStartText',
+  'titleTag',
+  'titleTiers',
+  'titleTiersHeading',
+  'watchdog',
+] as const;
+
 export class Hud {
   readonly root: HTMLElement;
   private canvas: HTMLCanvasElement;
-  private els: Record<string, HTMLElement>;
+  private els: Readonly<Record<(typeof HUD_ELS)[number], HTMLElement>>;
   private promptInfo: PromptInfo;
   private input: HTMLInputElement;
   private game: Game | undefined;
@@ -243,12 +281,12 @@ ${REVEAL_HTML}`;
       backdropDataEl: 'titleHow',
       dialogClass: 'title-how-modal',
       onOpen: () => {
-        this.els.titleHowBtn?.setAttribute('aria-expanded', 'true');
-        this.els.helpBtn?.setAttribute('aria-expanded', 'true');
+        this.els.titleHowBtn.setAttribute('aria-expanded', 'true');
+        this.els.helpBtn.setAttribute('aria-expanded', 'true');
       },
       onClose: () => {
-        this.els.titleHowBtn?.setAttribute('aria-expanded', 'false');
-        this.els.helpBtn?.setAttribute('aria-expanded', 'false');
+        this.els.titleHowBtn.setAttribute('aria-expanded', 'false');
+        this.els.helpBtn.setAttribute('aria-expanded', 'false');
       },
     });
     this.howModal.body.innerHTML = `
@@ -256,10 +294,10 @@ ${REVEAL_HTML}`;
       <div class="title-how-title title-how-sub" data-el="titleTiersHeading"></div>
       <ol class="title-tiers" data-el="titleTiers"></ol>
       <p class="title-how-note" data-el="titleHowNote"></p>`;
-    this.els = elementsOf(mount);
-    this.promptInfo = new PromptInfo(this.els.srcBook as HTMLButtonElement, this.els.promptInfo!, this.els.piHint!, this.els.piSources!);
+    this.els = elementsOf(mount, HUD_ELS);
+    this.promptInfo = new PromptInfo(this.els.srcBook as HTMLButtonElement, this.els.promptInfo, this.els.piHint, this.els.piSources);
     this.titleLogo = new TitleLogo();
-    this.els.titleHead!.append(this.titleLogo.canvas);
+    this.els.titleHead.append(this.titleLogo.canvas);
     this.layerStack = new LayerStack((id) => sound.stackCrunch(id), LAYER_BLURBS);
     mount.append(this.layerStack.el);
     this.reveal = new Reveal(mount, {
@@ -281,10 +319,10 @@ ${REVEAL_HTML}`;
     });
     this.tutorial = new Tutorial({
       root: mount,
-      consoleEl: this.els.console!,
-      plainEl: this.els.plain!,
+      consoleEl: this.els.console,
+      plainEl: this.els.plain,
       input: this.input,
-      feedbackEl: this.els.feedback!,
+      feedbackEl: this.els.feedback,
       depthEl: this.layerStack.depthEl,
       scene: () => this.scene,
       reveal: this.reveal,
@@ -314,25 +352,25 @@ ${REVEAL_HTML}`;
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
     this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug inspector)
-    this.els.hudBook!.prepend(hudBookSvg(32));
-    this.els.hudBook!.addEventListener('click', () => this.openManual());
+    this.els.hudBook.prepend(hudBookSvg(32));
+    this.els.hudBook.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
-      this.els.hudBookBadge!.textContent = String(unread);
-      this.els.hudBookBadge!.hidden = unread === 0;
-      this.els.hudBook!.classList.toggle('has-unread', unread > 0);
-      this.els.hudBook!.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
+      this.els.hudBookBadge.textContent = String(unread);
+      this.els.hudBookBadge.hidden = unread === 0;
+      this.els.hudBook.classList.toggle('has-unread', unread > 0);
+      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);
-    this.els.titleTag!.textContent = text('title.tag');
-    this.els.titleStartText!.textContent = text('title.start');
-    setSqText(this.els.titleTiersHeading!, text('title.tiers.heading'));
-    this.els.titleHowNote!.textContent = text('title.how.midgame');
+    this.els.titleTag.textContent = text('title.tag');
+    this.els.titleStartText.textContent = text('title.start');
+    setSqText(this.els.titleTiersHeading, text('title.tiers.heading'));
+    this.els.titleHowNote.textContent = text('title.how.midgame');
     this.buildTitleRules();
     this.buildTitleTiers();
-    const prefsMenu = mountPrefsMenu(mount, this.els.barRight!);
-    this.menu = new GameMenu(mount, this.els.barLeft!, {
+    const prefsMenu = mountPrefsMenu(mount, this.els.barRight);
+    this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
       busy: () => this.hasOpenOverlay() || this.tutorial.isActive,
@@ -352,13 +390,13 @@ ${REVEAL_HTML}`;
     mountVisualViewport();
     this.measureBarBottom();
     if (typeof ResizeObserver !== 'undefined') {
-      new ResizeObserver(() => this.measureBarBottom()).observe(this.els.bar!);
+      new ResizeObserver(() => this.measureBarBottom()).observe(this.els.bar);
     }
     window.addEventListener('resize', () => this.measureBarBottom());
   }
 
   private measureBarBottom() {
-    const b = Math.ceil(toCss(this.els.bar!.getBoundingClientRect().bottom));
+    const b = Math.ceil(toCss(this.els.bar.getBoundingClientRect().bottom));
     if (b > 0) this.barBottomCss = b;
   }
 
@@ -374,7 +412,7 @@ ${REVEAL_HTML}`;
       text('title.rule.same'),
       text('title.rule.midnight'),
     ];
-    this.els.titleRules!.replaceChildren(
+    this.els.titleRules.replaceChildren(
       ...lines.map((t) => {
         const li = document.createElement('li');
         setSqText(li, t);
@@ -384,7 +422,7 @@ ${REVEAL_HTML}`;
   }
 
   private buildTitleTiers() {
-    const ol = this.els.titleTiers!;
+    const ol = this.els.titleTiers;
     ol.replaceChildren();
     for (const id of TIER_IDS) {
       const t = TIERS[id];
@@ -438,7 +476,7 @@ ${REVEAL_HTML}`;
       const res = g.submit(guess, now());
       this.onSubmit(res, scene, g);
     };
-    this.els.form!.addEventListener('submit', (ev) => {
+    this.els.form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       submitGuess();
     });
@@ -450,7 +488,7 @@ ${REVEAL_HTML}`;
       submitGuess();
     });
     // Tapping the GUI OK button must not steal focus from #guess and drop the mobile keyboard.
-    this.els.form!.querySelector('.ok-btn')?.addEventListener('pointerdown', (ev) => {
+    this.els.form.querySelector('.ok-btn')?.addEventListener('pointerdown', (ev) => {
       ev.preventDefault();
     });
     // Editing a correction makes it just a new guess: drop the correction's mark and hint, and persist the draft.
@@ -458,23 +496,23 @@ ${REVEAL_HTML}`;
       this.saveDraft();
       if (!this.input.classList.contains('corrected')) return;
       this.input.classList.remove('corrected');
-      this.els.feedback!.textContent = '';
+      this.els.feedback.textContent = '';
     });
 
-    this.els.noticeClose!.addEventListener('click', () => (this.els.notice!.hidden = true));
+    this.els.noticeClose.addEventListener('click', () => (this.els.notice.hidden = true));
 
     // Title screen: "Unwind the stack" dives into round 1. Hovering or clicking the logo triggers a glitch pulse.
     this.titleLogo.onBurst = (ev) => {
-      const foot = this.els.titleScreen!.querySelector('.title-foot');
+      const foot = this.els.titleScreen.querySelector('.title-foot');
       enforce(foot, 'hud: the title screen has no start card');
       scene.triggerTitleGlitch(ev, [foot.getBoundingClientRect()]);
       sound.playTitleGlitch(ev.kind);
     };
-    this.els.titleStart!.addEventListener('click', () => this.startFromTitle(now()));
-    this.els.titleStart!.addEventListener('pointerenter', () => this.titleLogo.pulse('bitflip'));
+    this.els.titleStart.addEventListener('click', () => this.startFromTitle(now()));
+    this.els.titleStart.addEventListener('pointerenter', () => this.titleLogo.pulse('bitflip'));
     this.titleLogo.canvas.addEventListener('click', () => this.titleLogo.pulse());
-    this.els.titleHowBtn!.addEventListener('click', () => this.openHowToPlay(this.els.titleHowBtn!));
-    this.els.helpBtn!.addEventListener('click', () => this.openHowToPlay(this.els.helpBtn!));
+    this.els.titleHowBtn.addEventListener('click', () => this.openHowToPlay(this.els.titleHowBtn));
+    this.els.helpBtn.addEventListener('click', () => this.openHowToPlay(this.els.helpBtn));
 
     // Smart-Context prop-snap loop (docs/ui-style.md §7.3): fly photos directly to the top-left Book icon.
     scene.snapTarget = () => {
@@ -658,7 +696,7 @@ ${REVEAL_HTML}`;
     this.input.disabled = g.phase.kind !== 'answering';
     // The watchdog submits whatever is typed when it fires (Game.tick).
     g.draft = () => (this.input.disabled ? '' : this.input.value);
-    this.els.notice!.hidden = true;
+    this.els.notice.hidden = true;
     this.endDemo();
     // A restored `between` round already barked/buzzed before reload; skip re-firing those side effects.
     this.barked = g.phase.kind === 'between' ? g.phase.round : -1;
@@ -672,7 +710,7 @@ ${REVEAL_HTML}`;
     this.scene?.setHold(false, true);
     this.promptKey = '';
     this.card.reset(g, statsSource);
-    this.els.feedback!.textContent = '';
+    this.els.feedback.textContent = '';
     this.howModal.setOpen(false);
     this.layerStack.flushTo(g.depth, g.mode);
     this.syncSlots(g);
@@ -682,7 +720,7 @@ ${REVEAL_HTML}`;
 
   /** Populate the LHS True Endless realm navigator (small icons + on-hover names + click-to-scroll). */
   private syncTrueEndlessNav(show: boolean) {
-    const nav = this.els.teNav as HTMLElement | undefined;
+    const nav = this.els.teNav;
     if (!nav) return;
     nav.hidden = !show;
     if (!show) return;
@@ -724,12 +762,12 @@ ${REVEAL_HTML}`;
       if (r.locked) return `${r.locked.entry.tier}:${r.locked.pushed}`;
       return r.miss === 'timeout' || g.phase.kind === 'done' || (active > i && !r.locked) ? '0' : '-';
     };
-    this.els.hearts!.hidden = g.rules.roundCounter !== 'hearts';
+    this.els.hearts.hidden = g.rules.roundCounter !== 'hearts';
     if (g.rules.roundCounter === 'hearts') return this.syncEndlessBar(g, active, state);
     const sig = `${active}|${pendingSink}|` + g.rounds.map((_, i) => state(i)).join(',');
     if (sig === this.slotsSig) return;
     this.slotsSig = sig;
-    const wrap = this.els.slots!;
+    const wrap = this.els.slots;
     wrap.replaceChildren(...g.rounds.map((r, i) => this.roundSlot(r, i, state(i), active)));
     this.measureBarBottom();
   }
@@ -786,11 +824,11 @@ ${REVEAL_HTML}`;
     const sig = `endless|${left}|${n}|${per}|${this.historyPage}|${active}|` + shown.map(state).join(',');
     if (sig === this.slotsSig) return;
     this.slotsSig = sig;
-    const wrap = this.els.slots!;
+    const wrap = this.els.slots;
     wrap.replaceChildren();
     wrap.setAttribute('aria-label', `Rounds ${from + 1} to ${to} of ${n}`);
     // The RAM sticks sit in their own chip in the top-right bar (12×8 Pixel DIMMs).
-    const heartsEl = this.els.hearts!;
+    const heartsEl = this.els.hearts;
     heartsEl.replaceChildren();
     heartsEl.setAttribute('aria-label', `${left} of ${hearts.max} RAM sticks`);
     for (let i = 0; i < hearts.max; i++) {
@@ -859,7 +897,7 @@ ${REVEAL_HTML}`;
   setScrollMode(on: boolean) {
     this.scrollMode = on;
     this.root.classList.toggle('scroll-mode', on);
-    this.els.scrollHint!.hidden = !on;
+    this.els.scrollHint.hidden = !on;
     this.syncTitle();
   }
 
@@ -921,7 +959,7 @@ ${REVEAL_HTML}`;
 
   private showTitle() {
     clearTimeout(this.titleTimer);
-    const el = this.els.titleScreen!;
+    const el = this.els.titleScreen;
     this.positionTitle();
     el.classList.remove('out');
     el.hidden = false;
@@ -929,21 +967,21 @@ ${REVEAL_HTML}`;
     if (!this.titleOpen) {
       this.titleOpen = true;
       this.titleLogo.start();
-      this.els.titleStart!.focus({ preventScroll: true });
+      this.els.titleStart.focus({ preventScroll: true });
     }
   }
 
   private hideTitle() {
     this.root.classList.remove('on-title');
     if (!this.titleOpen) {
-      this.els.titleScreen!.hidden = true;
+      this.els.titleScreen.hidden = true;
       return;
     }
     this.titleOpen = false;
     this.titleLogo.stop();
     this.scene?.clearTitleGlitches();
     this.howModal.setOpen(false);
-    const el = this.els.titleScreen!;
+    const el = this.els.titleScreen;
     el.classList.add('out');
     clearTimeout(this.titleTimer);
     this.titleTimer = window.setTimeout(() => {
@@ -963,7 +1001,7 @@ ${REVEAL_HTML}`;
     const rawLogoBottom = Math.max(vh * 0.56, vh - (mark.top - gap));
     const logoBottom = short ? Math.min(vh - 64, rawLogoBottom) : rawLogoBottom;
     const footTop = Math.min(vh * 0.52, mark.bottom + gap);
-    const st = this.els.titleScreen!.style;
+    const st = this.els.titleScreen.style;
     st.setProperty('--logo-bottom', `${Math.round(logoBottom)}px`);
     st.setProperty('--foot-top', `${Math.round(footTop)}px`);
   }
@@ -975,7 +1013,7 @@ ${REVEAL_HTML}`;
   }
 
   onPhaseChange() {
-    replay(this.els.console!, 'settle');
+    replay(this.els.console, 'settle');
   }
 
   /** Per-frame refresh of the timed parts, the console's form and the panels' float. */
@@ -994,7 +1032,7 @@ ${REVEAL_HTML}`;
     if (!this.tutorial.isActive && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
       this.layerStack.sync(depthShown, activeMode, { animate: !this.scrollMode, reduced: reducedMotion() });
     }
-    if (rulesFor(activeMode).realmNav && this.els.teNav && !this.els.teNav.hidden) {
+    if (rulesFor(activeMode).realmNav && !this.els.teNav.hidden) {
       const curId = layerAt(Math.max(0, depthShown), activeMode).id;
       for (const btn of this.els.teNav.querySelectorAll<HTMLElement>('.te-nav-btn')) {
         btn.classList.toggle('active', btn.dataset.layer === curId);
@@ -1032,8 +1070,8 @@ ${REVEAL_HTML}`;
       this.scene?.setQuestionTopic?.(wantTopic ? r!.question.id : undefined, wantTopic ? g.puzzle * 31 + (p.kind === 'reading' || p.kind === 'answering' || p.kind === 'between' ? p.round : 0) : 0);
     }
     let left: number;
-    this.els.console!.classList.toggle('resting', p.kind === 'between');
-    this.els.console!.classList.toggle('reading', p.kind === 'reading');
+    this.els.console.classList.toggle('resting', p.kind === 'between');
+    this.els.console.classList.toggle('reading', p.kind === 'reading');
     if (p.kind === 'reading') {
       // A short boot beat: the question types in while the input is grayed out with a 3s → 2s → 1s countdown.
       this.showPrompt(r!.question.prompt, wall - (p.until - READ_MS));
@@ -1057,7 +1095,7 @@ ${REVEAL_HTML}`;
         sound.roundOpen(layerAt(depthShown, g.mode).id);
         this.input.disabled = false;
         this.input.focus({ preventScroll: true });
-        this.els.feedback!.textContent = '';
+        this.els.feedback.textContent = '';
       }
     } else if (p.kind === 'between') {
       const ph = answerPlaceholder();
@@ -1073,8 +1111,8 @@ ${REVEAL_HTML}`;
         const lk = r!.locked;
         if (!r!.buzzer.accepted) recordMiss(store, { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
         if (r!.buzzer.accepted && lk && this.scene) {
-          this.els.feedback!.className = 'feedback ok';
-          this.els.feedback!.textContent = lk.corrected ? text('console.corrected', { name: lk.entry.name }) : '';
+          this.els.feedback.className = 'feedback ok';
+          this.els.feedback.textContent = lk.corrected ? text('console.corrected', { name: lk.entry.name }) : '';
           this.scene.diveTo(g.depth, lk.entry.tier, lk.pushed);
         }
       }
@@ -1109,10 +1147,10 @@ ${REVEAL_HTML}`;
   /** A notice bar. Info ("Resumed your run") fades out by itself; an error stays until it is closed. */
   notify(message: string, kind: 'info' | 'error' = 'error') {
     clearTimeout(this.noticeTimer);
-    const el = this.els.notice!;
+    const el = this.els.notice;
     el.classList.toggle('info', kind === 'info');
     el.classList.remove('fading');
-    this.els.noticeText!.textContent = message;
+    this.els.noticeText.textContent = message;
     el.hidden = false;
     if (kind === 'info') {
       this.noticeTimer = window.setTimeout(() => {
@@ -1148,24 +1186,24 @@ ${REVEAL_HTML}`;
     const key = `${form}|${prompt}`;
     if (key !== this.promptKey) {
       this.promptKey = key;
-      setText(this.els.caret!, view.caret());
-      replay(this.els.plain!, 'settle-in');
+      setText(this.els.caret, view.caret());
+      replay(this.els.plain, 'settle-in');
     }
     const n = reducedMotion() ? prompt.length : Math.max(0, Math.floor(elapsed / TYPE_MS));
     const typed = n >= prompt.length ? prompt : `${prompt.slice(0, n)}▌`;
-    setText(this.els.plain!, typed);
+    setText(this.els.plain, typed);
   }
 
   private applyForm(form: FormId) {
     const first = this.form === undefined;
     this.form = form;
-    this.els.console!.dataset.form = form;
+    this.els.console.dataset.form = form;
     this.promptKey = '';
     // While the world is frozen/hung (WOMM's forced scroll), CSS pauses `.float` animations — starting `.morph`
     // then would freeze `.console` at its 0% `clip-path: inset(0 0 100% 0)` keyframe and hide "Unwind further".
     if (!first) {
-      if (this.scene?.fx.freeze || this.scene?.fx.hang) this.els.console!.classList.remove('morph');
-      else replay(this.els.console!, 'morph');
+      if (this.scene?.fx.freeze || this.scene?.fx.hang) this.els.console.classList.remove('morph');
+      else replay(this.els.console, 'morph');
     }
     if (this.demo) this.showPrompt(this.demoPrompt, Infinity);
   }
@@ -1175,10 +1213,10 @@ ${REVEAL_HTML}`;
    * the round's time left and `durationMs` the round's whole answer time (Endless rounds shrink with depth).
    */
   private setWatchdog(left: number, durationMs: number, timed = true) {
-    this.els.watchdog!.style.transform = `scaleX(${left})`;
+    this.els.watchdog.style.transform = `scaleX(${left})`;
     const low = timed && left > 0 && left < LOW_TIME;
-    this.els.watchdog!.classList.toggle('low', low);
-    this.els.console!.classList.toggle('low', low);
+    this.els.watchdog.classList.toggle('low', low);
+    this.els.console.classList.toggle('low', low);
     this.scene?.setLowTime(low);
     const lowSecs = low ? Math.ceil((left * durationMs) / 1000) : -1;
     if (lowSecs > 0 && lowSecs !== this.lastLowSec) {
@@ -1187,11 +1225,11 @@ ${REVEAL_HTML}`;
     } else if (!low) {
       this.lastLowSec = -1;
     }
-    setText(this.els.secs!, low ? `${lowSecs}s` : '');
+    setText(this.els.secs, low ? `${lowSecs}s` : '');
   }
 
   private barkFx() {
-    replay(this.els.console!, 'bark');
+    replay(this.els.console, 'bark');
     sound.bark();
   }
 
@@ -1250,7 +1288,7 @@ ${REVEAL_HTML}`;
     } else if (this.root.style.transform) {
       this.root.style.transform = '';
     }
-    const panels = [this.els.console!, this.els.hudBook!, this.layerStack.el];
+    const panels = [this.els.console, this.els.hudBook, this.layerStack.el];
     panels.forEach((el, i) => {
       if (fx.jiggle <= 0) {
         if (el.style.translate !== this.lagStr) el.style.translate = this.lagStr;
@@ -1276,7 +1314,7 @@ ${REVEAL_HTML}`;
     if (p.kind !== 'answering' || !cur) return;
     const round = p.round;
     const prompt = cur.question.prompt;
-    const fb = this.els.feedback!;
+    const fb = this.els.feedback;
     const pending = document.createElement('span');
     pending.className = 'fb-hint';
     pending.replaceChildren(sqSep(), 'checking Wikipedia…');
@@ -1300,7 +1338,7 @@ ${REVEAL_HTML}`;
   }
 
   private onSubmit(res: SubmitResult, scene: Scene, g: Game) {
-    const fb = this.els.feedback!;
+    const fb = this.els.feedback;
     this.input.classList.remove('corrected');
     switch (res.kind) {
       case 'ignored':
@@ -1323,7 +1361,7 @@ ${REVEAL_HTML}`;
           link.textContent = text('console.missing-link');
           fb.replaceChildren(text('console.rejected'), sqSep(), link);
         });
-        replay(this.els.console!, 'reject');
+        replay(this.els.console, 'reject');
         scene.rejectNudge();
         sound.reject(layerAt(scene.displayDepth, g.mode).id);
         if (cur) recordMiss(store, { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock() });
@@ -1410,7 +1448,7 @@ ${REVEAL_HTML}`;
         if (onCardRendered) void this.cardEntranceDone().then(onCardRendered);
         this.announceCardSettled();
       },
-      cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console!.getBoundingClientRect() : null),
+      cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console.getBoundingClientRect() : null),
     });
   }
 
@@ -1430,7 +1468,7 @@ ${REVEAL_HTML}`;
   /** Resolves when the end card's entrance animations (not its looping ones) have finished, from the next frame on. */
   private async cardEntranceDone(): Promise<void> {
     await new Promise((r) => requestAnimationFrame(r));
-    const anims = this.els.console!.getAnimations({ subtree: true }).filter((a) => a.effect?.getComputedTiming().iterations !== Infinity);
+    const anims = this.els.console.getAnimations({ subtree: true }).filter((a) => a.effect?.getComputedTiming().iterations !== Infinity);
     // A cancelled animation (the card closed mid-entrance) rejects `finished`: that's an expected end, not a failure.
     await Promise.all(anims.map((a) => a.finished.catch(() => undefined)));
   }
@@ -1445,7 +1483,7 @@ ${REVEAL_HTML}`;
     const arrived = opts?.arrived ?? false;
     if (!arrived) sound.endOfDay();
     // Clear transient info notices so they never overlap the End Card wordmark.
-    if (this.els.notice && !this.els.notice.hidden && this.els.notice.classList.contains('info')) {
+    if (!this.els.notice.hidden && this.els.notice.classList.contains('info')) {
       this.els.notice.hidden = true;
     }
     // The right-hand stack folds into the summary card: note where its blocks are before the card hides it.
@@ -1484,7 +1522,7 @@ ${REVEAL_HTML}`;
     this.demoPrompt = prompt;
     this.root.classList.add('demo');
     this.card.hide();
-    this.els.feedback!.textContent = '';
+    this.els.feedback.textContent = '';
     this.input.disabled = true;
     this.promptKey = '';
     this.showPrompt(prompt, Infinity);
