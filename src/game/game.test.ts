@@ -35,6 +35,20 @@ describe('game loop', () => {
     expect(g.depth).toBe(91);
   });
 
+  it('only a pooled run ends early: the day cannot be aborted, nor a run that has not started or has ended', () => {
+    const day = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
+    day.start(0);
+    expect(() => day.abort()).toThrow(/only pooled runs/);
+    const run = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 5 });
+    expect(() => run.abort()).toThrow(/from ready/);
+    run.start(0);
+    run.abort();
+    expect(run.phase.kind).toBe('done');
+    expect(run.aborted).toBe(true);
+    expect(run.rounds).toHaveLength(0);
+    expect(() => run.abort()).toThrow(/from done/);
+  });
+
   it('the watchdog times a round out with no frames', () => {
     const g = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
     g.start(0);

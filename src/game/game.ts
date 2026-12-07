@@ -108,6 +108,8 @@ export class Game {
   readonly seed: number;
   readonly rounds: Round[];
   phase: Phase = { kind: 'ready' };
+  /** The player ended this run early from the menu (`abort`). Live only: an ended run's save is dropped. */
+  aborted = false;
   /**
    * Bumped on every state change (including rejected guesses, which don't move the phase), so the host can
    * persist cheaply by comparing it. Times are in the caller's clock: pass wall-clock ms to make deadlines
@@ -204,6 +206,30 @@ export class Game {
     const p = this.phase;
     if (p.kind !== 'between') return false;
     return this.rules.promptSource === 'pool' ? this.rules.hearts !== null && this.hearts <= 0 : p.round + 1 >= this.rounds.length;
+  }
+
+  /** Rounds that ended with an accepted answer. */
+  get answered(): number {
+    return this.rounds.filter((r) => r.locked).length;
+  }
+
+  /**
+   * End a pooled run now (the menu's Abort run, Restart run and Back to today's stack; Daily has no early end). The
+   * round on screen, if nobody answered it yet, is dropped rather than counted as a miss: the player left it, the
+   * watchdog didn't take it. The run ends with the hearts it had.
+   */
+  abort(): void {
+    enforce(this.rules.promptSource === 'pool', `abort() on a ${this.mode} game: only pooled runs end early`);
+    const p = this.phase;
+    enforce(p.kind !== 'ready' && p.kind !== 'done', `abort() from ${p.kind}`);
+    if (p.kind === 'reading' || p.kind === 'answering') {
+      enforce(p.round === this.rounds.length - 1, `abort(): round ${p.round} on screen is not the run's last`);
+      const r = this.rounds[p.round]!;
+      if (!r.locked && !r.timedOut && !r.missed) this.rounds.pop();
+    }
+    this.phase = { kind: 'done' };
+    this.aborted = true;
+    this.rev++;
   }
 
   /** Lock a round's answer, pushing the mode's frames for it at the current depth. */

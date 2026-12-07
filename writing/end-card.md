@@ -20,6 +20,15 @@ status: draft
 
 KERNEL PANIC {sq} {frames} {sq} {layer}
 
+## end-card.headline.aborted
+where: the share text’s headline, in Endless
+when: the player ended the run from the menu (Abort run)
+max: 60
+vars: {frames}, {layer}
+status: draft
+
+ABORTED {sq} {frames} {sq} {layer}
+
 ## end-card.summary.daily
 where: the end card's summary line, under "nullion #n" and above the drawn stack
 when: the day is over
@@ -37,6 +46,15 @@ vars: {frames}
 status: draft
 
 KERNEL PANIC {sq} {frames}
+
+## end-card.summary.aborted
+where: the end card's summary line, under the ENDLESS chip and above the drawn stack
+when: the player ended the run from the menu (Abort run)
+max: 40
+vars: {frames}
+status: draft
+
+ABORTED {sq} {frames}
 
 ## end-card.next.waiting
 where: the footer of the end card, until the countdown starts, and in games that do not count down

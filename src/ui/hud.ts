@@ -19,6 +19,7 @@ import { REVEAL_HTML, REVEAL_MS, Reveal } from './reveal';
 import { TableCheck, type TableCheckOpts } from './table-check';
 import { Tutorial } from './tutorial';
 import { mountPrefsMenu } from './prefs-menu';
+import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
@@ -163,6 +164,9 @@ export class Hud {
   private historyPage: number | 'latest' = 'latest';
   /** Endless from the end card (set by main.ts); null where it isn't offered. */
   endless: () => EndlessHook | null = () => null;
+  /** Ending the run from the menu (main.ts sets it once a game is up; only pooled runs ask). */
+  menuRunActions: MenuRunActions | null = null;
+  private readonly menu: GameMenu;
   private titleLogo: TitleLogo;
   private layerStack: LayerStack;
   private binder: FieldManualBinder;
@@ -327,7 +331,19 @@ ${REVEAL_HTML}`;
     this.els.titleHowNote!.textContent = text('title.how.midgame');
     this.buildTitleRules();
     this.buildTitleTiers();
-    mountPrefsMenu(mount, this.els.barRight!);
+    const prefsMenu = mountPrefsMenu(mount, this.els.barRight!);
+    this.menu = new GameMenu(mount, this.els.barLeft!, {
+      game: () => this.game,
+      clock: () => this.clock(),
+      busy: () => this.hasOpenOverlay() || this.tutorial.isActive,
+      openManual: () => this.openManual(),
+      openSettings: () => prefsMenu.open(),
+      runActions: () => {
+        const a = this.menuRunActions;
+        if (!a) throw new Error('menu: a pooled run without run actions (main.ts sets hud.menuRunActions)');
+        return a;
+      },
+    });
     this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
     mountTactileChrome(); // on document.body: the binder mounts there, outside #app
     // Lives as long as the page (one Hud per page), so its cleanup is never needed.
@@ -400,7 +416,7 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -953,6 +969,11 @@ ${REVEAL_HTML}`;
   }
 
   /** The game's phase changed: the console settles into its new content. */
+  /** A run just ended from the menu: drop its open reveal (the end card follows on the next update). */
+  runAborted() {
+    this.reveal.close(false);
+  }
+
   onPhaseChange() {
     replay(this.els.console!, 'settle');
   }
@@ -960,6 +981,7 @@ ${REVEAL_HTML}`;
   /** Per-frame refresh of the timed parts, the console's form and the panels' float. */
   update(now: number, depthShown: number, wall: number = now) {
     this.syncTitle();
+    this.menu.update(wall);
     if (this.titleOpen) this.positionTitle();
     const activeMode = this.game?.mode ?? 'daily';
     this.updateMotion(now, depthShown);

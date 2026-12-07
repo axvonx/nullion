@@ -456,9 +456,13 @@ export class EndCard {
     this.els.backtraceHeading!.textContent = rules.backtraceHeading();
     this.els.record!.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
     const bottom = Boolean(opts?.bottom);
+    // A run ended from the menu says so instead of KERNEL PANIC.
+    const aborted = !opts?.tutorial && !bottom && this.host.game()?.aborted === true;
     const headline = bottom
       ? text('end-card.headline.bottom', { frames: framesLabel(depth), layer: layerName })
-      : rules.headline(framesLabel(depth), layerName);
+      : aborted
+        ? text('end-card.headline.aborted', { frames: framesLabel(depth), layer: layerName })
+        : rules.headline(framesLabel(depth), layerName);
     if (bottom) {
       this.setBottomWordmark();
     } else {
@@ -467,7 +471,11 @@ export class EndCard {
     }
     setLineWithStackFrames(
       this.els.headline!,
-      bottom ? text('end-card.summary.bottom', { frames: framesLabel(depth) }) : rules.cardLine(framesLabel(depth)),
+      bottom
+        ? text('end-card.summary.bottom', { frames: framesLabel(depth) })
+        : aborted
+          ? text('end-card.summary.aborted', { frames: framesLabel(depth) })
+          : rules.cardLine(framesLabel(depth)),
     );
     this.shareText = buildShareText({
       mode,

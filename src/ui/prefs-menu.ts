@@ -7,6 +7,7 @@ import { clearMisses, loadMisses, missesMarkdown } from '../game/misses';
 import { store } from '../storage';
 import { createModal } from './modal';
 import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '../search';
+import { pixelIcon } from './pixel-icon';
 
 /**
  * Player settings (docs/ui-style.md §5–§6): a stacked `⚙` icon key in the top-right header that opens a unified
@@ -76,29 +77,6 @@ const VOLUME_STEPS: readonly { level: VolumeLevel; pct: string; heightPx: number
 
 /** 9×9 pixel gear icon matching the header's crisp bitmap language. */
 const GEAR = ['   # #   ', ' ####### ', ' ##   ## ', '##  #  ##', ' # ### # ', '##  #  ##', ' ##   ## ', ' ####### ', '   # #   '];
-
-function pixelIcon(rows: readonly string[]): SVGSVGElement {
-  const ns = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 9 9');
-  svg.setAttribute('width', '16');
-  svg.setAttribute('height', '16');
-  svg.setAttribute('shape-rendering', 'crispEdges');
-  svg.setAttribute('aria-hidden', 'true');
-  rows.forEach((row, y) => {
-    for (let x = 0; x < row.length; x++) {
-      if (row[x] !== '#') continue;
-      const r = document.createElementNS(ns, 'rect');
-      r.setAttribute('x', String(x));
-      r.setAttribute('y', String(y));
-      r.setAttribute('width', '1');
-      r.setAttribute('height', '1');
-      r.setAttribute('fill', 'currentColor');
-      svg.append(r);
-    }
-  });
-  return svg;
-}
 
 function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'>(def: SwitchDef<K>): HTMLElement {
   const row = document.createElement('div');
@@ -303,8 +281,8 @@ function buildSearchRow(): HTMLElement {
   return row;
 }
 
-/** Mount the top-right Settings `⚙` icon key and its unified Windowed Modal. */
-export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
+/** Mount the top-right Settings `⚙` icon key and its unified Windowed Modal; `open` opens it from elsewhere (the menu). */
+export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): void } {
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'ui-key ui-key--icon prefs-btn float';
@@ -417,4 +395,5 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
 
   btn.addEventListener('click', () => modal.toggle(btn));
   slot.append(btn);
+  return { open: () => modal.setOpen(true, btn) };
 }

@@ -137,4 +137,55 @@ describe('endless run save', () => {
       expect(runs.kind === 'runs' && runs.runs.map((r) => r.s)).toEqual([5]);
     }
   });
+
+  it('an aborted run is recorded, marked aborted, and the unanswered round on screen is dropped, not missed', () => {
+    const store = openStore(new MemStorage(), true);
+    const p = play(77);
+    p.answer();
+    p.timeout();
+    p.g.tick(p.g.phase.kind === 'reading' ? p.g.phase.until : 0); // into the third round's answering phase
+    expect(p.g.rounds).toHaveLength(3);
+    p.g.abort();
+    expect(p.g.phase.kind).toBe('done');
+    expect(p.g.rounds).toHaveLength(2);
+    expect(saveRun(store, p.g, 5)).not.toBeNull();
+    expect(hasRun(store)).toBe(false);
+    const runs = loadRuns(store);
+    expect(runs.kind).toBe('runs');
+    const last = runs.kind === 'runs' ? runs.runs.at(-1)! : null;
+    expect(last).toMatchObject({ a: true, m: 1, d: p.g.depth });
+    expect(loadBest(store)).toMatchObject({ kind: 'best', best: { depth: p.g.depth } });
+  });
+
+  it('an aborted run with nothing answered leaves no record and no best', () => {
+    const store = openStore(new MemStorage(), true);
+    const p = play(78);
+    p.timeout();
+    expect(saveRun(store, p.g, 1)).toBeNull();
+    expect(hasRun(store)).toBe(true);
+    p.g.abort();
+    expect(saveRun(store, p.g, 2)).toBeNull();
+    expect(hasRun(store)).toBe(false);
+    expect(loadRuns(store)).toEqual({ kind: 'none' });
+    expect(loadBest(store)).toEqual({ kind: 'none' });
+  });
+
+  it('a run that ran out of hearts is not marked aborted', () => {
+    const store = openStore(new MemStorage(), true);
+    const p = play(79);
+    p.answer();
+    p.timeout();
+    p.timeout();
+    p.timeout();
+    saveRun(store, p.g, 3);
+    const runs = loadRuns(store);
+    expect(runs.kind === 'runs' && 'a' in runs.runs.at(-1)!).toBe(false);
+  });
+
+  it('a log record with a malformed aborted mark is unreadable', () => {
+    const mem = new MemStorage();
+    mem.setItem('nullion.debug.endless.runs', JSON.stringify({ v: 1, runs: [{ at: 1, s: 1, d: 0, t: {}, m: 0, h: 3, a: 1 }] }));
+    expect(loadRuns(openStore(mem, true)).kind).toBe('invalid');
+  });
 });
+

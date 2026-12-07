@@ -166,6 +166,32 @@ async function boot() {
         restart();
       },
     });
+    // The menu ends a run three ways (src/ui/menu.ts); each records it (or not) through the save before moving on.
+    const running = game;
+    const endRun = () => {
+      running.abort();
+      hud.runAborted();
+      shown.flush();
+    };
+    hud.menuRunActions = rules.promptSource === 'pool'
+      ? {
+          abort: () => {
+            endRun();
+            hud.onPhaseChange();
+          },
+          restart: () => {
+            endRun();
+            endlessDebugMode = mode === 'true-endless' ? 'true-endless' : 'endless';
+            teleport = true;
+            restart();
+          },
+          back: () => {
+            endRun();
+            endlessDebugMode = 'off';
+            restart();
+          },
+        }
+      : null;
     scene.setStackMode(mode);
     // Everyone sees the same world on a given day: landmarks and scatter are both seeded by the puzzle (or ?seed=N).
     // An Endless run builds its own world from its run seed (a resumed run gets the same one back).

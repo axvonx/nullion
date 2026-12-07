@@ -156,6 +156,71 @@ beforeEach(() => {
   prefs.set({ autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: 'google' });
 });
 
+describe('the menu', () => {
+  const esc = () => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+
+  it('Esc opens it over a timed round, with the clock big and Restart grayed (one stack a day); Esc resumes', () => {
+    const h = setup();
+    h.toAnswering();
+    const menu = h.$<HTMLElement>('.game-menu');
+    expect(menu.hidden).toBe(true);
+    esc();
+    expect(menu.hidden).toBe(false);
+    h.step();
+    expect(h.$<HTMLElement>('.gm-head').hidden).toBe(false);
+    expect(h.$('.gm-clock').getAttribute('aria-label')).toMatch(/^0:\d\d left$/);
+    const buttons = [...menu.querySelectorAll<HTMLButtonElement>('.gm-opts button')];
+    expect(buttons.map((b) => [b.textContent, b.disabled])).toEqual([
+      ['Resume ▾', false],
+      ['Restart', true],
+      ['Field Manual', false],
+      ['Settings', false],
+    ]);
+    // The clock never stops: the game times the round out under the menu.
+    h.timeOut();
+    expect(h.game.rounds[0]!.timedOut).toBe(true);
+    esc();
+    expect(menu.hidden).toBe(true);
+  });
+
+  it('Esc belongs to an open modal first: it closes that and leaves the menu shut', () => {
+    const h = setup();
+    h.$<HTMLButtonElement>('[data-el="helpBtn"]').click();
+    expect(h.$<HTMLElement>('[data-el="titleHow"]').hidden).toBe(false);
+    esc();
+    expect(h.$<HTMLElement>('[data-el="titleHow"]').hidden).toBe(true);
+    expect(h.$<HTMLElement>('.game-menu').hidden).toBe(true);
+  });
+
+  it('in a run, each ending asks for a second press; Esc disarms before it closes', () => {
+    document.body.innerHTML = '<div id="app"></div>';
+    const mount = document.getElementById('app')!;
+    const hud = new Hud(mount);
+    hud.bind(new FakeScene() as unknown as Scene, () => 0);
+    const run = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 9 });
+    hud.setGame(run, '2026-11-26');
+    run.start(0);
+    const calls: string[] = [];
+    hud.menuRunActions = { abort: () => calls.push('abort'), restart: () => calls.push('restart'), back: () => calls.push('back') };
+    hud.update(0, 0);
+    esc();
+    const labels = () => [...mount.querySelectorAll<HTMLButtonElement>('.gm-opts button')].map((b) => b.textContent);
+    expect(labels()).toEqual(['Resume ▾', 'Restart run', 'Abort run', "Back to today's stack"]);
+    const abort = () => mount.querySelectorAll<HTMLButtonElement>('.gm-opts .ui-key--secondary')[1]!;
+    abort().click();
+    expect(labels()[2]).toBe('Press again: abort');
+    expect(mount.querySelector('.gm-why')!.textContent).toBe('Nothing answered yet: the run leaves no record.');
+    expect(calls).toEqual([]);
+    esc();
+    expect(labels()[2]).toBe('Abort run');
+    expect(mount.querySelector<HTMLElement>('.game-menu')!.hidden).toBe(false);
+    abort().click();
+    abort().click();
+    expect(calls).toEqual(['abort']);
+    expect(mount.querySelector<HTMLElement>('.game-menu')!.hidden).toBe(true);
+  });
+});
+
 describe('HUD flow', () => {
   it('opens the reveal after an accepted answer and waits for Unwind further', () => {
     const h = setup();

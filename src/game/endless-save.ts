@@ -11,7 +11,8 @@ import { InvalidSaveError, type Game } from './game';
  * the same wall-clock deadlines as the daily game. A finished run is removed and its depth kept as the best when it
  * beats it (`nullion.endless.best`), and every finished run adds one compact record to the run log
  * (`nullion.endless.runs`), which is what achievements and a profile can count later: history cannot be rebuilt
- * from a best. Storage trouble means no persistence, never an error; a save that is present but unusable is
+ * from a best. A run ended early from the menu is recorded like any other, marked aborted, unless nothing was
+ * answered, which leaves no record. Storage trouble means no persistence, never an error; a save that is present but unusable is
  * quarantined and reported (src/storage.ts), like the daily save.
  */
 
@@ -29,6 +30,8 @@ export interface RunResult {
   m: number;
   /** Hearts left when it ended. */
   h: number;
+  /** Ended early from the menu (2026-12-07; absent on older records and on runs that ran out of hearts). */
+  a?: true;
 }
 
 interface RunsFile {
@@ -50,6 +53,7 @@ const RUNS_CODEC: Codec<RunsFile> = {
     for (const r of f.runs as (Partial<RunResult> | null)[]) {
       if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('a bad run');
       if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('a bad run');
+      if ('a' in r && r.a !== true) return bad('a bad run');
       for (const [k, n] of Object.entries(r.t)) if (!(TIER_IDS as readonly string[]).includes(k) || !count(n) || n === 0) return bad('a bad run');
     }
     return j as RunsFile;
@@ -63,7 +67,7 @@ function resultOf(game: Game, now: number): RunResult {
     if (r.locked) t[r.locked.entry.tier] = (t[r.locked.entry.tier] ?? 0) + 1;
     else m++;
   }
-  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts };
+  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts, ...(game.aborted ? { a: true as const } : {}) };
 }
 
 /**
@@ -156,10 +160,12 @@ export function saveRun(store: Store, game: Game, now: number): EndlessBest | nu
     return null;
   }
   run.remove();
+  // An aborted run with nothing answered leaves no trace (owner, 2026-12-07): no log record, no best.
+  if (game.aborted && game.answered === 0) return null;
   logRun(store, game, now);
   const prev = store.record('endless.best', BEST_CODEC).read(); // unreadable: the app's notice says so
   if (prev.kind === 'ok' && prev.value.depth >= game.depth) return null;
-  const best: EndlessBest = { depth: game.depth, rounds: game.rounds.filter((r) => r.locked).length, at: now };
+  const best: EndlessBest = { depth: game.depth, rounds: game.answered, at: now };
   return store.record('endless.best', BEST_CODEC).write(best) === 'ok' ? best : null;
 }
 
