@@ -2936,3 +2936,27 @@ class ReviewTwoFixes(unittest.TestCase):
         MC = load("miss_cause", "scripts/bank/miss-cause.py")
         line = "- Zorbulon (×1): **to the Inbox** (judge unsure) as Zorbulon (race): t"
         self.assertTrue(MC.FOUND.match(line))
+
+
+class JudgeSplit(unittest.TestCase):
+    """2026-12-07: one malformed batch failed a 7,241-item category; a bad batch is halved, a usage limit is not."""
+
+    def test_bad_batch_is_halved(self):
+        calls = []
+
+        def fake(prompt, accepts, gs, log, scope=""):
+            calls.append(len(gs))
+            if len(gs) > 2:
+                raise MS.llm.LLMError("haiku failed after 2 attempts: ValueError: need a JSON list")
+            return [{"guess": g} for g in gs]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "judge", fake):
+            got = MS.judge_split("p", "a", list("abcde"), pathlib.Path(d) / "log")
+        self.assertEqual([v["guess"] for v in got], list("abcde"))
+        self.assertEqual(calls[0], 5)
+
+    def test_usage_limit_not_split(self):
+        def fake(prompt, accepts, gs, log, scope=""):
+            raise MS.llm.LLMError("haiku exited 1: You've hit your limit")
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "judge", fake):
+            with self.assertRaises(MS.llm.LLMError):
+                MS.judge_split("p", "a", list("abcd"), pathlib.Path(d) / "log")
