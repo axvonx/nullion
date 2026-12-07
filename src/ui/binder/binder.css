@@ -232,12 +232,12 @@
 .bd-idx-tag { font-weight: 700; font-size: 12px; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* motion (all off under reduced motion: the binder never adds these classes then) */
-.bd.bd-opening { animation: bd-open 360ms steps(4) both; transform-origin: left center; }
+.bd.bd-opening { animation: bd-open 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-origin: left center; }
 @keyframes bd-open { from { transform: perspective(1200px) rotateY(-70deg); opacity: 0.2; } to { transform: none; opacity: 1; } }
-.bd-sheet.bd-turn-next .bd-r, .bd-sheet.bd-turn-prev .bd-l { animation: bd-flip 260ms steps(4) both; }
+.bd-sheet.bd-turn-next .bd-r, .bd-sheet.bd-turn-prev .bd-l { animation: bd-flip 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .bd-sheet.bd-turn-next .bd-r { transform-origin: left center; } .bd-sheet.bd-turn-prev .bd-l { transform-origin: right center; }
 @keyframes bd-flip { from { transform: scaleX(0.05); filter: brightness(0.8); } to { transform: none; filter: none; } }
-.bd-sheet.bd-riffle .bd-leaf { animation: bd-flip 140ms steps(3) 3 both; }
+.bd-sheet.bd-riffle .bd-leaf { animation: bd-flip 140ms ease-out 3 both; }
 
 /* Phones & short landscape viewports: a spread is one long page that scrolls (the portrait leaf above its text),
    with one running head at the top; the arrows turn whole spreads on the slate below. */
