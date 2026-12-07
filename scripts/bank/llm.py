@@ -151,11 +151,17 @@ def extract_json(text: str) -> Any:
     # the scan below then returned its first inner object instead: drop such backslashes first.
     text = re.sub(r'(?<!\\)((?:\\\\)*)\\(?=[^"\\/bfnrtu])', r"\1", text)
     dec = json.JSONDecoder()
+    broken_until = -1  # a value that failed to parse: candidates inside it are its pieces, never the reply
     for m in re.finditer(r"[\[{]", text):
+        if m.start() < broken_until:
+            continue
         try:
             return dec.raw_decode(text, m.start())[0]
-        except json.JSONDecodeError:
-            continue
+        except json.JSONDecodeError as e:
+            # Malformed (trailing comma, unescaped quote, truncated): its first inner object once came back as the
+            # whole reply (review, 2026-12-07). A short log prefix ("[00:00:00]") fails early and is skipped past.
+            if e.pos - m.start() > 12:
+                broken_until = len(text)
     raise ValueError("no JSON found in the reply")
 
 

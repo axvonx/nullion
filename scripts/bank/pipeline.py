@@ -1792,10 +1792,10 @@ def stage_recall(run: Run) -> None:
         ks = probe_keys(x["name"], x.get("aliases", []), subj, misses.norm)
         (covered if ks & playable else inbox_only if ks & known else unknown).append(x)
     via = f"pipeline.py recall ({writer}'s probe)"
-    report, added, aliased = misses.triage(run.cid, b["prompt"], [(x["name"], 1) for x in unknown], False,
+    report, added, aliased, unsure = misses.triage(run.cid, b["prompt"], [(x["name"], 1) for x in unknown], False,
                                            run.log("recall"), scope,
                                            evidence={x["name"]: [PV.record(PV.MEMORY, via)] for x in unknown})
-    if added:
+    if added or unsure:
         BE.reindex()
     not_members = sum(1 for l in report if ": not an answer:" in l)
     real = len(covered) + aliased + len(inbox_only) + added
@@ -1818,7 +1818,7 @@ def stage_recall(run: Run) -> None:
         f"# Head-recall probe: {run.cid} ({b['prompt']})", "",
         f"Head ({head_how}; probe written by {writer}): {share:.0%} playable, bar {bar:.0%}. All depths: {len(covered) + aliased} of {real} real probe answers "
         f"are playable ({share_all:.0%}); {len(inbox_only)} only in the "
-        f"Inbox; {added} new ones added to the Inbox; {not_members} probe answers judged not members (out of scope or not real).",
+        f"Inbox; {added} new ones added to the Inbox ({unsure} more the judge was unsure of, not counted); {not_members} probe answers judged not members (out of scope or not real).",
         "", "## Misses by sub-kind", *[f"- {k}: {', '.join(v)}" for k, v in sorted(by_kind.items())],
         "", "## Inbox only (rejected in play until promoted)", *[f"- {x['name']}" for x in inbox_only],
         "", "## Judged", *report, "", "## Covered", *[f"- {x['name']}" for x in covered], ""]))
@@ -2071,12 +2071,18 @@ def review_answers(run: Run, sample: list[dict], log_name: str = "precision", mo
     b = parse_bank(run.bank)
     rule = (PROMPTS / "filter.md").read_text()
     rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
-    ev = precision_evidence(run, sample, set(found or {}))
+    # Only a found line that names a source (a page, a harvested line, a Wikipedia category) replaces the filter's
+    # quote as evidence; "not recorded" and model memory don't show the answer exists (review, 2026-12-07).
+    sourced = {n for n, lines in (found or {}).items()
+               if any(not x.startswith(("where it was found was not recorded", "suggested from a model's memory"))
+                      for x in lines)}
+    ev = precision_evidence(run, sample, sourced)
     for n, lines in (found or {}).items():
         if n in ev:
             ev[n] = [f"found: {x}" for x in lines] + ev[n]
     rare = ("" if found is None else '\nA "found:" line says where the answer was found (a page that lists it, a '
-            "harvested source line, a Wikipedia category): that shows it exists. " + RARE_IS_MEMBER + "\n")
+            "harvested source line, a Wikipedia category): a line naming such a source shows it exists; one saying it was not "
+            "recorded or came from a model's memory shows nothing either way. " + RARE_IS_MEMBER + "\n")
     listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}\n"
                          + "".join(f"    evidence: {e}\n" for e in ev[s['name']]) for s in sample)
     prompt = f"""You are the precision reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
@@ -2099,6 +2105,20 @@ ANSWERS:
 
 Reply with ONLY a JSON object {{"<answer name exactly as listed>": {{"member": true|false, "tier_ok": true|false, "why": "short reason"}}, ...}} with one key per answer."""
     return llm.call(model, prompt, check, log=run.log(log_name))
+
+
+REVIEWER = "sonnet with evidence (2026-12-07)"
+
+
+def reviewer_mark(verdicts: pathlib.Path) -> pathlib.Path:
+    return verdicts.with_name(verdicts.name + ".reviewer")
+
+
+def reviewed_by_sonnet(verdicts: pathlib.Path) -> bool:
+    """Whether a saved sample-verdicts.json came from the current reviewer: older ones (Haiku, bare names) are not
+    reused (review, 2026-12-07: a rerun kept a category's Haiku verdicts)."""
+    m = reviewer_mark(verdicts)
+    return m.exists() and m.read_text().strip() == REVIEWER
 
 
 def sample_found(run: Run, sample: list[dict]) -> dict[str, list[str]]:
@@ -2124,8 +2144,9 @@ def stage_precision(run: Run) -> None:
     def check(d):
         return verdicts_by_name(d, names)
 
-    if not valid_file(verdict_path, check):
+    if not (valid_file(verdict_path, check) and reviewed_by_sonnet(verdict_path)):
         write_json(verdict_path, review_answers(run, sample, model="sonnet", found=sample_found(run, sample)))
+        reviewer_mark(verdict_path).write_text(REVIEWER + "\n")
     first = ""
     try:
         out = py(run, "precision", "sample-precision.py", run.cid, "score")
@@ -2150,6 +2171,7 @@ def stage_precision(run: Run) -> None:
         sample = json.loads(sample_path.read_text())
         names = [s["name"] for s in sample]
         write_json(verdict_path, review_answers(run, sample, model="sonnet", found=sample_found(run, sample)))
+        reviewer_mark(verdict_path).write_text(REVIEWER + "\n")
         try:
             out = py(run, "precision", "sample-precision.py", run.cid, "score")
         except PipelineError as e2:
