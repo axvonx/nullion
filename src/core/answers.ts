@@ -1,4 +1,5 @@
 import type { TierId } from './tiers';
+import type { Topic } from './topics';
 import { enforce } from './enforce';
 import { CategoryIndex, normalize, type CategoryEntry, type CheckResult } from './match';
 
@@ -24,9 +25,8 @@ export interface Question {
   accepts?: string;
   /** Extra nouns a guess may drop off the end (the bank file's `strip:` line); see CategoryIndex. */
   strip?: readonly string[];
-  /** What pooled runs (Endless) draw by (src/core/pool-draw.ts): the bank domain, except the history and people
-   *  categories filed under hardware-security-history, which are 'computing-history' (src/data/bank.ts). */
-  topic?: string;
+  /** What pooled runs (Endless) draw by (src/core/topics.ts). */
+  topic?: Topic;
   /** Entry level 1-5 (bank/entry.md); pooled runs draw by it. */
   entry?: number;
 }

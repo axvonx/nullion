@@ -1,6 +1,7 @@
 import { enforce } from '../core/enforce';
 import { parseBankFile, parseIndex, playTier, type BankCategory, type IndexRow } from './bank-format';
 import type { Question, Term } from '../core/answers';
+import type { Topic } from '../core/topics';
 import indexText from '../../bank/index.md?raw';
 import scheduleText from '../../bank/schedule.md?raw';
 import entryText from '../../bank/entry.md?raw';
@@ -89,7 +90,7 @@ const CLUSTER = parseClusters(clustersText);
  */
 const HISTORY_CLUSTERS: ReadonlySet<string> = new Set(['people-in-computing', 'vintage-computers-and-companies', 'gaming-and-consumer-gadgets', 'ai-and-machine-learning']);
 
-function topicOf(r: IndexRow): string {
+function topicOf(r: IndexRow): Topic {
   const cluster = CLUSTER.get(r.id);
   return r.domain === 'hardware-security-history' && cluster !== undefined && HISTORY_CLUSTERS.has(cluster) ? 'computing-history' : r.domain;
 }

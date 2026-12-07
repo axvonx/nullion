@@ -1,5 +1,6 @@
 import type { Question } from './answers';
 import { enforce } from './enforce';
+import type { Topic } from './topics';
 
 /**
  * How a pooled run (Endless) draws its next prompt from the whole bank (owner, 2026-12-06: a uniform draw "takes a
@@ -26,7 +27,7 @@ export interface PoolRules {
 export interface PoolStretch {
   readonly from: number;
   /** The topic this stretch is about, or null: every topic alike. */
-  readonly home: string | null;
+  readonly home: Topic | null;
   /** Highest entry level drawn here. */
   readonly maxEntry: number;
   /** The entry level the draw leans toward. */
@@ -41,7 +42,7 @@ export function stretchAt(rules: PoolRules, depth: number): PoolStretch {
 }
 
 /** The fields a pooled draw reads; a question without them cannot be in a pool (Game checks at construction). */
-export function poolFields(q: Question): { topic: string; entry: number } {
+export function poolFields(q: Question): { topic: Topic; entry: number } {
   enforce(q.topic !== undefined && q.entry !== undefined, `pooled prompt ${q.id} has no topic or entry level`);
   return { topic: q.topic, entry: q.entry };
 }
