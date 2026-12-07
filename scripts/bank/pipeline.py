@@ -1579,6 +1579,7 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
     old_block, new_block = take(old), take(new)
     new_block[0] = new_block[0].removesuffix(" (auto)")
     old_block[0] = old_block[0].removesuffix(" (auto)") + " (auto)"
+    old_block = [old_block[0], *(l for l in old_block[1:] if not BE.NOTE.match(l))]  # only a pick shows its note
     lines.insert(lines.index("## Bit Flip") + 1, new_block[0])
     for extra in reversed(new_block[1:]):
         lines.insert(lines.index("## Bit Flip") + 2, extra)

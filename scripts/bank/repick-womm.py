@@ -68,8 +68,8 @@ iconic) 2 picks."""
 
 
 def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
-    """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto), each with its
-    note (bankedit carries it). Returns the old picks that left."""
+    """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto), without their
+    notes (only a pick shows one). Returns the old picks that left."""
     bank = BE.Bank(path)
     bank.sections.setdefault(WOMM, [])  # none kept last time: the edit emptied (and so dropped) the section
     moved_in = []
@@ -84,6 +84,7 @@ def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
     bank.sections[WOMM] = moved_in
     for e in out:
         e.auto = True
+        e.notes = [x for x in e.notes if not BE.NOTE.match(x)]
         bank.sections.setdefault("Null pointer exception", []).append(e)
     BE.write(path, bank.text, bank.render(), owner=True, index=False)  # the owner's re-pick rule: an owner-asked edit
     return [e.name for e in out]
