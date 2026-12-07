@@ -2110,8 +2110,9 @@ class InboxProvenance(unittest.TestCase):
             found = MS.paste_evidence(out, cats)["thing"]
             MS.triage("thing", "x", cats["thing"]["guesses"], False, sb.root / "log", evidence=found)
             self.assertEqual(ev_store(sb)["Smurf Suite"][0]["source"], "https://example.org/ant")
-            MS.sidecar(out).unlink()  # the game's own paste has none: "unknown", said
-            self.assertEqual(MS.paste_evidence(out, cats)["thing"]["Nosey Smurf"][0]["source"], PV.UNKNOWN)
+            MS.sidecar(out).unlink()  # a script's paste without its sources file is refused, not "unknown"
+            with self.assertRaisesRegex(SystemExit, "sources file"):
+                MS.paste_evidence(out, cats)
 
     def test_precision_moves_record_the_harvested_line(self):  # resource / pipeline precision / precision-sweep
         with Sandbox() as sb:
@@ -2159,7 +2160,7 @@ class InboxProvenance(unittest.TestCase):
                 n = prompt.count("\n    found:")
                 return check({"verdicts": [{"n": k, "v": "accept", "why": "t"} for k in range(n)]})
             return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "Smurf Suite")})
-        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s: {x["name"]: [] for x in s}), \
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
                 mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
             BE.edit("thing", lambda b: b.add_inbox(["Smurf Suite"], "heisenbug", [PV.record(url, "test", text="SMURF SUITE")]))
             with self.assertRaisesRegex(TR.TriageError, "no record of where"):  # Zeta predates the store: backfill first
@@ -2170,7 +2171,7 @@ class InboxProvenance(unittest.TestCase):
         (m1, sort), (m2, guard) = calls
         self.assertEqual((m1, m2), ("sonnet", "sonnet"))
         for p in (sort, guard):
-            self.assertIn(f"listed on {url}: SMURF SUITE", p)
+            self.assertIn(f"listed on {url} as exactly: SMURF SUITE", p)
             self.assertIn("Obscure is not a reason to reject", p)
             self.assertIn("where it was found was not recorded", p)  # Zeta's "unknown", said plainly
 
@@ -2189,6 +2190,113 @@ class InboxProvenance(unittest.TestCase):
             self.assertEqual(st["Lonely"][0]["source"], PV.UNKNOWN)
             self.assertEqual(BF.backfill("thing", sb.bank, False)["had"], 2)  # a rerun keeps what is recorded
 
+
+class InboxProvenanceReview(unittest.TestCase):
+    """Findings of the 2026-12-06 review of feat/inbox-provenance."""
+
+    def test_resource_restore_brings_back_a_folded_inbox_lines_record(self):
+        # The merge folded an Inbox line into a new tier line (its record went along); restore() wrote the baseline
+        # back and bankedit refused the returning Inbox line: "new Inbox lines without a record". The safety path.
+        with Sandbox() as sb:
+            BE.edit("thing", lambda b: b.add_inbox(["Jenkins-Traub"], "race", EV))
+            r = RS.Resource("thing")
+            r.baseline()
+
+            def fold(b):
+                b.remove("Jenkins-Traub")
+                b.sections.setdefault("Heisenbug", []).append(BE.Entry(["Jenkins–Traub algorithm", "Jenkins-Traub"], auto=True))
+            BE.edit("thing", fold)
+            r.restore()
+            self.assertIn("- Jenkins-Traub (suggested: race)", sb.bank.read_text())
+            self.assertEqual(ev_store(sb)["Jenkins-Traub"], EV)
+            self.assertNotIn("Jenkins–Traub algorithm", ev_store(sb))
+
+    def test_a_hand_recased_line_keeps_its_record_and_a_stray_record_stops_the_write(self):
+        rec = [{"source": "https://x/y", "via": "t", "when": "2026-12-06"}]
+        with Sandbox() as sb:
+            BE.edit("thing", lambda b: b.add_inbox(["smurf suite"], "race", rec))
+            sb.bank.write_text(sb.bank.read_text().replace("- smurf suite", "- Smurf Suite"))  # the owner, by hand
+            BE.edit("thing", lambda b: b.add_inbox(["Other"], "race", EV))
+            self.assertEqual(ev_store(sb)["Smurf Suite"], rec)
+            self.assertNotIn("smurf suite", ev_store(sb))
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**ev_store(sb), "Ghost": EV}))  # a line removed by hand, its record left behind
+            with self.assertRaisesRegex(BE.BankEditError, "Ghost"):
+                BE.edit("thing", lambda b: b.add_inbox(["Third"], "race", EV))
+            f.write_text(json.dumps({k: v for k, v in ev_store(sb).items() if k != "Ghost"}))
+            BE.edit("thing", lambda b: b.remove("Other"))  # a line leaving in this edit drops its record, quietly
+            self.assertNotIn("Other", ev_store(sb))
+
+    def test_the_guard_is_not_told_memory_when_a_record_says_where(self):
+        # precision_evidence added "no source line names it: the filter kept it from memory" next to the records:
+        # the wording behind the Smurf Suite rejection.
+        prompts = []
+
+        def fake_call(model, prompt, check, **kw):
+            prompts.append(prompt)
+            return check({"Zeta": {"member": True, "tier_ok": True, "why": "t"}})
+        with Sandbox(), mock.patch.object(P.wikilocal, "resolve", lambda n: None), mock.patch.object(P.llm, "call", fake_call):
+            run = P.Run("thing")
+            sample = [{"name": "Zeta", "aliases": [], "tier": "Race condition"}]
+            self.assertIn("kept it from memory", P.precision_evidence(run, sample)["Zeta"][0])  # pipeline precision: as before
+            self.assertEqual(P.precision_evidence(run, sample, recorded={"Zeta"})["Zeta"], [])
+            P.review_answers(run, sample, model="sonnet", found={"Zeta": ["listed on https://x"]})
+        self.assertNotIn("kept it from memory", prompts[0])
+        self.assertIn("found: listed on https://x", prompts[0])
+
+    def test_only_an_exact_source_line_is_a_record(self):
+        # Whole words inside a line matched: Java a JavaScript line, Linux "Linux kernel"; the guard took them as proof.
+        with Sandbox() as sb:
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            (sb.root / "mined" / "thing" / "batch-00.txt").write_text(
+                "## source: s\nJavaScript engine\nLinux kernel\nObject Pascal\nJava (programming language)\nRust[1]\n")
+            f = PV.Finder("thing", MS.norm)
+            self.assertEqual([r["text"] for r in f.find(["Java"], "t")], ["Java (programming language)"])
+            self.assertEqual(f.find(["Linux"], "t")[0]["source"], PV.UNKNOWN)
+            self.assertEqual(f.find(["Pascal"], "t")[0]["source"], PV.UNKNOWN)
+            self.assertEqual(f.find(["Rust"], "t")[0]["text"], "Rust[1]")
+            self.assertIn("exactly", PV.describe(f.find(["Java"], "t")[0]))
+            back = PV.describe(f.find(["Java"], "inbox-evidence-backfill.py (reconstructed)")[0])
+            self.assertIn("reconstructed", back)
+
+    def test_a_script_paste_without_its_sources_file_fails(self):
+        with tempfile.TemporaryDirectory() as t:
+            src = pathlib.Path(t) / "finds.md"
+            src.write_text("# nullion missed guesses (Opus source finding, every fetched page's new items)\n\n## thing · x\n- Nu · ×1\n")
+            with self.assertRaisesRegex(SystemExit, "sources file"):
+                MS.paste_evidence(src, MS.parse_paste(src.read_text()))
+            src.write_text("# nullion missed guesses (copied 2026-12-06)\n\n## thing · x\n- Nu · ×1\n")  # the game's Copy
+            got = MS.paste_evidence(src, MS.parse_paste(src.read_text()))
+            self.assertEqual(got["thing"]["Nu"][0]["source"], PV.UNKNOWN)
+
+    def test_restart_marks_harvested_line_records_stale_under_the_lock(self):
+        P2 = load("pipeline", "scripts/bank/pipeline.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            bank = root / "x.md"
+            bank.write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Off-by-one\n- Auto one (auto)\n"
+                            "\n## Inbox\n- Kept (suggested: race)\n")
+            line = {"source": "batch-00.txt line 2", "via": "t", "when": "2026-12-06", "text": "Kept", "under": "s"}
+            held = []
+            real = P2.BE.atomic_write
+
+            def spy(path, text):
+                if path.name == P2.BE.EVIDENCE:
+                    held.append(getattr(P2.BE._held, "on", False))
+                real(path, text)
+            with mock.patch.object(P2, "bank_path", lambda cid: bank), mock.patch.object(P2, "RUNS", root / "runs"), \
+                    mock.patch.object(P2, "MINED", root / "mined"), mock.patch.object(P2, "MEASURE", root / "measure"), \
+                    mock.patch.object(P2.BE, "RUNS", root / "runs"), mock.patch.object(P2.BE, "MEASURE", root / "measure"), \
+                    mock.patch.object(P2.BE, "reindex"), mock.patch.object(P2.BE, "atomic_write", spy):
+                run = P2.Run("x")
+                run.save()
+                P2.write_json(run.measure / P2.BE.EVIDENCE, {"Kept": [line, *EV]})
+                P2.restart("x")
+                got = json.loads((run.measure / P2.BE.EVIDENCE).read_text())["Kept"]
+            self.assertTrue(held and all(held), held)
+            self.assertIn("deleted", got[0]["source"])
+            self.assertEqual(got[0]["text"], "Kept")
+            self.assertEqual(got[1], EV[0])
 
 if __name__ == "__main__":
     unittest.main()

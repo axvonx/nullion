@@ -124,8 +124,16 @@ class Resource:
             absent = snap.with_name(snap.name + ".absent")
             if live.exists() and not snap.exists() and not absent.exists():
                 raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
+        before = (self.run.dir / "resource-before.md").read_text()
+        # Where the baseline's Inbox lines were found, as it was: the run may have folded a line into a tier line,
+        # which took its record along, and the line coming back to the Inbox needs it again.
+        snap = self.run.dir / f"resource-before.{BE.EVIDENCE}"
+        if not snap.exists() and not snap.with_name(snap.name + ".absent").exists():
+            raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {BE.EVIDENCE} by hand")
+        names = {e.name for lst in BE.Bank(self.run.bank, before).sections.values() for e in lst}
+        evidence = {k: v for k, v in json.loads(snap.read_text()).items() if k in names} if snap.exists() else {}
         try:
-            BE.write(self.run.bank, self.run.bank.read_text(), (self.run.dir / "resource-before.md").read_text(), index=False)
+            BE.write(self.run.bank, self.run.bank.read_text(), before, index=False, evidence=evidence)
         except BE.BankEditError as e:
             raise ResourceError(f"{self.cid}: cannot restore the baseline: {e}") from e
         with P.global_lock("bank"):  # the exact baseline links/search (write() already dropped the gone keys)
@@ -146,6 +154,13 @@ class Resource:
             raise ResourceError(f"{self.cid} is retired")
         self.run.dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
+        ev, snap = BE.MEASURE / self.cid / BE.EVIDENCE, self.run.dir / f"resource-before.{BE.EVIDENCE}"
+        snap.unlink(missing_ok=True)
+        snap.with_name(snap.name + ".absent").unlink(missing_ok=True)
+        if ev.exists():
+            shutil.copyfile(ev, snap)
+        else:
+            snap.with_name(snap.name + ".absent").write_text("")
         for live, snap in self.keyed():
             absent = snap.with_name(snap.name + ".absent")
             snap.unlink(missing_ok=True)

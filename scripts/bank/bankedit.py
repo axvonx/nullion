@@ -604,12 +604,22 @@ def evidence_text(cid: str, before: "Bank", after: "Bank", raw: str | None, new:
         raise BankEditError(f"{after.path.name}: new Inbox lines without a record of where they were found: {bare[:8]} "
                             f"(pass evidence: Bank.add_inbox / to_inbox, or write(evidence=...))")
     firsts = {e.name for lst in after.sections.values() for e in lst}
+    first_of = {norm(e.name): e.name for lst in after.sections.values() for e in lst}  # a hand recase keeps its record
     alias_of = {norm(n): e.name for lst in after.sections.values() for e in lst for n in e.names[1:]}
+    left = before.keys()  # every name the file held before this edit: a record of one that is gone left with it
     out = {k: v for k, v in store.items() if k in firsts}  # a line's own records first, then any folded into it
+    stray = []
     for k, v in store.items():
-        k2 = None if k in firsts else alias_of.get(norm(k))
+        if k in firsts:
+            continue
+        k2 = first_of.get(norm(k)) or alias_of.get(norm(k))
         if k2 is not None:
             out[k2] = _joined(out.get(k2, []), v)
+        elif norm(k) not in left and k not in new:
+            stray.append(k)  # names no line, before or after: a line removed by hand, or a record written wrong
+    if stray:
+        raise BankEditError(f"{after.path.name}: measure/{cid}/{EVIDENCE} holds records for {stray[:8]}, which no line of "
+                            f"the bank names: put the line back, or delete those keys from the file by hand")
     if not raw and not out:
         return None
     text = json.dumps(out, indent=1, ensure_ascii=False, sort_keys=True) + "\n"

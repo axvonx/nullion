@@ -1859,10 +1859,12 @@ def sourced(cid: str, names: list[str], _cache: dict = {}) -> str | None:
     return None
 
 
-def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
+def precision_evidence(run: Run, sample: list[dict], recorded: "set[str] | frozenset[str]" = frozenset()) -> dict[str, list[str]]:
     """Per sampled answer: the harvest source lines that name it (with their source heading) and the Wikipedia article
     of that title, so the reviewer judges existence from evidence instead of memory (it rejected real obscure answers,
-    fizsh, Penquin, AssertOSRelease, as "can't confirm")."""
+    fizsh, Penquin, AssertOSRelease, as "can't confirm"). `recorded`: answers whose Inbox records say where they were
+    found (inbox-triage): they never get "no source line names it: the filter kept it from memory", which contradicted
+    the records (2026-12-06: the wording behind the Smurf Suite rejection)."""
     lines = source_lines(run.mined)
     said: dict[str, set[str]] = {}  # what the filter passes quoted as evidence, by lowercased name
     for f in sorted(run.mined.glob("batch-[0-9][0-9].[ab]-candidates.json")):
@@ -1879,7 +1881,7 @@ def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
                 kind = "disambiguation page" if wikilocal.is_disambiguation(t) else "article"
                 hits.append(f"Wikipedia {kind} of that title (may be a namesake, not this subject): {t}")
                 break
-        if not any(h.startswith("source line") for h in hits):
+        if s["name"] not in recorded and not any(h.startswith("source line") for h in hits):
             quoted = sorted(said.get(s["name"].lower(), set()))
             mem = [q for q in quoted if q.startswith("memory")]
             hits.insert(0, f"the filter quoted: {quoted[0][:160]}" if quoted and not mem else
@@ -1918,7 +1920,7 @@ def review_answers(run: Run, sample: list[dict], log_name: str = "precision", mo
     b = parse_bank(run.bank)
     rule = (PROMPTS / "filter.md").read_text()
     rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
-    ev = precision_evidence(run, sample)
+    ev = precision_evidence(run, sample, set(found or {}))
     for n, lines in (found or {}).items():
         if n in ev:
             ev[n] = [f"found: {x}" for x in lines] + ev[n]
@@ -2141,16 +2143,26 @@ def restart(cid: str) -> list[str]:
     gone = [e.line(s)[2:] for s in BE.TIERS for e in bank.sections.get(s, [])]
     for s in BE.TIERS:
         bank.sections.pop(s, None)
-    try:  # the pins are the pipeline's own preliminary picks (state["pins"]): released for exactly this edit
-        BE.write(run.bank, text, bank.render(), owner=True, released=frozenset(pinned))
-    except BE.BankEditError as e:
-        raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
-    shutil.rmtree(run.mined, ignore_errors=True)
-    kept = (run.measure / BE.EVIDENCE).read_text() if (run.measure / BE.EVIDENCE).exists() else None
-    shutil.rmtree(run.measure, ignore_errors=True)  # memory and probe above all: recall would reuse them
-    if kept is not None:  # where the kept Inbox lines were found is not a measurement: it stays with them
-        run.measure.mkdir(parents=True)
-        (run.measure / BE.EVIDENCE).write_text(kept)
+    # Under the bank lock as one step: the Inbox evidence file is rewritten here, and a bank write elsewhere also
+    # rewrites it. Where the kept Inbox lines were found is not a measurement: it stays with them, but a record
+    # pointing at a harvested line (batch-NN.txt line N) is marked stale, since mined/ goes (its text stays).
+    with BE.bank_lock():
+        try:  # the pins are the pipeline's own preliminary picks (state["pins"]): released for exactly this edit
+            BE.write(run.bank, text, bank.render(), owner=True, released=frozenset(pinned), held=True)
+        except BE.BankEditError as e:
+            raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
+        shutil.rmtree(run.mined, ignore_errors=True)
+        ev = run.measure / BE.EVIDENCE
+        kept = json.loads(ev.read_text()) if ev.exists() else None
+        shutil.rmtree(run.measure, ignore_errors=True)  # memory and probe above all: recall would reuse them
+        if kept is not None:
+            stamp = f" (mined/ deleted by --restart {datetime.now(timezone.utc):%Y-%m-%d})"
+            for recs in kept.values():
+                for r in recs:
+                    if r["source"].startswith("batch-") and "deleted" not in r["source"]:
+                        r["source"] += stamp
+            run.measure.mkdir(parents=True)
+            BE.atomic_write(ev, json.dumps(kept, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
     for p in run.dir.iterdir() if run.dir.exists() else []:
         if p.name not in ("logs", "build.log", "plan-rejected.json"):
             shutil.rmtree(p) if p.is_dir() else p.unlink()

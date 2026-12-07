@@ -27,7 +27,6 @@ UNKNOWN = "unknown"
 MEMORY = "model memory"
 KEYS = {"source", "via", "when", "text", "under"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-MIN_CONTAINED = 4  # a shorter name only matches a source line it equals: "C" or "Go" is in every other line
 LIMIT = 3  # records per lookup kind: enough to show a reviewer the name is listed
 
 
@@ -55,20 +54,15 @@ def check(r) -> None:
         raise ValueError(f"evidence record 'when' must be YYYY-MM-DD: {r!r}")
 
 
-def words(text: str) -> set[str]:
-    """pipeline._norm: lowercase words padded with spaces, with and without camelCase splits."""
-    split = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", text)
-    return {" " + " ".join(re.findall(r"[a-z0-9]+", t.lower())) + " " for t in (text, split)} - {"  "}
+TRAIL = re.compile(r"\s*(\([^)]*\)|\[[^\]]*\])\s*$")  # "Java (programming language)", "Rust[1]"
 
 
-def names_line(names: list[str], line: str) -> bool:
-    """Whether a source line names one of `names`: whole words of it (a short name only as the whole line)."""
-    lw = words(line) | words(re.sub(r"\s*\([^)]*\)\s*$", "", line))  # "AirPower (Apple)" names AirPower
-    for n in names:
-        for k in words(n):
-            if any(k in l if len(k.strip()) >= MIN_CONTAINED else k == l for l in lw):
-                return True
-    return False
+def line_forms(line: str) -> list[str]:
+    """A source line as it may name an answer: whole, and with trailing parentheticals and footnote marks removed."""
+    out = [line]
+    while TRAIL.search(out[-1]) and TRAIL.sub("", out[-1]).strip():
+        out.append(TRAIL.sub("", out[-1]).strip())
+    return out
 
 
 def mined_lines(cid: str) -> list[tuple[str, int, str, str]]:
@@ -154,9 +148,11 @@ class Finder:
                 if url not in seen and len(recs) < LIMIT:
                     seen.add(url)
                     recs.append(record(url, via, when, text=item))
-        hits = [x for x in self.lines if names_line(names, x[3])]
-        exact = {self.norm(n) for n in names}
-        hits.sort(key=lambda x: (self.norm(re.sub(r"\s*\([^)]*\)\s*$", "", x[3])) not in exact, x[0], x[1]))
+        # Only a line that IS the name (whole, or minus a parenthetical or footnote) is a record: whole words inside
+        # a line matched Java to a JavaScript line and Linux to "Linux kernel" (review, 2026-12-06), and the guard
+        # takes a record as proof the answer exists.
+        keys = {self.norm(n) for n in names} - {""}
+        hits = [x for x in self.lines if any(self.norm(f) in keys for f in line_forms(x[3]))]
         for f, i, head, line in hits[:LIMIT]:
             recs.append(record(f"{f} line {i}", via, when, text=line[:200], under=head[:120]))
         if not recs:
@@ -184,14 +180,17 @@ def to_inbox(bank, name: str, via: str, finder: "Finder | None" = None) -> str:
 
 
 def describe(r: dict) -> str:
-    """One record as a line for a model's prompt."""
-    s, extra = r["source"], (f": {r['text']}" if r.get("text") else "")
+    """One record as a line for a model's prompt: what the source says, how exactly it matched, and who recorded it
+    (a record the backfill reconstructed from what was on disk says so)."""
+    s, text = r["source"], r.get("text")
+    by = f" [{'reconstructed later by ' if 'backfill' in r['via'] else 'recorded by '}{r['via']}, {r['when']}]"
     if s == UNKNOWN:
-        return "where it was found was not recorded"
+        return "where it was found was not recorded" + by
     if s == MEMORY:
-        return f"suggested from a model's memory, no source ({r['via']})"
+        return f"suggested from a model's memory, no source ({r.get('under', 'model')})" + by
     if s.startswith("wiki:"):
-        return f"an article in Wikipedia {s[5:]}{extra}"
+        return f"an article in Wikipedia {s[5:]}" + (f", titled exactly: {text}" if text else "") + by
     if s.startswith("http"):
-        return f"listed on {s}{extra}"
-    return f"harvested source line ({r.get('under', '?')}){extra}"
+        return f"listed on {s}" + (f" as exactly: {text}" if text else "") + by
+    stale = " (that harvest was since deleted)" if "deleted" in s else ""
+    return f"a harvested source line{stale} ({r.get('under', '?')}) reading exactly: {text}" + by

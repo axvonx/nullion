@@ -85,7 +85,8 @@ def second_pool(acc: list[dict], seen: set[str]) -> list[dict]:
 
 
 def judge(run: P.Run, b: dict, rows: list[dict]) -> dict[int, dict]:
-    ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows])
+    ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows],
+                              {r["names"][0] for r in rows})  # every row has records (inbox() refuses one without)
     listing = "\n".join(f"{k}. {r['names'][0]}" + (f" (aliases: {', '.join(r['names'][1:])})" if r["names"][1:] else "")
                         + "".join(f"\n    found: {f}" for f in r["found"])
                         + "".join(f"\n    evidence: {e}" for e in ev.get(r["names"][0], [])) for k, r in enumerate(rows))

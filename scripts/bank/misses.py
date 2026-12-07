@@ -44,6 +44,7 @@ norm = _dupes.norm
 TIERS = ["off-by-one", "womm", "npe", "leak", "race", "heisenbug"]
 SECTION_RE = re.compile(r"^## (\S+) · (.+)$")
 GUESS_RE = re.compile(r"^- (.+?) · ×(\d+)$")
+GAME_HEADER = re.compile(r"^# nullion missed guesses \(copied \d{4}-\d{2}-\d{2}\)$")  # src/game/misses.ts
 
 
 def parse_paste(text: str) -> dict[str, dict]:
@@ -195,10 +196,16 @@ def sidecar(src: pathlib.Path) -> pathlib.Path:
 
 
 def paste_evidence(src: pathlib.Path, cats: dict[str, dict]) -> dict[str, dict[str, list[dict]]]:
-    """{id: {guess: records}} for a paste: from its sidecar, which must cover every guess, else "unknown" for all."""
+    """{id: {guess: records}} for a paste: from its sidecar, which must cover every guess. Only the game's own Copy
+    (its header, src/game/misses.ts) has none: its guesses record "unknown". Any other paste without one fails (a
+    script's paste whose sources file was lost or never written must not pass as players' guesses)."""
     f = sidecar(src)
     if not f.exists():
-        via = f"misses.py ({src.name}, no sources file)"
+        head = next((l for l in src.read_text().splitlines() if l.strip()), "")
+        if not GAME_HEADER.match(head):
+            raise SystemExit(f"{src.name}: no {f.name}, and its header {head!r} is not the game's Copy: regenerate the "
+                             f"paste with the script that wrote it (it writes the sources file too)")
+        via = f"misses.py ({src.name}, players' missed guesses)"
         return {cid: {g: [PV.record(PV.UNKNOWN, via)] for g, _ in c["guesses"]} for cid, c in cats.items()}
     side = json.loads(f.read_text())
     out: dict[str, dict[str, list[dict]]] = {}
