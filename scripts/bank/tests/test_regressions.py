@@ -2919,7 +2919,7 @@ class JudgeUnsure(unittest.TestCase):
     def test_unsure_goes_to_the_inbox(self):
         with tempfile.TemporaryDirectory() as d:
             bank = pathlib.Path(d) / "c.md"
-            src = (ROOT / "bank").glob("*/sigint-codename.md").__next__().read_text()
+            src = BE.bank_file("sigint-codename").read_text()  # not a glob: bank/reports/ has a sigint-codename.md too
             bank.write_text(src)
             v = [{"guess": "Zorbulon", "member": False, "unsure": True, "name": "Zorbulon", "tier": "heisenbug", "why": "t"},
                  {"guess": "Sign in", "member": False, "unsure": False, "name": "Sign in", "why": "page text"}]
