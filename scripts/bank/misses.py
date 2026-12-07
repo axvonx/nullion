@@ -23,6 +23,7 @@ import datetime
 import importlib.util
 import json
 import os
+from typing import NamedTuple
 import pathlib
 import re
 import subprocess
@@ -55,6 +56,8 @@ GAME_HEADER = re.compile(r"^# nullion missed guesses \(copied \d{4}-\d{2}-\d{2}\
 JUDGE = os.environ.get("NULLION_MISSES_JUDGE", "haiku")
 if JUDGE not in ("haiku", "gemini"):
     raise SystemExit(f"NULLION_MISSES_JUDGE must be haiku or gemini, got {JUDGE!r}")
+if JUDGE == "gemini" and llm.A_BACKEND != "agy":  # the "gemini" role runs on Claude Haiku unless the backend is agy
+    raise SystemExit("NULLION_MISSES_JUDGE=gemini needs NULLION_A_BACKEND=agy (else the gemini role is Claude Haiku)")
 
 def parse_paste(text: str) -> dict[str, dict]:
     cats: dict[str, dict] = {}
@@ -148,8 +151,17 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
 JUDGE_CHUNK = 25
 
 
+
+class Triaged(NamedTuple):
+    """triage()'s result: `added` counts sure members only; `unsure` the lines the judge could not decide, which went
+    to the Inbox too (recall must not count them as real answers)."""
+    report: list[str]
+    added: int
+    aliased: int
+    unsure: int
+
 def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, log: pathlib.Path,
-           scope: str = "", *, evidence: dict[str, list[dict]]) -> tuple[list[str], int, int]:
+           scope: str = "", *, evidence: dict[str, list[dict]]) -> Triaged:
     """Judge a category's guesses and append the real, unknown ones to its Inbox, each with `evidence[guess]` (where
     that guess was found: provenance records; every guess needs one, "unknown" when the caller cannot say).
     Returns (report lines, added to the Inbox, real and already PLAYABLE under another name). A guess or name found
@@ -166,14 +178,14 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
               f"- {g} (×{n}): **in the Inbox only: still rejected in play until promoted**"
               for g, n in guesses if norm(g) in known]
     if not fresh:
-        return report, 0, 0
+        return Triaged(report, 0, 0, 0)
     if no_llm:
-        return report + [f"- {g} (×{n}): not in the bank (not judged: --no-llm)" for g, n in fresh], 0, 0
+        return Triaged(report + [f"- {g} (×{n}): not in the bank (not judged: --no-llm)" for g, n in fresh], 0, 0, 0)
     verdicts = []
     for i in range(0, len(fresh), JUDGE_CHUNK):
         verdicts += judge(prompt, accepts_line(text), [g for g, _ in fresh[i:i + JUDGE_CHUNK]], log, scope)
     bank = BE.Bank(path, text)
-    lines, aliased = [], 0
+    lines, aliased, unsure = [], 0, []
     for (g, n), v in zip(fresh, verdicts):
         # 2026-12-07: the prompt said "false ... when unsure", and Haiku rejected 1,850 items it did not recognise,
         # many of them real (Gemini called 57 of 100 such rejections members). An unsure item goes to the Inbox,
@@ -197,12 +209,14 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
         if not bank.add_inbox(names, v["tier"], evidence[g]):
             raise RuntimeError(f"{cid}: {names} passed the loose key check but clashes in the bank file")
         lines.append(names[0])
+        if v["unsure"]:
+            unsure.append(names[0])
         known |= {norm(x) for x in names}
         report.append(f"- {g} (×{n}): **to the Inbox**{' (judge unsure)' if v['unsure'] else ''} as {v['name']} "
                       f"({v['tier']}): {v['why']}")
     if lines:
         BE.write_bank(bank, index=False)  # main() rebuilds the index once
-    return report, len(lines), aliased
+    return Triaged(report, len(lines) - len(unsure), aliased, len(unsure))
 
 
 def bank_index() -> None:
@@ -258,7 +272,8 @@ def main() -> None:
         # One category's bad model reply must not cost the others their triage: it is recorded, the rest run,
         # and the run ends non-zero listing every failure (its guesses stay untriaged; rerun to retry them).
         try:
-            lines, n, _ = triage(cid, c["prompt"], c["guesses"], no_llm, log, evidence=found[cid])
+            lines, n, _, u = triage(cid, c["prompt"], c["guesses"], no_llm, log, evidence=found[cid])
+            n += u
         except llm.LLMError as e:
             failed.append(f"{cid}: {e}")
             report += [f"## {cid} · {c['prompt']}", "", f"FAILED, nothing added: {e}", ""]

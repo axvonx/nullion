@@ -224,6 +224,8 @@ def triage_sets(bank: Bank):
             m = re.match(r'- (.+?) \(×\d+\): (.*)', line)
             if not m or cid not in bank.names:
                 continue
+            if '(judge unsure)' in m.group(2):  # undecided by the judge: neither a real answer nor junk
+                continue
             if 'to the Inbox' in m.group(2):
                 real.append((cid, m.group(1)))
             elif 'not an answer' in m.group(2):

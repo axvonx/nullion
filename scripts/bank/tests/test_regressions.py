@@ -589,7 +589,7 @@ class MissesTriage(unittest.TestCase):
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdict), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
-            _, added, _ = MS.triage("thing", "Name a test thing", [("P ||NP", 1)], False, sb.root / "log", evidence={"P ||NP": EV})
+            _, added, _, _ = MS.triage("thing", "Name a test thing", [("P ||NP", 1)], False, sb.root / "log", evidence={"P ||NP": EV})
             self.assertEqual(added, 1)
             self.assertIn("- P parallel-NP (suggested: race)\n", sb.bank.read_text())
 
@@ -603,7 +603,7 @@ class MissesTriage(unittest.TestCase):
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
-            report, added, _ = MS.triage("thing", "Name a test thing", guesses, False, sb.root / "log",
+            report, added, _, _ = MS.triage("thing", "Name a test thing", guesses, False, sb.root / "log",
                                          evidence={g: EV for g, _ in guesses})
             self.assertEqual(added, 1)
             self.assertIn("- Planted Clique conjecture | Planted clique (suggested: race)\n", sb.bank.read_text())
@@ -2182,7 +2182,7 @@ class InboxProvenance(unittest.TestCase):
         GS = load("gap_sweep", "scripts/bank/gap-sweep.py")
         seen = {}
         fake = mock.Mock()
-        fake.triage.side_effect = lambda *a, **k: (seen.update(k), ([], 0, 0))[1]
+        fake.triage.side_effect = lambda *a, **k: (seen.update(k), ([], 0, 0, 0))[1]
         with Sandbox() as sb, mock.patch.object(GS, "CAL", sb.root / "cal"), \
                 mock.patch.object(GS.P, "load_module", lambda name, path: fake):
             (sb.root / "cal" / "w").mkdir(parents=True)
@@ -2897,9 +2897,42 @@ class JudgeUnsure(unittest.TestCase):
             written = {}
             with mock.patch.object(MS, "judge", return_value=v), mock.patch.object(MS, "bank_file", return_value=bank), \
                     mock.patch.object(MS.BE, "write_bank", side_effect=lambda b, **k: written.update(b=b.render())):
-                rep, n, _ = MS.triage("sigint-codename", "p", [("Zorbulon", 1), ("Sign in", 1)], False,
+                rep, n, _, u = MS.triage("sigint-codename", "p", [("Zorbulon", 1), ("Sign in", 1)], False,
                                       pathlib.Path(d) / "log", evidence={"Zorbulon": [PV.record("https://e.org", "t")],
                                                                           "Sign in": [PV.record("https://e.org", "t")]})
-        self.assertEqual(n, 1)
+        self.assertEqual((n, u), (0, 1))  # unsure is not a sure member: recall leaves it out
         self.assertIn("Zorbulon", written["b"].split("## Inbox", 1)[1])
         self.assertTrue(any("(judge unsure)" in r for r in rep))
+
+
+class ReviewTwoFixes(unittest.TestCase):
+    """2026-12-07 review: a malformed outer reply must not become its first inner object; the gemini judge needs agy;
+    saved precision verdicts from the old reviewer are not reused; the unsure marker parses in miss-cause."""
+
+    def test_broken_outer_reply_is_not_an_inner_object(self):
+        import llm
+        for bad in ['{"a": {"m":1},}', '{"a": {"m":1}, "b": {"m":2}', '{"a": {"m":1}, "b": "say "hi""}']:
+            with self.assertRaises(ValueError, msg=bad):
+                llm.extract_json(bad)
+        self.assertEqual(llm.extract_json('[00:00:00] {"ok": 1}'), {"ok": 1})
+
+    def test_gemini_judge_needs_agy(self):
+        import subprocess
+        r = subprocess.run([sys.executable, "-I", "-c", "import sys; sys.path.insert(0, 'scripts/bank'); import misses"],
+                           cwd=ROOT, capture_output=True, text=True,
+                           env={**os.environ, "NULLION_MISSES_JUDGE": "gemini", "NULLION_A_BACKEND": "claude"})
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("needs NULLION_A_BACKEND=agy", r.stderr)
+
+    def test_old_verdicts_not_reused(self):
+        with tempfile.TemporaryDirectory() as d:
+            v = pathlib.Path(d) / "sample-verdicts.json"
+            v.write_text("{}")
+            self.assertFalse(P.reviewed_by_sonnet(v))
+            P.reviewer_mark(v).write_text(P.REVIEWER + "\n")
+            self.assertTrue(P.reviewed_by_sonnet(v))
+
+    def test_miss_cause_reads_unsure_finds(self):
+        MC = load("miss_cause", "scripts/bank/miss-cause.py")
+        line = "- Zorbulon (×1): **to the Inbox** (judge unsure) as Zorbulon (race): t"
+        self.assertTrue(MC.FOUND.match(line))

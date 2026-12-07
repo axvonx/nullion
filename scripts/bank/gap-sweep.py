@@ -33,7 +33,7 @@ def one(writer: str, cid: str) -> dict:
     log = P.REPO / "scripts" / "bank" / "runs" / cid / "logs" / "gap-sweep.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     via = f"gap-sweep.py ({writer}'s calibration probe)"
-    report, added, aliased = misses.triage(cid, b["prompt"], [(g, 1) for g in r["head_missing"]], False, log,
+    report, added, aliased, _ = misses.triage(cid, b["prompt"], [(g, 1) for g in r["head_missing"]], False, log,
                                            P.scope_text(cid) or "",
                                            evidence={g: [PV.record(PV.MEMORY, via)] for g in r["head_missing"]})
     if added:

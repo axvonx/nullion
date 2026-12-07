@@ -27,7 +27,7 @@ import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 SECTION = re.compile(r"^## (\S+) · ")
-FOUND = re.compile(r"^- (.+?) \(×\d+\): \*\*to the Inbox\*\* as (.+) \(([\w-]+)\): ")
+FOUND = re.compile(r"^- (.+?) \(×\d+\): \*\*to the Inbox\*\*(?: \(judge unsure\))? as (.+) \(([\w-]+)\): ")
 HEAD_SPLIT = re.compile(r"\s+[—–-]\s+|:\s+|\t|\s+\(")
 CAUSES = ("no-record", "not-mined", "mentioned", "filtered", "compare", "after-final")
 

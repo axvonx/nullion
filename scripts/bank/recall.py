@@ -210,7 +210,7 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
         real = len(pages)
         line = f"{len(covered)} of {len(pages)} reference articles covered (raw, unjudged: {share:.0%})"
     else:
-        judged, added, aliased = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log",
+        judged, added, aliased, _ = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log",
                                                evidence=found)
         real = len(covered) + aliased + added
         share = (len(covered) + aliased) / real if real else 0.0
