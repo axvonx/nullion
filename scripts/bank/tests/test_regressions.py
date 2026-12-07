@@ -2211,7 +2211,7 @@ class InboxProvenanceReview(unittest.TestCase):
             self.assertEqual(ev_store(sb)["Jenkins-Traub"], EV)
             self.assertNotIn("Jenkins–Traub algorithm", ev_store(sb))
 
-    def test_a_hand_recased_line_keeps_its_record_and_a_stray_record_stops_the_write(self):
+    def test_a_hand_recased_line_keeps_its_record_and_a_hand_deleted_ones_is_archived(self):
         rec = [{"source": "https://x/y", "via": "t", "when": "2026-12-06"}]
         with Sandbox() as sb:
             BE.edit("thing", lambda b: b.add_inbox(["smurf suite"], "race", rec))
@@ -2220,10 +2220,17 @@ class InboxProvenanceReview(unittest.TestCase):
             self.assertEqual(ev_store(sb)["Smurf Suite"], rec)
             self.assertNotIn("smurf suite", ev_store(sb))
             f = sb.root / "measure" / "thing" / BE.EVIDENCE
-            f.write_text(json.dumps({**ev_store(sb), "Ghost": EV}))  # a line removed by hand, its record left behind
-            with self.assertRaisesRegex(BE.BankEditError, "Ghost"):
+            # The owner deletes an Inbox line by hand ("your edits win"): the next write archives its record, says so,
+            # and goes on (it used to refuse every later write).
+            BE.edit("thing", lambda b: b.add_inbox(["Ghost"], "race", [rec[0], *EV]))
+            sb.bank.write_text(sb.bank.read_text().replace("- Ghost (suggested: race)\n", ""))
+            err = io.StringIO()
+            with contextlib.redirect_stderr(err):
                 BE.edit("thing", lambda b: b.add_inbox(["Third"], "race", EV))
-            f.write_text(json.dumps({k: v for k, v in ev_store(sb).items() if k != "Ghost"}))
+            self.assertIn("archived the evidence records of 1 Inbox lines removed by hand (Ghost)", err.getvalue())
+            self.assertNotIn("Ghost", ev_store(sb))
+            arch = json.loads((f.with_name(BE.ORPHANS)).read_text())["Ghost"]
+            self.assertEqual((arch["why"], arch["records"]), ("line gone before this edit", [rec[0], *EV]))
             BE.edit("thing", lambda b: b.remove("Other"))  # a line leaving in this edit drops its record, quietly
             self.assertNotIn("Other", ev_store(sb))
 

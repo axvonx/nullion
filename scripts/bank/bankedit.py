@@ -23,6 +23,7 @@ missing tier section and dropping one left empty. Edits on a Bank never touch th
 `write()` with `bank.renames`.
 """
 import contextlib
+import datetime
 import fcntl
 import json
 import os
@@ -48,6 +49,7 @@ RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-hai
 # Where each Inbox line was found (2026-12-06; scripts/bank/provenance.py has the record format): answer -> [records].
 # write() keeps it: a line new to the Inbox needs a record, and a rename, merge or alias fold carries it.
 EVIDENCE = "inbox-evidence.json"
+ORPHANS = "inbox-evidence-orphans.json"  # records of lines the owner removed by hand: archived by write(), never dropped
 
 TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug",
          "Bit Flip"]
@@ -586,12 +588,14 @@ def _carried(store: dict, renames: dict[str, str]) -> dict:
 
 
 def evidence_text(cid: str, before: "Bank", after: "Bank", raw: str | None, new: dict[str, list[dict]],
-                  inbox_renames: dict[str, str]) -> str | None:
+                  inbox_renames: dict[str, str], orphans: dict | None = None) -> str | None:
     """The new text of measure/<id>/inbox-evidence.json for an edit (None: unchanged), from `raw` (the file as it is,
     or as carry_renames left it for the tier renames). Adds `new`, carries Inbox renames, and moves a record whose
     line went away under a name that is now an alias (a merge, inbox-triage's alias fold) to that line; a line that
     left the bank takes its records with it (inbox-triage keeps rejected lines in design/inbox-rejected/). Raises
-    when a line new to the Inbox has no record: every writer says where its lines came from."""
+    when a line new to the Inbox has no record: every writer says where its lines came from. A record naming no line
+    before or after the edit (the owner deleted the line by hand: an expected edit) goes into `orphans`
+    ({name: records}) for the caller to archive."""
     store = json.loads(raw) if raw else {}
     store = _carried(store, inbox_renames)
     for name, recs in new.items():
@@ -616,10 +620,11 @@ def evidence_text(cid: str, before: "Bank", after: "Bank", raw: str | None, new:
         if k2 is not None:
             out[k2] = _joined(out.get(k2, []), v)
         elif norm(k) not in left and k not in new:
-            stray.append(k)  # names no line, before or after: a line removed by hand, or a record written wrong
+            stray.append(k)  # names no line, before or after: a line the owner removed by hand
     if stray:
-        raise BankEditError(f"{after.path.name}: measure/{cid}/{EVIDENCE} holds records for {stray[:8]}, which no line of "
-                            f"the bank names: put the line back, or delete those keys from the file by hand")
+        if orphans is None:
+            raise BankEditError(f"{after.path.name}: records for {stray[:8]} name no line, and the caller keeps no orphans")
+        orphans.update({k: store[k] for k in stray})
     if not raw and not out:
         return None
     text = json.dumps(out, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
@@ -709,11 +714,23 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
         cid = path.stem
         texts = {path: after, **carry_renames(cid, renames)}  # every file worked out before anything is written
         ev = MEASURE / cid / EVIDENCE
+        orphans: dict = {}
         ev_text = evidence_text(cid, Bank(path, before), Bank(path, after),
-                                texts.get(ev, ev.read_text() if ev.exists() else None), evidence or {}, inbox_renames or {})
+                                texts.get(ev, ev.read_text() if ev.exists() else None), evidence or {}, inbox_renames or {},
+                                orphans)
         if ev_text is not None:
             ev.parent.mkdir(parents=True, exist_ok=True)
             texts[ev] = ev_text
+        if orphans:  # archived with the edit, in the same commit, and said: never dropped silently, never blocking
+            of = ev.with_name(ORPHANS)
+            arch = json.loads(of.read_text()) if of.exists() else {}
+            today = datetime.date.today().isoformat()
+            for k, recs in orphans.items():
+                a = arch.setdefault(k, {"archived": today, "why": "line gone before this edit", "records": []})
+                a["records"] = _joined(a["records"], recs)
+            texts[of] = json.dumps(arch, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+            print(f"{path.name}: archived the evidence records of {len(orphans)} Inbox lines removed by hand "
+                  f"({', '.join(sorted(orphans)[:5])}) to measure/{cid}/{ORPHANS}", file=sys.stderr, flush=True)
         for sub in ("links", "search"):
             f = REPO / "bank" / sub / f"{cid}.json"
             if not f.exists():
