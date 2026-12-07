@@ -39,6 +39,10 @@ CS = load("casing", "scripts/bank/casing.py")
 RS = load("resource", "scripts/bank/resource.py")
 DA = load("discover_authorities", "scripts/bank/discover-authorities.py")
 AF = load("authority_finds", "scripts/bank/authority-finds.py")
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
+import misses as MS  # noqa: E402  # pyright: ignore[reportMissingImports]
+
+EV = [{"source": "unknown", "via": "test", "when": "2026-12-06"}]  # an Inbox line's record of where it was found
 
 BANK = """# Name a test thing
 id: {cid} · domain: test · status: approved
@@ -81,7 +85,10 @@ class Sandbox:
                         mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root),
                         mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test"),
                         mock.patch.object(BE, "REPO", self.root), mock.patch.object(BE, "RUNS", self.root / "runs"), mock.patch.object(BE, "MEASURE", self.root / "measure"),
-                        mock.patch.object(BE, "reindex", lambda: None)]
+                        mock.patch.object(BE, "reindex", lambda: None),
+                        mock.patch.object(PV, "MINED", self.root / "mined"), mock.patch.object(PV, "MEASURE", self.root / "measure"),
+                        mock.patch.object(PV, "DISCOVERY", self.root / "discovery"),
+                        mock.patch.object(PV, "CALIBRATION", self.root / "calibration")]
 
     def __enter__(self):
         for p in self.patches:
@@ -578,7 +585,7 @@ class MissesTriage(unittest.TestCase):
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdict), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
-            _, added, _ = MS.triage("thing", "Name a test thing", [("P ||NP", 1)], False, sb.root / "log")
+            _, added, _ = MS.triage("thing", "Name a test thing", [("P ||NP", 1)], False, sb.root / "log", evidence={"P ||NP": EV})
             self.assertEqual(added, 1)
             self.assertIn("- P parallel-NP (suggested: race)\n", sb.bank.read_text())
 
@@ -592,7 +599,8 @@ class MissesTriage(unittest.TestCase):
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
-            report, added, _ = MS.triage("thing", "Name a test thing", guesses, False, sb.root / "log")
+            report, added, _ = MS.triage("thing", "Name a test thing", guesses, False, sb.root / "log",
+                                         evidence={g: EV for g, _ in guesses})
             self.assertEqual(added, 1)
             self.assertIn("- Planted Clique conjecture | Planted clique (suggested: race)\n", sb.bank.read_text())
             self.assertTrue(any("planted clique (×1)" in r and "this run" in r for r in report), report)
@@ -620,10 +628,10 @@ class BankEdit(unittest.TestCase):
 
     def test_emptied_tier_dropped_and_notes_never_lost(self):
         b = self.bank()
-        b.to_inbox("Plain")
+        b.to_inbox("Plain", EV)
         self.assertIn("- Plain (suggested: heisenbug)", b.render())
         with self.assertRaisesRegex(BE.BankEditError, "has a note"):  # the Inbox holds no notes: refuse, loudly
-            b.to_inbox("Echo-ish")
+            b.to_inbox("Echo-ish", EV)
         b.remove("Echo-ish")
         self.assertNotIn("## Heisenbug", b.render())  # a section the edits emptied is dropped
 
@@ -649,11 +657,11 @@ class BankEdit(unittest.TestCase):
 
     def test_refuses_confirmed_and_owner_lines(self):
         b = self.bank()
-        for op in (lambda: b.to_inbox("Alpha"), lambda: b.remove("Alpha"), lambda: b.rename("Alpha", "A"),
+        for op in (lambda: b.to_inbox("Alpha", EV), lambda: b.remove("Alpha"), lambda: b.rename("Alpha", "A"),
                    lambda: b.merge("Swift", "Alpha")):
             with self.assertRaises(BE.BankEditError):
                 op()
-        for op in (lambda: b.to_inbox("Flip"), lambda: b.remove("Flip"), lambda: b.set_tier("Swift", "Bit Flip")):
+        for op in (lambda: b.to_inbox("Flip", EV), lambda: b.remove("Flip"), lambda: b.set_tier("Swift", "Bit Flip")):
             with self.assertRaises(BE.BankEditError):
                 op()
 
@@ -722,7 +730,7 @@ class BankEdit(unittest.TestCase):
             search.write_text(json.dumps({"Alpha": "qa", "Swift": "qs", "Echo-ish": "qe"}))
 
             def ops(b):
-                b.to_inbox("Swift")
+                b.to_inbox("Swift", EV)
                 b.rename("Echo-ish", "Echo")
                 b.promote("Zeta")
             _, need = BE.edit("thing", ops)
@@ -1144,6 +1152,25 @@ class Restart(unittest.TestCase):
                     P.write_json(run.measure / f, {})
                 self.assertEqual(P.restart("x"), ["Auto one (auto)"])
                 self.assertFalse((root / "measure" / "x").exists())
+
+    def test_restart_keeps_where_the_inbox_lines_were_found(self):  # the Inbox stays, so its records stay
+        P = load("pipeline", "scripts/bank/pipeline.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            bank = root / "x.md"
+            bank.write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Off-by-one\n- Auto one (auto)\n"
+                            "\n## Inbox\n- Kept (suggested: race)\n")
+            with mock.patch.object(P, "bank_path", lambda cid: bank), mock.patch.object(P, "RUNS", root / "runs"), \
+                    mock.patch.object(P, "MINED", root / "mined"), mock.patch.object(P, "MEASURE", root / "measure"), \
+                    mock.patch.object(P.BE, "RUNS", root / "runs"), mock.patch.object(P.BE, "MEASURE", root / "measure"), \
+                    mock.patch.object(P.BE, "reindex"):
+                run = P.Run("x")
+                run.save()
+                P.write_json(run.measure / "probe.json", {})
+                P.write_json(run.measure / P.BE.EVIDENCE, {"Kept": EV})
+                P.restart("x")
+                self.assertFalse((run.measure / "probe.json").exists())
+                self.assertEqual(json.loads((run.measure / P.BE.EVIDENCE).read_text()), {"Kept": EV})
 
     def test_bankedit_releases_only_named_picks_with_owner(self):
         BE = load("bankedit", "scripts/bank/bankedit.py")
@@ -1996,11 +2023,172 @@ class SourceFindingWholeLists(unittest.TestCase):
 
     def test_finds_read_every_page_and_refuse_truncated_ones(self):
         ok = {"url": "u1", "ok": True, "candidate": False, "new": ["Marching cubes"], "new_total": 1}
-        self.assertEqual(AF.pages_new("c", [ok, {"url": "u2", "ok": False}]), [["Marching cubes"]])
+        self.assertEqual(AF.pages_new("c", [ok, {"url": "u2", "ok": False}]), [("u1", ["Marching cubes"])])
         with self.assertRaises(SystemExit):  # checked by the capped version: no new_total
             AF.pages_new("c", [{"url": "u3", "ok": True, "new": ["x"] * 300}])
         with self.assertRaises(SystemExit):  # a list shorter than its count
             AF.pages_new("c", [{"url": "u4", "ok": True, "new": ["x"], "new_total": 2}])
+
+
+def ev_store(sb) -> dict:
+    f = sb.root / "measure" / sb.cid / BE.EVIDENCE
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+class InboxProvenance(unittest.TestCase):
+    """2026-12-06: Inbox lines kept no record of where they were found, so inbox-triage's Haiku guard saw bare names
+    and failed real obscure ones (sigint-codename's Smurf Suite: "No source line names it... cannot confirm"): 5/10,
+    then 4/10, nothing of 81 accepted. Every writer now records it (measure/<id>/inbox-evidence.json) and the guard
+    (Sonnet) is shown it."""
+
+    def test_a_new_inbox_line_without_a_record_is_refused(self):  # a hand-rolled writer cannot skip it
+        with Sandbox() as sb:
+            before = sb.bank.read_text()
+            after = before + "- Newline (suggested: race)\n"
+            with self.assertRaisesRegex(BE.BankEditError, "without a record"):
+                BE.write(sb.bank, before, after)
+            BE.write(sb.bank, before, after, evidence={"Newline": EV})
+            self.assertEqual(ev_store(sb), {"Newline": EV})
+            b = BE.Bank(sb.bank)
+            with self.assertRaisesRegex(BE.BankEditError, "without a record"):
+                b.add_inbox(["Other"], "race", [])
+            with self.assertRaises(BE.BankEditError):
+                b.add_inbox(["Other"], "race", [{"source": "x"}])  # not a record
+
+    def test_records_follow_rename_promote_alias_fold_and_removal(self):
+        with Sandbox() as sb:
+            other = [{"source": "https://example.org/list", "via": "test", "when": "2026-12-06"}]
+            BE.edit("thing", lambda b: (b.add_inbox(["Nu"], "race", EV), b.add_inbox(["Xi"], "npe", other),
+                                        b.add_inbox(["Omicron"], "leak", EV)))
+            BE.edit("thing", lambda b: b.rename("Nu", "Nu prime", keep_old_as_alias=False))  # an Inbox rename
+            self.assertEqual(set(ev_store(sb)), {"Nu prime", "Xi", "Omicron"})
+            BE.edit("thing", lambda b: b.promote("Xi"))  # promoted: the tier line keeps where it was found
+            BE.edit("thing", lambda b: b.rename("Xi", "Xi2"))  # a tier rename: carry_renames
+            self.assertEqual(ev_store(sb)["Xi2"], other)
+
+            def fold(b):  # inbox-triage's alias fold: the line goes, its name becomes an alias of a tier line
+                b.remove("Omicron")
+                b.add_aliases("Xi2", ["Omicron"])
+            BE.edit("thing", fold)
+            self.assertEqual(ev_store(sb)["Xi2"], other + EV)
+            BE.edit("thing", lambda b: b.remove("Nu prime"))  # gone from the bank: its records go too
+            self.assertEqual(set(ev_store(sb)), {"Xi2"})
+
+    def test_carry_renames_moves_the_store(self):
+        with Sandbox() as sb:
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.parent.mkdir(parents=True)
+            f.write_text(json.dumps({"Swift": EV}))
+            out = BE.carry_renames("thing", {"Swift": "Swifter"})
+            self.assertEqual(json.loads(out[f]), {"Swifter": EV})
+
+    def test_misses_triage_records_each_guess_and_refuses_none(self):
+        verdict = [{"guess": "nu", "member": True, "name": "Nu", "tier": "race", "why": "t"}]
+        with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
+                mock.patch.object(MS, "judge", lambda *a, **k: verdict):
+            with self.assertRaisesRegex(ValueError, "no record"):
+                MS.triage("thing", "Name a test thing", [("nu", 1)], False, sb.root / "log", evidence={})
+            MS.triage("thing", "Name a test thing", [("nu", 1)], False, sb.root / "log", evidence={"nu": EV})
+            self.assertEqual(ev_store(sb), {"Nu": EV})
+
+    def test_authority_finds_sidecar_carries_page_urls_into_the_inbox(self):
+        page = {"url": "https://example.org/ant", "ok": True, "new": ['"Smurf Suite"', "Nosey Smurf"], "new_total": 2}
+        page2 = {"url": "https://example.org/gchq", "ok": True, "new": ["Smurf Suite"], "new_total": 1}
+        verdicts = [{"guess": "Nosey Smurf", "member": True, "name": "Nosey Smurf", "tier": "race", "why": "t"},
+                    {"guess": "Smurf Suite", "member": True, "name": "Smurf Suite", "tier": "heisenbug", "why": "t"}]
+        with Sandbox() as sb, mock.patch.object(AF, "D", sb.root / "discovery"), \
+                mock.patch.object(AF.misses, "bank_file", lambda cid: sb.bank), mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
+                mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch("builtins.print"):
+            (sb.root / "discovery").mkdir()
+            (sb.root / "discovery" / "thing.checked.json").write_text(json.dumps([page, page2]))
+            out = sb.root / "finds.md"
+            with mock.patch.object(sys, "argv", ["authority-finds", str(out), "thing"]):
+                AF.main()
+            side = json.loads(MS.sidecar(out).read_text())["thing"]
+            self.assertEqual([r["source"] for r in side["Smurf Suite"]], ["https://example.org/ant", "https://example.org/gchq"])
+            cats = MS.parse_paste(out.read_text())
+            found = MS.paste_evidence(out, cats)["thing"]
+            MS.triage("thing", "x", cats["thing"]["guesses"], False, sb.root / "log", evidence=found)
+            self.assertEqual(ev_store(sb)["Smurf Suite"][0]["source"], "https://example.org/ant")
+            MS.sidecar(out).unlink()  # the game's own paste has none: "unknown", said
+            self.assertEqual(MS.paste_evidence(out, cats)["thing"]["Nosey Smurf"][0]["source"], PV.UNKNOWN)
+
+    def test_precision_moves_record_the_harvested_line(self):  # resource / pipeline precision / precision-sweep
+        with Sandbox() as sb:
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            (sb.root / "mined" / "thing" / "batch-00.txt").write_text("## source: Wikipedia Category:Things (article titles)\nSwift (bird)\n")
+            RS.Resource("thing").to_inbox(["Swift"])
+            rec = ev_store(sb)["Swift"][0]
+            self.assertEqual((rec["source"], rec["text"], rec["under"]),
+                             ("batch-00.txt line 2", "Swift (bird)", "Wikipedia Category:Things (article titles)"))
+            self.assertIn("resource.py", rec["via"])
+            PV.to_inbox(b := BE.Bank(sb.bank), "Plain", "test")  # nothing names it: "unknown", never omitted
+            self.assertEqual(b.evidence["Plain"][0]["source"], PV.UNKNOWN)
+
+    def test_score_candidates_records_its_inbox_lines(self):
+        SC = load("score_candidates", "scripts/score-candidates.py")
+        with Sandbox() as sb:
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            (sb.root / "mined" / "thing" / "batch-00.txt").write_text("## source: o/r/list\nNu\n")
+            (sb.root / "mined" / "thing" / "batch-00.a-candidates.json").write_text(json.dumps(
+                {"thing": [{"name": "Xi", "evidence": "memory: a known one"}]}))
+            got = SC.inbox_evidence("thing", [{"name": "Nu"}, {"name": "Xi"}, {"name": "Rho"}], "score-candidates.py")
+            self.assertEqual([got[n][0]["source"] for n in ("Nu", "Xi", "Rho")], ["batch-00.txt line 2", PV.MEMORY, PV.UNKNOWN])
+
+    def test_gap_sweep_records_model_memory(self):
+        GS = load("gap_sweep", "scripts/bank/gap-sweep.py")
+        seen = {}
+        fake = mock.Mock()
+        fake.triage.side_effect = lambda *a, **k: (seen.update(k), ([], 0, 0))[1]
+        with Sandbox() as sb, mock.patch.object(GS, "CAL", sb.root / "cal"), \
+                mock.patch.object(GS.P, "load_module", lambda name, path: fake):
+            (sb.root / "cal" / "w").mkdir(parents=True)
+            (sb.root / "cal" / "w" / "thing.json").write_text(json.dumps({"head_missing": ["Nu"], "share": 0.5, "head": []}))
+            GS.one("w", "thing")
+        self.assertEqual(seen["evidence"]["Nu"][0]["source"], PV.MEMORY)
+
+    def test_guard_runs_on_sonnet_and_sees_the_evidence(self):
+        """The accept call and the precision guard both get each line's record, and the guard is told that obscure is
+        no reason to reject."""
+        url = "https://example.org/ant-catalog"
+        calls = []
+
+        def fake_call(model, prompt, check, **kw):
+            calls.append((model, prompt))
+            if "You sort answers" in prompt:
+                n = prompt.count("\n    found:")
+                return check({"verdicts": [{"n": k, "v": "accept", "why": "t"} for k in range(n)]})
+            return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "Smurf Suite")})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s: {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
+            BE.edit("thing", lambda b: b.add_inbox(["Smurf Suite"], "heisenbug", [PV.record(url, "test", text="SMURF SUITE")]))
+            with self.assertRaisesRegex(TR.TriageError, "no record of where"):  # Zeta predates the store: backfill first
+                TR.triage("thing", True)
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
+            TR.triage("thing", True)
+        (m1, sort), (m2, guard) = calls
+        self.assertEqual((m1, m2), ("sonnet", "sonnet"))
+        for p in (sort, guard):
+            self.assertIn(f"listed on {url}: SMURF SUITE", p)
+            self.assertIn("Obscure is not a reason to reject", p)
+            self.assertIn("where it was found was not recorded", p)  # Zeta's "unknown", said plainly
+
+    def test_backfill_finds_an_item_on_a_checked_page(self):
+        BF = load("inbox_evidence_backfill", "scripts/bank/inbox-evidence-backfill.py")
+        with Sandbox() as sb:
+            (sb.root / "discovery").mkdir()
+            (sb.root / "discovery" / "thing.checked.json").write_text(json.dumps([
+                {"url": "https://example.org/z", "ok": True, "new": ["“ZETA”", "Other"], "new_total": 2},
+                {"url": "https://example.org/bad", "ok": False}]))
+            sb.bank.write_text(sb.bank.read_text() + "- Lonely (suggested: npe)\n")
+            n = BF.backfill("thing", sb.bank, False)
+            self.assertEqual((n["page"], n[PV.UNKNOWN]), (1, 1))
+            st = ev_store(sb)
+            self.assertEqual((st["Zeta"][0]["source"], st["Zeta"][0]["text"]), ("https://example.org/z", "“ZETA”"))
+            self.assertEqual(st["Lonely"][0]["source"], PV.UNKNOWN)
+            self.assertEqual(BF.backfill("thing", sb.bank, False)["had"], 2)  # a rerun keeps what is recorded
+
 
 if __name__ == "__main__":
     unittest.main()

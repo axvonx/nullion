@@ -12,8 +12,9 @@ Every script that rewrites a bank file goes through `write()`, which, under the 
      - only tier sections and the Inbox, in tier order;
   3. writes the file, then keeps the per-answer files in step: a tiered answer that is gone leaves bank/links and
      bank/search, a renamed one keeps its link and query under its new name (`renames`) and everything else stored
-     under its old one (`carry_renames`: the not-this-article and not-this-tag lists, the run's measurements), and
-     the answers that are new to the tiers are returned: the caller must run the names stages for them (pipeline NAME_STAGES, or
+     under its old one (`carry_renames`: the not-this-article and not-this-tag lists, the run's measurements),
+     measure/<id>/inbox-evidence.json follows the lines (a line new to the Inbox needs a record of where it was
+     found: scripts/bank/provenance.py), and the answers that are new to the tiers are returned: the caller must run the names stages for them (pipeline NAME_STAGES, or
      inbox-triage.py --names-only), because a query or link cannot be invented here.
 
 `Bank` parses a file into sections of entries and offers the edits the pipeline makes (move to the Inbox, promote,
@@ -44,6 +45,9 @@ _held = threading.local()
 # namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
 DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json")  # category -> answer -> titles or tags
 RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json")  # answer -> ...
+# Where each Inbox line was found (2026-12-06; scripts/bank/provenance.py has the record format): answer -> [records].
+# write() keeps it: a line new to the Inbox needs a record, and a rename, merge or alias fold carries it.
+EVIDENCE = "inbox-evidence.json"
 
 TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug",
          "Bit Flip"]
@@ -105,6 +109,8 @@ class Bank:
         self.recased: dict[str, str] = {}  # confirmed lines the owner ticked for a change of letter case, for write()
         self.placeholders: set[str] = set()  # sections that were empty as read (a draft's ## Works on my machine): kept
         self.leads: dict[str, list[str]] = {}  # comment lines between a section heading and its first entry
+        self.evidence: dict[str, list[dict]] = {}  # where the lines this edit put in the Inbox were found, for write()
+        self.inbox_renames: dict[str, str] = {}  # old Inbox first name -> new, for write() (tier renames: renames)
         sec, prev = None, ""
         for at, l in enumerate(self.text.split("\n")):
             if sec is not None and COMMENT.match(l):  # the loader skips them; they stay with what they follow
@@ -174,15 +180,26 @@ class Bank:
         self.sections[s].remove(e)
         return s, e
 
-    def to_inbox(self, name: str) -> str:
-        """An (auto) tier line to the Inbox, suggested its tier. Returns the tier it left."""
+    def _checked(self, name: str, evidence: list[dict]) -> list[dict]:
+        if not evidence:
+            raise BankEditError(f"{self.path.name}: {name!r} goes to the Inbox without a record of where it was found "
+                                f"(a writer that cannot say records source \"unknown\")")
+        for r in evidence:
+            _check_record(r)
+        return list(evidence)
+
+    def to_inbox(self, name: str, evidence: list[dict]) -> str:
+        """An (auto) tier line to the Inbox, suggested its tier, with where it was found (provenance.to_inbox looks
+        it up). Returns the tier it left."""
         s, e = self.find(name, "tiers")
+        evidence = self._checked(name, evidence)
         if not e.auto or s in OWNER:
             raise BankEditError(f"{self.path.name}: {name!r} is a confirmed or owner line; only (auto) lines move")
         if any(NOTE.match(x) for x in e.notes):  # the Inbox holds no notes: dropping one would lose it unseen
             raise BankEditError(f"{self.path.name}: {name!r} has a note; move it to the Inbox by hand")
         self.sections[s].remove(e)
         self.sections.setdefault("Inbox", []).append(Entry(e.names, suggested=SUGGEST[s], notes=e.notes))
+        self.evidence[e.name] = _joined(self.evidence.get(e.name, []), evidence)
         return s
 
     def promote(self, name: str, tier: str | None = None) -> None:
@@ -216,6 +233,10 @@ class Bank:
         e.names = [new, *([old] if keep_old_as_alias and norm(old) != norm(new) else []), *rest]
         if s != "Inbox":
             self.renames[old] = new
+        else:
+            self.inbox_renames[old] = new
+            if old in self.evidence:
+                self.evidence[new] = self.evidence.pop(old)
 
     def add_aliases(self, name: str, aliases: list[str]) -> list[str]:
         """Append aliases to a tier line: the one edit allowed on a confirmed line, the owner's picks included (a
@@ -258,11 +279,14 @@ class Bank:
         self.sections[s].remove(e)
         self.sections.setdefault(tier_heading, []).append(e)
 
-    def add_inbox(self, names: list[str], suggested: str | None) -> bool:
-        """A new Inbox line, unless one of its names is already in the category. Returns whether it was added."""
+    def add_inbox(self, names: list[str], suggested: str | None, evidence: list[dict]) -> bool:
+        """A new Inbox line, unless one of its names is already in the category, with where it was found (records:
+        scripts/bank/provenance.py). Returns whether it was added."""
+        evidence = self._checked(names[0], evidence)
         if {norm(n) for n in names} & self.keys():
             return False
         self.sections.setdefault("Inbox", []).append(Entry(list(names), suggested=suggested))
+        self.evidence[names[0]] = _joined(self.evidence.get(names[0], []), evidence)
         return True
 
     # ---------------------------------------------------------------- output
@@ -515,6 +539,12 @@ def carry_renames(cid: str, renames: dict[str, str]) -> dict[pathlib.Path, str]:
         if any(o in d.get("rises", {}) for o in renames):
             d["rises"] = moved(d["rises"], lambda k: renames.get(k, k))
             put(f, raw, d)
+    f = run / EVIDENCE  # answer -> [records]: both names' records, when the new name already had some
+    if f.exists():
+        raw = f.read_text()
+        d = json.loads(raw)
+        if any(o in d for o in renames):
+            put(f, raw, _carried(d, renames), ensure_ascii=False, sort_keys=True)
     f = run / "tag-judge.json"  # "<answer>\t<tag>" -> verdict, which repeats the answer
     if f.exists():
         raw = f.read_text()
@@ -530,6 +560,66 @@ def carry_renames(cid: str, renames: dict[str, str]) -> dict[pathlib.Path, str]:
                     v["answer"] = renames[v["answer"]]
             put(f, raw, d)
     return out
+
+
+def _check_record(r) -> None:
+    """provenance.check, without importing it (provenance imports misses, which imports this module)."""
+    if not isinstance(r, dict) or set(r) - {"source", "via", "when", "text", "under"} or not {"source", "via", "when"} <= set(r) \
+            or not all(isinstance(v, str) and v.strip() for v in r.values()) or not re.match(r"^\d{4}-\d{2}-\d{2}$", r["when"]):
+        raise BankEditError(f"not an evidence record (source, via, when YYYY-MM-DD; optional text, under): {r!r}")
+
+
+def _joined(*lists: list[dict]) -> list[dict]:
+    """Records of several lists, each once, in order."""
+    out: list[dict] = []
+    for lst in lists:
+        out += [r for r in lst if r not in out]
+    return out
+
+
+def _carried(store: dict, renames: dict[str, str]) -> dict:
+    out: dict = {}
+    for k, v in store.items():
+        k2 = renames.get(k, k)
+        out[k2] = _joined(out.get(k2, []), v)
+    return out
+
+
+def evidence_text(cid: str, before: "Bank", after: "Bank", raw: str | None, new: dict[str, list[dict]],
+                  inbox_renames: dict[str, str]) -> str | None:
+    """The new text of measure/<id>/inbox-evidence.json for an edit (None: unchanged), from `raw` (the file as it is,
+    or as carry_renames left it for the tier renames). Adds `new`, carries Inbox renames, and moves a record whose
+    line went away under a name that is now an alias (a merge, inbox-triage's alias fold) to that line; a line that
+    left the bank takes its records with it (inbox-triage keeps rejected lines in design/inbox-rejected/). Raises
+    when a line new to the Inbox has no record: every writer says where its lines came from."""
+    store = json.loads(raw) if raw else {}
+    store = _carried(store, inbox_renames)
+    for name, recs in new.items():
+        for r in recs:
+            _check_record(r)
+        store[name] = _joined(store.get(name, []), recs)
+    was = {e.name for e in before.inbox()} | set(inbox_renames.values())
+    bare = sorted(e.name for e in after.inbox() if e.name not in was and not store.get(e.name))
+    if bare:
+        raise BankEditError(f"{after.path.name}: new Inbox lines without a record of where they were found: {bare[:8]} "
+                            f"(pass evidence: Bank.add_inbox / to_inbox, or write(evidence=...))")
+    firsts = {e.name for lst in after.sections.values() for e in lst}
+    alias_of = {norm(n): e.name for lst in after.sections.values() for e in lst for n in e.names[1:]}
+    out = {k: v for k, v in store.items() if k in firsts}  # a line's own records first, then any folded into it
+    for k, v in store.items():
+        k2 = None if k in firsts else alias_of.get(norm(k))
+        if k2 is not None:
+            out[k2] = _joined(out.get(k2, []), v)
+    if not raw and not out:
+        return None
+    text = json.dumps(out, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+    return None if text == raw else text
+
+
+def load_evidence(cid: str) -> dict[str, list[dict]]:
+    """The category's Inbox evidence store ({} when none was written yet)."""
+    f = MEASURE / cid / EVIDENCE
+    return json.loads(f.read_text()) if f.exists() else {}
 
 
 def reindex() -> None:
@@ -587,10 +677,13 @@ def bank_lock():
 
 def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str] | None = None,
           owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset(),
-          released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None) -> list[str]:
-    """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers. `before` is the
-    text the edit was made from (a different file on disk is a stale edit). Returns the tiered answers new to the
-    file: they need the names stages. `held`: the caller already holds the bank lock in this thread (checked)."""
+          released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None,
+          evidence: dict[str, list[dict]] | None = None, inbox_renames: dict[str, str] | None = None) -> list[str]:
+    """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers and
+    measure/<id>/inbox-evidence.json to its lines. `before` is the text the edit was made from (a different file on
+    disk is a stale edit). `evidence`: where the lines this edit puts in the Inbox were found (bank.evidence); every
+    line new to the Inbox needs one. Returns the tiered answers new to the file: they need the names stages. `held`:
+    the caller already holds the bank lock in this thread (checked)."""
     renames = renames or {}
     if held and not getattr(_held, "on", False):
         raise BankEditError("write(held=True) but this thread does not hold the bank lock")
@@ -605,6 +698,12 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
                 raise BankEditError(f"{path.name}: rename {o!r} -> {n!r} does not match the edit")
         cid = path.stem
         texts = {path: after, **carry_renames(cid, renames)}  # every file worked out before anything is written
+        ev = MEASURE / cid / EVIDENCE
+        ev_text = evidence_text(cid, Bank(path, before), Bank(path, after),
+                                texts.get(ev, ev.read_text() if ev.exists() else None), evidence or {}, inbox_renames or {})
+        if ev_text is not None:
+            ev.parent.mkdir(parents=True, exist_ok=True)
+            texts[ev] = ev_text
         for sub in ("links", "search"):
             f = REPO / "bank" / sub / f"{cid}.json"
             if not f.exists():
@@ -632,4 +731,10 @@ def edit(cid: str, fn, *, owner: bool = False, index: bool = True) -> tuple[obje
     after = bank.render()
     if after == bank.text:
         return result, []
-    return result, write(path, bank.text, after, renames=bank.renames, owner=owner, index=index, recased=bank.recased)
+    return result, write_bank(bank, owner=owner, index=index)
+
+
+def write_bank(bank: Bank, **kw) -> list[str]:
+    """write() for an edited Bank: its renames, recasings, Inbox renames and Inbox evidence go with it."""
+    return write(bank.path, bank.text, bank.render(), renames=bank.renames, recased=bank.recased,
+                 evidence=bank.evidence, inbox_renames=bank.inbox_renames, **kw)

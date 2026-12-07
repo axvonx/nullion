@@ -40,6 +40,7 @@ import sys
 REPO = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts" / "bank"))
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]  (where Inbox lines were found)
 TABLES = ["kernel", "dblp", "arxiv"]
 WEIGHTS = {"kernel": 0.5, "dblp": 1.0, "arxiv": 1.0}
 # Minimum score per tier, most common first; anything below the last is heisenbug. Fitted to pilot judgements.
@@ -72,6 +73,15 @@ HEADING_OF = {v: k for k, v in TIER_HEADINGS.items()}
 ORDER = list(HEADING_OF)
 SUGGESTED = re.compile(r"^(.*?)\s+\(suggested: ([a-z-]+)\)$")
 AUTO = re.compile(r"\s+\(auto\)$")
+
+
+def inbox_evidence(tag: str, entries: list[dict], via: str) -> dict[str, list[dict]]:
+    """Where each candidate going to the Inbox was found: the harvested lines naming it (the filter's own quotes are
+    not kept in final.json), "model memory" when the filter kept it from memory, else "unknown"."""
+    if not entries:
+        return {}
+    finder = PV.Finder(tag, PV.game_norm())
+    return {e["name"]: finder.find([e["name"], *e.get("aliases", [])], via) for e in entries}
 
 
 def bank_file(tag: str) -> pathlib.Path:
@@ -249,7 +259,8 @@ def main() -> None:
             keep += [f"{entry_line(r['e'])} (suggested: {r['tier']})" for r in low]
             if keep:
                 out += ["", "## Inbox", *keep]
-            BE.write(path, before, "\n".join(out) + "\n", index=False, owner=True)  # a fresh draft: no picks or confirmed lines yet
+            BE.write(path, before, "\n".join(out) + "\n", index=False, owner=True,  # a fresh draft: no picks or confirmed lines yet
+                     evidence=inbox_evidence(tag, [r["e"] for r in low], "score-candidates.py (low confidence after escalation)"))
             merged[tag] = f"filled {len(rows)} answers"
         else:
             new = [r for r in rows if not ({n.lower() for n in [r["e"]["name"], *r["e"].get("aliases", [])]} & bank["keys"])]
@@ -258,7 +269,8 @@ def main() -> None:
                 if not bank["inbox"] and "\n## Inbox" not in text:
                     text += "\n\n## Inbox"
                 text += "\n" + "\n".join(f"{entry_line(r['e'])} (suggested: {r['tier']})" for r in new)
-                BE.write(path, before, text + "\n", index=False)
+                BE.write(path, before, text + "\n", index=False,
+                         evidence=inbox_evidence(tag, [r["e"] for r in new], "score-candidates.py (new to a built category)"))
             merged[tag] = f"{len(new)} new candidates to the Inbox"
         reports[tag] = report
 

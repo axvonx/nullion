@@ -3,6 +3,11 @@
 
 Usage: python3 -I scripts/bank/misses.py <pasted file> [--no-llm]
 
+Where each Inbox line was found (measure/<id>/inbox-evidence.json, scripts/bank/provenance.py) comes from a sidecar
+`<pasted file>.sources.json` ({id: {guess: [records]}}) that the script writing the paste leaves next to it
+(authority-finds.py: the pages each item was listed on; recall.py: the Wikipedia category). A paste without one (the
+game's Copy) records source "unknown".
+
 Reads the Markdown the game copies (`## <question id> · <prompt>` sections of `- <guess> · ×<n>` lines; see
 src/game/misses.ts). For each category:
   1. guesses the bank (answers, aliases, Inbox) already knows, by the game's own normalization, are skipped: the
@@ -16,6 +21,7 @@ A report goes next to the input (`<input>.triage.md`): every guess and what happ
 """
 import datetime
 import importlib.util
+import json
 import pathlib
 import re
 import subprocess
@@ -25,6 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 
 # The game's normalization, as the content scripts share it (src/core/normalize-scripts.test.ts keeps it in step).
@@ -125,10 +132,14 @@ JUDGE_CHUNK = 25
 
 
 def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, log: pathlib.Path,
-           scope: str = "") -> tuple[list[str], int, int]:
-    """Judge a category's guesses and append the real, unknown ones to its Inbox.
+           scope: str = "", *, evidence: dict[str, list[dict]]) -> tuple[list[str], int, int]:
+    """Judge a category's guesses and append the real, unknown ones to its Inbox, each with `evidence[guess]` (where
+    that guess was found: provenance records; every guess needs one, "unknown" when the caller cannot say).
     Returns (report lines, added to the Inbox, real and already PLAYABLE under another name). A guess or name found
     only in the Inbox is reported as such, loudly: it is still rejected in play until someone promotes it."""
+    lacking = [g for g, _ in guesses if not evidence.get(g)]
+    if lacking:
+        raise ValueError(f"{cid}: no record of where these guesses were found: {lacking[:8]}")
     path = bank_file(cid)
     text = path.read_text()
     known = known_keys(text)
@@ -163,13 +174,13 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
         # The guess as typed becomes an alias, unless it holds '|', the alias separator (scraped "P ||NP"): the judged
         # name, which the judge may not give a '|', carries the entry alone.
         names = [v["name"]] + ([g] if norm(g) != norm(v["name"]) and "|" not in g else [])
-        if not bank.add_inbox(names, v["tier"]):
+        if not bank.add_inbox(names, v["tier"], evidence[g]):
             raise RuntimeError(f"{cid}: {names} passed the loose key check but clashes in the bank file")
         lines.append(names[0])
         known |= {norm(x) for x in names}
         report.append(f"- {g} (×{n}): **to the Inbox** as {v['name']} ({v['tier']}): {v['why']}")
     if lines:
-        BE.write(path, text, bank.render(), index=False)  # main() rebuilds the index once
+        BE.write_bank(bank, index=False)  # main() rebuilds the index once
     return report, len(lines), aliased
 
 
@@ -179,6 +190,31 @@ def bank_index() -> None:
         raise SystemExit(f"npm run bank:index failed:\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}")
 
 
+def sidecar(src: pathlib.Path) -> pathlib.Path:
+    return src.with_name(src.name + ".sources.json")
+
+
+def paste_evidence(src: pathlib.Path, cats: dict[str, dict]) -> dict[str, dict[str, list[dict]]]:
+    """{id: {guess: records}} for a paste: from its sidecar, which must cover every guess, else "unknown" for all."""
+    f = sidecar(src)
+    if not f.exists():
+        via = f"misses.py ({src.name}, no sources file)"
+        return {cid: {g: [PV.record(PV.UNKNOWN, via)] for g, _ in c["guesses"]} for cid, c in cats.items()}
+    side = json.loads(f.read_text())
+    out: dict[str, dict[str, list[dict]]] = {}
+    for cid, c in cats.items():
+        got = side.get(cid, {})
+        lacking = [g for g, _ in c["guesses"] if not got.get(g)]
+        if lacking:
+            raise SystemExit(f"{f.name}: {cid}: no sources for {len(lacking)} guesses ({lacking[:5]}): regenerate the "
+                             f"paste and its sources file together")
+        for recs in got.values():
+            for r in recs:
+                PV.check(r)
+        out[cid] = got
+    return out
+
+
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
@@ -186,6 +222,7 @@ def main() -> None:
     src = pathlib.Path(args[0])
     no_llm = "--no-llm" in sys.argv
     cats = parse_paste(src.read_text())
+    found = paste_evidence(src, cats)
     log = src.with_suffix(".llm.log")
     report = [f"# Missed-guess triage: {src.name} ({datetime.date.today().isoformat()})", ""]
     added = 0
@@ -194,7 +231,7 @@ def main() -> None:
         # One category's bad model reply must not cost the others their triage: it is recorded, the rest run,
         # and the run ends non-zero listing every failure (its guesses stay untriaged; rerun to retry them).
         try:
-            lines, n, _ = triage(cid, c["prompt"], c["guesses"], no_llm, log)
+            lines, n, _ = triage(cid, c["prompt"], c["guesses"], no_llm, log, evidence=found[cid])
         except llm.LLMError as e:
             failed.append(f"{cid}: {e}")
             report += [f"## {cid} · {c['prompt']}", "", f"FAILED, nothing added: {e}", ""]

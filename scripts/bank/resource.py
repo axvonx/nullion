@@ -39,6 +39,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402
 
 STEPS = ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names", "recall", "precision", "report"]
@@ -349,8 +350,9 @@ class Resource:
         """Move these added (auto) tier lines to the Inbox (suggested: their tier) for the owner. bankedit drops their
         keys from bank/links and bank/search and refuses anything but an added (auto) line. Returns the names moved."""
         def move(bank):
+            finder = PV.Finder(self.cid, PV.game_norm())
             for n in names:
-                bank.to_inbox(n)
+                PV.to_inbox(bank, n, "resource.py (re-source addition flagged by the reviewer)", finder)
             return list(names)
         try:
             moved, _ = BE.edit(self.cid, move)

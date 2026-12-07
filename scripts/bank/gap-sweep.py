@@ -19,6 +19,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 CAL = P.REPO / "design" / "recall" / "calibration"
 
@@ -31,8 +32,10 @@ def one(writer: str, cid: str) -> dict:
         raise SystemExit(f"{cid} is {b['status']}: the sweep is for approved banks (drafts have the recall gate)")
     log = P.REPO / "scripts" / "bank" / "runs" / cid / "logs" / "gap-sweep.log"
     log.parent.mkdir(parents=True, exist_ok=True)
+    via = f"gap-sweep.py ({writer}'s calibration probe)"
     report, added, aliased = misses.triage(cid, b["prompt"], [(g, 1) for g in r["head_missing"]], False, log,
-                                           P.scope_text(cid) or "")
+                                           P.scope_text(cid) or "",
+                                           evidence={g: [PV.record(PV.MEMORY, via)] for g in r["head_missing"]})
     if added:
         P.BE.reindex()
     return {"cid": cid, "prompt": b["prompt"], "share": r["share"], "head": len(r["head"]), "added": added,
