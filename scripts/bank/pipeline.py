@@ -1441,7 +1441,9 @@ def obvious_bounds(n_answers: int | None) -> tuple[int, int, int]:
     the 1990s) is held to about a third of its answers, or "obvious" swallows its whole tail, Bit Flip included."""
     if n_answers is None or n_answers >= 90:
         return 15, 30, 60
-    lo = max(5, min(15, n_answers // 4))
+    # The floor is 2, not 5: a 9-answer draft (software-easter-egg) asked for "5 to 5" groups, a window a model
+    # misses, and the recall stage crashed instead of measuring (2026-12-07).
+    lo = max(2, min(15, n_answers // 4))
     return lo, max(lo, n_answers // 3), max(lo, n_answers // 2)
 
 

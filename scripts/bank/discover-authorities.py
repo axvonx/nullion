@@ -86,17 +86,23 @@ NAV = {"contents", "current events", "random article", "about wikipedia", "conta
        "jump to search", "see also", "references", "external links", "index", "modules", "faq", "sign in", "article"}
 
 
-def clean_item(t: str) -> str | None:
+def clean_item(t: str, numeric: bool = False) -> str | None:
     """A page item as a candidate answer, or None for page furniture: navigation words, numbered headings,
-    language links (no Latin letters), citations; a man page's "(2)" section suffix is dropped."""
+    language links (no Latin letters), citations; a man page's "(2)" section suffix is dropped. In a `numeric`
+    category (some answer is a bare number: IEEE 802.18, HTTP 418) an item that starts with a digit is kept: the
+    headings and no-letters rules dropped "802.18 – Radio Regulatory TAG" unjudged (owner's miss, 2026-12-06)."""
     t = re.sub(r"\(\d[a-z]?\)$", "", t).strip()
     t = re.split(r"\s+[–—-]\s+|\s*\(|,\s|:\s|;\s", t)[0].strip(" .")  # "ext3 – A journaled ext2" -> "ext3"
-    if t.lower().strip("()") in NAV or re.match(r"^\d+(\.\d+)*\s", t) or not re.search(r"[A-Za-z]", t) or t.startswith("["):
+    if t.lower().strip("()") in NAV or t.startswith("["):
+        return None
+    if numeric and re.match(r"\d", t):
+        return t
+    if re.match(r"^\d+(\.\d+)*\s", t) or not re.search(r"[A-Za-z]", t):
         return None
     return t
 
 
-def items(page: str) -> list[str]:
+def items(page: str, numeric: bool = False) -> list[str]:
     """List items, first table cells and link texts: where enumerations live. On a MediaWiki page only the article
     body counts (its sidebar, language links and footer are furniture)."""
     body = re.search(r'id="mw-content-text"(.*?)(?:id="catlinks"|class="printfooter"|id="footer")', page, re.S)
@@ -110,16 +116,10 @@ def items(page: str) -> list[str]:
     for x in out:
         t = html.unescape(re.sub(r"<[^>]+>", " ", x))
         t = re.sub(r"\s+", " ", t).strip()
-        t = clean_item(t) if 1 < len(t) <= 60 else None
+        t = clean_item(t, numeric) if 1 < len(t) <= 60 else None
         if t:
             clean.append(t)
     return list(dict.fromkeys(clean))
-
-
-def shape(t: str) -> tuple:
-    """Case pattern, spacing and rough length of an item."""
-    case = "U" if t.isupper() else "l" if t.islower() else "T"
-    return (case, " " in t, min(len(t) // 8, 3))
 
 
 def names_in(text_norms: set[str], names: list[list[str]]) -> int:
@@ -133,18 +133,21 @@ def check(url: str, head: list[list[str]], allans: list[list[str]], keys: set[st
         return {"url": url, "ok": False, "note": f"{type(e).__name__}: {str(e)[:100]}"}
     text = html.unescape(re.sub(r"<[^>]+>", " ", page))
     norms = pipeline._norm(text[:6_000_000])
-    its = items(page)
-    # Keep only new items shaped like the page's items the bank already has (all-caps E... for errno, Title Case
-    # for languages): the rest is navigation ("Sign in", "FAQ", row numbers).
-    known_shapes = {shape(t) for t in its if misses.norm(t) in keys}
-    unknown = [t for t in its if misses.norm(t) and misses.norm(t) not in keys and not re.fullmatch(r"[\d\s.,%-]+", t)]
-    new = [t for t in unknown if shape(t) in known_shapes]
+    numeric = any(re.fullmatch(r"[\d\s.,%-]+", k) for k in keys)
+    its = items(page, numeric)
+    # Every item the bank doesn't hold goes on to the judge (misses.py), whatever its shape. A shape filter here (case,
+    # spacing and length like the page's items the bank already has) dropped 148,135 items unjudged, half of all
+    # (owner, 2026-12-07: "capping is exactly what we don't want"); with few known answers on a page it dropped every
+    # item (hardware-flaw: 1,263 of 1,263). Bare numbers (row numbers, years) are dropped only in a category none of
+    # whose answers is a bare number; HTTP status codes keep theirs.
+    new = [t for t in its if misses.norm(t) and misses.norm(t) not in keys
+           and (numeric or not re.fullmatch(r"[\d\s.,%-]+", t))]
     # Every new item is kept, never a prefix: gap triage (authority-finds.py) reads this list as the whole page. A
     # `new[:300]` here once dropped ~1,000 items of a 1,347-item page unseen (Marching cubes among them, 2026-12-06).
-    # `new_total` lets the reader check that; the shape filter's drops are kept too, so they can be looked at.
+    # `new_total` lets the reader check that.
     return {"url": url, "ok": True, "head": names_in(norms, head), "head_total": len(head),
             "bank": names_in(norms, allans), "bank_total": len(allans), "items": len(its),
-            "new": new, "new_total": len(new), "shape_dropped": [t for t in unknown if shape(t) not in known_shapes]}
+            "new": new, "new_total": len(new)}
 
 
 def discover(cid: str) -> dict:

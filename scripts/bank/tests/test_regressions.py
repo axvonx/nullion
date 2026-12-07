@@ -2017,9 +2017,21 @@ class SourceFindingWholeLists(unittest.TestCase):
         keys = {DA.misses.norm(f"Known algo {i}") for i in range(3)}
         with mock.patch.object(DA, "fetch", return_value=page):
             got = DA.check("https://example.org/list", [["Known algo 0"]], [["Known algo 0"]], keys)
-        self.assertEqual(got["new_total"], 450)
-        self.assertEqual(len(got["new"]), 450)
-        self.assertIn("WIDGET", got["shape_dropped"])  # the shape filter's drops are recorded, not lost
+        self.assertEqual(got["new_total"], 451)
+        self.assertEqual(len(got["new"]), 451)
+        self.assertIn("WIDGET", got["new"])  # 2026-12-07: no shape filter; it dropped 148,135 items unjudged
+
+    def test_check_judges_every_shape_and_numbers_only_where_answers_are_numbers(self):
+        """A shape filter keyed on the bank's known answers dropped every item of a thin category (hardware-flaw:
+        1,263 of 1,263, against 6 known answers)."""
+        page = '<div id="mw-content-text"><ul><li>Pentium FDIV bug</li><li>ROWHAMMER</li><li>red ring of death</li>'
+        page += '<li>418</li><li>1994</li><li>802.18 – Radio Regulatory TAG</li></ul></div><div id="footer">'
+        with mock.patch.object(DA, "fetch", return_value=page):
+            got = DA.check("u", [], [], {DA.misses.norm("Pentium FDIV bug")})
+        self.assertEqual(got["new"], ["ROWHAMMER", "red ring of death"])  # bare numbers: no answer here is one
+        with mock.patch.object(DA, "fetch", return_value=page):
+            got = DA.check("u", [], [], {DA.misses.norm("404")})
+        self.assertEqual(got["new"], ["Pentium FDIV bug", "ROWHAMMER", "red ring of death", "418", "1994", "802.18"])
 
     def test_finds_read_every_page_and_refuse_truncated_ones(self):
         ok = {"url": "u1", "ok": True, "candidate": False, "new": ["Marching cubes"], "new_total": 1}
@@ -2028,6 +2040,11 @@ class SourceFindingWholeLists(unittest.TestCase):
             AF.pages_new("c", [{"url": "u3", "ok": True, "new": ["x"] * 300}])
         with self.assertRaises(SystemExit):  # a list shorter than its count
             AF.pages_new("c", [{"url": "u4", "ok": True, "new": ["x"], "new_total": 2}])
+
+    def test_finds_read_an_old_checks_shape_dropped_items(self):
+        old = {"url": "u1", "ok": True, "new": ["Marching cubes"], "new_total": 1, "shape_dropped": ["ROWHAMMER"]}
+        self.assertEqual(AF.pages_new("c", [old]), [("u1", ["Marching cubes", "ROWHAMMER"])])
+        self.assertEqual(AF.pages_new("c", [old], only_shape_dropped=True), [("u1", ["ROWHAMMER"])])
 
 
 def ev_store(sb) -> dict:
@@ -2784,3 +2801,20 @@ class MinerVerdicts(unittest.TestCase):
             self.escalate({"thing": kept, "dropped": [{"n": 1, "why": "a"}, {"n": 2, "why": "b"}]})
         with self.assertRaisesRegex(ValueError, r"two kept entries: 1"):
             self.escalate({"thing": kept + [{**kept[0], "name": "Other"}], "dropped": [{"n": 2, "why": "b"}]})
+
+
+class ObviousBoundsSmallCategory(unittest.TestCase):
+    """2026-12-07: a 9-answer draft got a 5-to-5 window for its obvious list; Sonnet missed it twice and the recall
+    stage failed with a ValueError instead of a measurement."""
+
+    def test_small_category_window_is_not_degenerate(self):
+        lo, target, hi = P.obvious_bounds(9)
+        self.assertEqual((lo, target, hi), (2, 3, 4))
+        self.assertLess(lo, hi)
+
+    def test_window_never_degenerate_from_8_answers_up(self):
+        for n in range(8, 200):
+            lo, target, hi = P.obvious_bounds(n)
+            self.assertLessEqual(lo, target)
+            self.assertLessEqual(target, hi)
+            self.assertLess(lo, hi, n)
