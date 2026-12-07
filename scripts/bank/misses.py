@@ -132,8 +132,11 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
         if not isinstance(o, list) or len(o) != len(guesses):
             raise ValueError(f"need a JSON list of exactly {len(guesses)} objects, one per guess, in order")
         for want, v in zip(guesses, o):
-            if not isinstance(v, dict) or v.get("guess") != want:
+            # One guess alone can't be out of order: a reply that rewrote its echo (a scraped "• It contains ..." came
+            # back without the bullet, 2026-12-07) still answers it. Two or more must echo exactly.
+            if not isinstance(v, dict) or (v.get("guess") != want and len(guesses) > 1):
                 raise ValueError(f"object for {want!r} missing or out of order")
+            v["guess"] = want
             if not isinstance(v.get("member"), bool) or not isinstance(v.get("name"), str) or not v["name"].strip():
                 raise ValueError(f"{want!r}: member must be a boolean and name a non-empty string")
             if "|" in v["name"]:
