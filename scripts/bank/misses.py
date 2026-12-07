@@ -210,6 +210,19 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
     with concurrent.futures.ThreadPoolExecutor(JUDGE_JOBS) as ex:
         verdicts = [v for vs in ex.map(lambda gs: judge_split(prompt, accepts_line(text), gs, log, scope), batches)
                     for v in vs]
+    # Judging can take half an hour; the file may have changed meanwhile (another run added Inbox lines), and writing
+    # the copy read at the start was refused as stale, losing every verdict (penetration-testing-tool, 2026-12-07).
+    # The verdicts are applied to the file as it is now, under the bank lock.
+    with BE.bank_lock():
+        return _apply(cid, path, fresh, verdicts, report, evidence)
+
+
+def _apply(cid: str, path: pathlib.Path, fresh: list[tuple[str, int]], verdicts: list[dict], report: list[str],
+           evidence: dict[str, list[dict]]) -> Triaged:
+    """triage()'s write step, with the bank lock held: the verdicts onto the bank file as it is now."""
+    text = path.read_text()
+    known = known_keys(text)
+    playable = playable_keys(text)
     bank = BE.Bank(path, text)
     lines, aliased, unsure = [], 0, []
     for (g, n), v in zip(fresh, verdicts):
@@ -241,7 +254,7 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
         report.append(f"- {g} (×{n}): **to the Inbox**{' (judge unsure)' if v['unsure'] else ''} as {v['name']} "
                       f"({v['tier']}): {v['why']}")
     if lines:
-        BE.write_bank(bank, index=False)  # main() rebuilds the index once
+        BE.write_bank(bank, index=False, held=True)  # main() rebuilds the index once
     return Triaged(report, len(lines) - len(unsure), aliased, len(unsure))
 
 
