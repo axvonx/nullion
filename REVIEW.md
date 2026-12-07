@@ -33,6 +33,19 @@ queue current").
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
 
+## Three drafts just under the recall bar (2026-12-07)
+
+Their Inboxes are triaged and re-source is done; each is 3–6 points short of the 80% head-recall bar, and some of the
+"missing" well-known answers are doubtful members. Rule on the misses (a line each: add, or drop from the probe), or
+lower nothing and leave them stopped. Probe files: `design/recall/<id>-probe.md`.
+
+- **computer-film** (76%): The Girl with the Dragon Tattoo, Algorithm, Digimon Adventure, Maniac, Startup, Chuck,
+  Dilbert, Digimon: The Movie, The Pirates of Silicon Valley, Lain. Chuck, Dilbert, Maniac and Lain are TV series:
+  does the category take series?
+- **fictional-hacker** (77%): Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton.
+- **vaporware** (74%): Perfect Dark, Metroid Prime 4, Vampire: The Masquerade – Bloodlines 2, Nintendo 64DD. Three of
+  the four eventually shipped: does "vaporware" take long-delayed products that shipped?
+
 Settled 2026-12-05: all six earlier sheets, with Claude's recommendations (owner: "settle all outstanding
 reviews with the recommendations you've set, I agree on them"):
 
