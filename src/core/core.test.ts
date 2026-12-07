@@ -186,6 +186,33 @@ describe('matching', () => {
       expect(locks.check('ext3')).toMatchObject({ kind: 'accepted', corrected: false });
     });
 
+    it('a typo never crosses to a different model: digits and a 2+ character end are part of the name', () => {
+      // Owner playtest 2026-12-07 (GitHub #7): "Macintosh SE" scored as the Macintosh 128K, "Amiga 600" as the Amiga 500.
+      const computers = new CategoryIndex(
+        [
+          { name: 'Apple Macintosh 128K', tier: 'off-by-one', keys: ['applemacintosh128k', 'macintosh128k', 'macintosh'] },
+          { name: 'Amiga 500', tier: 'off-by-one', keys: ['amiga500', 'a500'] },
+          { name: 'Atari 800', tier: 'npe', keys: ['atari800'] },
+          { name: 'Commodore 64', tier: 'off-by-one', keys: ['commodore64', 'c64'] },
+        ],
+        'Name a home computer from the 1980s',
+      );
+      for (const other of ['Macintosh SE', 'Macintosh II', 'Macintosh XL', 'Macintosh 512K', 'MacintoshSE', 'Amiga 600', 'Atari 800XL', 'Commodore 65']) {
+        expect(computers.check(other).kind, other).toBe('rejected');
+      }
+      // Real typos still land: a slipped letter, a missing letter, a doubled one.
+      for (const [typo, name] of [
+        ['Macintosch', 'Apple Macintosh 128K'],
+        ['Comodore 64', 'Commodore 64'],
+        ['Amigaa 500', 'Amiga 500'],
+        ['Atari 8000', undefined],
+      ] as const) {
+        const r = computers.check(typo);
+        if (name === undefined) expect(r.kind, typo).toBe('rejected');
+        else expect(r.kind === 'accepted' && r.entry.name, typo).toBe(name);
+      }
+    });
+
     it('one typo on a long name is a sure correction; short names and two typos are not', () => {
       expect(locks.check('spinlcok')).toMatchObject({ kind: 'accepted', corrected: true, sure: true });
       expect(locks.check('mutx')).toMatchObject({ kind: 'rejected' });

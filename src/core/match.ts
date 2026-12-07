@@ -47,6 +47,18 @@ function isAdjacentSwap(a: string, b: string): boolean {
   return diff.length === 2 && diff[1] === diff[0]! + 1 && a[diff[0]!] === b[diff[1]!] && a[diff[1]!] === b[diff[0]!];
 }
 
+/**
+ * True when `guess` and `key` (both normalized) name different things however close they are, so the typo budget must
+ * not join them: their digits differ ("amiga600" / "amiga500", "macintosh512k" / "macintosh"), or one is the other
+ * with 2+ characters on one end ("macintoshse" / "macintosh", "atari800xl" / "atari800"). Owner playtest 2026-12-07.
+ */
+export function namesAnotherModel(guess: string, key: string): boolean {
+  const digits = (s: string) => (s.match(/\p{N}+/gu) ?? []).join(',');
+  if (digits(guess) !== digits(key)) return true;
+  const [short, long] = guess.length <= key.length ? [guess, key] : [key, guess];
+  return long.length - short.length >= 2 && (long.startsWith(short) || long.endsWith(short));
+}
+
 /** A one-typo correction of a name this long is accepted without asking, even when the player asked to confirm. */
 export const SURE_CORRECTION_LEN = 7;
 
@@ -265,6 +277,7 @@ export class CategoryIndex {
     let tie = false;
     for (const [k, e] of this.candidates()) {
       if (Math.abs(k.length - n.length) > budget) continue;
+      if (namesAnotherModel(n, k)) continue;
       const d = editDistance(n, k);
       if (d > budget) continue;
       if (!best || d < best.d) {

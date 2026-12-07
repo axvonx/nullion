@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Typos no longer cross to another model:** a typo correction never joins names whose digits differ or that differ by two or more characters on one end, so "Macintosh SE" no longer scores as the Macintosh 128K and "Amiga 600" no longer as the Amiga 500 (GitHub #7).
+
 ## 0.14.1-alpha — 2026-12-07
 
 - **Smooth binder motion:** the Field Manual binder opens, turns pages and riffles smoothly instead of in four stepped poses, which read as dropped frames on its full-resolution pages.
