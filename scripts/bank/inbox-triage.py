@@ -203,6 +203,7 @@ def triage(cid: str, dry: bool) -> str:
                           + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in fresh) + "\n")
 
     clashed: list[dict] = []
+    unkeyable: list[dict] = []
     aliased: list[str] = []
 
     def apply(bank):
@@ -214,6 +215,11 @@ def triage(cid: str, dry: bool) -> str:
                 raise TriageError(f"{cid}: Inbox line changed during triage ({r['line']!r} -> {e.line('Inbox')!r}): rerun")
         taken = {misses.norm(n) for _, e in bank.tiered() for n in e.names}  # the game's looser key, as in play
         for r in acc:
+            # A name the game's matcher keys as empty ("::", the IPv6 unspecified address) can't be played: it stays
+            # in the Inbox for the owner, as a clash does, instead of failing the category's write (2026-12-07).
+            if any(not BE.game_key(n) for n in r["names"]):
+                unkeyable.append(r)
+                continue
             if {misses.norm(n) for n in r["names"]} & taken:
                 clashed.append(r)
                 continue
@@ -234,13 +240,14 @@ def triage(cid: str, dry: bool) -> str:
         raise TriageError(f"{cid}: {e}") from e
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
-    acc_names = [r["names"][0] for r in acc if r not in clashed]
+    acc_names = [r["names"][0] for r in acc if r not in clashed and r not in unkeyable]
     entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; {note or 'nothing accepted'})\n\n"
              f"- Accepted into their suggested tiers as (auto), no source names them ({len(acc_names)}): {', '.join(acc_names) or 'none'}.\n"
              f"- Folded into an existing answer as an alias ({len(aliased)}): {', '.join(aliased) or 'none'}.\n"
              f"- Rejected to design/inbox-rejected/{cid}.md: {len(by['reject'])}.\n"
-             f"- Left for you in the Inbox: {len(by['unsure']) + len(owner_names) + len(clashed)} "
-             f"({len(by['unsure'])} unsure, {len(owner_names)} titles to name, {len(clashed)} clash with a tiered name).\n")
+             f"- Left for you in the Inbox: {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)} "
+             f"({len(by['unsure'])} unsure, {len(owner_names)} titles to name, {len(clashed)} clash with a tiered name, "
+             f"{len(unkeyable)} the matcher can't key: {', '.join(r['names'][0] for r in unkeyable) or 'none'}).\n")
     # Each run adds an entry (a later run must not hide what an earlier one moved).
     m = re.search(r"\n## Inbox triage\n.*?(?=\n## (?!#)|\Z)", text, flags=re.S)
     if m:
@@ -258,7 +265,7 @@ def triage(cid: str, dry: bool) -> str:
                               f"bank/links and bank/search lack the accepted answers: rerun python3 -I scripts/bank/"
                               f"inbox-triage.py {cid} --names-only ({type(e).__name__}: {e})") from e
     return (f"{cid}: {len(rows)} Inbox -> accepted {len(acc_names)}, aliased {len(aliased)}, rejected {len(by['reject'])}, "
-            f"left {len(by['unsure']) + len(owner_names) + len(clashed)}; {note or 'nothing accepted'}")
+            f"left {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)}; {note or 'nothing accepted'}")
 
 
 def names_only(cid: str) -> str:

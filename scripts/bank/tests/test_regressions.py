@@ -2980,3 +2980,27 @@ class MissesRereadBeforeWrite(unittest.TestCase):
         self.assertEqual(n, 1)
         self.assertIn("Quux", inbox)
         self.assertIn("Zorbulon", inbox)
+
+
+class TriageUnkeyable(unittest.TestCase):
+    """2026-12-07: Sonnet accepted "::" (IPv6 unspecified address); the game's matcher keys it as empty, the bank write
+    refused it, and well-known-ip-address lost its whole triage. Such a line stays in the Inbox, named in the report."""
+
+    def test_unkeyable_accept_stays_and_the_rest_moves(self):
+        def fake_call(model, prompt, check, **kw):
+            if "You sort answers" in prompt:
+                n = prompt.count("\n    found:")
+                return check({"verdicts": [{"n": k, "v": "accept", "why": "t"} for k in range(n)]})
+            return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "::")})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
+            BE.edit("thing", lambda b: b.add_inbox(["::"], "race", [PV.record("https://e.org", "test", text="::")]))
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
+            with mock.patch.object(P, "run_stages", lambda *a, **k: None):  # the names stages: not under test
+                got = TR.triage("thing", False)
+            text = sb.bank.read_text()
+        self.assertIn("accepted 1", got)
+        tiers, inbox = text.split("## Inbox", 1)
+        self.assertIn("- ::", inbox)
+        self.assertIn("Zeta", tiers, inbox)
