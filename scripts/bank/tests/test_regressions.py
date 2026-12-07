@@ -2851,3 +2851,17 @@ class MissesJudgeSwitch(unittest.TestCase):
                            text=True, env={**os.environ, "NULLION_MISSES_JUDGE": "gpt"})
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("NULLION_MISSES_JUDGE must be haiku or gemini", r.stderr)
+
+
+class VerdictKeys(unittest.TestCase):
+    """2026-12-07: Sonnet keyed .aarp as "\\.aarp"; the exact check failed top-level-domain on every retry."""
+
+    def test_escaped_key_counts(self):
+        v = {"member": True, "tier_ok": True, "why": "x"}
+        got = P.verdicts_by_name({"\\.aarp": v, "ricoh": v}, [".aarp", "ricoh"])
+        self.assertEqual(sorted(got), [".aarp", "ricoh"])
+
+    def test_missing_still_fails(self):
+        v = {"member": True, "tier_ok": True, "why": "x"}
+        with self.assertRaises(ValueError):
+            P.verdicts_by_name({"aarp": v}, [".aarp"])
