@@ -9,9 +9,38 @@ import {
   createRunState,
   deserializeRunState,
   serializeRunState,
-  stepQuipEngine,
+  stepQuipEngine as stepEngine,
   type QuipTier,
+  type RoundTelemetry,
+  type QuipRunState,
 } from './quip-engine';
+
+/** A plain round for the engine: the tests name only the fields they are about. */
+const PLAIN_ROUND: Omit<RoundTelemetry, 'roundIdx' | 'tier'> = {
+  layer: 'Kernel',
+  answerSec: 10,
+  timerSec: 25,
+  semanticRejects: 0,
+  typoConfirmations: 0,
+  autocorrectSaved: false,
+  hintProbe: false,
+  duplicateAttempts: 0,
+  keystrokes: 8,
+  ttfkSec: 3,
+  watchdogCommitted: false,
+  deletedBetterTier: false,
+  tabAwaySec: 0,
+  typedBeforeAwayFrac: 0,
+  pasted: false,
+  propClicksPrevReveal: 0,
+  hideTogglesPrevReveal: 0,
+  heartsBefore: 3,
+  heartsAfter: 3,
+  passedPersonalBest: false,
+  crossedMilestone: null,
+};
+const stepQuipEngine = (state: QuipRunState, t: Partial<RoundTelemetry> & Pick<RoundTelemetry, 'roundIdx' | 'tier'>) =>
+  stepEngine(state, { ...PLAIN_ROUND, ...t });
 
 describe('debug dynamic quip engine', () => {
   it('keeps every prose template <= 60 chars across all layers and free of exclamation marks', () => {

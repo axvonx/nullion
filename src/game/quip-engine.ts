@@ -23,30 +23,31 @@ const RARE_TIERS = new Set<QuipTier>(['race', 'heisenbug', 'bitflip']);
 /** Confidence for Daily's three-in-a-row deep rule (the floor is 0.45). */
 const DAILY_DEEP_CONF = 0.6;
 
+/** One round as the UI saw it (src/ui/dynamic-quips.ts). Every field is required: the engine never makes one up. */
 export interface RoundTelemetry {
   roundIdx: number;
   tier: QuipTier;
-  layer?: string;
-  answerSec?: number;
-  timerSec?: number;
-  semanticRejects?: number;
-  typoConfirmations?: number;
-  autocorrectSaved?: boolean;
-  hintProbe?: boolean;
-  duplicateAttempts?: number;
-  keystrokes?: number;
-  ttfkSec?: number;
-  watchdogCommitted?: boolean;
-  deletedBetterTier?: boolean;
-  tabAwaySec?: number;
-  typedBeforeAwayFrac?: number;
-  pasted?: boolean;
-  propClicksPrevReveal?: number;
-  hideTogglesPrevReveal?: number;
-  heartsBefore?: number;
-  heartsAfter?: number;
-  passedPersonalBest?: boolean;
-  crossedMilestone?: 'ring-2' | 'uarch' | 'landauer' | null;
+  layer: string;
+  answerSec: number;
+  timerSec: number;
+  semanticRejects: number;
+  typoConfirmations: number;
+  autocorrectSaved: boolean;
+  hintProbe: boolean;
+  duplicateAttempts: number;
+  keystrokes: number;
+  ttfkSec: number;
+  watchdogCommitted: boolean;
+  deletedBetterTier: boolean;
+  tabAwaySec: number;
+  typedBeforeAwayFrac: number;
+  pasted: boolean;
+  propClicksPrevReveal: number;
+  hideTogglesPrevReveal: number;
+  heartsBefore: number;
+  heartsAfter: number;
+  passedPersonalBest: boolean;
+  crossedMilestone: 'ring-2' | 'uarch' | 'landauer' | null;
 }
 
 interface DimTracker {
@@ -461,29 +462,31 @@ function finishRound(state: QuipRunState, tier: QuipTier, heartsBefore: number, 
 // ---------------------------------------------------------------------------
 
 export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDecision {
-  const rd = raw.roundIdx;
-  const tier = raw.tier;
-  const layer = raw.layer ?? 'Kernel';
-  const answerSec = raw.answerSec ?? 10;
-  const timerSec = raw.timerSec ?? 25;
-  const semanticRejects = raw.semanticRejects ?? 0;
-  const typoConfirmations = raw.typoConfirmations ?? 0;
-  const autocorrectSaved = raw.autocorrectSaved ?? false;
-  const hintProbe = raw.hintProbe ?? false;
-  const duplicateAttempts = raw.duplicateAttempts ?? 0;
-  const keystrokes = raw.keystrokes ?? 8;
-  const ttfkSec = raw.ttfkSec ?? 3;
-  const watchdogCommitted = raw.watchdogCommitted ?? false;
-  const deletedBetterTier = raw.deletedBetterTier ?? false;
-  const tabAwaySec = raw.tabAwaySec ?? 0;
-  const typedBeforeAwayFrac = raw.typedBeforeAwayFrac ?? 0;
-  const pasted = raw.pasted ?? false;
-  const propClicksPrevReveal = raw.propClicksPrevReveal ?? 0;
-  const hideTogglesPrevReveal = raw.hideTogglesPrevReveal ?? 0;
-  const heartsBefore = raw.heartsBefore ?? 3;
-  const heartsAfter = raw.heartsAfter ?? 3;
-  const passedPersonalBest = raw.passedPersonalBest ?? false;
-  const crossedMilestone = raw.crossedMilestone ?? null;
+  const {
+    roundIdx: rd,
+    tier,
+    layer,
+    answerSec,
+    timerSec,
+    semanticRejects,
+    typoConfirmations,
+    autocorrectSaved,
+    hintProbe,
+    duplicateAttempts,
+    keystrokes,
+    ttfkSec,
+    watchdogCommitted,
+    deletedBetterTier,
+    tabAwaySec,
+    typedBeforeAwayFrac,
+    pasted,
+    propClicksPrevReveal,
+    hideTogglesPrevReveal,
+    heartsBefore,
+    heartsAfter,
+    passedPersonalBest,
+    crossedMilestone,
+  } = raw;
 
   const rank = TIER_RANK[tier];
   state.roundsSeen += 1;
