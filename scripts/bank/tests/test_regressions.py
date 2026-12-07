@@ -77,12 +77,13 @@ class Sandbox:
         (self.root / "bank" / "search").mkdir()
         self.bank = self.root / "bank" / "test" / f"{cid}.md"
         self.bank.write_text(BANK.format(cid=cid))
+        (self.root / "bank" / "reports").mkdir(exist_ok=True)  # inbox-triage's report goes here, never into the real bank
         for d in ("runs", "plans", "mined", "scopes"):
             (self.root / d).mkdir()
         (self.root / "scripts").symlink_to(ROOT / "scripts")  # check_plan loads harvest.py from REPO/scripts
         self.patches = [mock.patch.object(P, "REPO", self.root), mock.patch.object(P, "RUNS", self.root / "runs"), mock.patch.object(P, "MEASURE", self.root / "measure"),
                         mock.patch.object(P, "PLANS", self.root / "plans"), mock.patch.object(P, "MINED", self.root / "mined"),
-                        mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root),
+                        mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root), mock.patch.object(TR, "REPO", self.root),
                         mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test"),
                         mock.patch.object(BE, "REPO", self.root), mock.patch.object(BE, "RUNS", self.root / "runs"), mock.patch.object(BE, "MEASURE", self.root / "measure"),
                         mock.patch.object(BE, "reindex", lambda: None),
