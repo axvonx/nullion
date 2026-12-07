@@ -188,3 +188,25 @@ writer except Sonnet; validated on Sonnet's held-out well-known gaps (193 catego
 linux-kernel-config-option 12%, proof-system 11%), 0 with nothing found. Caveat from the pilot: memory-technology
 passes (Wikipedia's *Computer memory* names 97% of its head) yet lacked 200+ real answers, so a passing authority
 says the head is covered, not the tail.
+
+### Follow-up (2026-12-06, owner's yes to all four)
+
+- **Inbox:** linux-tracing-tool +32 (46 sent after removing duplicates and the `translations/zh_CN` pages; the
+  missed-answer judge dropped 14). memory-technology +53, judged under a drafted narrower scope
+  (`scripts/bank/scopes/memory-technology.md`: memory technologies only, storage media to removable-storage). Under
+  that scope the pilot's 247 judged answers fell to 62 (+12 already played under another name).
+- **Estimator:** dropped (owner); the repeated-sampling variant is not pursued.
+- **Type once, route everywhere** (`route.py`, `route-report.py`; report `design/coverage/route/report.md`): Haiku
+  sees all 222 approved prompts and 100 articles a call. On 13,099 sampled articles (131 calls, 2.0M in and 0.7M out
+  tokens): **recall 68%** on 3,000 bank answers with an article (Jev per category: 89% on memory-technology's), and
+  it recovered 54/58 of memory-technology's pilot finds but 4/7 of tracing's Wikipedia finds. Cheap but lossy: about
+  a third of real members never reach their category.
+- **Projected bank growth (random 10,000 of the 254,582 articles, ×25.5):** 336 routed pairs the files lack, 180
+  judged real. **About 4,600 ± 700 new answers** over the universe, on 35,633 tier answers today (+13%). It is a
+  floor: the router's 68% recall, and the universe holds only Wikipedia articles (no kernel docs, registries or
+  members without an article). Concentrated in people and long-tail standards: woman-in-computing (~600, +700%),
+  network-protocol (~500, +90%), serialization-format (~330, +470%), language-feature (~280, +480%, including the
+  ternary and Elvis operators and the off-side rule), defunct-computer-company (~230). Per-category counts under 3
+  in the sample are noise.
+- **Full-run cost (inferred from the sample):** the router over the universe ≈ 2,550 Haiku calls (≈ 39M in, 14M out
+  tokens), then the judge on ~8,600 routed pairs. Per-category Jev routing has better recall at ≈ $190 and ~37 h.

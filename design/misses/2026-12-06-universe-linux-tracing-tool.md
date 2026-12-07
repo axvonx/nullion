@@ -1,0 +1,47 @@
+## linux-tracing-tool · Name a Linux tracing tool
+- rtla timerlat · ×1
+- rtla timerlat-top · ×1
+- Linux Trace Toolkit · ×1
+- rtla timerlat-hist · ×1
+- rtla osnoise-hist · ×1
+- rtla osnoise · ×1
+- rtla osnoise-top · ×1
+- ptrace · ×1
+- HiSilicon PCIe Tune and Trace (PTT) · ×1
+- usbmon · ×1
+- LatencyTOP · ×1
+- CoreSight TPDA · ×1
+- IRQ-flags tracing · ×1
+- Dprobes · ×1
+- Trace Buffer Extension (TRBE) · ×1
+- mtrace · ×1
+- Systrace · ×1
+- Trace performance monitoring and diagnostics monitor (TPDM) · ×1
+- Kernel markers · ×1
+- S390 Debug Feature · ×1
+- rtla hwnoise · ×1
+- CoreSight perf · ×1
+- Runtime Verification · ×1
+- rv-mon-sched · ×1
+- rv-mon-stall · ×1
+- DTL (Dispatch Trace Log) · ×1
+- rv-mon · ×1
+- HTM (Hardware Trace Macro) · ×1
+- ACPICA Trace Facility · ×1
+- rv-mon-wwnr · ×1
+- UltraSoc · ×1
+- DynamoRIO · ×1
+- kmem trace events · ×1
+- CoreSight CPU Debug Module · ×1
+- CoreSight Dummy Trace Module · ×1
+- ETMv4 · ×1
+- power trace events · ×1
+- CoreSight System Configuration Manager · ×1
+- Subsystem Trace Points: PCI · ×1
+- Landlock Trace Events · ×1
+- Pin · ×1
+- Tracing Remotes · ×1
+- Installwatch · ×1
+- CoreSight Embedded Cross Trigger (CTI & CTM) · ×1
+- Scalasca · ×1
+- Tracepoints in ALSA · ×1

@@ -1,0 +1,65 @@
+# Missed-guess triage: 2026-12-06-universe-memory-technology.md (2026-12-06)
+
+## memory-technology · Name a computer memory technology
+
+- DDR2 (×1): **to the Inbox** as DDR2 SDRAM (npe): A widely known DRAM generation, used in many PCs in the mid-2000s.
+- DDR3 (×1): **to the Inbox** as DDR3 SDRAM (npe): A widely known DRAM generation that succeeded DDR2.
+- Delay-line memory (×1): **to the Inbox** as Delay-line memory (race): A historical storage technology used in early computers such as EDSAC and UNIVAC I.
+- RDRAM (×1): **to the Inbox** as RDRAM (leak): Rambus DRAM, a named memory technology used in some late-1990s and early-2000s PCs.
+- Selectron tube (×1): **to the Inbox** as Selectron tube (heisenbug): A named vacuum-tube memory developed at RCA in the 1950s and rarely mentioned.
+- XDR DRAM (×1): **to the Inbox** as XDR DRAM (leak): Rambus's Extreme Data Rate DRAM, a named memory technology used in the PlayStation 3.
+- Content-addressable memory (×1): **to the Inbox** as Content-addressable memory (leak): A named memory type that is searched by content rather than address, used in networking hardware.
+- NVDIMM (×1): **to the Inbox** as NVDIMM (leak): Non-volatile dual in-line memory module, a named memory technology in servers.
+- Charge trap flash (×1): **to the Inbox** as Charge trap flash (race): A named NAND flash technology that stores charge in a dielectric trap layer.
+- Racetrack memory (×1): **to the Inbox** as Racetrack memory (race): A named IBM research memory that moves magnetic domain walls along nanowires.
+- Thin-film memory (×1): **to the Inbox** as Thin-film memory (race): A named 1960s memory technology using magnetic thin films, used in some machines.
+- Z-RAM (×1): **to the Inbox** as Z-RAM (race): A named capacitorless DRAM technology from Innovative Silicon.
+- GDDR6 SDRAM (×1): **to the Inbox** as GDDR6 SDRAM (leak): A named graphics DRAM generation used in GPUs since 2018.
+- dual-port RAM (×1): **to the Inbox** as Dual-port RAM (race): A named RAM architecture allowing two simultaneous accesses, used in multiprocessor and video hardware.
+- eDRAM (×1): **to the Inbox** as eDRAM (leak): Embedded DRAM, a named memory technology integrated onto logic chips.
+- ECRAM (×1): **to the Inbox** as ECRAM (heisenbug): Electrochemical random-access memory, a named research memory device.
+- GDDR4 SDRAM (×1): **to the Inbox** as GDDR4 SDRAM (leak): A named graphics DRAM generation used in GPUs in the late 2000s.
+- programmable metallization cell (×1): **to the Inbox** as Programmable metallization cell (heisenbug): A named resistive memory technology, also called conductive-bridge RAM.
+- QDR SRAM (×1): **to the Inbox** as QDR SRAM (race): A named quad-data-rate SRAM standard used in networking and high-speed cache.
+- T-RAM (×1): **to the Inbox** as T-RAM (heisenbug): Thyristor RAM, a named memory technology from T-RAM Semiconductor.
+- XDR2 DRAM (×1): **to the Inbox** as XDR2 DRAM (race): Rambus's second-generation XDR DRAM, a named memory technology.
+- FCRAM (×1): **to the Inbox** as FCRAM (race): Fast Cycle RAM, a named low-latency DRAM developed by Fujitsu.
+- GDDR7 SDRAM (×1): **to the Inbox** as GDDR7 SDRAM (race): A named graphics DRAM generation, introduced in 2024 for newer GPUs.
+- regenerative capacitor memory (×1): **to the Inbox** as Regenerative capacitor memory (heisenbug): A named early dynamic memory technology that stored bits as capacitor charges and refreshed them.
+- storage tube (×1): **to the Inbox** as Storage tube (race): A named CRT-based memory type, such as the Williams tube, used in early computers.
+- GDDR3 SDRAM (×1): **to the Inbox** as GDDR3 SDRAM (leak): JEDEC graphics variant of DDR3 SDRAM used in GPUs from the mid-2000s.
+- NRAM (×1): **to the Inbox** as NRAM (race): Nantero's carbon-nanotube-based non-volatile RAM technology.
+- semiconductor memory (×1): not an answer: A general category of memory, not a named technology.
+- 1T-SRAM (×1): **to the Inbox** as 1T-SRAM (race): Monolithic System Technology's single-transistor embedded SRAM-like memory, used in the GameCube.
+- MCDRAM (×1): **to the Inbox** as MCDRAM (race): Intel's on-package high-bandwidth memory in Xeon Phi (Knights Landing) processors.
+- RLDRAM (×1): **to the Inbox** as RLDRAM (leak): Reduced Latency DRAM, a low-latency DRAM type used in networking and cache applications.
+- scratchpad memory (×1): not an answer: A generic kind of on-chip memory, not a specific named technology.
+- Transformer ROM (×1): **to the Inbox** as Transformer ROM (heisenbug): A historical read-only memory type that stored bits using transformer cores.
+- Computational RAM (×1): **to the Inbox** as Computational RAM (heisenbug): A 1990s processing-in-memory architecture (CRAM) that computes within RAM.
+- Fully Buffered DIMM (×1): **to the Inbox** as Fully Buffered DIMM (leak): FB-DIMM, a JEDEC memory module standard using an advanced buffer on each module.
+- DDR6 SDRAM (×1): not an answer: Not a published, shipped standard as far as I can verify.
+- Holographic associative memory (×1): not an answer: Unsure it is a recognised named memory technology rather than a research concept.
+- Read-mostly memory (×1): not an answer: A generic descriptive term, not a specific named technology.
+- Diode matrix ROM (×1): **to the Inbox** as Diode matrix ROM (race): A historical ROM design that stores bits in a grid of diodes.
+- Pipeline burst cache (×1): **to the Inbox** as Pipelined burst SRAM (heisenbug): A named burst-mode cache SRAM type used in 486- and Pentium-era systems.
+- SONOS (×1): **to the Inbox** as SONOS (race): Silicon-oxide-nitride-oxide-silicon, a charge-trap non-volatile flash memory structure.
+- FAMOS (×1): **to the Inbox** as FAMOS (race): Floating-gate avalanche-injection MOS, an early Intel EPROM technology.
+- Hybrid Memory Cube (×1): **to the Inbox** as Hybrid Memory Cube (leak): Micron's stacked DRAM memory architecture with a logic base die.
+- Transfluxor (×1): **to the Inbox** as Transfluxor (heisenbug): A magnetic-core element from the 1950s used for storage and logic.
+- trace cache (×1): **to the Inbox** as Trace cache (race): Intel NetBurst's cache of decoded micro-op sequences.
+- SIPP (×1): **to the Inbox** as SIPP (race): Single In-line Pin Package memory module used in early PCs.
+- Geer tube (×1): **to the Inbox** as Geer tube (heisenbug): A 1950s cathode-ray storage tube used for computer memory.
+- Multi-level cell (×1): **to the Inbox** as Multi-level cell (leak): MLC, a flash memory scheme storing multiple bits per cell.
+- SIMM (×1): **to the Inbox** as SIMM (npe): Single In-line Memory Module, a common historical RAM module format.
+- Direct-view bistable storage tube (×1): **to the Inbox** as Direct-view bistable storage tube (race): DVBST, a Tektronix-associated CRT storage tube that holds a displayed image.
+- AGP Inline Memory Module (×1): **to the Inbox** as AGP Inline Memory Module (race): A real memory module form factor (AIMM) for AGP graphics cards, though obscure.
+- Antifuse (×1): **to the Inbox** as Antifuse (leak): A real one-time-programmable non-volatile memory element used in PROMs and FPGAs.
+- Data cache (×1): not an answer: A generic cache role or structure, not a named storage technology.
+- UltraRAM (×1): **to the Inbox** as UltraRAM (race): Xilinx's named embedded memory block in UltraScale+ FPGAs.
+- Victim cache (×1): not an answer: A named cache architecture rather than a memory storage technology.
+- Floating-gate MOSFET (×1): **to the Inbox** as Floating-gate MOSFET (leak): The floating-gate transistor is the named storage device underlying flash and EPROM memory.
+- NOMFET (×1): **to the Inbox** as NOMFET (heisenbug): A real nanoparticle organic memory field-effect transistor used for data storage.
+- DIMM (×1): **to the Inbox** as DIMM (npe): Dual In-line Memory Module, a standard named memory packaging technology for computers.
+- Memtransistor (×1): **to the Inbox** as Memtransistor (race): A real named memory device combining memory and transistor functions, demonstrated in graphene.
+- HyperCloud Memory (×1): **to the Inbox** as HyperCloud Memory (heisenbug): Netlist's named load-reduced DIMM memory technology.
+- Translation lookaside buffer (×1): not an answer: A named CPU address-translation cache, a component rather than a storage technology.

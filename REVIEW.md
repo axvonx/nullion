@@ -57,6 +57,12 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 
 ## 0. Open decisions from the bank work
 
+- **memory-technology's narrowed scope (drafted 2026-12-06, on your yes): veto any line.**
+  `scripts/bank/scopes/memory-technology.md` narrows the prompt to memory technologies: storage media and products
+  (tape and disc formats, memory cards, drives) are out and belong to removable-storage, except the household names
+  already played (hard disk, SSD, tape, floppy, CD, DVD, SD card, USB stick, CompactFlash). The universe pass's 53 new
+  Inbox answers were judged under it (`design/coverage/memory-technology/finds.md`); the storage products it turned
+  away are in `judged-accepts-line.json`. Also in the Inbox: 32 linux-tracing-tool finds. Both wait to be promoted.
 - **Entry levels (settled 2026-12-05 on Claude's recommendations):** the suspect Haiku ratings were corrected:
   color-space and markup-language 1 to 2, complexity-class 2 to 3, quantum-algorithm 2 to 4, woman-in-computing 1
   to 2, aapi-computing-pioneer 4 to 3, timekeeping-bug 3 to 2, it-outage 2 to 1. The other ratings are still

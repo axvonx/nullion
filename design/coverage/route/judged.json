@@ -1,0 +1,2352 @@
+{
+"aapi-computing-pioneer\tAmitabh Varshney": {
+"guess": "Amitabh Varshney",
+"member": false,
+"name": "Amitabh Varshney",
+"tier": "",
+"why": "A real computer scientist, but I can't confirm Wikipedia classifies him as Asian American rather than by nationality alone."
+},
+"aapi-computing-pioneer\tEunice Santos": {
+"guess": "Eunice Santos",
+"member": true,
+"name": "Eunice Santos",
+"tier": "race",
+"why": "Filipino-American computer scientist with documented computing work in academia."
+},
+"aapi-computing-pioneer\tLi Xiong (computer scientist)": {
+"guess": "Li Xiong (computer scientist)",
+"member": false,
+"name": "Li Xiong (computer scientist)",
+"tier": "",
+"why": "A real data-privacy researcher, but I can't confirm an Asian American classification rather than a nationality-only one."
+},
+"aapi-computing-pioneer\tRamesh Raskar": {
+"guess": "Ramesh Raskar",
+"member": true,
+"name": "Ramesh Raskar",
+"tier": "race",
+"why": "Indian-American MIT Media Lab computer scientist known for computational imaging."
+},
+"aapi-computing-pioneer\tYi Ma": {
+"guess": "Yi Ma",
+"member": false,
+"name": "Yi Ma",
+"tier": "",
+"why": "A real computer vision researcher, but I can't confirm an Asian American classification rather than a nationality-only one."
+},
+"architectural-pattern\tSubsumption architecture": {
+"guess": "Subsumption architecture",
+"member": true,
+"name": "Subsumption architecture",
+"tier": "race",
+"why": "Brooks's layered behaviour-based control architecture (1986), a named architectural style from the robotics literature."
+},
+"arm-core\tARM Cortex-A520": {
+"guess": "ARM Cortex-A520",
+"member": true,
+"name": "Cortex-A520",
+"tier": "leak",
+"why": "Real Arm Cortex-A520 little-core design in the Cortex-A family, named by model number as in Arm's TRMs."
+},
+"arm-core\tARM Cortex-X1": {
+"guess": "ARM Cortex-X1",
+"member": true,
+"name": "Cortex-X1",
+"tier": "race",
+"why": "Real Arm Cortex-X1 top-tier performance core, listed in the scope's Cortex-X examples."
+},
+"assistive-technology\tScreen reading": {
+"guess": "Screen reading",
+"member": false,
+"name": "Screen reading",
+"tier": null,
+"why": "It names the activity a screen reader performs, not a specific named product, feature or device."
+},
+"block-cipher\tCryptomeria cipher": {
+"guess": "Cryptomeria cipher",
+"member": true,
+"name": "Cryptomeria cipher",
+"tier": "heisenbug",
+"why": "Cryptomeria (C2) is a named 64-bit block cipher used in CPRM content protection, disclosed through reverse engineering and documented on Wikipedia's block cipher list."
+},
+"block-cipher\tIraqi block cipher": {
+"guess": "Iraqi block cipher",
+"member": false,
+"name": "Iraqi block cipher",
+"tier": "",
+"why": "This is a generic description rather than a named cipher, so it does not identify a specific algorithm."
+},
+"bus-standard\tBiSS interface": {
+"guess": "BiSS interface",
+"member": true,
+"name": "BiSS",
+"tier": "heisenbug",
+"why": "BiSS is an open real-time serial interface standard for sensors and encoders, used as a peripheral interface in motion control."
+},
+"bus-standard\tCompactPCI PlusIO": {
+"guess": "CompactPCI PlusIO",
+"member": true,
+"name": "CompactPCI PlusIO",
+"tier": "race",
+"why": "PICMG 2.30 CompactPCI PlusIO is a real extension of the CompactPCI bus that adds high-speed serial rear I/O."
+},
+"bus-standard\tEtherCAT": {
+"guess": "EtherCAT",
+"member": true,
+"name": "EtherCAT",
+"tier": "leak",
+"why": "EtherCAT is a real industrial Ethernet fieldbus standard originally developed by Beckhoff for peripheral and device communication."
+},
+"bus-standard\tExternal Bus Interface": {
+"guess": "External Bus Interface",
+"member": false,
+"name": "External Bus Interface",
+"tier": "",
+"why": "This is a generic term for a microcontroller memory bus interface, not a named standard."
+},
+"bus-standard\tPCI Mezzanine Card": {
+"guess": "PCI Mezzanine Card",
+"member": true,
+"name": "PCI Mezzanine Card",
+"tier": "leak",
+"why": "PCI Mezzanine Card (PMC) is a real IEEE 1386 standard for mezzanine modules that attach to a PCI bus."
+},
+"bus-standard\tVESA Digital Flat Panel": {
+"guess": "VESA Digital Flat Panel",
+"member": true,
+"name": "VESA Digital Flat Panel",
+"tier": "race",
+"why": "VESA Digital Flat Panel (DFP) is a real digital display interface standard that predates DVI and runs on a shared connector family."
+},
+"cad-software\tCityEngine": {
+"guess": "CityEngine",
+"member": false,
+"name": "CityEngine",
+"tier": null,
+"why": "Esri's procedural urban-modeling and visualization tool is GIS-oriented, not a precise engineering CAD program under the scope."
+},
+"cad-software\tGmax": {
+"guess": "Gmax",
+"member": false,
+"name": "Gmax",
+"tier": null,
+"why": "Autodesk's free game-asset 3D art tool is a general 3D art tool with no engineering modeling focus, which the Out list excludes."
+},
+"cad-software\tSurface Evolver": {
+"guess": "Surface Evolver",
+"member": false,
+"name": "Surface Evolver",
+"tier": null,
+"why": "Ken Brakke's energy-minimizing surface simulator is a mathematical and physics analysis tool, not a CAD program for designing physical things."
+},
+"cad-software\tVGACAD": {
+"guess": "VGACAD",
+"member": false,
+"name": "VGACAD",
+"tier": null,
+"why": "I can't identify a real CAD program by this name, so membership is unconfirmed."
+},
+"character-encoding\tCode page 1008": {
+"guess": "Code page 1008",
+"member": false,
+"name": "Code page 1008",
+"tier": "",
+"why": "Unsure whether this is a real, documented encoding, so not counted."
+},
+"character-encoding\tCode page 1013": {
+"guess": "Code page 1013",
+"member": false,
+"name": "Code page 1013",
+"tier": "",
+"why": "Unsure whether this is a real, documented encoding, so not counted."
+},
+"character-encoding\tCode page 864": {
+"guess": "Code page 864",
+"member": true,
+"name": "CP864",
+"tier": "leak",
+"why": "IBM code page 864 is the DOS Arabic character set."
+},
+"character-encoding\tCode page 899": {
+"guess": "Code page 899",
+"member": false,
+"name": "Code page 899",
+"tier": "",
+"why": "Unsure whether this is a real, documented encoding, so not counted."
+},
+"character-encoding\tISO/IEC 8859-15": {
+"guess": "ISO/IEC 8859-15",
+"member": true,
+"name": "ISO 8859-15",
+"tier": "npe",
+"why": "ISO/IEC 8859-15 is the standard also known as Latin-9, a real 8-bit character set."
+},
+"chatbot\tKirobo": {
+"guess": "Kirobo",
+"member": true,
+"name": "Kirobo",
+"tier": "heisenbug",
+"why": "Toyota's speech-conversing companion robot (Kirobo Mini) is a named conversational agent."
+},
+"chatbot\tMuse (AI agent)": {
+"guess": "Muse (AI agent)",
+"member": false,
+"name": "Muse (AI agent)",
+"tier": null,
+"why": "I can't confidently identify a specific named chatbot or AI assistant called Muse, so I'm not sure it qualifies."
+},
+"classic-ai-program\tCuckooChess": {
+"guess": "CuckooChess",
+"member": true,
+"name": "CuckooChess",
+"tier": "heisenbug",
+"why": "A chess engine and GUI by Harm Geert Muller, first released around 2010, so it predates 2012."
+},
+"classic-ai-program\tD3web": {
+"guess": "D3web",
+"member": true,
+"name": "d3web",
+"tier": "race",
+"why": "A knowledge-based expert system shell from the University of Würzburg, developed in the 2000s and described in papers."
+},
+"classic-ai-program\tDipmeter Advisor": {
+"guess": "Dipmeter Advisor",
+"member": true,
+"name": "Dipmeter Advisor",
+"tier": "race",
+"why": "A named expert system for interpreting dipmeter well logs, built at Schlumberger in the early 1980s and covered in AI literature."
+},
+"classic-ai-program\tWebCrow": {
+"guess": "WebCrow",
+"member": true,
+"name": "WebCrow",
+"tier": "heisenbug",
+"why": "An automatic crossword-solving system from the University of Siena, described in papers around 2006 and competing against human solvers."
+},
+"clustering-algorithm\tLeiden algorithm": {
+"guess": "Leiden algorithm",
+"member": false,
+"name": "Leiden algorithm",
+"tier": "womm",
+"why": "Leiden is a graph community detection method, which the scope lists as Out unless the owner rules it in."
+},
+"cms\tSpringCM": {
+"guess": "SpringCM",
+"member": false,
+"name": "SpringCM",
+"tier": "",
+"why": "SpringCM was an enterprise document and contract management platform, not software for creating and publishing website content, so it falls outside the scope."
+},
+"color-space\tCMYK color model": {
+"guess": "CMYK color model",
+"member": true,
+"name": "CMYK",
+"tier": "off-by-one",
+"why": "CMYK is a named subtractive color model/space used in printing that maps ink values to displayed color."
+},
+"compiler\tTenDRA Compiler": {
+"guess": "TenDRA Compiler",
+"member": true,
+"name": "TenDRA",
+"tier": "heisenbug",
+"why": "TenDRA is a real historical C/C++ compiler project from DRA, documented in its own literature, and few players would recall it."
+},
+"complexity-class\tExistential theory of the reals": {
+"guess": "Existential theory of the reals",
+"member": true,
+"name": "∃R",
+"tier": "heisenbug",
+"why": "∃R is the class of problems polynomial-time reducible to the existential theory of the reals (ETR), defined in the complexity literature by Schaefer and Štefankovič."
+},
+"computational-geometry-algorithm\tKinetic smallest enclosing disk": {
+"guess": "Kinetic smallest enclosing disk",
+"member": true,
+"name": "Kinetic smallest enclosing disk",
+"tier": "heisenbug",
+"why": "A kinetic data structure that maintains the smallest enclosing disk of moving points, described in the kinetic-geometry literature."
+},
+"computational-geometry-algorithm\tLocal convex hull": {
+"guess": "Local convex hull",
+"member": false,
+"name": "Local convex hull",
+"tier": "",
+"why": "Names an object rather than a method, and I can't confirm it as a standard named algorithm."
+},
+"computational-model\tActor model and process calculi": {
+"guess": "Actor model and process calculi",
+"member": false,
+"name": "Actor model and process calculi",
+"tier": "",
+"why": "Compound answer naming a family plus another model, not a single named instance."
+},
+"computational-model\tAlternating tree automata": {
+"guess": "Alternating tree automata",
+"member": true,
+"name": "Alternating tree automaton",
+"tier": "heisenbug",
+"why": "A named automaton variant from formal language and verification theory."
+},
+"computational-model\tInput/output automaton": {
+"guess": "Input/output automaton",
+"member": true,
+"name": "Input/output automaton",
+"tier": "race",
+"why": "Lynch and Tuttle's named I/O automaton model for concurrent and distributed systems."
+},
+"computational-model\tLambda calculus definition": {
+"guess": "Lambda calculus definition",
+"member": true,
+"name": "Lambda calculus",
+"tier": "off-by-one",
+"why": "Names lambda calculus; the trailing word 'definition' is filler, not a different answer."
+},
+"computational-model\tLife-like cellular automaton": {
+"guess": "Life-like cellular automaton",
+"member": true,
+"name": "Life-like cellular automaton",
+"tier": "race",
+"why": "A named family of two-dimensional cellular automata defined by B/S birth-survival rules."
+},
+"computational-model\tLiquid computing": {
+"guess": "Liquid computing",
+"member": true,
+"name": "Liquid state machine",
+"tier": "heisenbug",
+"why": "Maass et al.'s named neural model, which they also called liquid computing."
+},
+"computational-model\tTuple relational calculus": {
+"guess": "Tuple relational calculus",
+"member": false,
+"name": "Tuple relational calculus",
+"tier": "",
+"why": "A database query formalism equivalent to a query language, which the scope excludes as a language rather than a model of computation."
+},
+"computer-port\tDockPort": {
+"guess": "DockPort",
+"member": false,
+"name": "DockPort",
+"tier": "",
+"why": "I can't confirm a specific, named DockPort connector, so I'm treating it as unsure."
+},
+"consensus-protocol\tBitcoin protocol": {
+"guess": "Bitcoin protocol",
+"member": false,
+"name": "Bitcoin protocol",
+"tier": null,
+"why": "Bitcoin is a product that implements Nakamoto consensus, and the scope excludes products; the protocol itself is Nakamoto consensus."
+},
+"copy-protection\tFlashCP": {
+"guess": "FlashCP",
+"member": false,
+"name": "FlashCP",
+"tier": "",
+"why": "I don't recognise FlashCP as a named DRM or copy-protection scheme."
+},
+"copy-protection\tISMACryp": {
+"guess": "ISMACryp",
+"member": true,
+"name": "ISMACryp",
+"tier": "heisenbug",
+"why": "A standardised encryption profile for streamed media from the ISMA alliance, used for content protection, though it is close to general encryption."
+},
+"copy-protection\tSystem Locked Pre-installation": {
+"guess": "System Locked Pre-installation",
+"member": true,
+"name": "System Locked Preinstallation",
+"tier": "heisenbug",
+"why": "Microsoft's OEM activation scheme that ties Windows licences to the machine's firmware, so it fits the activation-scheme In ruling."
+},
+"cryptographic-attack\tAlgebraic attack": {
+"guess": "Algebraic attack",
+"member": true,
+"name": "Algebraic attack",
+"tier": "race",
+"why": "Algebraic cryptanalysis is a named family of attacks that solves multivariate polynomial systems describing a cipher, as in the XL and Courtois-Pieprzyk attacks."
+},
+"data-structure\tBidirectional map": {
+"guess": "Bidirectional map",
+"member": true,
+"name": "Bidirectional map",
+"tier": "race",
+"why": "A named abstract map design (bimap) that maintains two-way key-value lookup, cited in Boost.Bimap and bidict."
+},
+"data-structure\tDistance oracle": {
+"guess": "Distance oracle",
+"member": true,
+"name": "Distance oracle",
+"tier": "heisenbug",
+"why": "A named structure from algorithms literature (e.g. Thorup-Zwick) that preprocesses a graph to answer shortest-distance queries."
+},
+"data-structure\tGeneralized map": {
+"guess": "Generalized map",
+"member": true,
+"name": "Generalized map",
+"tier": "heisenbug",
+"why": "A named topological structure (n-G-maps) for representing subdivisions in geometric modelling, documented in CGAL."
+},
+"data-structure\tGrid (spatial index)": {
+"guess": "Grid (spatial index)",
+"member": true,
+"name": "Uniform grid",
+"tier": "leak",
+"why": "A recognized spatial index design (uniform grid or grid file) used in games, GIS and collision detection."
+},
+"data-structure\tShardmap": {
+"guess": "Shardmap",
+"member": false,
+"name": "Shardmap",
+"tier": "",
+"why": "Not confidently a named data structure; the Azure SQL shard map is database metadata, which is out of scope."
+},
+"data-structure\tVirtual method table": {
+"guess": "Virtual method table",
+"member": true,
+"name": "Virtual method table",
+"tier": "leak",
+"why": "The vtable, a named runtime lookup table used by compilers for virtual dispatch and listed in the scope's virtual tables."
+},
+"database\tKnowledgeMan": {
+"guess": "KnowledgeMan",
+"member": true,
+"name": "KnowledgeMan",
+"tier": "heisenbug",
+"why": "A 1980s microcomputer DBMS from Micro Data Base Systems, named in database history references."
+},
+"database\tSPIKE (database)": {
+"guess": "SPIKE (database)",
+"member": false,
+"name": "SPIKE (database)",
+"tier": "",
+"why": "I can't confirm a named database management system called SPIKE."
+},
+"database\tTables (Google)": {
+"guess": "Tables (Google)",
+"member": true,
+"name": "Google Tables",
+"tier": "race",
+"why": "A Google no-code database and spreadsheet hybrid, in the scope's desktop and spreadsheet data tools category."
+},
+"database\tVMDS": {
+"guess": "VMDS",
+"member": false,
+"name": "VMDS",
+"tier": "",
+"why": "I can't confirm a named database management system called VMDS."
+},
+"debugger\tA86 (software)": {
+"guess": "A86 (software)",
+"member": false,
+"name": "A86 (software)",
+"tier": null,
+"why": "A86 is an assembler by Eric Isaacson; its companion debugger is D86, and A86 itself does not run or inspect programs."
+},
+"defunct-computer-company\tAvatar Systems": {
+"guess": "Avatar Systems",
+"member": false,
+"name": "Avatar Systems",
+"tier": "",
+"why": "Not a hardware maker I can confirm as a real, defunct computer company."
+},
+"defunct-computer-company\tCSR plc": {
+"guess": "CSR plc",
+"member": true,
+"name": "CSR",
+"tier": "race",
+"why": "Cambridge Silicon Radio made Bluetooth and GPS chips and was absorbed by Qualcomm in 2015."
+},
+"defunct-computer-company\tCaelus Memories": {
+"guess": "Caelus Memories",
+"member": false,
+"name": "Caelus Memories",
+"tier": "",
+"why": "Cannot confirm this as a real computer hardware company."
+},
+"defunct-computer-company\tClearCube": {
+"guess": "ClearCube",
+"member": true,
+"name": "ClearCube",
+"tier": "heisenbug",
+"why": "ClearCube Technology made blade PC and thin-client hardware and was later absorbed by another firm."
+},
+"defunct-computer-company\tDavidge Data Systems": {
+"guess": "Davidge Data Systems",
+"member": false,
+"name": "Davidge Data Systems",
+"tier": "",
+"why": "Cannot confirm this as a real computer hardware company."
+},
+"defunct-computer-company\tDehomag": {
+"guess": "Dehomag",
+"member": true,
+"name": "Dehomag",
+"tier": "heisenbug",
+"why": "Deutsche Hollerith Maschinen Gesellschaft made punch-card tabulating machines and IBM's German subsidiary name no longer exists."
+},
+"defunct-computer-company\tDelta Computer": {
+"guess": "Delta Computer",
+"member": false,
+"name": "Delta Computer",
+"tier": "",
+"why": "Too generic to identify a specific real hardware company."
+},
+"defunct-computer-company\tElektronika": {
+"guess": "Elektronika",
+"member": true,
+"name": "Elektronika",
+"tier": "leak",
+"why": "Soviet-era electronics brand that built the Elektronika computer lines and is now gone."
+},
+"defunct-computer-company\tFlare Technology": {
+"guess": "Flare Technology",
+"member": false,
+"name": "Flare Technology",
+"tier": "",
+"why": "Cannot confirm this as a real computer hardware company."
+},
+"defunct-computer-company\tGeneral Precision Equipment": {
+"guess": "General Precision Equipment",
+"member": true,
+"name": "General Precision Equipment",
+"tier": "heisenbug",
+"why": "Parent of Librascope, maker of the LGP-30, and later renamed and absorbed into Singer."
+},
+"defunct-computer-company\tGnodal": {
+"guess": "Gnodal",
+"member": true,
+"name": "Gnodal",
+"tier": "heisenbug",
+"why": "UK maker of high-speed Ethernet switching hardware, acquired by Cray in 2015."
+},
+"defunct-computer-company\tKennedy Company": {
+"guess": "Kennedy Company",
+"member": true,
+"name": "Kennedy Company",
+"tier": "heisenbug",
+"why": "Kennedy Co. made magnetic tape transports and peripherals and was later absorbed by another firm."
+},
+"defunct-computer-company\tMarchant Calculating Machine Company": {
+"guess": "Marchant Calculating Machine Company",
+"member": true,
+"name": "Marchant Calculating Machine Company",
+"tier": "heisenbug",
+"why": "Marchant made calculating machines and was absorbed into Smith-Corona Marchant."
+},
+"defunct-computer-company\tRecon Instruments": {
+"guess": "Recon Instruments",
+"member": true,
+"name": "Recon Instruments",
+"tier": "heisenbug",
+"why": "Maker of wearable heads-up display computers that Intel acquired in 2015."
+},
+"defunct-computer-company\tZUK Mobile": {
+"guess": "ZUK Mobile",
+"member": false,
+"name": "ZUK Mobile",
+"tier": "",
+"why": "Lenovo's ZUK phone brand is a smartphone line rather than computer hardware in the scope's sense."
+},
+"design-pattern\tObject pool pattern": {
+"guess": "Object pool pattern",
+"member": true,
+"name": "Object Pool",
+"tier": "leak",
+"why": "A named, reusable creational pattern for recycling costly objects, documented in the pattern literature."
+},
+"design-principle\tService autonomy principle": {
+"guess": "Service autonomy principle",
+"member": true,
+"name": "Service autonomy",
+"tier": "race",
+"why": "One of Thomas Erl's eight service-orientation design principles in his SOA books, where services control their own logic and runtime environment."
+},
+"display-technology\tAluminized screen": {
+"guess": "Aluminized screen",
+"member": false,
+"name": "Aluminized screen",
+"tier": null,
+"why": "It describes a feature of CRT phosphor screens (an aluminium backing layer), not a named display technology."
+},
+"domain-specific-language\tAction description language": {
+"guess": "Action description language",
+"member": true,
+"name": "Action Description Language",
+"tier": "heisenbug",
+"why": "ADL is a named AI-planning action-description formalism from Pednault's work, a notation for one application area."
+},
+"domain-specific-language\tArden syntax": {
+"guess": "Arden syntax",
+"member": true,
+"name": "Arden Syntax",
+"tier": "race",
+"why": "Arden Syntax is a standardized (HL7/ANSI) DSL for writing clinical decision-support medical logic modules."
+},
+"domain-specific-language\tETamil": {
+"guess": "ETamil",
+"member": false,
+"name": "ETamil",
+"tier": null,
+"why": "Not a recognised domain-specific language; no such notation is documented."
+},
+"domain-specific-language\tFreeFem++": {
+"guess": "FreeFem++",
+"member": true,
+"name": "FreeFem++",
+"tier": "heisenbug",
+"why": "FreeFem++ is a documented DSL for writing finite element PDE solvers."
+},
+"domain-specific-language\tRing Tone Text Transfer Language": {
+"guess": "Ring Tone Text Transfer Language",
+"member": true,
+"name": "RTTTL",
+"tier": "heisenbug",
+"why": "RTTTL is a named text notation for describing mobile phone ringtones, with a published format spec."
+},
+"domain-specific-language\tShapeJS": {
+"guess": "ShapeJS",
+"member": false,
+"name": "ShapeJS",
+"tier": null,
+"why": "ShapeJS is a JavaScript CAD library, a host-language library rather than a language."
+},
+"domain-specific-language\tSwift (parallel scripting language)": {
+"guess": "Swift (parallel scripting language)",
+"member": true,
+"name": "Swift/T",
+"tier": "heisenbug",
+"why": "Swift/T is the Argonne parallel scripting DSL, distinct from Apple's general-purpose Swift."
+},
+"domain-specific-language\tWebML": {
+"guess": "WebML",
+"member": true,
+"name": "WebML",
+"tier": "heisenbug",
+"why": "WebML (Web Modeling Language) is an academic DSL for specifying web application structure and behaviour."
+},
+"domain-specific-language\tXPIDL": {
+"guess": "XPIDL",
+"member": true,
+"name": "XPIDL",
+"tier": "heisenbug",
+"why": "XPIDL is Mozilla's documented interface definition language for XPCOM, a notation for one framework's interfaces."
+},
+"emulator\tEmuDX": {
+"guess": "EmuDX",
+"member": false,
+"name": "EmuDX",
+"tier": "",
+"why": "I cannot confirm an emulator by this name with a Wikipedia article or distribution package, so I am unsure it qualifies."
+},
+"emulator\tSpectre GCR": {
+"guess": "Spectre GCR",
+"member": true,
+"name": "Spectre GCR",
+"tier": "heisenbug",
+"why": "A historical Macintosh emulator for the Atari ST with a Wikipedia article, so it is in scope and very few players would name it."
+},
+"error-code\tError-correcting codes with feedback": {
+"guess": "Error-correcting codes with feedback",
+"member": false,
+"name": "Error-correcting codes with feedback",
+"tier": null,
+"why": "This is a generic description of a research area (feedback-based error control such as ARQ), not a single named code or scheme."
+},
+"file-sharing\tDropSend": {
+"guess": "DropSend",
+"member": false,
+"name": "DropSend",
+"tier": "",
+"why": "A web-based file-transfer service that uploads through a server, so it is client-server rather than peer-to-peer."
+},
+"file-sharing\tEd2k URI scheme": {
+"guess": "Ed2k URI scheme",
+"member": false,
+"name": "Ed2k URI scheme",
+"tier": "",
+"why": "This is a link-format name, similar to a magnet link, not a network, protocol or program name; the eDonkey protocol itself is already in scope."
+},
+"file-sharing\tMagic Wormhole": {
+"guess": "Magic Wormhole",
+"member": true,
+"name": "Magic Wormhole",
+"tier": "heisenbug",
+"why": "A peer-to-peer file-transfer tool that connects senders and receivers directly through a relay, though it is used for one-off sends rather than as a sharing network."
+},
+"file-sharing\tOurTunes": {
+"guess": "OurTunes",
+"member": false,
+"name": "OurTunes",
+"tier": "",
+"why": "I cannot confirm it as a named file-sharing network or client, so I am not sure it is real."
+},
+"file-sharing\tRuTracker.org": {
+"guess": "RuTracker.org",
+"member": false,
+"name": "RuTracker.org",
+"tier": "",
+"why": "This is a specific tracker hostname and community site, which the scope rules out as a per-instance name."
+},
+"file-sharing\tVeryCD": {
+"guess": "VeryCD",
+"member": true,
+"name": "VeryCD",
+"tier": "heisenbug",
+"why": "A well-known eDonkey/eMule-based file-sharing portal and client, mainly used in China."
+},
+"frontend-ui-library\tLightbox (JavaScript)": {
+"guess": "Lightbox (JavaScript)",
+"member": true,
+"name": "Lightbox",
+"tier": "leak",
+"why": "Lightbox (lightbox2, by Lokesh Dhakar) is a named JavaScript browser UI widget library for image overlays, which fits the widget-library sub-kind."
+},
+"game-ai-technique\tParanoid algorithm": {
+"guess": "Paranoid algorithm",
+"member": true,
+"name": "Paranoid search",
+"tier": "race",
+"why": "A named multiplayer game-tree search from Sturtevant and Korf's literature, which assumes all opponents cooperate against the player."
+},
+"game-engine\tParaEngine": {
+"guess": "ParaEngine",
+"member": true,
+"name": "ParaEngine",
+"tier": "heisenbug",
+"why": "ParaEngine is a real, named open-source 3D game engine, but few players would know it."
+},
+"game-engine\tUnreal Editor for Fortnite": {
+"guess": "Unreal Editor for Fortnite",
+"member": false,
+"name": "Unreal Editor for Fortnite",
+"tier": "",
+"why": "It is a content editor and tool for making Fortnite experiences, not the runtime engine, so it is out of scope."
+},
+"garbage-collection-algorithm\tBoehm garbage collector": {
+"guess": "Boehm garbage collector",
+"member": true,
+"name": "Boehm–Demers–Weiser garbage collector",
+"tier": "leak",
+"why": "A real conservative, mark-sweep collector (Boehm GC) described in Boehm's published work and its library documentation."
+},
+"gradient-based-optimizer\tQuasi-Newton method": {
+"guess": "Quasi-Newton method",
+"member": false,
+"name": "Quasi-Newton method",
+"tier": null,
+"why": "Quasi-Newton methods such as L-BFGS are explicitly excluded from the scope as second-order (Newton-family) methods, not gradient-based first-order or preconditioned optimizers."
+},
+"graph-algorithm\tHoshen–Kopelman algorithm": {
+"guess": "Hoshen–Kopelman algorithm",
+"member": true,
+"name": "Hoshen–Kopelman algorithm",
+"tier": "heisenbug",
+"why": "Labels and counts connected clusters on a lattice graph using union-find, as introduced by Hoshen and Kopelman in their 1976 percolation paper."
+},
+"graphics-api\tIRIS GL": {
+"guess": "IRIS GL",
+"member": true,
+"name": "IRIS GL",
+"tier": "race",
+"why": "SGI's proprietary 3D graphics library from 1982, the direct predecessor of OpenGL, so it is a real historical graphics API that few players would recall."
+},
+"hardware-description-language\tBehavioral Description Language": {
+"guess": "Behavioral Description Language",
+"member": false,
+"name": "Behavioral Description Language",
+"tier": null,
+"why": "No recognised hardware description language has this name; it reads as a generic phrase or a guess, not a named language."
+},
+"historical-cipher\tEmigma": {
+"guess": "Emigma",
+"member": true,
+"name": "Enigma",
+"tier": "npe",
+"why": "A misspelling of Enigma, the German rotor cipher machine used in WWII."
+},
+"historical-cipher\tPoem code": {
+"guess": "Poem code",
+"member": false,
+"name": "Poem code",
+"tier": "",
+"why": "Unsure whether it names a specific cipher system, and it is closer to a codebook-style code than a named cipher."
+},
+"home-computer-1980s\tAS-1000": {
+"guess": "AS-1000",
+"member": false,
+"name": "AS-1000",
+"tier": "",
+"why": "I can't confirm a home computer by this name from the 1980s, so I can't verify it as a real instance."
+},
+"home-computer-1980s\tOrion-128": {
+"guess": "Orion-128",
+"member": false,
+"name": "Orion-128",
+"tier": "",
+"why": "It is a real Soviet-era Spectrum-compatible machine, but I'm unsure whether it was first released in 1989 or later, so membership is unverified."
+},
+"home-computer-1980s\tVideoBrain Family Computer": {
+"guess": "VideoBrain Family Computer",
+"member": true,
+"name": "VideoBrain Family Computer",
+"tier": "race",
+"why": "A real 1983 US home computer from VideoBrain, sold to households, though few players would recall it."
+},
+"ide\tTeXstudio": {
+"guess": "TeXstudio",
+"member": true,
+"name": "TeXstudio",
+"tier": "race",
+"why": "A named LaTeX editor that bundles editing, compiling, PDF preview and project tools, and is widely called a LaTeX IDE."
+},
+"ide\tVisual Logic": {
+"guess": "Visual Logic",
+"member": true,
+"name": "Visual Logic",
+"tier": "heisenbug",
+"why": "A named flowchart-based programming environment for education that bundles editing, running and debugging."
+},
+"ieee-802-standard\tIEEE 802.11w-2009": {
+"guess": "IEEE 802.11w-2009",
+"member": true,
+"name": "802.11w",
+"tier": "leak",
+"why": "802.11w is the IEEE 802.11 Protected Management Frames amendment, published as IEEE 802.11w-2009."
+},
+"ieee-802-standard\tISO/IEC 8802-5": {
+"guess": "ISO/IEC 8802-5",
+"member": true,
+"name": "802.5",
+"tier": "heisenbug",
+"why": "ISO/IEC 8802-5 is the ISO adoption of the withdrawn IEEE 802.5 token ring standard."
+},
+"image-filter\tEdge enhancement": {
+"guess": "Edge enhancement",
+"member": false,
+"name": "Edge enhancement",
+"tier": "",
+"why": "A generic description of sharpening edges, not a named algorithm; edge sharpening is only realised through named filters such as unsharp mask."
+},
+"image-filter\tMean shift": {
+"guess": "Mean shift",
+"member": true,
+"name": "Mean shift",
+"tier": "race",
+"why": "Mean shift filtering is a named edge-preserving smoothing filter (Comaniciu and Meer) implemented in OpenCV as pyrMeanShiftFiltering."
+},
+"instant-messenger\tFluxer": {
+"guess": "Fluxer",
+"member": false,
+"name": "Fluxer",
+"tier": "",
+"why": "I am unsure this is a real, named instant messenger, so it is rejected."
+},
+"instant-messenger\tOmegle": {
+"guess": "Omegle",
+"member": true,
+"name": "Omegle",
+"tier": "race",
+"why": "Omegle was a hosted anonymous text and video chat service that ran until 2023, so it fits the hosted-service definition."
+},
+"instruction-set-architecture\tClipper architecture": {
+"guess": "Clipper architecture",
+"member": true,
+"name": "Clipper",
+"tier": "race",
+"why": "Fairchild Clipper was a 1980s RISC processor whose instruction set architecture is a named, historical ISA."
+},
+"instruction-set-architecture\tFreescale RS08": {
+"guess": "Freescale RS08",
+"member": true,
+"name": "RS08",
+"tier": "heisenbug",
+"why": "RS08 is Freescale's 8-bit microcontroller instruction set architecture, a named historical and current ISA."
+},
+"instruction-set-architecture\tIntel MCS-96": {
+"guess": "Intel MCS-96",
+"member": true,
+"name": "MCS-96",
+"tier": "race",
+"why": "MCS-96 is Intel's 16-bit microcontroller instruction set architecture, used in the 8096 and 80C196 families."
+},
+"instruction-set-architecture\tNS32000": {
+"guess": "NS32000",
+"member": true,
+"name": "NS32000",
+"tier": "heisenbug",
+"why": "NS32000 is National Semiconductor's 32-bit processor instruction set architecture, a named historical ISA."
+},
+"it-outage\t2008 submarine cable disruption": {
+"guess": "2008 submarine cable disruption",
+"member": false,
+"name": "2008 submarine cable disruption",
+"tier": "",
+"why": "This is a generic description rather than a named incident; the specific 2008 event would be the Mediterranean cable cuts, which the guess does not name."
+},
+"it-outage\t2009 Sidekick data loss": {
+"guess": "2009 Sidekick data loss",
+"member": true,
+"name": "Sidekick data loss",
+"tier": "race",
+"why": "In October 2009 a storage failure at Microsoft/Danger wiped T-Mobile Sidekick users' data and took the service down, a real operator-mistake incident in scope."
+},
+"keyboard-layout\tBritish and American keyboards": {
+"guess": "British and American keyboards",
+"member": false,
+"name": "British and American keyboards",
+"tier": null,
+"why": "This names two keyboards in a single phrase rather than one specific named layout, so it is not a single instance."
+},
+"keyboard-layout\tKeyboard layout": {
+"guess": "Keyboard layout",
+"member": false,
+"name": "Keyboard layout",
+"tier": null,
+"why": "This is the generic category the prompt asks for, not a named instance of a layout."
+},
+"language-feature\tC file input/output": {
+"guess": "C file input/output",
+"member": true,
+"name": "C file input/output",
+"tier": "npe",
+"why": "The C standard library defines file I/O (fopen, fread, fwrite) in its specification, so it is a named capability of the language."
+},
+"language-feature\tDouble dispatch": {
+"guess": "Double dispatch",
+"member": false,
+"name": "Double dispatch",
+"tier": "",
+"why": "It is a design pattern implemented through ordinary method calls, not a named language construct in a language manual."
+},
+"language-feature\tElvis operator": {
+"guess": "Elvis operator",
+"member": true,
+"name": "Elvis operator",
+"tier": "leak",
+"why": "The ?: operator is named and documented in the Groovy and Kotlin language references."
+},
+"language-feature\tGenerics in Java": {
+"guess": "Generics in Java",
+"member": true,
+"name": "Generics in Java",
+"tier": "npe",
+"why": "Generics are a named feature defined in the Java Language Specification."
+},
+"language-feature\tHaving (SQL)": {
+"guess": "Having (SQL)",
+"member": true,
+"name": "HAVING",
+"tier": "leak",
+"why": "The HAVING clause is a named construct defined in the SQL standard."
+},
+"language-feature\tManaged Extensions for C++": {
+"guess": "Managed Extensions for C++",
+"member": true,
+"name": "Managed Extensions for C++",
+"tier": "heisenbug",
+"why": "Microsoft's documented extension set for C++ on the .NET runtime, the predecessor of C++/CLI."
+},
+"language-feature\tManifest typing": {
+"guess": "Manifest typing",
+"member": true,
+"name": "Manifest typing",
+"tier": "race",
+"why": "It is a named typing discipline in programming language literature, in which types are explicitly declared."
+},
+"language-feature\tModule SQL": {
+"guess": "Module SQL",
+"member": true,
+"name": "SQL module",
+"tier": "heisenbug",
+"why": "The SQL standard defines SQL-client modules (the module language), a named construct, though the guess is word-reversed."
+},
+"language-feature\tMultiway branch": {
+"guess": "Multiway branch",
+"member": true,
+"name": "Multiway branch",
+"tier": "npe",
+"why": "The term names the switch/case construct, a standard named control-flow feature in language manuals."
+},
+"language-feature\tOff-side rule": {
+"guess": "Off-side rule",
+"member": true,
+"name": "Off-side rule",
+"tier": "leak",
+"why": "It is the named layout rule in the Haskell Report and used in F# and Python-style languages."
+},
+"language-feature\tPartial application": {
+"guess": "Partial application",
+"member": true,
+"name": "Partial application",
+"tier": "npe",
+"why": "It is a named capability of functional languages, described in Haskell and ML documentation."
+},
+"language-feature\tTernary conditional operator": {
+"guess": "Ternary conditional operator",
+"member": true,
+"name": "Ternary conditional operator",
+"tier": "npe",
+"why": "The conditional operator ?: is a named construct in the C standard and many other language specifications."
+},
+"lgbtq-person-in-computing\tAndrew Hodges": {
+"guess": "Andrew Hodges",
+"member": true,
+"name": "Andrew Hodges",
+"tier": "race",
+"why": "British mathematician and historian of computing, author of the Turing biography 'Alan Turing: The Enigma', who has publicly identified as gay."
+},
+"logging-library\tJava logging framework": {
+"guess": "Java logging framework",
+"member": false,
+"name": "Java logging framework",
+"tier": null,
+"why": "It describes a kind of library rather than naming a specific one, so it can't be matched to a particular project."
+},
+"mobile-operating-system\tWebOS version history": {
+"guess": "WebOS version history",
+"member": true,
+"name": "webOS",
+"tier": "npe",
+"why": "The guess names webOS, a real mobile web-runtime OS, with extra wording about its version history."
+},
+"markup-language\tSCXML": {
+"guess": "SCXML",
+"member": true,
+"name": "SCXML",
+"tier": "heisenbug",
+"why": "State Chart XML is a named W3C XML vocabulary for state machines, which the scope counts as a markup language."
+},
+"markup-language\tXML Events": {
+"guess": "XML Events",
+"member": true,
+"name": "XML Events",
+"tier": "heisenbug",
+"why": "XML Events is a named W3C recommendation defining an XML event-handling vocabulary, so it counts as a markup language under the XML-vocabulary rule."
+},
+"memory-technology\tFlash Core Module": {
+"guess": "Flash Core Module",
+"member": false,
+"name": "Flash Core Module",
+"tier": "",
+"why": "No known named memory technology by this name; it appears to be invented."
+},
+"memory-technology\tMemory card": {
+"guess": "Memory card",
+"member": false,
+"name": "Memory card",
+"tier": "",
+"why": "A generic storage product (memory cards are removable-storage and out of scope, and not on the obvious-answer keep list)."
+},
+"memory-technology\tUNIVAC FASTRAND": {
+"guess": "UNIVAC FASTRAND",
+"member": false,
+"name": "UNIVAC FASTRAND",
+"tier": "",
+"why": "A named drum storage product rather than a memory technology; the scope treats named drives and products as out, though it relates to the in-scope drum memory."
+},
+"media-player\tSonicStage": {
+"guess": "SonicStage",
+"member": false,
+"name": "SonicStage",
+"tier": "",
+"why": "Sony's music library manager and transfer tool for its own hardware, which falls under the out-of-scope library managers and is not primarily a player."
+},
+"media-player\tSqueezelite": {
+"guess": "Squeezelite",
+"member": true,
+"name": "Squeezelite",
+"tier": "race",
+"why": "A lightweight command-line audio player that plays streams on a computer, though it is best known within Squeezebox circles."
+},
+"mcmc-sampling-algorithm\tMulticanonical ensemble": {
+"guess": "Multicanonical ensemble",
+"member": false,
+"name": "Multicanonical ensemble",
+"tier": null,
+"why": "It names the flat-histogram target ensemble that multicanonical sampling uses, not the sampling algorithm itself."
+},
+"monitoring-system\tSignalFx": {
+"guess": "SignalFx",
+"member": true,
+"name": "SignalFx",
+"tier": "leak",
+"why": "Commercial metrics and observability monitoring platform, later acquired by Splunk."
+},
+"monitoring-system\tSipnms": {
+"guess": "Sipnms",
+"member": false,
+"name": "Sipnms",
+"tier": "",
+"why": "No known monitoring system by this name; it appears to be a misspelling of nothing."
+},
+"monitoring-system\tVnStat": {
+"guess": "VnStat",
+"member": true,
+"name": "vnStat",
+"tier": "heisenbug",
+"why": "Open-source Linux network traffic monitor that logs and reports interface statistics."
+},
+"neural-network-architecture\tVision-language model": {
+"guess": "Vision-language model",
+"member": false,
+"name": "Vision-language model",
+"tier": "",
+"why": "It is a generic category of multimodal models rather than a specific named architecture, so it fails the 'named design or family' test."
+},
+"malware-family\tMagic Lantern (spyware)": {
+"guess": "Magic Lantern (spyware)",
+"member": true,
+"name": "Magic Lantern",
+"tier": "heisenbug",
+"why": "An FBI keylogger trojan documented by press and security researchers, though it is more a law-enforcement tool than a criminal family."
+},
+"malware-family\tSCA (computer virus)": {
+"guess": "SCA (computer virus)",
+"member": false,
+"name": "SCA (computer virus)",
+"tier": "",
+"why": "I could not confirm a specific named virus family called SCA, and 'computer virus' is a generic category."
+},
+"malware-family\tSugarGh0st RAT": {
+"guess": "SugarGh0st RAT",
+"member": true,
+"name": "SugarGh0st RAT",
+"tier": "heisenbug",
+"why": "A named Gh0st RAT variant reported by security researchers, so it may be treated as an alias of the existing Gh0st RAT answer."
+},
+"named-graph\tGeometric spanner": {
+"guess": "Geometric spanner",
+"member": true,
+"name": "Geometric spanner",
+"tier": "race",
+"why": "A named graph class from computational geometry, defined by a stretch property on point sets, as in Chew, Keil, Bose and Smid's Geometric Spanner Networks."
+},
+"microprocessor\tBroadway (processor)": {
+"guess": "Broadway (processor)",
+"member": true,
+"name": "Broadway",
+"tier": "race",
+"why": "Broadway is the custom PowerPC-derived CPU in the Nintendo Wii, named in Nintendo and IBM documentation."
+},
+"microprocessor\tH8 Family": {
+"guess": "H8 Family",
+"member": false,
+"name": "H8 Family",
+"tier": "",
+"why": "The Hitachi H8 family is a line of microcontrollers, which are out of scope."
+},
+"microprocessor\tIntel DX4": {
+"guess": "Intel DX4",
+"member": false,
+"name": "Intel DX4",
+"tier": "",
+"why": "DX4 is a marketed variant or part-number label for the 486DX4, and part numbers and brands are out of scope."
+},
+"microprocessor\tKentsfield (microprocessor)": {
+"guess": "Kentsfield (microprocessor)",
+"member": true,
+"name": "Kentsfield",
+"tier": "race",
+"why": "Kentsfield is Intel's codename for the quad-core Core 2 Quad processor design, a named microarchitecture."
+},
+"microprocessor\tPicoBlaze": {
+"guess": "PicoBlaze",
+"member": true,
+"name": "PicoBlaze",
+"tier": "race",
+"why": "PicoBlaze is Xilinx's named 8-bit soft processor core for FPGAs, comparable to the listed MicroBlaze and PicoRV32."
+},
+"microprocessor\tRockwell PPS-8": {
+"guess": "Rockwell PPS-8",
+"member": true,
+"name": "Rockwell PPS-8",
+"tier": "heisenbug",
+"why": "The Rockwell PPS-8 is a named microprocessor in the PPS family that also includes the listed PPS-4."
+},
+"microprocessor\tSunway (processor)": {
+"guess": "Sunway (processor)",
+"member": true,
+"name": "Sunway",
+"tier": "race",
+"why": "Sunway is the name of the Chinese SW-series processors, such as the SW26010 used in TaihuLight, and is documented in papers."
+},
+"map-software\tConservation Geoportal": {
+"guess": "Conservation Geoportal",
+"member": false,
+"name": "Conservation Geoportal",
+"tier": "",
+"why": "Not a clearly identifiable named mapping program; unsure, so not accepted."
+},
+"map-software\tDeepMap": {
+"guess": "DeepMap",
+"member": true,
+"name": "DeepMap",
+"tier": "heisenbug",
+"why": "A named HD-mapping platform and software for autonomous driving, acquired by NVIDIA."
+},
+"map-software\tEuropean Marine Observation and Data Network": {
+"guess": "European Marine Observation and Data Network",
+"member": false,
+"name": "European Marine Observation and Data Network",
+"tier": "",
+"why": "EMODnet is a data-sharing programme and network rather than a named mapping program."
+},
+"map-software\tGlobal Human Settlement Layer": {
+"guess": "Global Human Settlement Layer",
+"member": false,
+"name": "Global Human Settlement Layer",
+"tier": "",
+"why": "A geodata layer/dataset, which the scope excludes."
+},
+"map-software\tICEBlock": {
+"guess": "ICEBlock",
+"member": false,
+"name": "ICEBlock",
+"tier": "",
+"why": "A sighting-alert app whose map is a feature rather than its main geographic purpose; unsure, so not accepted."
+},
+"map-software\tLandView": {
+"guess": "LandView",
+"member": false,
+"name": "LandView",
+"tier": "",
+"why": "Unable to confirm a specific named GIS or mapping program by this name; unsure, so not accepted."
+},
+"map-software\tNDrive": {
+"guess": "NDrive",
+"member": true,
+"name": "NDrive",
+"tier": "race",
+"why": "A real consumer navigation app for phones and devices, sold in Europe and elsewhere."
+},
+"numerical-quadrature-rule\tTai's model": {
+"guess": "Tai's model",
+"member": false,
+"name": "Tai's model",
+"tier": "",
+"why": "I know of no numerical quadrature rule by this name, and the scope's In rulings don't cover it."
+},
+"numerical-root-finding-method\tSolving quadratic equations with continued fractions": {
+"guess": "Solving quadratic equations with continued fractions",
+"member": false,
+"name": "Solving quadratic equations with continued fractions",
+"tier": null,
+"why": "This describes a general approach, not a named numerical root-finding method, and I know of no such named algorithm."
+},
+"orm\tDapper ORM": {
+"guess": "Dapper ORM",
+"member": true,
+"name": "Dapper",
+"tier": "npe",
+"why": "Dapper is a well-known .NET micro-ORM that maps query results to objects."
+},
+"music-software\tAkai MPC": {
+"guess": "Akai MPC",
+"member": false,
+"name": "Akai MPC",
+"tier": "",
+"why": "Refers to the Akai MPC hardware sampler and drum machine line, which is excluded as hardware."
+},
+"music-software\tAoki Lapis": {
+"guess": "Aoki Lapis",
+"member": false,
+"name": "Aoki Lapis",
+"tier": "",
+"why": "Not a recognised named music-making program that I can cite."
+},
+"music-software\tCLAM (audio software)": {
+"guess": "CLAM (audio software)",
+"member": false,
+"name": "CLAM (audio software)",
+"tier": "",
+"why": "CLAM is mainly a C++ framework and annotation tool for audio analysis and processing, not primarily a music-making program."
+},
+"music-software\tScala (software)": {
+"guess": "Scala (software)",
+"member": true,
+"name": "Scala",
+"tier": "heisenbug",
+"why": "Scala is a documented tuning and scale-editing program used to create alternative tunings for music synthesis."
+},
+"ode-solver\tNewmark-beta method": {
+"guess": "Newmark-beta method",
+"member": true,
+"name": "Newmark-β method",
+"tier": "leak",
+"why": "A named implicit time-integration family for second-order ODEs (structural dynamics equations of motion), published and widely implemented."
+},
+"ode-solver\tReversible reference system propagation algorithm": {
+"guess": "Reversible reference system propagation algorithm",
+"member": true,
+"name": "RESPA",
+"tier": "heisenbug",
+"why": "The reversible reference system propagator algorithm (Tuckerman, Berne and Martyna, 1992) is a named multiple-time-step integrator for molecular dynamics ODEs; the guess says 'propagation' rather than 'propagator'."
+},
+"process-vm\tJava Optimized Processor": {
+"guess": "Java Optimized Processor",
+"member": false,
+"name": "Java Optimized Processor",
+"tier": "",
+"why": "JOP is a hardware CPU that executes JVM bytecode directly, not a virtual machine or runtime."
+},
+"proof-system\tACL2": {
+"guess": "ACL2",
+"member": true,
+"name": "ACL2",
+"tier": "race",
+"why": "ACL2 is a named proof assistant with its own logic and proof calculus, in the same class as Coq's CIC and HOL Light."
+},
+"payment-system\tBC Card": {
+"guess": "BC Card",
+"member": true,
+"name": "BC Card",
+"tier": "leak",
+"why": "BC Card is a South Korean domestic card network that clears and settles card payments."
+},
+"payment-system\tBitcoin protocol": {
+"guess": "Bitcoin protocol",
+"member": false,
+"name": "Bitcoin protocol",
+"tier": "",
+"why": "Cryptocurrency and blockchain networks are out of scope."
+},
+"payment-system\tDESUCA": {
+"guess": "DESUCA",
+"member": false,
+"name": "DESUCA",
+"tier": "",
+"why": "Unsure whether this is a real, named payment system."
+},
+"payment-system\tLightning Network": {
+"guess": "Lightning Network",
+"member": false,
+"name": "Lightning Network",
+"tier": "",
+"why": "The scope explicitly rules out Lightning as a cryptocurrency network."
+},
+"payment-system\tMejiron Nimoca": {
+"guess": "Mejiron Nimoca",
+"member": false,
+"name": "Mejiron Nimoca",
+"tier": "",
+"why": "Unable to confirm this as a real, named payment system."
+},
+"payment-system\tTrueMoney": {
+"guess": "TrueMoney",
+"member": true,
+"name": "TrueMoney",
+"tier": "race",
+"why": "TrueMoney is a Thai e-wallet and payment platform."
+},
+"payment-system\tUalá": {
+"guess": "Ualá",
+"member": true,
+"name": "Ualá",
+"tier": "race",
+"why": "Ualá is an Argentine digital wallet and payment platform."
+},
+"payment-system\tVerge (cryptocurrency)": {
+"guess": "Verge (cryptocurrency)",
+"member": false,
+"name": "Verge (cryptocurrency)",
+"tier": "",
+"why": "Cryptocurrencies are out of scope."
+},
+"programming-paradigm\tApplicative programming language": {
+"guess": "Applicative programming language",
+"member": true,
+"name": "Applicative programming",
+"tier": "race",
+"why": "Applicative programming is a named function-based style of computation in the literature (Backus, Turner), though it overlaps heavily with functional programming."
+},
+"operating-system\tIOS 14": {
+"guess": "IOS 14",
+"member": true,
+"name": "iOS",
+"tier": "npe",
+"why": "iOS is Apple's mobile operating system, and this guess names a release of it, so the scope asks for the family name."
+},
+"operating-system\tTRON project": {
+"guess": "TRON project",
+"member": true,
+"name": "TRON",
+"tier": "race",
+"why": "TRON was a Japanese research project producing a real-time operating system architecture, and experts would call it an OS."
+},
+"operating-system\tVirtual Object System": {
+"guess": "Virtual Object System",
+"member": true,
+"name": "Virtual Object System (VOS)",
+"tier": "heisenbug",
+"why": "VOS is Stratus Technologies' fault-tolerant operating system, known by its project name."
+},
+"operating-system\tWindows NT 3.x": {
+"guess": "Windows NT 3.x",
+"member": true,
+"name": "Windows NT",
+"tier": "npe",
+"why": "Windows NT is a Microsoft operating system family, and this guess names a release within it, which the scope asks to reduce to the family."
+},
+"operating-system\tZenwalk": {
+"guess": "Zenwalk",
+"member": false,
+"name": "Zenwalk",
+"tier": null,
+"why": "Zenwalk is a Slackware-based Linux distribution, and individual distributions are out of scope."
+},
+"system-on-chip\tTexas Instruments DaVinci": {
+"guess": "Texas Instruments DaVinci",
+"member": true,
+"name": "Texas Instruments DaVinci",
+"tier": "race",
+"why": "DaVinci is TI's named family of video-processing SoCs (e.g. TMS320DM644x), which combine ARM and DSP cores with peripherals on one chip."
+},
+"removable-storage\tCruzer Enterprise": {
+"guess": "Cruzer Enterprise",
+"member": false,
+"name": "Cruzer Enterprise",
+"tier": null,
+"why": "SanDisk's Cruzer line is USB flash memory, which the scope puts out."
+},
+"removable-storage\tDVD-D": {
+"guess": "DVD-D",
+"member": false,
+"name": "DVD-D",
+"tier": null,
+"why": "I cannot confirm a named DVD-D format, so I am not claiming membership."
+},
+"removable-storage\tMemory card": {
+"guess": "Memory card",
+"member": false,
+"name": "Memory card",
+"tier": null,
+"why": "A generic memory chip or flash card, which the scope puts out."
+},
+"removable-storage\tOptical tape": {
+"guess": "Optical tape",
+"member": false,
+"name": "Optical tape",
+"tier": null,
+"why": "It is a tape medium, not a disc or cartridge disk, so the Out list for tape applies."
+},
+"removable-storage\tRCA tape cartridge": {
+"guess": "RCA tape cartridge",
+"member": false,
+"name": "RCA tape cartridge",
+"tier": null,
+"why": "A magnetic tape cartridge, which the scope puts out."
+},
+"removable-storage\tTravan": {
+"guess": "Travan",
+"member": false,
+"name": "Travan",
+"tier": null,
+"why": "A QIC-derived tape cartridge format, and tape is out of scope."
+},
+"removable-storage\tTriton Quick Disk Drive": {
+"guess": "Triton Quick Disk Drive",
+"member": false,
+"name": "Triton Quick Disk Drive",
+"tier": null,
+"why": "I cannot confirm this as a named disc format, so I am not claiming membership."
+},
+"software-failure\t2009 Sidekick data loss": {
+"guess": "2009 Sidekick data loss",
+"member": true,
+"name": "2009 Sidekick data loss",
+"tier": "race",
+"why": "In October 2009 Microsoft's Danger service lost T-Mobile Sidekick users' data during a failed storage upgrade, a documented named incident rather than a generic outage."
+},
+"search-engine\tCheapflights": {
+"guess": "Cheapflights",
+"member": true,
+"name": "Cheapflights",
+"tier": "race",
+"why": "Cheapflights is a named flight-fare metasearch engine that queries airline and travel-site fares for the user, which fits the scope's metasearch front-end rule."
+},
+"search-engine\tJetRadar": {
+"guess": "JetRadar",
+"member": true,
+"name": "JetRadar",
+"tier": "heisenbug",
+"why": "JetRadar is a named flight-search metasearch engine from the Aviasales family, which fits the scope's metasearch front-end rule."
+},
+"template-engine\tFacelets": {
+"guess": "Facelets",
+"member": true,
+"name": "Facelets",
+"tier": "race",
+"why": "Facelets is the XHTML-based view templating engine for JavaServer Faces, documented in the Java EE and Jakarta EE specifications."
+},
+"tech-conference\tEsri Education User Conference": {
+"guess": "Esri Education User Conference",
+"member": true,
+"name": "Esri Education User Conference",
+"tier": "heisenbug",
+"why": "Esri's recurring annual GIS software conference for education users, with sessions and an expo, counts as a vendor's own public event."
+},
+"tech-conference\tGITEX Vietnam": {
+"guess": "GITEX Vietnam",
+"member": false,
+"name": "GITEX Vietnam",
+"tier": "",
+"why": "Unsure whether this is a real, named edition series, so it is not accepted."
+},
+"social-network\tAct.IL": {
+"guess": "Act.IL",
+"member": false,
+"name": "Act.IL",
+"tier": "",
+"why": "I can't confirm it as a real social network, so I'm treating it as unsure."
+},
+"social-network\tCyn.in": {
+"guess": "Cyn.in",
+"member": true,
+"name": "Cyn.in",
+"tier": "heisenbug",
+"why": "Cyn.in was an Indian social networking site with user profiles and connections."
+},
+"social-network\tEkşi Sözlük": {
+"guess": "Ekşi Sözlük",
+"member": false,
+"name": "Ekşi Sözlük",
+"tier": "",
+"why": "It is a user-written dictionary and forum-style community whose core is entries, not a profile and connection graph."
+},
+"social-network\tFirefly (website)": {
+"guess": "Firefly (website)",
+"member": false,
+"name": "Firefly (website)",
+"tier": "",
+"why": "The name is ambiguous across several services and I can't confirm which one, if any, fits the scope."
+},
+"social-network\tLex (app)": {
+"guess": "Lex (app)",
+"member": false,
+"name": "Lex (app)",
+"tier": "",
+"why": "I can't identify a real social network by this name, so I'm treating it as unsure."
+},
+"social-network\tOgle app": {
+"guess": "Ogle app",
+"member": false,
+"name": "Ogle app",
+"tier": "",
+"why": "I can't identify a real social network by this name, so I'm treating it as unsure."
+},
+"social-network\tQuepasa": {
+"guess": "Quepasa",
+"member": true,
+"name": "Quepasa",
+"tier": "race",
+"why": "Quepasa was a late-1990s Hispanic social network and portal with member profiles and communities."
+},
+"social-network\tSoul (app)": {
+"guess": "Soul (app)",
+"member": true,
+"name": "Soul",
+"tier": "race",
+"why": "Soul is a Korean social app with user profiles, friend connections and a shared feed."
+},
+"social-network\tThe League (app)": {
+"guess": "The League (app)",
+"member": false,
+"name": "The League (app)",
+"tier": "",
+"why": "It is a selective dating app whose connections are matches rather than a general social graph."
+},
+"social-network\tZoopy": {
+"guess": "Zoopy",
+"member": false,
+"name": "Zoopy",
+"tier": "",
+"why": "I can't confirm it as a real social network, so I'm treating it as unsure."
+},
+"programming-language\tAction description language": {
+"guess": "Action description language",
+"member": false,
+"name": "Action description language",
+"tier": null,
+"why": "ADL is a planning and knowledge-representation formalism, not a notation that a compiler or runtime executes as programs."
+},
+"programming-language\tArden syntax": {
+"guess": "Arden syntax",
+"member": true,
+"name": "Arden Syntax",
+"tier": "heisenbug",
+"why": "Arden Syntax is an HL7 standard language for medical logic modules, with defined syntax and a runtime that executes it."
+},
+"programming-language\tBeta BASIC": {
+"guess": "Beta BASIC",
+"member": true,
+"name": "BASIC",
+"tier": "heisenbug",
+"why": "Beta BASIC is a BASIC dialect for the TI-99/4A, and dialects answer as their parent language."
+},
+"programming-language\tBusiness Basic": {
+"guess": "Business Basic",
+"member": true,
+"name": "BASIC",
+"tier": "race",
+"why": "Business BASIC is a business-oriented BASIC dialect, and dialects answer as their parent language."
+},
+"programming-language\tIBM 1401 Symbolic Programming System": {
+"guess": "IBM 1401 Symbolic Programming System",
+"member": false,
+"name": "IBM 1401 Symbolic Programming System",
+"tier": null,
+"why": "This is an assembler for the IBM 1401, and assemblers are out of scope."
+},
+"programming-language\tJaql": {
+"guess": "Jaql",
+"member": false,
+"name": "Jaql",
+"tier": null,
+"why": "Jaql is a JSON query language, and query languages are out of scope."
+},
+"programming-language\tProlog++": {
+"guess": "Prolog++",
+"member": true,
+"name": "Prolog++",
+"tier": "race",
+"why": "Prolog++ was a real object-oriented extension of Prolog with its own documented syntax and semantics."
+},
+"programming-language\tShapeJS": {
+"guess": "ShapeJS",
+"member": false,
+"name": "ShapeJS",
+"tier": null,
+"why": "ShapeJS is a JavaScript CAD/modelling library, and libraries are out of scope."
+},
+"programming-language\tSola Access Information Language": {
+"guess": "Sola Access Information Language",
+"member": false,
+"name": "Sola Access Information Language",
+"tier": null,
+"why": "I am unsure this is a real programming language, so it is ruled out."
+},
+"text-editor\tTeXstudio": {
+"guess": "TeXstudio",
+"member": true,
+"name": "TeXstudio",
+"tier": "race",
+"why": "A real GUI LaTeX source editor whose main job is editing plain-text .tex files, though it sits near the IDE line."
+},
+"testing-technique\tDelta debugging": {
+"guess": "Delta debugging",
+"member": true,
+"name": "Delta debugging",
+"tier": "heisenbug",
+"why": "Zeller's delta debugging isolates failure-inducing input differences and is used for test-case reduction in the testing literature."
+},
+"testing-technique\tTrace table": {
+"guess": "Trace table",
+"member": false,
+"name": "Trace table",
+"tier": null,
+"why": "A manual tracing aid for dry-running code, closer to debugging or desk-checking than a named testing technique in the scope."
+},
+"testing-technique\tWeb testing": {
+"guess": "Web testing",
+"member": false,
+"name": "Web testing",
+"tier": null,
+"why": "A broad application domain rather than a named method, strategy or practice for designing or running tests."
+},
+"test-framework\tLime (test framework)": {
+"guess": "Lime (test framework)",
+"member": true,
+"name": "Lime",
+"tier": "race",
+"why": "Lime is a PHP unit testing framework, originally bundled with symfony 1.x, that finds, runs and reports tests."
+},
+"test-framework\tTestComplete": {
+"guess": "TestComplete",
+"member": true,
+"name": "TestComplete",
+"tier": "leak",
+"why": "TestComplete is SmartBear's commercial test automation tool with its own test discovery, execution and reporting."
+},
+"test-framework\tTox (Python testing wrapper)": {
+"guess": "Tox (Python testing wrapper)",
+"member": false,
+"name": "Tox (Python testing wrapper)",
+"tier": null,
+"why": "Tox is a virtualenv and test-environment orchestrator that runs other test commands, so it is a CI-style driver rather than a framework that defines and runs test cases."
+},
+"serialization-format\tApache ORC": {
+"guess": "Apache ORC",
+"member": true,
+"name": "Apache ORC",
+"tier": "race",
+"why": "Optimized Row Columnar is a named binary file format for encoding structured records for storage."
+},
+"serialization-format\tBAM (file format)": {
+"guess": "BAM (file format)",
+"member": true,
+"name": "BAM",
+"tier": "heisenbug",
+"why": "Binary Alignment/Map is a named binary encoding of sequence alignment records, the compressed form of SAM."
+},
+"serialization-format\tComtrade": {
+"guess": "Comtrade",
+"member": true,
+"name": "COMTRADE",
+"tier": "heisenbug",
+"why": "IEEE C37.111 COMTRADE is a named format for exchanging transient power-system fault data in text or binary."
+},
+"serialization-format\tDSTV NC": {
+"guess": "DSTV NC",
+"member": true,
+"name": "DSTV NC",
+"tier": "heisenbug",
+"why": "DSTV NC is a named text interchange format for CNC steel-fabrication data, from the Deutscher Stahlbau-Verband."
+},
+"serialization-format\tEDIF": {
+"guess": "EDIF",
+"member": true,
+"name": "EDIF",
+"tier": "race",
+"why": "Electronic Design Interchange Format is a named standard text format for encoding netlists and design data."
+},
+"serialization-format\tGraphML": {
+"guess": "GraphML",
+"member": true,
+"name": "GraphML",
+"tier": "race",
+"why": "GraphML is a named XML-based file format for encoding graph structures."
+},
+"serialization-format\tMETAR": {
+"guess": "METAR",
+"member": true,
+"name": "METAR",
+"tier": "heisenbug",
+"why": "METAR is a named coded text format for encoding aviation weather observations for transmission."
+},
+"serialization-format\tResource Interchange File Format": {
+"guess": "Resource Interchange File Format",
+"member": true,
+"name": "Resource Interchange File Format",
+"tier": "heisenbug",
+"why": "RIFF is a named binary chunk-based format for structured data, used by WAV and AVI."
+},
+"serialization-format\tStandard Test Data Format": {
+"guess": "Standard Test Data Format",
+"member": true,
+"name": "Standard Test Data Format (STDF)",
+"tier": "heisenbug",
+"why": "STDF is a named binary format for storing semiconductor automated test results."
+},
+"serialization-format\tTrusted Data Format": {
+"guess": "Trusted Data Format",
+"member": false,
+"name": "Trusted Data Format",
+"tier": "",
+"why": "Unsure this is a recognized named data format."
+},
+"serialization-format\tValue change dump": {
+"guess": "Value change dump",
+"member": true,
+"name": "Value Change Dump",
+"tier": "race",
+"why": "Value Change Dump (VCD) is a named IEEE 1364 text format for recording signal changes in simulation."
+},
+"serialization-format\tVariant Call Format": {
+"guess": "Variant Call Format",
+"member": true,
+"name": "Variant Call Format",
+"tier": "heisenbug",
+"why": "Variant Call Format (VCF) is a named text format for encoding genomic variant data."
+},
+"serialization-format\tXDMF": {
+"guess": "XDMF",
+"member": true,
+"name": "XDMF",
+"tier": "heisenbug",
+"why": "XDMF is a named XML-based format describing structured data stored alongside HDF5 heavy data."
+},
+"serialization-format\tZarr (data format)": {
+"guess": "Zarr (data format)",
+"member": true,
+"name": "Zarr",
+"tier": "heisenbug",
+"why": "Zarr is a named chunked array storage format specification."
+},
+"unix-command\tOpen (process)": {
+"guess": "Open (process)",
+"member": false,
+"name": "Open (process)",
+"tier": null,
+"why": "open is a macOS-specific utility, not part of POSIX, GNU coreutils, util-linux or BSD userland, and the parenthetical is not part of the name."
+},
+"unix-command\tRdate": {
+"guess": "Rdate",
+"member": true,
+"name": "rdate",
+"tier": "heisenbug",
+"why": "rdate sets the system clock from a remote time server and ships in BSD base systems, so it is a standard Unix program named in its man page."
+},
+"unix-daemon\tKudzu (computer daemon)": {
+"guess": "Kudzu (computer daemon)",
+"member": false,
+"name": "Kudzu (computer daemon)",
+"tier": "",
+"why": "Kudzu was a Red Hat boot-time hardware-probing tool, not a clearly long-running daemon, so membership is unsure."
+},
+"unix-daemon\tPoint-to-Point Protocol daemon": {
+"guess": "Point-to-Point Protocol daemon",
+"member": true,
+"name": "pppd",
+"tier": "race",
+"why": "pppd is the PPP daemon on Unix-like systems, documented in its man page."
+},
+"wiki\tRigveda Wiki": {
+"guess": "Rigveda Wiki",
+"member": false,
+"name": "Rigveda Wiki",
+"tier": null,
+"why": "Not a known, named wiki engine, host or site; it reads as a generic topic wiki, which is out of scope."
+},
+"network-protocol\tANSI C12.22": {
+"guess": "ANSI C12.22",
+"member": true,
+"name": "ANSI C12.22",
+"tier": "heisenbug",
+"why": "ANSI C12.22 is the ANSI standard network protocol for smart-meter communication."
+},
+"network-protocol\tCCSO Nameserver": {
+"guess": "CCSO Nameserver",
+"member": true,
+"name": "CCSO Nameserver",
+"tier": "race",
+"why": "The CCSO nameserver (ph) protocol is a documented historic directory protocol."
+},
+"network-protocol\tDLNA": {
+"guess": "DLNA",
+"member": true,
+"name": "DLNA",
+"tier": "race",
+"why": "DLNA is a consortium interoperability standard built on UPnP and HTTP."
+},
+"network-protocol\tDistributed Component Object Model": {
+"guess": "Distributed Component Object Model",
+"member": true,
+"name": "Distributed Component Object Model",
+"tier": "race",
+"why": "DCOM is Microsoft's documented distributed object protocol layered on DCE RPC."
+},
+"network-protocol\tEtherCAT": {
+"guess": "EtherCAT",
+"member": true,
+"name": "EtherCAT",
+"tier": "race",
+"why": "EtherCAT is an IEC 61158 industrial Ethernet fieldbus protocol."
+},
+"network-protocol\tFiles transferred over shell protocol": {
+"guess": "Files transferred over shell protocol",
+"member": true,
+"name": "FISH",
+"tier": "heisenbug",
+"why": "FISH is a documented historic file-transfer protocol run over shell sessions."
+},
+"network-protocol\tGnutella2": {
+"guess": "Gnutella2",
+"member": true,
+"name": "Gnutella2",
+"tier": "race",
+"why": "Gnutella2 is a documented peer-to-peer network protocol."
+},
+"network-protocol\tH.241": {
+"guess": "H.241",
+"member": false,
+"name": "H.241",
+"tier": null,
+"why": "H.241 is an ITU-T video codec control recommendation, not a named communication protocol in common use."
+},
+"network-protocol\tLAPDm": {
+"guess": "LAPDm",
+"member": true,
+"name": "LAPDm",
+"tier": "race",
+"why": "LAPDm is the GSM link-layer protocol on the Um interface, specified in GSM 04.06."
+},
+"network-protocol\tMobile Slotted Aloha": {
+"guess": "Mobile Slotted Aloha",
+"member": false,
+"name": "Mobile Slotted Aloha",
+"tier": null,
+"why": "No standard or established specification confirms this as a named protocol; it is unclear."
+},
+"network-protocol\tMultimedia Messaging Service": {
+"guess": "Multimedia Messaging Service",
+"member": true,
+"name": "MMS",
+"tier": "race",
+"why": "MMS is a standardized OMA/3GPP messaging protocol and service."
+},
+"network-protocol\tPCAP-over-IP": {
+"guess": "PCAP-over-IP",
+"member": false,
+"name": "PCAP-over-IP",
+"tier": null,
+"why": "No established standard names this protocol; it is unclear whether it is a real named protocol."
+},
+"network-protocol\tPeSIT": {
+"guess": "PeSIT",
+"member": true,
+"name": "PeSIT",
+"tier": "heisenbug",
+"why": "PeSIT is an AFNOR French file-transfer protocol standard."
+},
+"network-protocol\tPingback": {
+"guess": "Pingback",
+"member": true,
+"name": "Pingback",
+"tier": "race",
+"why": "Pingback is a documented XML-RPC blog notification protocol."
+},
+"network-protocol\tRadio Link Protocol": {
+"guess": "Radio Link Protocol",
+"member": true,
+"name": "Radio Link Protocol",
+"tier": "race",
+"why": "Radio Link Protocol (RLP) is specified in GSM and CDMA standards."
+},
+"network-protocol\tRtelnet": {
+"guess": "Rtelnet",
+"member": false,
+"name": "Rtelnet",
+"tier": null,
+"why": "Rtelnet is a remote-login client program, not a protocol."
+},
+"network-protocol\tSDVoE": {
+"guess": "SDVoE",
+"member": true,
+"name": "SDVoE",
+"tier": "heisenbug",
+"why": "SDVoE is a vendor-alliance standard for software-defined AV over Ethernet."
+},
+"network-protocol\tSMTPS": {
+"guess": "SMTPS",
+"member": false,
+"name": "SMTPS",
+"tier": null,
+"why": "SMTPS is SMTP wrapped in TLS, not a separately specified protocol."
+},
+"network-protocol\tSTIR/SHAKEN": {
+"guess": "STIR/SHAKEN",
+"member": true,
+"name": "STIR/SHAKEN",
+"tier": "race",
+"why": "STIR/SHAKEN is a caller-ID authentication protocol set specified in IETF RFCs."
+},
+"network-protocol\tServer-Gated Cryptography": {
+"guess": "Server-Gated Cryptography",
+"member": false,
+"name": "Server-Gated Cryptography",
+"tier": null,
+"why": "SGC is a cipher-level extension to SSL/TLS, not a standalone protocol."
+},
+"network-protocol\tSkinny Client Control Protocol": {
+"guess": "Skinny Client Control Protocol",
+"member": true,
+"name": "Skinny Client Control Protocol",
+"tier": "heisenbug",
+"why": "SCCP is Cisco's documented VoIP signalling protocol."
+},
+"network-protocol\tTPEG": {
+"guess": "TPEG",
+"member": true,
+"name": "TPEG",
+"tier": "heisenbug",
+"why": "TPEG is an ISO 18234 traffic and travel information protocol family."
+},
+"network-protocol\tTelephone User Part": {
+"guess": "Telephone User Part",
+"member": true,
+"name": "Telephone User Part",
+"tier": "race",
+"why": "The Telephone User Part (TUP) is an ITU-T specified SS7 user-part protocol."
+},
+"network-protocol\tUnAPI": {
+"guess": "UnAPI",
+"member": false,
+"name": "UnAPI",
+"tier": null,
+"why": "UnAPI is a lightweight API convention, not a standard network protocol."
+},
+"network-protocol\tWS-Federation": {
+"guess": "WS-Federation",
+"member": true,
+"name": "WS-Federation",
+"tier": "race",
+"why": "WS-Federation is an OASIS-published web services federation protocol."
+},
+"video-game-console\tBSS 01": {
+"guess": "BSS 01",
+"member": false,
+"name": "BSS 01",
+"tier": null,
+"why": "Not a console I can confidently identify, so I can't verify it as a real named instance."
+},
+"video-game-console\tNintendo Entertainment System models": {
+"guess": "Nintendo Entertainment System models",
+"member": true,
+"name": "Nintendo Entertainment System",
+"tier": "off-by-one",
+"why": "The guess refers to the NES, a real home console, though the word \"models\" doesn't name a distinct instance."
+},
+"video-game-console\tNuon (DVD technology)": {
+"guess": "Nuon (DVD technology)",
+"member": false,
+"name": "Nuon (DVD technology)",
+"tier": null,
+"why": "Nuon was a DVD-player technology platform, not a standalone game console."
+},
+"video-game-console\tTerminator 2 (console)": {
+"guess": "Terminator 2 (console)",
+"member": false,
+"name": "Terminator 2 (console)",
+"tier": null,
+"why": "Terminator 2 is a game title, which is out of scope."
+},
+"video-game-console\tVideo Pinball series": {
+"guess": "Video Pinball series",
+"member": false,
+"name": "Video Pinball series",
+"tier": null,
+"why": "Video Pinball is an Atari 2600 game title, not a console."
+},
+"web-attack\tSemantic URL attack": {
+"guess": "Semantic URL attack",
+"member": true,
+"name": "Semantic URL attack",
+"tier": "race",
+"why": "PortSwigger Research names this class of URL-manipulation attack on web applications, which abuses how servers and parsers interpret path segments."
+},
+"web-attack\tWebsite defacement": {
+"guess": "Website defacement",
+"member": false,
+"name": "Website defacement",
+"tier": null,
+"why": "It names an outcome of many different attacks rather than a distinct attack class, and OWASP, PortSwigger and CWE do not list it as a web attack kind."
+},
+"web-browser\tInternet Explorer 10": {
+"guess": "Internet Explorer 10",
+"member": false,
+"name": "Internet Explorer 10",
+"tier": null,
+"why": "A version-numbered release of Internet Explorer, which the scope excludes as a separate answer."
+},
+"web-browser\tInternet Explorer shell": {
+"guess": "Internet Explorer shell",
+"member": false,
+"name": "Internet Explorer shell",
+"tier": null,
+"why": "The shell is a Windows integration component, not a named web browser product."
+},
+"web-browser\tMicroB": {
+"guess": "MicroB",
+"member": true,
+"name": "MicroB",
+"tier": "race",
+"why": "Nokia's Gecko-based browser for the Maemo platform, used on N810 and N900 devices."
+},
+"network-protocol\tX10 Wireless Technology": {
+"guess": "X10 Wireless Technology",
+"member": true,
+"name": "X10",
+"tier": "race",
+"why": "X10 is a vendor-specified home-automation communication protocol carried over powerline and RF links."
+},
+"network-protocol\tXML for Analysis": {
+"guess": "XML for Analysis",
+"member": true,
+"name": "XML for Analysis",
+"tier": "heisenbug",
+"why": "XML for Analysis (XMLA) is Microsoft's vendor specification for a SOAP-over-HTTP protocol that clients use to query OLAP servers."
+},
+"web-framework\tApache Struts 1": {
+"guess": "Apache Struts 1",
+"member": true,
+"name": "Apache Struts",
+"tier": "npe",
+"why": "Apache Struts is a well-known Java MVC web framework, and version 1 is one of its documented releases."
+},
+"web-framework\tCanigó (framework)": {
+"guess": "Canigó (framework)",
+"member": true,
+"name": "Canigó",
+"tier": "heisenbug",
+"why": "Canigó is a documented Java web framework from Catalan developers, but it is obscure outside Spain."
+},
+"web-framework\tJHipster": {
+"guess": "JHipster",
+"member": true,
+"name": "JHipster",
+"tier": "race",
+"why": "JHipster is a documented development framework and generator for building full-stack web applications on Spring Boot and Angular or React."
+},
+"web-framework\tPerfect (server framework)": {
+"guess": "Perfect (server framework)",
+"member": true,
+"name": "Perfect",
+"tier": "heisenbug",
+"why": "Perfect is a documented server-side web framework written in Swift, and it is fairly obscure."
+},
+"web-framework\tQcodo": {
+"guess": "Qcodo",
+"member": true,
+"name": "Qcodo",
+"tier": "heisenbug",
+"why": "Qcodo is a documented PHP web framework, though it is now rarely known."
+},
+"web-framework\tSnap (web framework)": {
+"guess": "Snap (web framework)",
+"member": true,
+"name": "Snap",
+"tier": "race",
+"why": "Snap is a documented Haskell web framework, known mainly within the Haskell community."
+},
+"web-framework\tWCF Data Services": {
+"guess": "WCF Data Services",
+"member": true,
+"name": "WCF Data Services",
+"tier": "heisenbug",
+"why": "WCF Data Services is a documented Microsoft framework for building HTTP data services over OData, though it is a niche name."
+},
+"windows-version\tEmbedded Compact Extended": {
+"guess": "Embedded Compact Extended",
+"member": false,
+"name": "Embedded Compact Extended",
+"tier": "",
+"why": "No Microsoft release by this name is known; the real product names are Windows Embedded Compact and its numbered versions."
+},
+"windows-version\tWindows NT 3.x": {
+"guess": "Windows NT 3.x",
+"member": false,
+"name": "Windows NT 3.x",
+"tier": "",
+"why": "A version wildcard covering 3.1, 3.5 and 3.51, not one named release."
+},
+"windows-version\tWindows Nashville": {
+"guess": "Windows Nashville",
+"member": true,
+"name": "Windows Nashville",
+"tier": "heisenbug",
+"why": "Nashville was a Microsoft internal codename for a Windows 98-era release."
+},
+"woman-in-computing\tAlberta Devor": {
+"guess": "Alberta Devor",
+"member": false,
+"name": "Alberta Devor",
+"tier": "",
+"why": "Not a computing figure I can identify."
+},
+"woman-in-computing\tAngie Jones": {
+"guess": "Angie Jones",
+"member": true,
+"name": "Angie Jones",
+"tier": "race",
+"why": "Software engineer and developer advocate known for test automation work."
+},
+"woman-in-computing\tBrenda Laurel": {
+"guess": "Brenda Laurel",
+"member": true,
+"name": "Brenda Laurel",
+"tier": "leak",
+"why": "Interaction designer and researcher in human-computer interaction and computer games."
+},
+"woman-in-computing\tCandace Sidner": {
+"guess": "Candace Sidner",
+"member": true,
+"name": "Candace Sidner",
+"tier": "race",
+"why": "Computer scientist known for work on discourse and collaborative human-computer interaction."
+},
+"woman-in-computing\tCatherine Plaisant": {
+"guess": "Catherine Plaisant",
+"member": true,
+"name": "Catherine Plaisant",
+"tier": "heisenbug",
+"why": "Human-computer interaction researcher at the University of Maryland."
+},
+"woman-in-computing\tCher Wang": {
+"guess": "Cher Wang",
+"member": false,
+"name": "Cher Wang",
+"tier": "",
+"why": "Known as a hardware company executive and businesswoman, not for designing, programming, or engineering."
+},
+"woman-in-computing\tDina Ayman": {
+"guess": "Dina Ayman",
+"member": false,
+"name": "Dina Ayman",
+"tier": "",
+"why": "Not a computing figure I can identify."
+},
+"woman-in-computing\tDonna Harman": {
+"guess": "Donna Harman",
+"member": true,
+"name": "Donna Harman",
+"tier": "heisenbug",
+"why": "Information retrieval researcher known for work on TREC evaluation at NIST."
+},
+"woman-in-computing\tEdith Cohen": {
+"guess": "Edith Cohen",
+"member": true,
+"name": "Edith Cohen",
+"tier": "heisenbug",
+"why": "Computer scientist known for algorithms and data summarisation research."
+},
+"woman-in-computing\tElena Simperl": {
+"guess": "Elena Simperl",
+"member": true,
+"name": "Elena Simperl",
+"tier": "heisenbug",
+"why": "Computer scientist known for work on knowledge graphs and crowdsourcing."
+},
+"woman-in-computing\tElette Boyle": {
+"guess": "Elette Boyle",
+"member": true,
+"name": "Elette Boyle",
+"tier": "heisenbug",
+"why": "Cryptographer known for work on secure computation."
+},
+"woman-in-computing\tElizabeth Rather": {
+"guess": "Elizabeth Rather",
+"member": true,
+"name": "Elizabeth Rather",
+"tier": "heisenbug",
+"why": "Programmer and co-developer of the Forth programming language."
+},
+"woman-in-computing\tEllen Gethner": {
+"guess": "Ellen Gethner",
+"member": true,
+"name": "Ellen Gethner",
+"tier": "heisenbug",
+"why": "Computer scientist at the University of Colorado Denver working on graph theory and algorithms."
+},
+"woman-in-computing\tEmma Brunskill": {
+"guess": "Emma Brunskill",
+"member": true,
+"name": "Emma Brunskill",
+"tier": "heisenbug",
+"why": "Stanford computer scientist known for reinforcement learning research."
+},
+"woman-in-computing\tEunice Santos": {
+"guess": "Eunice Santos",
+"member": false,
+"name": "Eunice Santos",
+"tier": "",
+"why": "Not confidently identifiable as a notable computing figure."
+},
+"woman-in-computing\tJanet M. Baker": {
+"guess": "Janet M. Baker",
+"member": true,
+"name": "Janet M. Baker",
+"tier": "heisenbug",
+"why": "Co-founder of Dragon Systems and a pioneer of speech recognition."
+},
+"woman-in-computing\tJulia Schnabel": {
+"guess": "Julia Schnabel",
+"member": true,
+"name": "Julia Schnabel",
+"tier": "heisenbug",
+"why": "Computer scientist known for medical image analysis research."
+},
+"woman-in-computing\tJulia Silge": {
+"guess": "Julia Silge",
+"member": true,
+"name": "Julia Silge",
+"tier": "race",
+"why": "Data scientist and R package developer known for tidytext and open-source tooling."
+},
+"woman-in-computing\tKarin Verspoor": {
+"guess": "Karin Verspoor",
+"member": true,
+"name": "Karin Verspoor",
+"tier": "heisenbug",
+"why": "Computational linguist and bioinformatics researcher."
+},
+"woman-in-computing\tKira Radinsky": {
+"guess": "Kira Radinsky",
+"member": true,
+"name": "Kira Radinsky",
+"tier": "heisenbug",
+"why": "Israeli computer scientist known for machine learning and predictive analytics work."
+},
+"woman-in-computing\tLauren Wilcox": {
+"guess": "Lauren Wilcox",
+"member": true,
+"name": "Lauren Wilcox",
+"tier": "heisenbug",
+"why": "Georgia Tech researcher in human-computer interaction and ubiquitous computing."
+},
+"woman-in-computing\tLeah Findlater": {
+"guess": "Leah Findlater",
+"member": true,
+"name": "Leah Findlater",
+"tier": "heisenbug",
+"why": "Human-computer interaction researcher at the University of Washington."
+},
+"woman-in-computing\tLorinda Cherry": {
+"guess": "Lorinda Cherry",
+"member": true,
+"name": "Lorinda Cherry",
+"tier": "race",
+"why": "Bell Labs computer scientist who co-created the dc calculator and Writer's Workbench."
+},
+"woman-in-computing\tMartha Pollack": {
+"guess": "Martha Pollack",
+"member": true,
+"name": "Martha Pollack",
+"tier": "heisenbug",
+"why": "Computer scientist known for work on artificial intelligence and plan recognition."
+},
+"woman-in-computing\tMary D'Imperio": {
+"guess": "Mary D'Imperio",
+"member": false,
+"name": "Mary D'Imperio",
+"tier": "",
+"why": "Not confidently identifiable as a notable computing figure."
+},
+"woman-in-computing\tNaomi Sager": {
+"guess": "Naomi Sager",
+"member": true,
+"name": "Naomi Sager",
+"tier": "race",
+"why": "American computer scientist and information scientist who pioneered natural language processing and medical-record text processing."
+},
+"woman-in-computing\tPat Holmes Sterbenz": {
+"guess": "Pat Holmes Sterbenz",
+"member": false,
+"name": "Pat Holmes Sterbenz",
+"why": "Not confident she has a Wikipedia article classifying her in computing."
+},
+"woman-in-computing\tRobin Murphy": {
+"guess": "Robin Murphy",
+"member": true,
+"name": "Robin Murphy",
+"tier": "race",
+"why": "Roboticist and engineer who works on robot systems and AI for emergency response."
+},
+"woman-in-computing\tRosemary Renaut": {
+"guess": "Rosemary Renaut",
+"member": false,
+"name": "Rosemary Renaut",
+"why": "Applied mathematician in numerical methods; unsure whether her article classifies her as computing rather than mathematics."
+},
+"woman-in-computing\tSorelle Friedler": {
+"guess": "Sorelle Friedler",
+"member": true,
+"name": "Sorelle Friedler",
+"tier": "race",
+"why": "Computer scientist known for research on algorithmic fairness and machine learning."
+},
+"woman-in-computing\tValentina Salapura": {
+"guess": "Valentina Salapura",
+"member": true,
+"name": "Valentina Salapura",
+"tier": "heisenbug",
+"why": "IBM computer architect and engineer known for work on high-performance processors and systems."
+}
+}

@@ -1,0 +1,62 @@
+## memory-technology · Name a computer memory technology
+- DDR2 · ×1
+- DDR3 · ×1
+- Delay-line memory · ×1
+- RDRAM · ×1
+- Selectron tube · ×1
+- XDR DRAM · ×1
+- Content-addressable memory · ×1
+- NVDIMM · ×1
+- Charge trap flash · ×1
+- Racetrack memory · ×1
+- Thin-film memory · ×1
+- Z-RAM · ×1
+- GDDR6 SDRAM · ×1
+- dual-port RAM · ×1
+- eDRAM · ×1
+- ECRAM · ×1
+- GDDR4 SDRAM · ×1
+- programmable metallization cell · ×1
+- QDR SRAM · ×1
+- T-RAM · ×1
+- XDR2 DRAM · ×1
+- FCRAM · ×1
+- GDDR7 SDRAM · ×1
+- regenerative capacitor memory · ×1
+- storage tube · ×1
+- GDDR3 SDRAM · ×1
+- NRAM · ×1
+- semiconductor memory · ×1
+- 1T-SRAM · ×1
+- MCDRAM · ×1
+- RLDRAM · ×1
+- scratchpad memory · ×1
+- Transformer ROM · ×1
+- Computational RAM · ×1
+- Fully Buffered DIMM · ×1
+- DDR6 SDRAM · ×1
+- Holographic associative memory · ×1
+- Read-mostly memory · ×1
+- Diode matrix ROM · ×1
+- Pipeline burst cache · ×1
+- SONOS · ×1
+- FAMOS · ×1
+- Hybrid Memory Cube · ×1
+- Transfluxor · ×1
+- trace cache · ×1
+- SIPP · ×1
+- Geer tube · ×1
+- Multi-level cell · ×1
+- SIMM · ×1
+- Direct-view bistable storage tube · ×1
+- AGP Inline Memory Module · ×1
+- Antifuse · ×1
+- Data cache · ×1
+- UltraRAM · ×1
+- Victim cache · ×1
+- Floating-gate MOSFET · ×1
+- NOMFET · ×1
+- DIMM · ×1
+- Memtransistor · ×1
+- HyperCloud Memory · ×1
+- Translation lookaside buffer · ×1

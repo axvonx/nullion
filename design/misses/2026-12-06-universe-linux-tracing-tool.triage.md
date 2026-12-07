@@ -1,0 +1,50 @@
+# Missed-guess triage: 2026-12-06-universe-linux-tracing-tool.md (2026-12-06)
+
+## linux-tracing-tool · Name a Linux tracing tool
+
+- rtla timerlat (×1): **to the Inbox** as rtla timerlat (heisenbug): Real-time Linux analysis tool's timerlat tracer, documented in the kernel tree under tools/tracing/rtla.
+- rtla timerlat-top (×1): **to the Inbox** as rtla timerlat-top (heisenbug): Top-style timerlat subcommand of rtla, documented in the kernel tree.
+- Linux Trace Toolkit (×1): **to the Inbox** as Linux Trace Toolkit (race): The original LTT, an early Linux kernel tracing toolkit and predecessor of LTTng.
+- rtla timerlat-hist (×1): **to the Inbox** as rtla timerlat-hist (heisenbug): Histogram mode of rtla's timerlat tracer, documented in the kernel tree.
+- rtla osnoise-hist (×1): **to the Inbox** as rtla osnoise-hist (heisenbug): Histogram mode of rtla's osnoise tracer, documented in the kernel tree.
+- rtla osnoise (×1): **to the Inbox** as rtla osnoise (heisenbug): rtla subcommand for the kernel osnoise tracer, documented in the kernel tree.
+- rtla osnoise-top (×1): **to the Inbox** as rtla osnoise-top (heisenbug): Top-style osnoise subcommand of rtla, documented in the kernel tree.
+- ptrace (×1): **to the Inbox** as ptrace (npe): Linux system call for process tracing, used by strace and gdb to observe execution.
+- HiSilicon PCIe Tune and Trace (PTT) (×1): **to the Inbox** as HiSilicon PCIe Tune and Trace (PTT) (heisenbug): Kernel PMU driver for HiSilicon PCIe trace, documented in the kernel trace docs.
+- usbmon (×1): **to the Inbox** as usbmon (race): Linux kernel USB traffic monitoring facility, documented in the kernel USB docs.
+- LatencyTOP (×1): **to the Inbox** as LatencyTOP (race): Linux tool that traces kernel latency sources, documented in the kernel tree.
+- CoreSight TPDA (×1): **to the Inbox** as CoreSight TPDA (heisenbug): CoreSight trace-packet aggregator component with a Linux kernel driver, part of the trace subsystem.
+- IRQ-flags tracing (×1): not an answer: Kernel IRQ state tracking used mainly for lockdep, not a clearly named trace-recording tool.
+- Dprobes (×1): not an answer: Not confidently identifiable as a named Linux tracing tool.
+- Trace Buffer Extension (TRBE) (×1): **to the Inbox** as Trace Buffer Extension (TRBE) (heisenbug): Arm hardware trace buffer feature with a Linux kernel driver for CoreSight trace.
+- mtrace (×1): **to the Inbox** as mtrace (race): glibc facility that records malloc and free calls to trace memory use, documented in the glibc manual.
+- Systrace (×1): **to the Inbox** as Systrace (race): Android tracing tool built on the Linux kernel's ftrace, documented in Android platform docs.
+- Trace performance monitoring and diagnostics monitor (TPDM) (×1): **to the Inbox** as Trace Performance Monitoring and Diagnostics Monitor (TPDM) (heisenbug): CoreSight monitor component that generates trace data, with a Linux kernel driver.
+- Kernel markers (×1): **to the Inbox** as Kernel markers (race): Linux kernel marker facility for placing trace hook points, documented in the kernel tree.
+- S390 Debug Feature (×1): **to the Inbox** as S390 Debug Feature (heisenbug): Linux on IBM S/390 debug facility for logging trace records, documented in the kernel s390 docs.
+- rtla hwnoise (×1): **to the Inbox** as rtla hwnoise (heisenbug): rtla subcommand for the hardware noise tracer, documented in the kernel tree.
+- CoreSight perf (×1): **to the Inbox** as CoreSight perf (heisenbug): Perf integration for CoreSight hardware trace, documented in the kernel trace docs.
+- Runtime Verification (×1): **to the Inbox** as Runtime Verification (heisenbug): Linux kernel RV subsystem that monitors and checks execution via trace events, documented in the kernel tree.
+- rv-mon-sched (×1): not an answer: Not confident this is the exact name of a Linux RV tool.
+- rv-mon-stall (×1): not an answer: Not confident this is the exact name of a Linux RV tool.
+- DTL (Dispatch Trace Log) (×1): **to the Inbox** as Dispatch Trace Log (heisenbug): The Linux kernel's PowerPC Dispatch Trace Log (DTL) records hypervisor virtual-processor dispatch events for analysis.
+- rv-mon (×1): **to the Inbox** as rv-mon (race): rv-mon is the kernel runtime-verification tool that runs monitors over tracefs trace events.
+- HTM (Hardware Trace Macro) (×1): **to the Inbox** as Hardware Trace Macro (heisenbug): IBM's Hardware Trace Macro is a POWER hardware trace facility exposed on Linux through the htmdump interface.
+- ACPICA Trace Facility (×1): **to the Inbox** as ACPICA Trace Facility (leak): ACPICA's built-in trace facility logs ACPI method execution and is exposed in the Linux kernel via acpi.trace options.
+- rv-mon-wwnr (×1): not an answer: Not a distinct named program; it conflates the rv-mon tool with the wwnr monitor name.
+- UltraSoc (×1): not an answer: A hardware on-chip trace IP vendor, not a Linux tracing tool.
+- DynamoRIO (×1): **to the Inbox** as DynamoRIO (race): DynamoRIO is a dynamic binary instrumentation framework on Linux used for execution tracing and analysis.
+- kmem trace events (×1): **to the Inbox** as kmem trace events (race): The Linux kernel's kmem tracepoint group records memory allocator events for tracing.
+- CoreSight CPU Debug Module (×1): not an answer: It captures CPU state for debugging at halt rather than recording execution traces.
+- CoreSight Dummy Trace Module (×1): not an answer: It is a test or placeholder driver for the CoreSight framework, not a tracing tool.
+- ETMv4 (×1): **to the Inbox** as ETMv4 (race): ARM's Embedded Trace Macrocell v4 records instruction execution traces, supported on Linux via CoreSight.
+- power trace events (×1): **to the Inbox** as power trace events (race): The Linux kernel's power tracepoint group records CPU idle and frequency events for tracing.
+- CoreSight System Configuration Manager (×1): not an answer: It manages configurations for CoreSight components rather than recording execution traces.
+- Subsystem Trace Points: PCI (×1): not an answer: Not a recognised named tracing tool or kernel facility.
+- Landlock Trace Events (×1): not an answer: Landlock is a sandboxing LSM and its audit output is not a recognised execution-tracing facility.
+- Pin (×1): **to the Inbox** as Intel Pin (leak): Intel Pin is a dynamic binary instrumentation tool on Linux used for execution tracing.
+- Tracing Remotes (×1): **to the Inbox** as Tracing Remotes (heisenbug): The Linux kernel's trace remotes facility streams trace events from remote contexts such as the pKVM hypervisor.
+- Installwatch (×1): not an answer: It logs files written during installs rather than recording execution traces.
+- CoreSight Embedded Cross Trigger (CTI & CTM) (×1): not an answer: It coordinates trigger signals between debug components and does not record traces itself.
+- Scalasca (×1): **to the Inbox** as Scalasca (race): Scalasca is a performance tool that records and analyses execution traces of parallel programs on Linux clusters.
+- Tracepoints in ALSA (×1): not an answer: Not a clearly documented named tracing facility, so unsure.
