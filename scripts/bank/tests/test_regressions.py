@@ -37,6 +37,8 @@ import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 TR = load("inbox_triage", "scripts/bank/inbox-triage.py")
 CS = load("casing", "scripts/bank/casing.py")
 RS = load("resource", "scripts/bank/resource.py")
+DA = load("discover_authorities", "scripts/bank/discover-authorities.py")
+AF = load("authority_finds", "scripts/bank/authority-finds.py")
 
 BANK = """# Name a test thing
 id: {cid} · domain: test · status: approved
@@ -1946,6 +1948,59 @@ class Mentions(unittest.TestCase):
         self.assertEqual(d["people"], {"Dillo": ["dillo", 2]})  # ann and bob; no context phrase, nobody for Ghost
         self.assertEqual(d["measured"], RC.NOW)
 
+
+
+class NoUndefinedGlobals(unittest.TestCase):
+    """2026-12-06: the one-bank-reader refactor (R5) removed harvest.py's `bank` but kept a use of it, so every plan with
+    a `heads` source crashed with NameError at harvest, for hours, across many categories. A name a script reads but
+    nothing defines (module level, import, builtin) fails here, before any run."""
+
+    def test_pipeline_scripts(self):
+        import builtins
+        import symtable
+        ok = set(dir(builtins)) | {"__file__", "__name__", "__doc__", "__spec__", "__builtins__", "__loader__",
+                                   "__package__", "__conditional_annotations__"}  # the last: Python 3.14 annotations
+        bad = {}
+        files = [*(ROOT / "scripts").glob("*.py"), *(ROOT / "scripts" / "bank").glob("*.py"),
+                 *(ROOT / "scripts" / "sources").glob("*.py")]
+        self.assertGreater(len(files), 30)
+        for path in files:
+            top = symtable.symtable(path.read_text(), str(path), "exec")
+            defined = {s.get_name() for s in top.get_symbols() if s.is_assigned() or s.is_imported() or s.is_namespace()}
+            stack, miss = [top], set()
+            while stack:
+                t = stack.pop()
+                stack += t.get_children()
+                for s in t.get_symbols():
+                    n = s.get_name()
+                    free_here = t is top and not (s.is_assigned() or s.is_imported())
+                    if s.is_referenced() and (s.is_global() or free_here) and n not in defined and n not in ok:
+                        miss.add(n)
+            if miss:
+                bad[str(path.relative_to(ROOT))] = sorted(miss)
+        self.assertEqual(bad, {})
+
+class SourceFindingWholeLists(unittest.TestCase):
+    """2026-12-06: discover-authorities kept `new[:300]`, and authority-finds read only candidate pages: Wikipedia's
+    List of algorithms (1,347 items) reached triage as its first 300, so Marching cubes was never judged."""
+
+    def test_check_keeps_every_new_item(self):
+        page = '<div id="mw-content-text"><ul>' + "".join(f"<li>Known algo {i}</li>" for i in range(3))
+        page += "".join(f"<li>Fresh algo {i}</li>" for i in range(450)) + "<li>WIDGET</li></ul></div><div id=\"footer\">"
+        keys = {DA.misses.norm(f"Known algo {i}") for i in range(3)}
+        with mock.patch.object(DA, "fetch", return_value=page):
+            got = DA.check("https://example.org/list", [["Known algo 0"]], [["Known algo 0"]], keys)
+        self.assertEqual(got["new_total"], 450)
+        self.assertEqual(len(got["new"]), 450)
+        self.assertIn("WIDGET", got["shape_dropped"])  # the shape filter's drops are recorded, not lost
+
+    def test_finds_read_every_page_and_refuse_truncated_ones(self):
+        ok = {"url": "u1", "ok": True, "candidate": False, "new": ["Marching cubes"], "new_total": 1}
+        self.assertEqual(AF.pages_new("c", [ok, {"url": "u2", "ok": False}]), [["Marching cubes"]])
+        with self.assertRaises(SystemExit):  # checked by the capped version: no new_total
+            AF.pages_new("c", [{"url": "u3", "ok": True, "new": ["x"] * 300}])
+        with self.assertRaises(SystemExit):  # a list shorter than its count
+            AF.pages_new("c", [{"url": "u4", "ok": True, "new": ["x"], "new_total": 2}])
 
 if __name__ == "__main__":
     unittest.main()
